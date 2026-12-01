@@ -6,18 +6,92 @@
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
-  "generated": "2026-12-01T02:09:10.376Z",
-  "count": 0,
+  "generated": "2026-12-01T23:05:49.886Z",
+  "count": 1,
   "counts": {
-    "byField": {},
-    "byLanguage": {},
-    "byType": {}
+    "byField": {
+      "classics": 1
+    },
+    "byLanguage": {
+      "en": 1
+    },
+    "byType": {
+      "review": 1
+    }
   },
   "lead": {
-    "en": "No new items were recorded this month. The scan runs every day and will fill the next digest automatically.",
-    "zh": "本月暫無新動態。系統每日自動掃描，下一期將自動補齊。"
+    "en": "The scan recorded 1 new item this month: 1 in Classics — 1 sources in 1 language.",
+    "zh": "本月共收錄 1 條新動態：希臘羅馬古典學 1 條，涵蓋 1 個來源、1 種語言。"
   },
   "summary": null,
-  "highlights": [],
-  "sections": []
+  "highlights": [
+    {
+      "id": "url:5ef4d6165cdfb59e",
+      "title": "Books received November 2026",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
+      "doi": "",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01T23:05:49.886Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "url:5ef4d6165cdfb59e",
+          "title": "Books received November 2026",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
+          "doi": "",
+          "published": "2026-12-01",
+          "firstSeen": "2026-12-01T23:05:49.886Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        }
+      ]
+    }
+  ]
 }

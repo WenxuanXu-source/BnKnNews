@@ -6,62 +6,64 @@
     "start": "2026-11-30",
     "end": "2026-12-06"
   },
-  "generated": "2026-11-30T17:41:44.270Z",
-  "count": 15,
+  "generated": "2026-12-01T23:05:49.886Z",
+  "count": 17,
   "counts": {
     "byField": {
-      "classics": 12,
+      "classics": 13,
       "assyriology": 1,
-      "early-china": 2
+      "early-china": 3
     },
     "byLanguage": {
-      "en": 13,
-      "de": 2
+      "en": 14,
+      "de": 2,
+      "fr": 1
     },
     "byType": {
-      "review": 9,
-      "article": 6
+      "review": 10,
+      "article": 7
     }
   },
   "lead": {
-    "en": "The scan recorded 15 new items this week: 2 in Early China, 12 in Classics, 1 in Assyriology — 6 sources in 2 languages.",
-    "zh": "本週共收錄 15 條新動態：早期中國研究 2 條、希臘羅馬古典學 12 條、亞述學 1 條，涵蓋 6 個來源、2 種語言。"
+    "en": "The scan recorded 17 new items this week: 3 in Early China, 13 in Classics, 1 in Assyriology — 7 sources in 3 languages.",
+    "zh": "本週共收錄 17 條新動態：早期中國研究 3 條、希臘羅馬古典學 13 條、亞述學 1 條，涵蓋 7 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
     {
-      "id": "doi:10.1017/jch.2026.10165",
-      "title": "Sons of Heaven: Family and Dynasty in Ming China. By Craig Clunas. London: Reaktion Books, 2026. 336 pp. $35/£20 (cloth, *e-Book).",
+      "id": "url:756b9d61cc6e9881",
+      "title": "L'anthropologie de la parenté",
       "authors": [
-        "Ellen Soulliere"
+        "Catherine Capdeville-Zeng"
       ],
       "type": "article",
       "fields": [
         "early-china"
       ],
-      "language": "en",
+      "language": "fr",
       "languages": [
-        "en"
+        "fr"
       ],
-      "venue": "Journal of Chinese History",
-      "publisher": "Cambridge University Press (CUP)",
-      "url": "https://doi.org/10.1017/jch.2026.10165",
-      "doi": "10.1017/jch.2026.10165",
+      "venue": "Sociétés Plurielles",
+      "publisher": "",
+      "url": "https://hal.science/hal-05888374v1",
+      "doi": "",
       "published": "2026-11-30",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
+      "firstSeen": "2026-12-01T23:05:49.886Z",
+      "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
       "tags": [
-        "journal"
+        "hal",
+        "ART"
       ],
       "sourceIds": [
-        "jch"
+        "hal-early-china"
       ],
       "weight": 2,
-      "score": 45
+      "score": 46
     },
     {
-      "id": "url:d2857ec19175f669",
-      "title": "Time, tense, and genre in ancient Greek literature",
+      "id": "url:5ef4d6165cdfb59e",
+      "title": "Books received November 2026",
       "authors": [],
       "type": "review",
       "fields": [
@@ -73,10 +75,10 @@
       ],
       "venue": "Bryn Mawr Classical Review",
       "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
       "doi": "",
-      "published": "2026-11-30",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01T23:05:49.886Z",
       "summary": "",
       "tags": [
         "web"
@@ -117,6 +119,34 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:d2857ec19175f669",
+      "title": "Time, tense, and genre in ancient Greek literature",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
+      "doi": "",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
     },
     {
       "id": "doi:10.1017/s0009840x26103874",
@@ -177,36 +207,6 @@
       ],
       "weight": 2,
       "score": 55
-    },
-    {
-      "id": "doi:10.1017/s0009840x26103801",
-      "title": "GERMANICUS BETWEEN HISTORY AND MEMORY - Paweł Sawiński / Adam Ziółkowski (edd.), Germanicus Caesar. History and Memory. (Studies in Ancient Monarchies 8.) Pp. 170, colour figs, b/w & colour ills. Stuttgart: Franz Steiner, 2023. Cased, €46. ISBN: 978-3-515-13440-8.",
-      "authors": [
-        "Gregory Rowe"
-      ],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "The Classical Review",
-      "publisher": "Cambridge University Press (CUP)",
-      "url": "https://doi.org/10.1017/s0009840x26103801",
-      "doi": "10.1017/s0009840x26103801",
-      "published": "2026-11-30",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "journal"
-      ],
-      "sourceIds": [
-        "classical-review"
-      ],
-      "weight": 2,
-      "score": 55
     }
   ],
   "sections": [
@@ -216,8 +216,39 @@
         "en": "Early China",
         "zh": "早期中國研究"
       },
-      "count": 2,
+      "count": 3,
       "items": [
+        {
+          "id": "url:756b9d61cc6e9881",
+          "title": "L'anthropologie de la parenté",
+          "authors": [
+            "Catherine Capdeville-Zeng"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Sociétés Plurielles",
+          "publisher": "",
+          "url": "https://hal.science/hal-05888374v1",
+          "doi": "",
+          "published": "2026-11-30",
+          "firstSeen": "2026-12-01T23:05:49.886Z",
+          "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
+          "tags": [
+            "hal",
+            "ART"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 46
+        },
         {
           "id": "doi:10.1017/jch.2026.10165",
           "title": "Sons of Heaven: Family and Dynasty in Ming China. By Craig Clunas. London: Reaktion Books, 2026. 336 pp. $35/£20 (cloth, *e-Book).",
@@ -286,8 +317,36 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 12,
+      "count": 13,
       "items": [
+        {
+          "id": "url:5ef4d6165cdfb59e",
+          "title": "Books received November 2026",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
+          "doi": "",
+          "published": "2026-12-01",
+          "firstSeen": "2026-12-01T23:05:49.886Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
         {
           "id": "url:d2857ec19175f669",
           "title": "Time, tense, and genre in ancient Greek literature",

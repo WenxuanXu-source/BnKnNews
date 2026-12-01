@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-11-30T17:41:44.270Z",
-  "count": 119,
+  "updated": "2026-12-01T23:05:49.886Z",
+  "count": 120,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -362,6 +362,37 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:756b9d61cc6e9881",
+      "title": "L'anthropologie de la parenté",
+      "authors": [
+        "Catherine Capdeville-Zeng"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Sociétés Plurielles",
+      "publisher": "",
+      "url": "https://hal.science/hal-05888374v1",
+      "doi": "",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-01T23:05:49.886Z",
+      "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-early-china"
+      ],
+      "weight": 2,
+      "score": 46
     },
     {
       "id": "doi:10.1515/phil-2025-0057",

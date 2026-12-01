@@ -6,31 +6,31 @@
     "start": "2026-11-01",
     "end": "2026-11-30"
   },
-  "generated": "2026-11-30T17:41:44.270Z",
-  "count": 119,
+  "generated": "2026-12-01T23:05:49.886Z",
+  "count": 120,
   "counts": {
     "byField": {
       "classics": 54,
       "assyriology": 18,
-      "early-china": 47
+      "early-china": 48
     },
     "byLanguage": {
       "en": 92,
       "de": 17,
-      "zh": 9,
-      "fr": 1
+      "fr": 2,
+      "zh": 9
     },
     "byType": {
       "review": 37,
-      "article": 71,
+      "article": 72,
       "news": 8,
       "chapter": 2,
       "cfp": 1
     }
   },
   "lead": {
-    "en": "The scan recorded 119 new items this month: 47 in Early China, 54 in Classics, 18 in Assyriology — 20 sources in 4 languages.",
-    "zh": "本月共收錄 119 條新動態：早期中國研究 47 條、希臘羅馬古典學 54 條、亞述學 18 條，涵蓋 20 個來源、4 種語言。"
+    "en": "The scan recorded 120 new items this month: 48 in Early China, 54 in Classics, 18 in Assyriology — 21 sources in 4 languages.",
+    "zh": "本月共收錄 120 條新動態：早期中國研究 48 條、希臘羅馬古典學 54 條、亞述學 18 條，涵蓋 21 個來源、4 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -218,8 +218,39 @@
         "en": "Early China",
         "zh": "早期中國研究"
       },
-      "count": 47,
+      "count": 48,
       "items": [
+        {
+          "id": "url:756b9d61cc6e9881",
+          "title": "L'anthropologie de la parenté",
+          "authors": [
+            "Catherine Capdeville-Zeng"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Sociétés Plurielles",
+          "publisher": "",
+          "url": "https://hal.science/hal-05888374v1",
+          "doi": "",
+          "published": "2026-11-30",
+          "firstSeen": "2026-12-01T23:05:49.886Z",
+          "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
+          "tags": [
+            "hal",
+            "ART"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 46
+        },
         {
           "id": "doi:10.1017/jch.2026.10165",
           "title": "Sons of Heaven: Family and Dynasty in Ming China. By Craig Clunas. London: Reaktion Books, 2026. 336 pp. $35/£20 (cloth, *e-Book).",

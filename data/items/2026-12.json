@@ -1,0 +1,35 @@
+{
+  "month": "2026-12",
+  "updated": "2026-12-01T23:05:49.886Z",
+  "count": 1,
+  "items": [
+    {
+      "id": "url:5ef4d6165cdfb59e",
+      "title": "Books received November 2026",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
+      "doi": "",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01T23:05:49.886Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    }
+  ]
+}
