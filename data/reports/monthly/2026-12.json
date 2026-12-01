@@ -1,0 +1,23 @@
+{
+  "id": "2026-12",
+  "type": "monthly",
+  "period": "2026-12",
+  "range": {
+    "start": "2026-12-01",
+    "end": "2026-12-31"
+  },
+  "generated": "2026-12-01T02:09:10.376Z",
+  "count": 0,
+  "counts": {
+    "byField": {},
+    "byLanguage": {},
+    "byType": {}
+  },
+  "lead": {
+    "en": "No new items were recorded this month. The scan runs every day and will fill the next digest automatically.",
+    "zh": "本月暫無新動態。系統每日自動掃描，下一期將自動補齊。"
+  },
+  "summary": null,
+  "highlights": [],
+  "sections": []
+}

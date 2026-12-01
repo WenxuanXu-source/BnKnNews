@@ -6,9 +6,18 @@
     <description>Weekly and monthly digests of new research in Early China, Greek and Roman Classics, and Assyriology.</description>
     <language>en</language>
     <copyright>Wenxuan Xu</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 17:41:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:09:10 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://news.wenxuanxu.uk/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Recension de l&apos;ouvrage &quot; Les qanâts dans le monde iranien : des origines à la veille des conquêtes islamiques</title>
+      <link>https://hal.science/hal-05757583v1</link>
+      <guid isPermaLink="false">url:3a37f83a6beb6980</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>Assyriology · article · Mondes et Cultures : comptes rendus trimestriels des séances de l&apos;Académie des sciences d&apos;outre-mer · FR — Christian Lochon — M. Reza Farnoud qui nous avait montré dans son précédent livre Histoire des qanâts dans le monde iranien (2024) l’importance de l’utilisation des « qanâts » dans le domaine de l’agriculture en Iran, en fait ici l’historique de la Préhistoire jusqu’à la fin de l’Empire sassanide préislamique (p.8). Un texte de l’historien grec Polybe, daté de 210 avant J.C., commentant l’invasion de la Perse par les Séleucides, mentionne « des canaux souterrains assez nombreux reliés à travers le désert à des puits » ; il s’agit de ces « qanâts » qui fonctionnent grâce au captage des aquifères souterraines et non à partir des eaux de surface, précisant que la source d’eau de ces canaux se trouve sous la montagne et que leur construction représente un travail pénible et mené sur une longue période (p.29). Le mot qanât provient probablement du mot akkadien qanu, au pluriel qanâ, qui a le sens de « tuyau,…</description>
+      <category>assyriology</category>
+      <category>fr</category>
+    </item>
     <item>
       <title>Time, tense, and genre in ancient Greek literature</title>
       <link>https://bmcr.brynmawr.edu/2026/2026.11.30</link>
@@ -718,15 +727,6 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <description>Early China · article · Journal of Chinese History · EN — Pierre Fuller</description>
       <category>early-china</category>
-      <category>en</category>
-    </item>
-    <item>
-      <title>Etruscan and Roman Hellenistic anatomical ex voto: reassessing popular religious expressions in central Italy</title>
-      <link>https://bmcr.brynmawr.edu/2026/2026.11.18</link>
-      <guid isPermaLink="false">url:b8f886055ceb5e09</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
-      <category>classics</category>
       <category>en</category>
     </item>
   </channel>
