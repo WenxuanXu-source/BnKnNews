@@ -1,0 +1,3666 @@
+{
+  "id": "2026-09",
+  "type": "monthly",
+  "period": "2026-09",
+  "range": {
+    "start": "2026-09-01",
+    "end": "2026-09-30"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 112,
+  "counts": {
+    "byField": {
+      "classics": 58,
+      "early-china": 31,
+      "assyriology": 23
+    },
+    "byLanguage": {
+      "en": 103,
+      "fr": 2,
+      "de": 6,
+      "und": 1
+    },
+    "byType": {
+      "review": 8,
+      "article": 97,
+      "chapter": 3,
+      "book": 2,
+      "news": 1,
+      "conference": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 112 new items this month: 31 in Early China, 58 in Classics, 23 in Assyriology — 18 sources in 4 languages.",
+    "zh": "本月共收錄 112 條新動態：早期中國研究 31 條、希臘羅馬古典學 58 條、亞述學 23 條，涵蓋 18 個來源、4 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/jch.2026.10121",
+      "title": "The Sino-Soviet Alliance, the Korean War, and the Predicament of the CCP’s Attack Plans for Taiwan, 1949–50",
+      "authors": [
+        "Zhihua Shen",
+        "Thomas Burnham"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10121",
+      "doi": "10.1017/jch.2026.10121",
+      "published": "2026-09-29",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Drawing on archival materials from the Republic of China (Taiwan), the People’s Republic of China (PRC), the United States, and the former Soviet Union, this article discusses why the PRC’s 1949–50 strike plans for Taiwan went unfulfilled. What prevented the Chinese Communist Party (CCP) from “liberating” Taiwan was the fact that it lacked sufficient naval and air power to overwhelm the comparatively better equipped Kuomintang (KMT). The only way to overcome this disparity in a timely manner was to call upon Soviet assistance. In early 1949, seeking to incorporate China into the Soviet Union’s sphere of influence, Joseph Stalin resolved to support the CCP’s seizure of power. At the same time, he adopted a policy of indirectly assisting the CCP’s preparations to take Taiwan. This was also when US strategy in Asia became focused on preventing the PRC and the Soviet Union from…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.4324/9781003328421",
+      "title": "The Animal World of the Ancient Greeks",
+      "authors": [
+        "Kenneth F. Kitchell",
+        "Katia Margariti"
+      ],
+      "type": "book",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003328421",
+      "doi": "10.4324/9781003328421",
+      "published": "2026-09-03",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This book offers a modern, accessible, engaging overview of the interactions betweenancient Greeks and animals in all phases of their life, both inside and outside of the walls of the ancient polis. The field of ancient animal studies has exhibited rapid growth in recent years, typicallyfocusing on individual animals or on animals in ancient religion or art; however, there has been no modern book that offers an overview of how animals pervaded ancient Greek life. This volume fills that gap, delving into areas such as what separates humans from animals, the difference between wild, domesticated, and tame, and pointing out parallels between the Greeks’ views and our own today. It studies the roles of animals in the houses, streets, speech, and literature of the ancient Greeks. It also examines the various levels of intimacy between animals and humans, ranging from animals as dire enemies…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-classics-books"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10054",
+      "title": "CELESTIAL MARDUK IN AND BEYOND ENŪMA ELIŠ",
+      "authors": [
+        "Frances Reynolds"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10054",
+      "doi": "10.1017/irq.2026.10054",
+      "published": "2026-09-24",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This article presents an analysis of celestial Marduk in Enūma Eliš and in sources that are pastiches of the poem or include quotations from it, including references to its recitation. These hymns, prayers, and exegetic compositions, attested by tablets from the early first millennium B.C.E. to the Hellenistic period, are often related to the calendar and ritual. The paper gives an integrated view of celestial Marduk and his associations and relates developments to scholars’ varying priorities. This includes insights into the so-called Babylonian man in the moon, schematized Late Babylonian astralizations, and the antithesis of light and darkness.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/9789004769045",
+      "title": "Cicero, Leader of the Republic: Exemplary Statesmanship in Roman Historiography",
+      "authors": [
+        "Leanne Madelon Jansen"
+      ],
+      "type": "book",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "BRILL eBooks",
+      "publisher": "Brill",
+      "url": "https://doi.org/10.1163/9789004769045",
+      "doi": "10.1163/9789004769045",
+      "published": "2026-09-15",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 65
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103382",
+      "title": "VIEWING LATE ANTIQUITY THROUGH A NEW LENS - Carlos Machado / Rowan Munnery / Rebecca Sweetman (edd.), Lived Spaces in Late Antiquity. Pp. xii + 342, ills, maps. London and New York: Routledge, 2024. Cased, £125, US＄180. ISBN: 978-1-138-38530-6.",
+      "authors": [
+        "Antonio Lopez Garcia"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103382",
+      "doi": "10.1017/s0009840x26103382",
+      "published": "2026-09-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103485",
+      "title": "DOGS IN ROMAN BRITAIN - Robin Fleming, Thinking with Dogs in Roman Britain. Lived Experience, Inequality, and Ritual in a Roman Province. Pp. xvi + 277, b/w & colour ills, b/w & colour maps. Oxford: Oxford University Press, 2026. Cased, £35. ISBN: 978-0-19-893894-1.",
+      "authors": [
+        "Jason Lundock"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103485",
+      "doi": "10.1017/s0009840x26103485",
+      "published": "2026-09-29",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 31,
+      "items": [
+        {
+          "id": "doi:10.1017/jch.2026.10122",
+          "title": "To Rule All Under Heaven: A History of Classical China from Confucius to the First Emperor. ByAndrew Seth Meyer. Oxford: Oxford University Press, 2026. 584 pp. $34.99 (cloth), $23.99 (eBook)",
+          "authors": [
+            "Boqun Zhou"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10122",
+          "doi": "10.1017/jch.2026.10122",
+          "published": "2026-09-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10121",
+          "title": "The Sino-Soviet Alliance, the Korean War, and the Predicament of the CCP’s Attack Plans for Taiwan, 1949–50",
+          "authors": [
+            "Zhihua Shen",
+            "Thomas Burnham"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10121",
+          "doi": "10.1017/jch.2026.10121",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Drawing on archival materials from the Republic of China (Taiwan), the People’s Republic of China (PRC), the United States, and the former Soviet Union, this article discusses why the PRC’s 1949–50 strike plans for Taiwan went unfulfilled. What prevented the Chinese Communist Party (CCP) from “liberating” Taiwan was the fact that it lacked sufficient naval and air power to overwhelm the comparatively better equipped Kuomintang (KMT). The only way to overcome this disparity in a timely manner was to call upon Soviet assistance. In early 1949, seeking to incorporate China into the Soviet Union’s sphere of influence, Joseph Stalin resolved to support the CCP’s seizure of power. At the same time, he adopted a policy of indirectly assisting the CCP’s preparations to take Taiwan. This was also when US strategy in Asia became focused on preventing the PRC and the Soviet Union from…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10130",
+          "title": "A History of Uyghur Buddhism. By Johan Elverskog. New York: Columbia University Press, 2024. 296 pp. $140 (cloth), $25 (paper), $34.99 (eBook).",
+          "authors": [
+            "Kirill Solonin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10130",
+          "doi": "10.1017/jch.2026.10130",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10149",
+          "title": "A Hundred Flowers: How Literature Shaped Maoism. By Dayton Lekner. New York: Cambridge University Press, 2026. 268 pp. $149.95 (cloth), $45 (eBook).",
+          "authors": [
+            "Ping Zhu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10149",
+          "doi": "10.1017/jch.2026.10149",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10123",
+          "title": "Biographical Traditions in Early Modern East Asia, 1500–1900. Edited by Ihor Pidhainy and Ann Waltner. Cham, Switzerland: Palgrave Macmillan, 2025. 156 pp. $139.99 (cloth), $109 (eBook).",
+          "authors": [
+            "Mara Yue Du"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10123",
+          "doi": "10.1017/jch.2026.10123",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10129",
+          "title": "Bronze Mirrors in Ancient China: Artistry and Technique. By Kin Sum Li. Seattle: University of Washington Press, 2015. 272 pp. $ 70 (cloth). - The Allure of the Mirror: Mass Consumption of Fine Things in the Han Empire. By Yanlong Guo. New York: Columbia University Press, 2025. 376 pp. $65 (cloth), $64.99 (eBook).",
+          "authors": [
+            "Olivia Anna Milburn"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10129",
+          "doi": "10.1017/jch.2026.10129",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10155",
+          "title": "Confucian Gods: An Archaeology of Devotional Practice. By Thomas Wilson. Oxford: Oxford University Press, 2026. 200 pp. $105 (cloth), *e-book available.",
+          "authors": [
+            "Paul Katz"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10155",
+          "doi": "10.1017/jch.2026.10155",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10124",
+          "title": "Convict Politics: From Utopia to Serfdom in Early China (221 BCE–23 CE). By Liang Cai. Cambridge: Cambridge University Press, 2026. xvi + 427 pp. $145 (hardback), $145 (digital).",
+          "authors": [
+            "Paul R. Goldin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10124",
+          "doi": "10.1017/jch.2026.10124",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10137",
+          "title": "Creative Belonging: The Qiang and Multiethnic Imagination in Modern China. By Yanshuo Zhang. Ann Arbor: University of Michigan Press, 2026. 305 pp. $39.95 (paper).",
+          "authors": [
+            "Magnus Fiskesjö"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10137",
+          "doi": "10.1017/jch.2026.10137",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10132",
+          "title": "Early Globalism and Chinese Literature. By Yuanfei Wang and Victor H. Mair. Cambridge: Cambridge University Press, 2026. 91 pp. $ 70 (cloth), $23 (paper), $23 (eBook), available Open Access.",
+          "authors": [
+            "Scott W. Gregory"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10132",
+          "doi": "10.1017/jch.2026.10132",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10136",
+          "title": "Eyes and Ears: Secret Agent Work in Cold War China. By Michael Schoenhals. Cambridge, UK: Cambridge University Press, 2026. xv + 255 pp. $115 (hardcover); $38.00 (paperback and eBook).",
+          "authors": [
+            "Brian DeMare"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10136",
+          "doi": "10.1017/jch.2026.10136",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10143",
+          "title": "Gendered Memories: An Imaginary Museum for Ding Ling and Chinese Female Revolutionary Martyrs. By Xian Wang. Ann Arbor: University of Michigan Press, 2025. 287 pp. $80 (cloth), $29.95 (paperback), Open Access (eBook).",
+          "authors": [
+            "Hung-Yok Ip"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10143",
+          "doi": "10.1017/jch.2026.10143",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10138",
+          "title": "Kingly Splendor: Court Art and Materiality in Han China. By Allison R. Miller. New York: Columbia University Press, 2021. xii + 348 pp. $65 (cloth), $64.99 (eBook).",
+          "authors": [
+            "Rebecca Robinson"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10138",
+          "doi": "10.1017/jch.2026.10138",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10119",
+          "title": "Money God Temples in Taiwan: Transcendence and Metaphysics in Chinese Religion. By Fabian Graham. Routledge Research on Taiwan Series. Abingdon: Taylor and Francis, 2025. 206 pp. $200 (cloth), $49.59 (eBook).",
+          "authors": [
+            "Michael E. Naparstek"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10119",
+          "doi": "10.1017/jch.2026.10119",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10156",
+          "title": "Playing with Plays: Drama and Early Modern Chinese Media Ecologies. By Yinghui Wu. Leiden; Boston: Brill, 2026. xii + 280 pp. €25.00 (*e-book) €109.00 (hardback).",
+          "authors": [
+            "Ming Tak Ted Hui"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10156",
+          "doi": "10.1017/jch.2026.10156",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10154",
+          "title": "Reinventing Examination and the State in Twentieth-Century China and Taiwan. By Shioon Chu. Cambridge and London: Harvard University Asia Center, 2025. 283 pp. $49.95 (hardcover).",
+          "authors": [
+            "Julia C. Strauss"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10154",
+          "doi": "10.1017/jch.2026.10154",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10147",
+          "title": "Religious Change in Post-Mao China: Toward a New Sociology of Religion. By Yanfei Sun. Chicago: University of Chicago Press, 2026. 320 pp. $115 (cloth), $32.50 (paper), $31.99 (eBook).",
+          "authors": [
+            "Anna Sun"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10147",
+          "doi": "10.1017/jch.2026.10147",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10106",
+          "title": "Remaking the Earth, Exhausting the People: The Burden of Conversation in Modern China. By Micah S. Muscolino. Seattle: University Press of Washington, 2025. 318 pp. $110 (cloth), $35 (paper).",
+          "authors": [
+            "Felix Wemheuer"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10106",
+          "doi": "10.1017/jch.2026.10106",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10152",
+          "title": "Revolutionary Natures: Grassroots Environmental Histories of China’s Mao Era. Edited by Micah Muscolino. Seattle: University of Washington Press, 2026. 332 pp. $110 (cloth), $35 (paper).",
+          "authors": [
+            "Mark Baker"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10152",
+          "doi": "10.1017/jch.2026.10152",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10127",
+          "title": "Sustaining Landscapes: Governance and Ecology in Chinese Visual Culture, 960–1368 CE. By Gerui Wang. Hong Kong: Hong Kong University Press, 2025. 220 pp. $56 (cloth).",
+          "authors": [
+            "Ruth Mostern"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10127",
+          "doi": "10.1017/jch.2026.10127",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10145",
+          "title": "Teaching and Transformation in Popular Confucian Literature of the Late Qing. Katherine L Alexander. Ann Arbor: University of Michigan Press, 2025. 261 pp. $100 (cloth), $34.95 (paper), eBook.",
+          "authors": [
+            "Peter Thilly"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10145",
+          "doi": "10.1017/jch.2026.10145",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10135",
+          "title": "The Dialogues of Confucius: The Complete Text. Translated, annotated, and introduced by Brian Bruya and Wenwen Li. Princeton: Princeton University Press, 2026. 616 pp. $45 (cloth), $45 (eBook).",
+          "authors": [
+            "Michael Hunter"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10135",
+          "doi": "10.1017/jch.2026.10135",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10142",
+          "title": "The Fall of the Tang: Gao Pian’s Trials of Allegiance. By Franciscus Verellen. Cambridge: Cambridge University Press, 2026. xxi + 335 pp. $130 (cloth or eBook).",
+          "authors": [
+            "David A. Graff"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10142",
+          "doi": "10.1017/jch.2026.10142",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10139",
+          "title": "The Many Faces of Anonymity: Portraitists of the Canton. By Winnie Wong. Chicago: University of Chicago Press, 2026. 288 pp. $50.00 (cloth), $54.99 (eBook), $54.55 (PDF), $12.50 (eBook, 45 days), $12.50 (PDF, 45 days).",
+          "authors": [
+            "Dawn Odell"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10139",
+          "doi": "10.1017/jch.2026.10139",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10128",
+          "title": "The Stage in the Temple: Ritual Opera in Village Shanxi. By David Johnson. Berkeley: University of California Press, 2022. 190 pp. $25 (paper), $24.95 (eBook).",
+          "authors": [
+            "Alia Goehr"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10128",
+          "doi": "10.1017/jch.2026.10128",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10146",
+          "title": "Transborder Fugitives, Extradition, and Political Crimes in Modern China. By Jenny Huangfu Day. New York: Cambridge University Press, 2026. 301 pp. $130 (cloth), $130 (eBook).",
+          "authors": [
+            "Xiaoqun Xu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10146",
+          "doi": "10.1017/jch.2026.10146",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10133",
+          "title": "Venice and the Mongols: The Eurasian Exchange that Transformed the Medieval World. By Nicola Di Cosmo & Lorenzo Pubblici. Princeton: Princeton University Press, 2026. 368 pp. $35.00/£30.00 (cloth, eBook)",
+          "authors": [
+            "Michael Hope"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10133",
+          "doi": "10.1017/jch.2026.10133",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10157",
+          "title": "Wading Barefoot through a Mountain Stream: The Travel Diaries of Xu Xiake (1587–1641). Edited by James Hargett. Seattle: University of Washington Press, 2026. 678 pp. $110 (cloth), $35 (paper).",
+          "authors": [
+            "Ihor Pidhainy"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10157",
+          "doi": "10.1017/jch.2026.10157",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.3917/lpp.262.0075",
+          "title": "L’imposteur ou comment s’en débarrasser ?",
+          "authors": [
+            "Françoise Lauwaert"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Le présent de la psychanalyse",
+          "publisher": "",
+          "url": "https://doi.org/10.3917/lpp.262.0075",
+          "doi": "10.3917/lpp.262.0075",
+          "published": "2026-09-22",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "La question de l’imposture du souverain a reçu des traitements différents en Russie impériale, attachée à la transmission héréditaire du pouvoir, et en Chine ancienne où, par la fiction du Mandat céleste et la réglementation de l’adoption, était introduit du jeu dans la transmission de l’héritage des pères « céleste » et humain. Cette thèse est illustrée par le récit des troubles liés au règne du tsar Boris Godounov et par des exemples tirés de la littérature rituelle chinoise.",
+          "tags": [
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "oa-fr-early-china"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101220",
+          "title": "Identification of a new Manichaean manuscript fragment of the hymns in honour of the church leaders and patrons (Berlin Turfan Collection, M1218)",
+          "authors": [
+            "Mohammad Shokri-Foumeshi"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101220",
+          "doi": "10.1017/s0041977x26101220",
+          "published": "2026-09-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article aims to identify the unpublished Middle Persian Manichaean fragment M1218 from the Turfan Berlin collection, which can definitively complete the lower part of fragment M586 (published by Leurini in 2017). This identification offers scholars a more complete and lucid text, shedding light on the content of a sheet belonging to an installation hymn. The reconstructed text comprises four hymns: of the hymns with captions, the first, attributed to the “great assembly” ( qlʾn hnzmn ) is followed by the second with the rubric “From Jacob the brave” ( ʾc yʾkwb nrymʾn ). Two unknown hymns appear at the top of M586. After presenting a diplomatic edition of the two fragments and offering a unified text, the article addresses philological and textual commentaries on specific words and phrases to provide a clearer picture of the structure and content of this manuscript page.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101293",
+          "title": "The gate to speech: Smṛtijñānakīrti’s Smra ba’i sgo mtshon cha lta bu /* Vacanamukhāyudhopama and his use of the Abhidharma philosophy of language",
+          "authors": [
+            "Xiaonan Li"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101293",
+          "doi": "10.1017/s0041977x26101293",
+          "published": "2026-09-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In the early eleventh century, the peripatetic Indian scholar Smṛtijñānakīrti – Dran pa ye shes grags pa in Tibetan – overcame great hardship and many obstacles before ultimately arriving in the central Tibetan region after which he moved on to the Khams area of western Sichuan province. Among a good number of other works, there he authored a profoundly influential grammatical treatise titled Smra ba’i sgo mtshon cha lta bu (* Vacanamukhāyudhopama ), which can be translated as Gate to Speech which is like a Weapon . This article seeks to disclose that this work takes inter alia several interesting philosophical ideas that were derived from Abhidharma literature as its theoretical foundation. Accordingly, we will proceed by examining two aspects of this work: first, its notion of the so-called nāmapadavyañjanakāya and, secondly, its theories related to the formation and…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 58,
+      "items": [
+        {
+          "id": "doi:10.1017/s0009840x26103382",
+          "title": "VIEWING LATE ANTIQUITY THROUGH A NEW LENS - Carlos Machado / Rowan Munnery / Rebecca Sweetman (edd.), Lived Spaces in Late Antiquity. Pp. xii + 342, ills, maps. London and New York: Routledge, 2024. Cased, £125, US＄180. ISBN: 978-1-138-38530-6.",
+          "authors": [
+            "Antonio Lopez Garcia"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103382",
+          "doi": "10.1017/s0009840x26103382",
+          "published": "2026-09-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103485",
+          "title": "DOGS IN ROMAN BRITAIN - Robin Fleming, Thinking with Dogs in Roman Britain. Lived Experience, Inequality, and Ritual in a Roman Province. Pp. xvi + 277, b/w & colour ills, b/w & colour maps. Oxford: Oxford University Press, 2026. Cased, £35. ISBN: 978-0-19-893894-1.",
+          "authors": [
+            "Jason Lundock"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103485",
+          "doi": "10.1017/s0009840x26103485",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103412",
+          "title": "ROMAN PRIESTS AND THEIR INTERPRETERS - Alex A. Antoniou , Roman Priests from Republic to Empire. Values, Expectations, Representations. Pp. xviii + 326, ills. Oxford: Oxford University Press, 2025. Cased, £99. ISBN: 978-0-19-898369-9. - Jörg Rüpke , Studies on Roman Priests and Priesthoods. Fasti sacerdotum IV. (Potsdamer Altertumswissenschaftliche Beiträge 90.) Pp. 198. Stuttgart: Franz Steiner, 2026. Paper, €50. ISBN: 978-3-515-14012-6.",
+          "authors": [
+            "James B. Rives"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103412",
+          "doi": "10.1017/s0009840x26103412",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0075435826101841",
+          "title": "REBEKKA SCHIRNER, Epic Fear. Affekt und Emotion in den Argonautica des Valerius Flaccus (Orbis antiquus 58). Münster: Aschendorff Verlag, 2023. Pp. ix + 881. isbn 9783402144718 (pbk): €79.00. 9783402144725 (pdf).",
+          "authors": [
+            "Daniela Galli"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101841",
+          "doi": "10.1017/s0075435826101841",
+          "published": "2026-09-25",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0075435826101646",
+          "title": "Horace’s poetics of conspiracy: history and lyric in the odes to a Licinius ( Ode 2.10) and a Virgil ( Ode 4.12)",
+          "authors": [
+            "Elena Giusti"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101646",
+          "doi": "10.1017/s0075435826101646",
+          "published": "2026-09-24",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article takes the cue from Horace’s ‘Ode to Licinius’ ( Ode 2.10) to theorise a mode of reading Horatian lyric that both concedes to historicism and embraces hermeneutic aporia while keeping attuned to the affective dimensions of poetry. It reads both the ‘Ode to Licinius’ and the second ‘Ode to Virgil’ ( Ode 4.12) as teasing ‘suspicious’ historicist readers into the delusion that historical accounts offer a privileged key to poetic interpretation. Ode 2.10, which invokes historical context only to refuse us the key to access it, becomes a programmatic declaration of poetics and hermeneutics, a poignant meditation on the remits of poetry and history in the Augustan period and beyond.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101761",
+          "title": "THE TEXT OF TABVLA CEBETIS 19.2 IN GREEK AND ARABIC",
+          "authors": [
+            "Teddy Fassberg",
+            "Simon Goldhill",
+            "Mirjam E. Kotwick",
+            "Glenn Most",
+            "Donna Shalev",
+            "Sarah Yona Zweig"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101761",
+          "doi": "10.1017/s0009838826101761",
+          "published": "2026-09-24",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract At Tabula Cebetis 19.2, the medieval Greek manuscripts transmit a sentence with one word in it that makes no sense in this context. Though editors print this text, they do not explain this word satisfactorily. Normally this is the sort of textual problem that scholars would attempt to resolve by emending the word in question; but there is no satisfactory conjectural emendation available. Comparing the Arabic translation of this text, however, suggests that the problem lies deeper and involves not just this one word but instead a missing conditional clause.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0075435826101853",
+          "title": "The House of Kybele and the last pagans of Aphrodisias",
+          "authors": [
+            "Ine Jacobs",
+            "R. R. R. Smith"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101853",
+          "doi": "10.1017/s0075435826101853",
+          "published": "2026-09-24",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract From the later fourth century a.d ., public veneration of pagan gods was illegal. Worship of the old gods had to move to private settings. The article presents results from recent excavations in the House of Kybele at Aphrodisias that provide the clearest archaeological evidence so far identified for the continuation of private pagan cult in Late Antiquity and for some of its particular characteristics. Excavation in 2024–25 exposed an elaborate underground complex, in a private part of the house, equipped with surrounding tunnels, pagan cult paraphernalia and a number of small marble figures of Kybele and other gods — iconic, aniconic and of high quality. It is striking that the complex was still in operation in the early seventh century. The exceptional quality of the archaeological evidence and its secure chronology make it possible to examine not only the physical setting…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0075435826101816",
+          "title": "Exulis uox : Epistolography, fiction and exile in Ovid’s Ex Ponto",
+          "authors": [
+            "Irene Peirano Garrison"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101816",
+          "doi": "10.1017/s0075435826101816",
+          "published": "2026-09-23",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper provides a fresh examination of the politics of the epistolary form in Ovid’s Epistulae ex Ponto . The rhetorical tradition of fictional letters in the persona of historical and mythical characters forms an important horizon of expectations for Ovid’s collection. After reviewing the anti-despotic rhetoric of the Greek epistolary corpus and of the narratives of exile in extant letters attributed to Aeschines, Themistocles, Demosthenes and Diogenes, the paper focuses on the relationship between Cicero and Ovid through the perspective of biofiction. In constructing his own exile through a self-edited epistolary medium, Ovid hints at the process through which letter collections — historical and fictional — monumentalise exemplary lives. By writing, collecting and editing his own exilic letters, Ovid invites his readers to construct his persona as possessing the status of…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0075435826101828",
+          "title": "Jewish Studies and Roman studies: law and empire",
+          "authors": [
+            "Kimberley Czajkowski"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101828",
+          "doi": "10.1017/s0075435826101828",
+          "published": "2026-09-23",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103394",
+          "title": "A COMPREHENSIVE TREATMENT OF CARMEN 64 - Gail Trimble , Catullus: Poem 64. (Cambridge Classical Texts and Commentaries 66.) Pp. xii + 890. Cambridge: Cambridge University Press, 2025. Cased, £150, US$195. ISBN: 978-1-107-01859-4.",
+          "authors": [
+            "Maxine Lewis"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103394",
+          "doi": "10.1017/s0009840x26103394",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103424",
+          "title": "ACTUAL AND LITERARY ROMAN CITYSCAPES - Annette Haug , Die antike Stadt als Gefühlsraum. Rom und Pompeji als Orte der Liebe, Erotik und Sexualität. (Decor 8.) Pp. xii + 326, b/w & colour ills, b/w & colour maps. Berlin and Boston: De Gruyter, 2025. Cased, £118.50. ISBN: 978-3-11-171065-5 (978-3-11-172765-3 open access). - Alessandra Tafaro , Inscribing Flavian Rome. Epigraphic Strategies in Martial’s Epigrams. Pp. xvi + 261, b/w & colour ills. Oxford: Oxford University Press, 2025. Cased, £99. ISBN: 978-0-19-896251-9.",
+          "authors": [
+            "Robert A. Rohland"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103424",
+          "doi": "10.1017/s0009840x26103424",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103436",
+          "title": "LEGAL HISTORY, LABOUR HISTORY AND LATE ROMAN LEGAL CODIFICATIONS - Boudewijn Sirks , The Colonate in the Roman Empire. Pp. x + 348. Cambridge: Cambridge University Press, 2024. Cased, £105. ISBN: 978-1-009-17260-8.",
+          "authors": [
+            "Cam Grey"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103436",
+          "doi": "10.1017/s0009840x26103436",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103400",
+          "title": "PALMYRA IN ITS CONTEXT - Rubina Raja (ed.), Palmyra, the Mediterranean and Beyond. Pp. xiv + 237, b/w & colour ills, colour map. Cambridge: Cambridge University Press, 2025. Cased, £90. ISBN: 978-1-009-53208-2.",
+          "authors": [
+            "Aleksandra Kubiak-Schneider"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103400",
+          "doi": "10.1017/s0009840x26103400",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103448",
+          "title": "ROMAN LAW AND THE REGULA - Olga Tellegen-Couperus / Jan Willem Tellegen , The Regula as a Rhetorical Device in Roman Law. (Legal History Library 71.) Pp. viii + 205. Leiden and Boston: Brill Nijhoff, 2025. Cased, €130. ISBN: 978-90-04-71101-3.",
+          "authors": [
+            "Paul J. Du Plessis"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103448",
+          "doi": "10.1017/s0009840x26103448",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009838826101700",
+          "title": "A BILINGUAL TORTOISE IN CLAUDIUS ETRUSCUS’ BATH: STATIUS, SILVAE 1.5.11",
+          "authors": [
+            "Nicolas Liney"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101700",
+          "doi": "10.1017/s0009838826101700",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This note draws attention to Statius’ use of the Greek loanword chelys in Siluae 1.5. It suggests that Statius’ use of chelys can be clarified through reference to the equivalent Latin word, testudo , indicating not just a musical instrument but also a component of the Roman bath system (Vitr. De arch. 5.10.1). This contributes to a more nuanced appreciation of bilingual wordplay in Statius, in which the wider meanings of a Latin word can be applied to expand the semantic range of a Greek one, and of Statius’ engagement with the material world of his patrons in the Siluae.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101815",
+          "title": "A FILLY’S MANGLED MANE REFLECTED: SOPHOCLES, TYRO FR. 659 RADT",
+          "authors": [
+            "Peter E. Pormann",
+            "Chiara Thumiger"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101815",
+          "doi": "10.1017/s0009838826101815",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Fragment 659 Radt of Sophocles’ Tyro contains a number of textual problems, and editors have tended to accept four conjectures made by scholars in the eighteenth and nineteenth centuries. This note argues that the text of the manuscripts should be retained and that it can make perfect sense.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101827",
+          "title": "AESCHYLUS, PERSIANS 602",
+          "authors": [
+            "Nicholas Lane"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101827",
+          "doi": "10.1017/s0009838826101827",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This note proposes a new solution to the crux at Aeschylus, Persians 602.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101712",
+          "title": "AN ELL OF A DIFFERENCE: OVID, FASTI 6.424",
+          "authors": [
+            "Michael Hendry"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101712",
+          "doi": "10.1017/s0009838826101712",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper argues that the local adverb in Ov. Fast. 6.424 should be neither illi nor illic , both meaning ‘there’, but Ili , ‘at Ilium, at Troy’, since the place referred to is Ilium, and there is wordplay on the name of Ilium and its founder Ilus.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101499",
+          "title": "BOARDGAME ANALOGIES IN THE STELE OF MOSCHION",
+          "authors": [
+            "Tim Penn",
+            "Rachel Mairs"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101499",
+          "doi": "10.1017/s0009838826101499",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The Stele of Moschion, a dedication to Osiris from the Nile Delta region, written in Greek and Demotic, is a masterpiece of allusion. Previous research on this monument has focussed on elucidating the material nature of the inscription’s individual texts, which include several word squares, and the ways that this would have encouraged bilingual readers and viewers to interact with the stone. This contribution extends previous analysis of the stele by identifying previously uncommented-upon gaming analogies in both the Greek and Demotic text, which are embedded into the materiality of the stele and its grid-like word squares. Our analysis moreover provides an impetus to look for other as yet undetected gaming analogies in classical texts and monuments. Such references to gaming activities are an important symbol of literacy and erudition in the ancient world, yet remain hard to…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101591",
+          "title": "CORINNA AND THE SHIELD OF ATHENA",
+          "authors": [
+            "Thomas J. Nelson"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101591",
+          "doi": "10.1017/s0009838826101591",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article analyses an underappreciated testimonium for Corinna’s literary corpus to reconsider how female poetic production fits within the wider poetic tradition of archaic and classical Greece: namely, Antipater of Thessalonica’s report that Corinna ‘sang of the impetuous shield of Athena’ ( Anth. Pal . 9.26.5–6 = 667 PMG ). After locating Corinna in a fourth-century context, the article proceeds in three stages: first, it focusses on Antipater’s epigram and argues that Antipater is responding to the distinctive poetry of the different female authors he lists (including Sappho’s hair-centric poetics); this strengthens the likelihood that the ‘shield of Athena’ was indeed the subject of one of Corinna’s poems. Second, it considers the possible nature of a poem that treated ‘Athena’s shield’, exploring how Corinna’s poem might have foregrounded Athena and Medusa as…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101566",
+          "title": "DISTURBING THE HEARTH: ARISTARCHUS’ HELIOCENTRIC UNIVERSE AS COURT PARRHÊSIA",
+          "authors": [
+            "Joshua David McDermott"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101566",
+          "doi": "10.1017/s0009838826101566",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Aristarchus of Samos’ heliocentric model of the universe has usually been treated by modern scholars as an astronomical controversy somehow removed from the ideological concerns of the Ptolemaic court in which it was produced. This traditional approach has not fully accounted for the contemporary reception of the astronomer’s work, which included accusations of disruption, and even impiety, by scholarly rivals. Consideration of Aristarchus’ astronomy as an expression of scientific parrhêsia (frank speech) for his royal patron may help account for the hostile response. This article identifies spatializing techniques of displacement and diminution within Aristarchus’ astronomy. It proposes that such ideologically disruptive effects function as powerful expressions of parrhêsia intended to place sobering limits on potentially excessive claims to universal kingship promoted in more…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s000983882610158x",
+          "title": "EURIPIDES, SUPPLIANT WOMEN 442",
+          "authors": [
+            "Matthew Hiscock"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s000983882610158x",
+          "doi": "10.1017/s000983882610158x",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article argues for the rejection of εὐθυντής— Jeremiah Markland’s conjecture, accepted by the OCT—at Euripides Suppliant Women 442, and makes a case for the retention of αὐθέντης . It shows that εὐθυντής is ill-suited to the immediate context and unlikely in tragedy, and suggests that it is a term coined by Plato in the middle of the fourth century.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101785",
+          "title": "HERODOTUS ON THE GREEKS IN DATIS’ ARMY AT MARATHON",
+          "authors": [
+            "Ethan Coulson-Haggins"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101785",
+          "doi": "10.1017/s0009838826101785",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This note reconsiders Herodotus’ account of the Battle of Marathon to explore the possibility of Greek involvement in the Persian army. It challenges the long-held scholarly view that attributes Greek victory to a supposed technical superiority in hoplite arms and armour.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101633",
+          "title": "MATERIALITY AND HYLÊ IN LONGUS’ DAPHNIS AND CHLOE",
+          "authors": [
+            "Leo A. Boonstra"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101633",
+          "doi": "10.1017/s0009838826101633",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article reads the word ὕλη (‘woods’, ‘forest’) in the Greek novel Daphnis and Chloe as reflecting a philosophical tradition in which the word means ‘matter’. From Aristotle onwards, ὕλη gains the meaning of transformable matter, which admits fundamental changes of form. Through Aristotle, the concept also becomes gendered, and associated with the feminine. In the novel, the word shows up in significant moments which relate to transformations—either of the two protagonists, or of their mythical stand-ins in the inset tales of metamorphosis. The argument of this article is that the philosophical resonances of the forest as matter can be heard in these moments of redefinition and reshaping. The transformations associated with ὕλη primarily concern girls, and thus the social transition from girl to woman under the normative pressures of masculine society can be figured on the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101608",
+          "title": "PUTTING THE PLATONIC LETTERS IN ORDER: A PEN PAL BREAK-UP AND THE LEGACY OF DION",
+          "authors": [
+            "Tobias Hirsch"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101608",
+          "doi": "10.1017/s0009838826101608",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The article re-evaluates the order of the thirteen Platonic Letters. It argues that the earliest sequence is not that of the Byzantine manuscripts but the addressee-based order proposed by Thrasyllus in the first century a.d. and transmitted by Diogenes Laertius. Interpreting the letters according to the Thrasyllan order resolves several interpretative difficulties encountered in recent scholarship. This arrangement adds narrative plausibility to the story of a deteriorating pen friendship between Plato and Dionysius. At the same time, it reveals a ring composition in which Dion emerges as the central figure, linking the first and last letters. Through this design, the collection’s overarching ethical message is reinforced—an exhortation to apply Dion’s philosophical model to both private and political life—while the reader is given a clear point of identification. In sum, the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101773",
+          "title": "RESTORING A HOMERIC QUOTATION TO THE POETICS VIA THE ARABIC ARISTOTLE",
+          "authors": [
+            "Erynn Kim"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101773",
+          "doi": "10.1017/s0009838826101773",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article aims to elucidate the oblique insight that the Arabic translation can offer on Aristotle. In the case of Poetics 1461a29–30, the Arabic evidence supports a variant rightly disregarded as corrupt by modern editors. The Arabic rendering of the erroneous variant, however, simultaneously misquotes the Homeric verse and syntactically acknowledges its status as a direct quotation, a status neglected by modern critical editions of the Poetics. Surveying the Aristotelian evidence in light of the Arabic translation reveals the need for an analytical approach to Aristotle that fully takes into account the testimonies of the witnesses even when—or rather, especially when—they disagree.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101694",
+          "title": "SHORT CONSIDERATIONS ON LENGTHENED NAMES: ARISTOTLE, POETICS 21, 1458A3–4",
+          "authors": [
+            "Matteo Moretti"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101694",
+          "doi": "10.1017/s0009838826101694",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines the two examples of ‘lengthened name’ ( ἐπεκτεταμένον ὄνομα ) given by Aristotle in chapter 21 of the Poetics. It argues that the generally printed text is unsatisfactory because it does not serve the purpose of Aristotle’s examples well. In the case of the first example, the article suggests that a branch of the manuscript tradition other than the one privileged by most editors should be followed, while in the case of the second, a conjecture is offered. An appendix is devoted to highlighting a detail of William of Moerbeke’s translation of the first example.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101463",
+          "title": "THE SPECTRUM OF HEALTH IN ANCIENT GREEK MEDICINE AND PHILOSOPHY",
+          "authors": [
+            "Arthur Harris"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101463",
+          "doi": "10.1017/s0009838826101463",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines a fundamental problem in ancient Greek medical thought, namely, how to conceptualize the variety of human health conditions. Beginning in the Classical period, the notion that health gradually shades into illness stood in tension both with the assumption that these categories are dichotomous and with the definition of health as an exact proportion. After examining how these matters were framed by Aristotle, this article explores two later attempts at solving the tensions. It is shown that Galen of Pergamon used the resources of Peripatetic philosophy to reconcile two of these conflicting intuitions while following certain Herophileans in rejecting the idea that health and illness are dichotomous. This article also offers an interpretation of the largely overlooked position of Asclepiades of Bithynia, that health does not admit of degrees. It is argued that…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s000983882610161x",
+          "title": "VIRGIL, AENEID 2.121",
+          "authors": [
+            "David Kovacs"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s000983882610161x",
+          "doi": "10.1017/s000983882610161x",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper argues for Madvig’s conjecture paret. The subject of the verb is either quae uox or Apollo , and this allows fata to function as the needed direct object: ‘for whom this oracle (or Apollo) was preparing death’. It is demonstrated that attempts to defend transmitted parent are either wholly inadequate or not quite satisfactory and that, as Housman argued long ago, textual conservatism is not the risk-free policy some imagine it to be.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101803",
+          "title": "ARISTOPHANES, PEACE 246",
+          "authors": [
+            "Giacomo Mancuso"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101803",
+          "doi": "10.1017/s0009838826101803",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract A conjecture in Aristophanes, Peace 246.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101645",
+          "title": "THE ANTINOOPOLIS CHARIOTEERS PAPYRUS: A LEAF FROM AN ILLUSTRATED CODEX OF THE ALEXANDER ROMANCE",
+          "authors": [
+            "Brent Nongbri"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101645",
+          "doi": "10.1017/s0009838826101645",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This essay argues that the illustrated papyrus fragment known as the ‘Antinoopolis charioteers’ is a folium from a codex containing an episode from the Alexander Romance . The few letters on both sides of the papyrus neatly align with the text of a chariot racing episode present in some versions of the Alexander Romance . The identification of the text in turn sheds light on the lost portions of the illustration and the codicology of the manuscript from which the fragment came. The identification of this papyrus pushes back by several centuries the tradition of illustrated manuscripts of the Alexander Romance and adds new data to the challenging textual history of this cluster of stories.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101578",
+          "title": "THE TABLE OF EUDEMIAN ETHICS II 3 (1220B38–1221A12) IN CONTEXT",
+          "authors": [
+            "Giulio Di Basilio"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101578",
+          "doi": "10.1017/s0009838826101578",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In his new edition of the Greek text of Aristotle’s Eudemian Ethics , Rowe has excised the third column of the table of EE II 3. In this essay, I argue that a careful understanding of the argumentative approach Aristotle adopts in these sections provides strong grounds for rejecting Rowe’s editorial bracketing of the third column. My argument is divided into four parts. First, I contend that in EE II 3 Aristotle intends to expound the domains of the several character virtues by articulating their underlying πάθη. Next, I show that Aristotle employs the notion of paronymy to conduct the enquiry into character virtue at the level of the abstract quality and of the concrete individual who exhibits the relevant πάθος. I then turn to considering the specific difficulties involved in making sense of two lines of the table, namely the δίκαιον and the φρόνησις trio. On the whole, I…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101657",
+          "title": "WARDING OFF A ROMAN INVASION IN AETHIOPIA (UPPER NUBIA) WITH TALL ELEPHANT TALES? REVISITING PLINY, NATURALIS HISTORIA 6.186",
+          "authors": [
+            "Michael B. Charles"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101657",
+          "doi": "10.1017/s0009838826101657",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract It has recently been suggested that the Romans baulked at the idea of expanding their empire beyond Egypt into Aethiopia (Upper Nubia) during the principate of Nero because they were tricked into thinking that a powerful army equipped with war elephants awaited them. This discussion aims to demonstrate that such a view, based on a minority reading of Pliny, HN 6.186 that plumps for 3,000 elephants once being stationed on the island of Meroë, is difficult to support on both textual and contextual grounds.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101621",
+          "title": "SOME QUOTATIONS AND ALLUSIONS IN ARISTOTLE’S ETHICS",
+          "authors": [
+            "Terence Irwin"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101621",
+          "doi": "10.1017/s0009838826101621",
+          "published": "2026-09-17",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Aristotle’s ethical works mention or quote passages from literary sources to illustrate points of ethical doctrine. Some of these illustrations may be purely decorative. Some may be proverbial, cited without reference to their sources. But in some cases a quotation from, or allusion to, a well-known source may convey to the audience or reader more than is actually said. In some cases Aristotle’s point is intelligible only to an audience who know the context. In other cases he conveys something that he does not say; the context is relevant to the doctrinal point. Either the relevance is a mere coincidence or it is probably intended by Aristotle and probably recognized by the audience. If the context is often relevant, the relevance is probably not a mere coincidence.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1093/oso/9780197834305.003.0017",
+          "title": "Anchoring Creativity in Greek Antiquity: Commentary on Moses Hadas (1900–1966)",
+          "authors": [
+            "Ineke Sluiter",
+            "Miguel John Versluys"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Oxford University Press eBooks",
+          "publisher": "Oxford University Press",
+          "url": "https://doi.org/10.1093/oso/9780197834305.003.0017",
+          "doi": "10.1093/oso/9780197834305.003.0017",
+          "published": "2026-09-17",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Moses Hadas, professor of Greek at Columbia University, lectured on creativity in 1958. Starting from the Greeks likely served as an anchoring strategy for the series organizers. Hadas takes an etic approach, using “creativity” as a modern lens for reconsidering ancient Greek examples. His insights are still relevant to current creativity debates, notably his idea that ancient Greek literature presented its contemporary audience with unheard-of possibilities that stimulated the imagination. The idea of Greek exceptionalism, however, is now highly contested. This commentary therefore identifies two alternative approaches to ancient creativity, which the authors think Hadas could easily have related to because he adopts similar strategies elsewhere in his academic output: the emic approach, studying conceptualizations of “creativity” among the ancient Greeks themselves, and the “global,”…",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-books"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0009838826101669",
+          "title": "DIVINE BINDING ON DELOS: THE DELIAN ARETALOGY OF SARAPIS AND LOCAL CURSE PRACTICE",
+          "authors": [
+            "Christopher S. Atkins"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101669",
+          "doi": "10.1017/s0009838826101669",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article shows that the Delian aretalogy of Sarapis portrays Sarapis as a tongue-binder, familiar from judicial curse tablets and binding spells, and interprets Sarapis’ display of aretê by binding within a Delian setting in light of material remains of curse practice on the island and the Cyclades. Even as Egyptian migrants and devotees of Sarapis asserted an ancestral Egyptian pedigree, they presented the god’s power in a way that resonated locally and inscribed their cult into ritual networks on Delos.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s000983882610175x",
+          "title": "PLATO, GORGIAS 448c2",
+          "authors": [
+            "Cătălin Enache"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s000983882610175x",
+          "doi": "10.1017/s000983882610175x",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article defends the transmitted text of a passage of Plato’s Gorgias against a suggestion first proposed by L.F. Heindorf in 1805 and adopted by all subsequent editors.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0075435826101865",
+          "title": "Palladas, Praxiteles’ Parian Eros and Constantine’s transformation of pagan images in Constantinople",
+          "authors": [
+            "Kevin W. Wilkinson"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101865",
+          "doi": "10.1017/s0075435826101865",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract An argument for locating Palladas’ floruit in the early fourth century, first advanced in 2009, has met with a mixed reception. This article buttresses the argument and continues the work of integrating this evidence into accounts of the early fourth century. The topic is Palladas’ ekphrastic epigrams, which exhibit an original theme of the gods transformed. It is argued here that these reflect Constantine’s widespread confiscation of temple statues, some of which were publicly destroyed while others were erected in Constantinople. The heart of the article considers the one Palladan ekphrasis that has seemed to some to be unrelated to the rest. Anth. Gr . 16.207 describes an Eros who is gentle and kind, but who is also master over land and sea. This statue, it is argued, was one of Constantine’s confiscations that had been erected in Constantinople, where it was transformed…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s007543582610183x",
+          "title": "Towards and beyond the ‘Fall’: rethinking Rome’s end",
+          "authors": [
+            "Mateusz Fafinski",
+            "Jakob Riemenschneider",
+            "Anna M. Sitz",
+            "Roland Steinacher"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s007543582610183x",
+          "doi": "10.1017/s007543582610183x",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0075435826101774",
+          "title": "VALÉRIE NAAS, Anecdotes artistiques chez Pline l’Ancien: la constitution d’un discours romain sur l’art. Rome et ses renaissances. Paris: Sorbonne Université Presses, 2023. Pp. 399. ISBN 9791023107432 (pbk): €28.00.",
+          "authors": [
+            "Nicola Barham"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101774",
+          "doi": "10.1017/s0075435826101774",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/9789004769045",
+          "title": "Cicero, Leader of the Republic: Exemplary Statesmanship in Roman Historiography",
+          "authors": [
+            "Leanne Madelon Jansen"
+          ],
+          "type": "book",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "BRILL eBooks",
+          "publisher": "Brill",
+          "url": "https://doi.org/10.1163/9789004769045",
+          "doi": "10.1163/9789004769045",
+          "published": "2026-09-15",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 65
+        },
+        {
+          "id": "doi:10.13109/9783666311901.7",
+          "title": "Auf unberührten Wegen (?) – Die Klassische Philologie vor neuen Herausforderungen: Eine Einführung",
+          "authors": [
+            "Henrike Arnold",
+            "Diego De Brasi",
+            "Brigitte Kappl"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Vandenhoeck & Ruprecht eBooks",
+          "publisher": "Vandenhoeck & Ruprecht",
+          "url": "https://doi.org/10.13109/9783666311901.7",
+          "doi": "10.13109/9783666311901.7",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-de-classics"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.13109/9783666311901.35",
+          "title": "Impulse aus den Krisen – Perspektiven für die Klassische Philologie",
+          "authors": [
+            "Bernhard Zimmermann"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Vandenhoeck & Ruprecht eBooks",
+          "publisher": "Vandenhoeck & Ruprecht",
+          "url": "https://doi.org/10.13109/9783666311901.35",
+          "doi": "10.13109/9783666311901.35",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-de-classics"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10340",
+          "title": "Voices of the Dying",
+          "authors": [
+            "Janek Kucharski"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10340",
+          "doi": "10.1163/1568525x-bja10340",
+          "published": "2026-09-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract It is widely recognized that off-stage cries were an exceptionally effective means of bringing violent events into the performances of Greek tragedies. This paper seeks to provide a comprehensive account of this convention’s working and of its theatrical potential. To do so, it uses as its theoretical framework the semiotic system of C.S. Peirce and in particular his idea of the index. It is argued that this concept, apart from accommodating the existing accounts of this dramatic convention and its significance, can also offer new angles to look at it. Indexicality allows us to see in the off-stage cries not only information units about matters transpiring within the skēnē , but also signs alerting the audience and forcibly taking hold of its attention. It is in this capacity and its performative foregrounding that the answer to the extraordinary dramatic intensity of this…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/phil-2026-0002",
+          "title": "Distorted Exegesis and Gregory of Nazianzus’ Poetic Response: A Revised Text and New Interpretation of Carm . II.1.39.1–24",
+          "authors": [
+            "Christos Simelidis"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2026-0002",
+          "doi": "10.1515/phil-2026-0002",
+          "published": "2026-09-10",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article argues that vocabulary drawn from Origen is crucial for understanding the opening section of Gregory’s poem On His Own Verses , a poem central to his self-conscious articulation of a classicizing Christian poetics. It also adopts a transposition proposed by Nigel G. Wilson and presents a revised text, together with a translation and commentary on selected passages. Gregory’s argument may be summarized as follows: he expresses regret that he did not advise people in time against attempting exegesis, since writing about God is not for most, who can at best reach only the literal or lower senses, which can never yield unassailable explanations of Scripture. Since the world is already full of heretical interpretations, one remaining response – by way of further disseminating sound readings of Scripture – is to recast part of his prose works in verse.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0042",
+          "title": "Proba’s Eve as Pandora: Hesiodic Echoes in the Cento",
+          "authors": [
+            "Giulio Celotto"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0042",
+          "doi": "10.1515/phil-2025-0042",
+          "published": "2026-09-10",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper argues that in her Cento Proba, who shares the Church Fathers’ unfavorable view on women, alters the account of Genesis to increase Eve’s responsibility for the woes of humankind. To accomplish this goal, she chooses from the Vergilian corpus specific lines that enable her to establish a connection between Eve and the utterly negative figure of Pandora as she is portrayed in Hesiod’s Theogony and, above all, Works and Days . In parallel, Adam is associated to foolish Epimetheus and God plays the role of Zeus.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0024",
+          "title": "Ta-Ta, Tiphys: On a New Acrostic in Valerius Flaccus (5.26–28)",
+          "authors": [
+            "Neil Adkin"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0024",
+          "doi": "10.1515/phil-2025-0024",
+          "published": "2026-09-10",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0044",
+          "title": "Due note al testo dell’ Apokolokyntosis (8.1; 12.3)",
+          "authors": [
+            "Giulio Vannini"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0044",
+          "doi": "10.1515/phil-2025-0044",
+          "published": "2026-09-09",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.4324/9781003328421",
+          "title": "The Animal World of the Ancient Greeks",
+          "authors": [
+            "Kenneth F. Kitchell",
+            "Katia Margariti"
+          ],
+          "type": "book",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Routledge eBooks",
+          "publisher": "Routledge",
+          "url": "https://doi.org/10.4324/9781003328421",
+          "doi": "10.4324/9781003328421",
+          "published": "2026-09-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This book offers a modern, accessible, engaging overview of the interactions betweenancient Greeks and animals in all phases of their life, both inside and outside of the walls of the ancient polis. The field of ancient animal studies has exhibited rapid growth in recent years, typicallyfocusing on individual animals or on animals in ancient religion or art; however, there has been no modern book that offers an overview of how animals pervaded ancient Greek life. This volume fills that gap, delving into areas such as what separates humans from animals, the difference between wild, domesticated, and tame, and pointing out parallels between the Greeks’ views and our own today. It studies the roles of animals in the houses, streets, speech, and literature of the ancient Greeks. It also examines the various levels of intimacy between animals and humans, ranging from animals as dire enemies…",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-classics-books"
+          ],
+          "weight": 2,
+          "score": 67
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10388",
+          "title": "Apollo and Dionysus",
+          "authors": [
+            "Zsolt Adorjáni"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10388",
+          "doi": "10.1163/1568525x-bja10388",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper argues for a hitherto unexplored source of Callimachus’ Hymn to Apollo: the famous dramatic fragment of Pratinas. This text, widely considered to have been part of a satyr-drama, shows a dramatic and rhetoric character that is in many respects similar to Callimachus’ Hymn. The keen musico-aesthetical criticism in the fragment offers a new take on the long-standing controversy concerning the epilogue of the Hymn. The correspondence between hymn and satyr-drama, Apollo and Dionysus, proves to be another conscious innuendo with many layers of significance.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10383",
+          "title": "Portraying Characters and Shaping the Narrative through Water: Chaereas and the Sea in Chariton’s Novel",
+          "authors": [
+            "Cristiano Minuto"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10383",
+          "doi": "10.1163/1568525x-bja10383",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The aim of this paper is to investigate how the sea in Chariton of Aphrodisias’ novel is skilfully used to portray the character of the hero (namely, Chaereas) and arrange an elaborate narrative. As the analysis will try to show, through the references to the sea in relation to Chaereas, Chariton highlights some peculiar features of his hero and weaves a complex network of cross-references, which strengthen the connection between Chaereas and other characters of the novel and introduce events which have a proleptic function, or compel the reader to re-examine previous passages. Moreover, Chariton’s peculiar use of the sea will be highlighted through a comparison with the other extant Greek novels.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-12347370",
+          "title": "Selbst die Götter sind erbittlich",
+          "authors": [
+            "Jonas Schollmeyer"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-12347370",
+          "doi": "10.1163/1568525x-12347370",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper argues that the reading λιστοί , transmitted in Plato’s quote of Hom. Il. 9.497 in Pl. R. 364d6, is preferable to the reading στρεπτοί given by the Homeric manuscripts. As a ἅπαξ λεγόμενον, λιστοί presents the lectio difficilior and better suits the general motif of Iliad book 9. The attempt to dismiss λιστοί as an invention of Plato’s relies on a narrow conception of the term’s meaning and disregards the context of the quotation. The claim that λιστοί is actually a valuable pre-Alexandrian variant receives further support from a famous passage in Apollonius Rhodius, in which Apollo appears to the Argonauts as the rising sun, with the relevant lines forming the acrostic ΛΙΣΤΑ . The intentional character of this acrostic is supported both by Apollonius’s reception of the acrostic tradition and by its connection to two other acrostics in Apollonius, whose…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10419",
+          "title": "Tragedy and Politics in Horace, Odes 1.6",
+          "authors": [
+            "Lucrezia Sperindio"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10419",
+          "doi": "10.1163/1568525x-bja10419",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article foregrounds Horace’s underexplored engagement with tragedy in Odes 1.6, arguing that this interaction exceeds the conventional limits of recusatio and engages with both literary and political discourses of the period. First, by qualifying Ulysses as duplex (line 7), the poem not only humorously debases the epic genre but also participates in ancient debates about Odysseus/Ulysses, possibly originating in Greek tragedy. Second, the reference to Varius’ Thyestes (line 8) may suggest an intertextual dialogue with tragic treatments of the saga of the Pelopids and its prominence in contemporary political discourse. Third, I point out further tragic references in the last two stanzas of the poem. The generic disavowal of Homeric epic feeds into the panegyrical intent of this poem, to honour Agrippa/Augustus. However, Odysseus/Ulysses’ duplicitousness and the violent…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10371",
+          "title": "Μέδος and Kάµον in Priscus",
+          "authors": [
+            "Cameron Barnes"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10371",
+          "doi": "10.1163/1568525x-bja10371",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In his account of a visit to Attila’s court in 449 CE , Priscus refers to two beverages ( µέδος and κάµον ) provided to the embassy from Constantinople by villagers north of the Danube. Although these terms are sometimes seen as Hunnic, Priscus describes his hosts simply as βάρβαροι . As both words have good Indo-European cognates, they are probably not from the language of the Huns. The evidence that κάµον is a term from an unknown Pannonian tongue is equally weak. Both µέδος and κάµον may in fact be ordinary fifth-century Latin nouns in Greek form.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:66d85969f22be265",
+          "title": "LatinMusic: Computational Atlas of Medieval and Classical Musical Performance",
+          "authors": [
+            "Xavier Fresquet"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "und",
+          "languages": [
+            "und"
+          ],
+          "venue": "HAL — philologie classique",
+          "publisher": "",
+          "url": "https://hal.science/hal-05644203v1",
+          "doi": "",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Computational philological analysis of musical mentions and performance scenes in Latin literature (the Accented Latin Vulgate and the Tesserae Classical Corpus, approx. 750 texts). Includes an NLP pipeline using Latin BERT for lemmatization, inflectional analysis, and a custom Latin Musical Lexicon to identify individual musical passages and complex performance scenes.,Analyse philologique computationnelle des mentions musicales et des scènes de performance dans la littérature latine (la Vulgate latine accentuée et le Corpus classique Tesserae, environ 750 textes). Comprend un pipeline PNL utilisant Latin BERT pour la lemmatisation, l'analyse flexionnelle et un lexique musical latin personnalisé pour identifier les passages musicaux individuels et les scènes de performance complexes.",
+          "tags": [
+            "hal",
+            "SOFTWARE"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 46
+        },
+        {
+          "id": "doi:10.1163/1568525x-12347375",
+          "title": "In Future Issues (in alphabetical order)",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-12347375",
+          "doi": "10.1163/1568525x-12347375",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10403",
+          "title": "Nestor’s Emotional Appeal: Iliad 1.282-284 Revisited",
+          "authors": [
+            "Sebastiaan R. van der Mije"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10403",
+          "doi": "10.1163/1568525x-bja10403",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "url:188bea134fcba3fb",
+          "title": "La réception de Paulin de Nole et de Prudence dans la littérature latine tardive et médiévale",
+          "authors": [
+            "Michele Cutino",
+            "Benjamin Goldlust",
+            "Vincent Zarini"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Brepols",
+          "publisher": "Brepols",
+          "url": "https://univoak.hal.science/hal-05872808v1",
+          "doi": "",
+          "published": "2026-09-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Le présent volume réunit les actes d’un colloque international organisé sur la réception de Paulin de Nole et de Prudence dans la littérature latine tardive et médiévale les 12 et 13 octobre 2023 à Besançon, à l’Université de Franche-Comté, sous la codirection de Michele Cutino (Université de Strasbourg), Benjamin Goldlust (Université de Franche-Comté) et Vincent Zarini (Sorbonne Université), et sous l’égide de l’Institut des Sciences et Techniques de l’Antiquité de l’Université de Franche-Comté (ISTA, UR 4011), du Laboratoire de Théologie catholique et Sciences religieuses de l’Université de Strasbourg (UR 4377), de l’ANR-DFG PoBLAM (Poésie biblique latine antique et médiévale) et du GIS (Groupement d’Intérêt Scientifique) – GIRPAM (Groupe international de recherche sur la poésie de l’Antiquité tardive et du Moyen-Âge). Le fait est que les œuvres de Prudence et de Paulin de Nole ont…",
+          "tags": [
+            "hal",
+            "PROCEEDINGS"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 46
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 23,
+      "items": [
+        {
+          "id": "doi:10.1017/irq.2026.10054",
+          "title": "CELESTIAL MARDUK IN AND BEYOND ENŪMA ELIŠ",
+          "authors": [
+            "Frances Reynolds"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10054",
+          "doi": "10.1017/irq.2026.10054",
+          "published": "2026-09-24",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This article presents an analysis of celestial Marduk in Enūma Eliš and in sources that are pastiches of the poem or include quotations from it, including references to its recitation. These hymns, prayers, and exegetic compositions, attested by tablets from the early first millennium B.C.E. to the Hellenistic period, are often related to the calendar and ritual. The paper gives an integrated view of celestial Marduk and his associations and relates developments to scholars’ varying priorities. This includes insights into the so-called Babylonian man in the moon, schematized Late Babylonian astralizations, and the antithesis of light and darkness.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/irq.2026.10057",
+          "title": "GODS IN THE CLASSROOM: RELIGION AND EDUCATION IN 1 ST MILLENNIUM BCE BABYLONIA",
+          "authors": [
+            "Shana Zaia"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10057",
+          "doi": "10.1017/irq.2026.10057",
+          "published": "2026-09-24",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "While there was no separate “religious education” program in ancient Mesopotamia, the formal scribal curricula reveal several discrete learning outcomes related to religion that were conveyed through the selection of texts scribal students copied and excerpted. Using case studies from 1 st millennium BCE Babylonia, this article elucidates some of these learning outcomes, including divine names and characteristics of the gods, Babylon (and Nippur) as a religious center, religious spaces and the temple cult, and the relationships between gods and humans. These all served to instill the next generation of imperial scribes, specialists, and administrators with a common set of religious traditions and ideology.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/irq.2025.10037",
+          "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+          "authors": [
+            "Louise Rayne",
+            "Michelle de Gruchy",
+            "Jaafar Jotheri",
+            "Raheem Abdan"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2025.10037",
+          "doi": "10.1017/irq.2025.10037",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This paper presents the results of an interdisciplinary study of water management around the site of Eridu in southern Iraq, using remote sensing, field survey and scientific dating to investigate the chronology of irrigation technologies. Our area of interest (AOI) encompasses several crevasse splays and canals fanning out from the relict Euphrates close to Eridu. On satellite imagery, some channels appear to overlay others, representing a sequence of irrigation over time. These were mapped using high resolution satellite imagery including VISION-1 and imagery available via Google Earth. Fieldwork was then conducted in 2020, and samples were recovered from canals and the relict course of the Euphrates for AMS (Accelerator Mass Spectrometry) dating. The results span from the fifth to the second millennium B.C., and therefore are consistent with the occupation of Eridu, showing that the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2705641",
+          "title": "A re-evaluation of the typo-chronology, production and distribution of Palestinian coastal bag-shaped jars (LRA 5/6) in Late Antiquity",
+          "authors": [
+            "Itamar Taxel",
+            "Shulamit V. Terem"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2705641",
+          "doi": "10.1080/00758914.2026.2705641",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2695571",
+          "title": "The ‘Mosque of the Prophet’ in Khaybar. The archaeology and history of an Arabian congregational mosque",
+          "authors": [
+            "Stephen McPhillips",
+            "Bruno Depreux",
+            "Vanessa Van Renterghem",
+            "Guillaume Chung-To",
+            "Sylvain Colin",
+            "Kévin Guadagnini",
+            "Heike Hansen",
+            "Saifi AlShilali",
+            "Hanna Lewis",
+            "Séverine Sanz-Laliberté",
+            "Fabrice Laliberté",
+            "Diaa Albukaai",
+            "Cassandra Furstos",
+            "Frank Preusser",
+            "Rémy Crassard",
+            "Munirah AlMushawh",
+            "Guillaume Charloux"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2695571",
+          "doi": "10.1080/00758914.2026.2695571",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "url:d0c82748aadada47",
+          "title": "L'eau primordiale en Mésopotamie",
+          "authors": [
+            "Cécile Michel"
+          ],
+          "type": "news",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "HAL — assyriologie",
+          "publisher": "",
+          "url": "https://shs.hal.science/halshs-05747860v1",
+          "doi": "",
+          "published": "2026-09-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "BLOG"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 19
+        },
+        {
+          "id": "url:dfc04699f1ac3064",
+          "title": "Efficacité énergétique dans la production céramique aux IVe–IIIe millénaires av. n. è. en Asie du Sud-Ouest. Une approche croisée entre archéologie et sciences de l’ingénierie",
+          "authors": [
+            "Claire Padovani",
+            "Frédéric Lefevre"
+          ],
+          "type": "conference",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "HAL — assyriologie",
+          "publisher": "",
+          "url": "https://hal.science/hal-05746441v1",
+          "doi": "",
+          "published": "2026-09-10",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Plusieurs zones de fabrication de poteries, associées à des structures de cuisson reliées entre elles, ont été mises au jour ces dernières années. Ces installations - datant de la première période d’urbanisation et d’émergence de l’État en Asie du Sud-Ouest (4e et 3e millénaires avant notre ère) - révèlent une technologie de cuisson jusqu’alors inconnue et soulèvent d’importantes questions quant à leur fonctionnement et leur rôle dans un contexte socio-économique marqué par la croissance démographique et des pressions croissantes de la production sur l’environnement. Grâce à une collaboration interdisciplinaire entre archéologues et ingénieurs en énergétique, nous avons développé un modèle numérique de ces structures de cuisson connectées afin de tester des hypothèses concernant leur fonctionnement et d’évaluer les avantages potentiels de cette technologie de cuisson. Ce modèle, calibré…",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 36
+        },
+        {
+          "id": "doi:10.1515/janeh-2025-0014",
+          "title": "Displaced People During the Middle Assyrian Period (ca. 1500–1000 BC)",
+          "authors": [
+            "Jaume Llop-Raduà"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern History",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/janeh-2025-0014",
+          "doi": "10.1515/janeh-2025-0014",
+          "published": "2026-09-09",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This study examines the policies and practices of population displacement during the Middle Assyrian period (ca. 1500–1000 BCE), a phase preceding the well-documented Neo-Assyrian deportations. Drawing on royal inscriptions, chronicles, and especially administrative documents, it reconstructs the nature, scale, and management of displaced groups under successive Assyrian kings. The analysis highlights that although less ideologically formalized than in later centuries, deportation during the Middle Assyrian period was already a key instrument of statecraft. Four principal categories of displaced persons are identified: fugitives, prisoners of war, deportees, and hostages. Special attention is given to the reign of Tukultī-Ninurta I, for which the richest administrative records survive. These sources reveal the large-scale and systematic relocation of diverse ethnic groups,…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janeh"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2709994",
+          "title": "The power of plants: a botanical perspective on ritual activities in Late Bronze Age Hala Sultan Tekke, Cyprus",
+          "authors": [
+            "Teresa Bürge",
+            "Dominika Kofel"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2709994",
+          "doi": "10.1080/00758914.2026.2709994",
+          "published": "2026-09-09",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1017/s0066154626100714",
+          "title": "A Greco-Turkish Alexander the Great: The Karamanli Phyllada from 1843",
+          "authors": [
+            "Artemis Papatheodorou"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154626100714",
+          "doi": "10.1017/s0066154626100714",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract The worldwide reception of Alexander the Great is remarkable, although the Turkish-speaking Greek Orthodox population of the Ottoman Empire is critically understudied in this context. This article addresses this shortfall by looking into a publication in Karamanlidika from 1843. It also analyses the largely unexplored Karamanli print culture in the first half of the 19th century. Published in Constantinople, this 336-page book is a translation into Karamanlidika of the Greek Phyllada tou Megalexandrou , translated by Agapios Papazoglou. Over 1,000 copies were pre-ordered by subscribers, with most of his audience being from Cappacodia and having Karamanli names. A few subscribers came from present-day Bulgaria and had mostly Slavic names and a handful from Cappadocia had Armenian names.Women and Muslims/Turks are manifestly absent from the list. This article employs historical…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154626100696",
+          "title": "A late antique bath complex with an honorific statue display on the Tetrapylon Street at Aphrodisias",
+          "authors": [
+            "Joshua J. Thomas",
+            "Duru Yağmur Başaran",
+            "Ine Jacobs"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154626100696",
+          "doi": "10.1017/s0066154626100696",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract An imposing masonry structure with an arched statue niche in its façade overlooks the key north–south avenue in Aphrodisias known as the Tetrapylon Street. While this structure has traditionally been dated to the Early Imperial period, recent archaeological investigation has offered new insights concerning its chronology and function. This paper presents the results of this research. It is shown here that the structure was originally part of a larger bathing complex constructed when the entire Tetrapylon Street was renewed following a destructive earthquake of the later fifth century AD. Two components of the statue monument displayed in the building’s niched façade are also identified and discussed. Originally made in the first century AD, both components seem to have been recycled and reworked to commemorate a new benefactor involved in the late-fifth-century construction…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154626100702",
+          "title": "A political history of the Pergamene theatre: Actors, kings and audience",
+          "authors": [
+            "Ufuk Soyöz"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154626100702",
+          "doi": "10.1017/s0066154626100702",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article investigates the political history of the Pergamene theatre with respect to developments in Greek theatre architecture and performance during the Hellenistic Age. Pergamon’s late Hellenistic theatre presents two distinctive features: a semicircular orkhēstra prefiguring Roman design, and a two-story wooden proskēnion that could be dismantled after performances. The article contextualises these features within broader Greek theatrical developments from the fifth to the second century BCE. By reconstructing various theatrical events – from dithyrambs to dramas and assembly meetings – the paper analyses how different scenic layouts articulated power relationships among actors, kings and audiences. The analysis reveals how scenic configurations were progressively refined from the Classical to the Hellenistic age in favour of individual actors and political leaders over…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154626100738",
+          "title": "Architectural terracotta fragments from Sinope: Aeolian influences on the Archaic Architecture of the city",
+          "authors": [
+            "Nazlı Yıldırım"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154626100738",
+          "doi": "10.1017/s0066154626100738",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Eight architectural terracotta fragments uncovered during the 2021 excavations at Sinop are the focus of this study. These fragments, comprising lateral simae with revetment plaques and raking simae, are of importance, as they provide new insights into Archaic-period architecture and workshop practices in the city. The painted L-shaped lateral simae, with revetment plaques decorated with triangles, rectangles, bead-and-reel moulding and tongue pattern, and the probably painted raking simae, adorned with triangles and rectangles, exhibit close typological and functional parallels with architectural terracottas from Larisa in the Aeolis region. This suggests that the architectural terracottas used in a building constructed at Sinope may have been produced by a workshop based in the Aeolian region. These fragments, which can be dated to the last quarter of the sixth century BC,…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154625100495",
+          "title": "Beyond loom weights: Contextualising crescent-shaped objects as administrative instruments in Late Bronze Age Konya Karahöyük (south-central Anatolia)",
+          "authors": [
+            "Gonca Dardeniz",
+            "Gülistan Büyükgedik"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154625100495",
+          "doi": "10.1017/s0066154625100495",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Crescent-shaped objects (CSOs) are common in the Bronze Age archaeological contexts of Anatolia. Particularly for the Middle Bronze Age, these objects were routinely interpreted as loom weights for textile production. While arguments exist for different uses of CSOs, such as identity markers, receipts for goods, fishing net weights or pottery handles, incomplete data from a fully recovered archaeological context prevent further assertions for the Late Bronze Age. This article presents new data from the Late Bronze Age I (ca 16th century BCE) strata of the south-central Anatolian site of Konya Karahöyük, suggesting an alternative use for CSOs. Konya Karahöyük is a major Bronze Age hub in the Konya plain, with numerous examples of CSOs dating to the Old Assyrian Colony (OAC) period uncovered in previous excavations conducted at the site from 1953 to 1992. The new round of…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154626100763",
+          "title": "Ephebeia in southern Asia Minor: A new funerary inscription of an ephebos candidate from Antalya",
+          "authors": [
+            "Ebru N. Akdoğu Arca"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154626100763",
+          "doi": "10.1017/s0066154626100763",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article presents a funerary inscription dated to the late second and early third centuries AD. It is currently held in the Antalya Necropolis Museum, but its exact provenance remains unknown. The text is carved on a richly decorated round altar, beneath a relief depicting a young man wearing a chiton and holding a torch in his left hand. The inscription identifies him as Glaukos, a foster child who died at the age of 17 during the enkrisis , the examination for admission to the ephebeia . This newly presented text provides two important new insights into the ephebeia of the Roman Imperial period. Firstly, it appears to be the first inscription to mention the age of admission. Secondly, it shows that candidates from gymnasium groups also underwent the enkrisis . The article further discusses the striking similarities between athletic and gymnasium training practices, which…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s006615462610074x",
+          "title": "From the looting of Toprakkale (Van) to the rise of Tophane (Istanbul): What the red glossy pottery reveals",
+          "authors": [
+            "Atilla Batmaz"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s006615462610074x",
+          "doi": "10.1017/s006615462610074x",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Urartian red glossy ceramics and Ottoman Tophane pipes share a striking similarity in colour and surface gloss. Yet the question of whether this resemblance has a common basis has remained unresolved. This article explores the origins of this similarity. It appears to have its origins in the looting of Toprakkale and the subsequent transfer of artefacts to Istanbul. The looting of Toprakkale (Van) – the royal residence of the Urartian Kingdom in the seventh century BCE – began in earnest in the 1800s, during which numerous archaeological artefacts were illicitly transported to Istanbul and subsequently dispersed to museums worldwide. Among these artefacts, the distinctively bright red pottery of Urartu attracted the attention of Istanbul’s elite and, it appears, eventually came to the notice of the craftsmen producing Tophane pipes. The Tophane craftsmen apparently studied…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154626100726",
+          "title": "Negotiating antiquities: Institutionalisation of French archaeological research in Anatolia (1890–1930)",
+          "authors": [
+            "Taybuğa Aybars Mamalı",
+            "Gül Cephanecigil"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154626100726",
+          "doi": "10.1017/s0066154626100726",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article examines the process that led to the establishment of the French Archaeological Institute in Istanbul in 1930, situating it within the broader context of French cultural diplomacy and inter-imperial competition in the late Ottoman Empire and early Turkish Republic, as well as the scientific curiosity towards Anatolian and Turkish Islamic antiquities. The article argues that the creation of the institute was not a predetermined outcome but rather the product of a protracted negotiation involving French and Ottoman/Turkish governmental, diplomatic and scholarly actors. These negotiations were shaped by shifting political contexts, conflicting institutional agendas and the broader redefinition of Franco-Turkish relations following World War I and the Allied occupation of Constantinople. By tracing the evolving proposals for the establishment of an institute from the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154626100751",
+          "title": "The divine Mount Koeros: A new nomos inscription of Antiochus I of Commagene",
+          "authors": [
+            "Mehmet Alkan",
+            "Charles V. Crowther",
+            "Margherita Facella",
+            "Kahraman Yağız"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154626100751",
+          "doi": "10.1017/s0066154626100751",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract In October 2021 the presence of ancient remains on a ridge below the 2000m summit of Kımıl Dağı in the Gerger district of Adıyaman province was reported to Adıyaman Museum. Investigations by archaeologists from the Museum revealed the existence of a previously unreported sanctuary belonging to the ruler cult of Antiochus I of Commagene. Two substantial limestone stelai recovered from the site have now been brought to the Perrhe Archaeological Park. One of the stelai carries a relief showing Antiochus shaking hands with a divine figure seated on a mountain peak. A long inscription recording the establishment of the sanctuary and a sacred law regulating its associated cult begins on the reverse face of the relief stele and continues onto a separate block and both faces of a second stele. In this article we provide a first publication and analysis of the inscription, and in the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0066154625100513",
+          "title": "‘May your entry here be in peace’: Christian epigraphy and iconography in late antique northern Mesopotamia",
+          "authors": [
+            "Virginia Sommella"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154625100513",
+          "doi": "10.1017/s0066154625100513",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article explores late antique material evidence of Christianity in northern Mesopotamia, focusing on epigraphic and iconographic sources to trace its gradual integration into Roman society. Organised into two main sections, the study synthesises recent scholarship to contextualise these developments within the region’s commercial, military and cultural frameworks. Particular attention is given to addressing the imbalances in historical and archaeological visibility between urban centres and rural areas, drawing on findings from intensified research in northern Mesopotamia over the past two decades. The text provides a previously missing compilation of the region’s known late antique Christian inscriptions, paintings, carvings and mosaics. It discusses key themes, such as the interplay between Syriac and Greek as epigraphic languages, featuring the predominance of Greek…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s006615462510046x",
+          "title": "ANK volume 76 Cover and Back matter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s006615462510046x",
+          "doi": "10.1017/s006615462510046x",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0066154625100458",
+          "title": "ANK volume 76 Cover and Front matter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Anatolian Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0066154625100458",
+          "doi": "10.1017/s0066154625100458",
+          "published": "2026-09-08",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "anatolian-studies"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1515/janeh-2026-0009",
+          "title": "Balmunamḫe of Larsa: Research History and New Letters",
+          "authors": [
+            "Sasha Yeranin"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern History",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/janeh-2026-0009",
+          "doi": "10.1515/janeh-2026-0009",
+          "published": "2026-09-04",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The life of Balmunamḫe, son of Sîn-nūr-mātim, has been the subject of a century-long research that began in the 1910s with the first editions of Old Babylonian cuneiform texts from Larsa (modern Tell Senkereh), and which continues to this day due to the discovery and publication of new texts (legal and administrative documents, royal, business and private letters). After a brief overview of the research history, the article focuses on a group of 10 recently published or reedited letters from the State Hermitage Museum (DV-15058, 15059, 15230, 15233), the Yale Babylonian Collection (YBC 7566, NBC 7348, 8696), the Princeton Theological Seminary (PTS 256) and the M. Schøyen Collection (MS 3642, 3771). Eight of the letters shed new light on the multifaceted role of Balmunamḫe as a high-ranking official and manager of the economic institution “the House”; two other letters offer…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janeh"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15692124-12341359",
+          "title": "A Fertility Incubation with a Twist: a New Reading of the ‘Dream of Kurigalzu’",
+          "authors": [
+            "Michael Jursa"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern Religions",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15692124-12341359",
+          "doi": "10.1163/15692124-12341359",
+          "published": "2026-09-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper offers a new interpretation of BM 47749, first published by I. L. Finkel over four decades ago. The text deals with a fertility incubation ritual undertaken by King Kurigalzu whose success is predicated on the ostentatious beating of the woman Qatantu, presumably Kurigalzu’s queen, in the Great Gates ( bābu rabû ) of Ezida and Esangila. This leads to Nabû’s wiping ( kuppuru ) of Kurigalzu’s entry in the Tablet of Sins ( ṭuppi ḫīṭāti ) and the promise of an heir. The text comes from Babylon; it is a fragment of a putative Kurigalzu Epic and can probably be assigned to the growing corpus of Late Babylonian Priestly Literature on account of some linguistic clues and certain motifs.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janer"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

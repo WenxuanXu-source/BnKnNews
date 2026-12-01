@@ -1,0 +1,575 @@
+{
+  "id": "2026-W17",
+  "type": "weekly",
+  "period": "2026-W17",
+  "range": {
+    "start": "2026-04-20",
+    "end": "2026-04-26"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 11,
+  "counts": {
+    "byField": {
+      "early-china": 4,
+      "classics": 6,
+      "assyriology": 1
+    },
+    "byLanguage": {
+      "zh": 2,
+      "en": 8,
+      "fr": 1
+    },
+    "byType": {
+      "book": 1,
+      "article": 8,
+      "chapter": 1,
+      "news": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 11 new items this week: 4 in Early China, 6 in Classics, 1 in Assyriology — 7 sources in 3 languages.",
+    "zh": "本週共收錄 11 條新動態：早期中國研究 4 條、希臘羅馬古典學 6 條、亞述學 1 條，涵蓋 7 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "url:450bb6d9a10170e6",
+      "title": "劉釗先生著《發現“昆侖石刻”》出版",
+      "authors": [],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "復旦出土文獻中心 — 新出論著",
+      "publisher": "",
+      "url": "https://www.fdgwz.org.cn/Web/Show/13379",
+      "doi": "",
+      "published": "2026-04-26",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "fdgwz-books"
+      ],
+      "weight": 3,
+      "score": 66
+    },
+    {
+      "id": "doi:10.1017/s0075435826101610",
+      "title": "ALEX MULLEN and ANNA WILLI (Eds), Latinization, Local Languages, and Literacies in the Roman West (Oxford studies in ancient documents). Oxford: Oxford University Press, 2024. Pp. xxi + 487, illus., maps. isbn 9780191994760 ebook, 9780198887515 (hbk). £119.00. DOI 10.1093/9780191994760.001.000",
+      "authors": [
+        "Nicholas Zair"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435826101610",
+      "doi": "10.1017/s0075435826101610",
+      "published": "2026-04-23",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.4324/9781003426004-38",
+      "title": "Mothers and Motherhood in the Ancient Near East From Cuneiform Adoptions",
+      "authors": [
+        "Daniel Justel Vicente"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003426004-38",
+      "doi": "10.4324/9781003426004-38",
+      "published": "2026-04-20",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This study analyses the concept of “motherhood” based on the rich cuneiform documentation, and more specifically on adoption contracts. These texts, generally written in Sumerian and Akkadian, provide us with direct or indirect information about what people in the Ancient Near East understood by “motherhood.” Women feature prominently in this documentation, both as adopters, adoptees, and legal guardians who give their children up for adoption. The ideas proposed in the study are based on paradigmatic cases from the 2nd and 1st millennia bce and show the importance and complexity of motherhood, which was generally – but not always – desired.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-assyriology-cuneiform"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10335",
+      "title": "A Collection of Scholia to the Iliad",
+      "authors": [
+        "Maria Giovanna Sandri"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10335",
+      "doi": "10.1163/1568525x-bja10335",
+      "published": "2026-04-22",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This paper focuses on an anonymous collection of scholia to the Iliad transmitted as a self-standing commentary in manuscript Vaticanus gr. 1760 (early fourteenth century). This work, made at some point between the thirteenth and the early fourteenth century, partly draws on pre-existing works such as the bT scholia to the Iliad and Eustathius of Thessalonica’s Commentary on the Iliad . Yet, it also contains scholia for which no parallel source is found: while some of these scholia may be of a later period (possibly written by the compiler of this work himself), others look ancient. The antiquity of some scholia is suggested by the fact that they contain ancient doctrine that appears not to be otherwise preserved, thus implying that who wrote them had access to ancient sources that, at some point, got lost in the transmission. A scholium of this collection may also shed light…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10366",
+      "title": "The Soul on Trial",
+      "authors": [
+        "Enrico Piergiacomi"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10366",
+      "doi": "10.1163/1568525x-bja10366",
+      "published": "2026-04-22",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This paper revisits the fragment of Democritus in which the body accuses the soul of having led it into a poor state (68 B 159 DK). While previous scholars have reconstructed its content, I argue that there is more to be explored regarding its form and intention. My novel proposal is that Democritus’ image of the soul on trial may have been an Aesopic fable. In defence of this hypothesis, I will highlight that philosophers contemporary with Democritus engaged with the same genre, note the atomist’s interest in Aesop, and identify similarities between the soul on trial and selected Aesopic tales. I will also argue that this image of the trial can be seen as a heuristic-pedagogic device. Democritus’ Aesopic fable may have aimed to educate / persuade of the truth of his views through the appeal of poetic language.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10361",
+      "title": "Zwei Konjekturen zur Deutung von Anthologia Palatina 14.24",
+      "authors": [
+        "Manuel Glotzbach"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10361",
+      "doi": "10.1163/1568525x-bja10361",
+      "published": "2026-04-22",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Various solutions have been proposed for the difficult riddle in AP 14.24, none of which is entirely convincing. The readings of v. 1 ⟨ ⟩μεον and v. 4 πρόκνος have a decisive influence on the interpretation of the text. I suggest reading v. 1 Πορδάλεον and v. 4 Πρόκνης , and I consider Πάν ( θηρ )—a combination of Πάν and πάνθηρ —to be the overall solution.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "url:450bb6d9a10170e6",
+          "title": "劉釗先生著《發現“昆侖石刻”》出版",
+          "authors": [],
+          "type": "book",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 新出論著",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13379",
+          "doi": "",
+          "published": "2026-04-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-books"
+          ],
+          "weight": 3,
+          "score": 66
+        },
+        {
+          "id": "doi:10.1017/s0041977x2610113x",
+          "title": "“People at the gate”: the menren 門人 in early Chinese texts",
+          "authors": [
+            "Thomas Crone"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x2610113x",
+          "doi": "10.1017/s0041977x2610113x",
+          "published": "2026-04-22",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article examines the distinction between dizi 弟子 and menren 門人 in early Chinese texts, with particular attention paid to the Lunyu 論語 ( Analects of Confucius ) and the broader Ru 儒 (“Confucian” or “Classicist”) tradition. Whether these terms designate identical or distinct groups of disciples has long been a matter of debate, beginning with early medieval commentaries and culminating in the interpretation that they refer to “first-” and “second-generation” followers. Advancing this discussion, the article offers a systematic analysis of menren across early Chinese sources and presents substantial, previously overlooked evidence supporting a meaningful distinction between the two designations. In doing so, it sheds new light on early conceptions of Confucius’s following and on the social organization of the Ru tradition more broadly. This article argues that menren are best…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.3917/top.167.0053",
+          "title": "Religion et philosophie chinoises : leur rencontre avec la psychanalyse",
+          "authors": [
+            "Christian Pieter Hoffmann"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Topique",
+          "publisher": "The Spirit of the Times",
+          "url": "https://doi.org/10.3917/top.167.0053",
+          "doi": "10.3917/top.167.0053",
+          "published": "2026-04-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "La philosophie et la religion sont intriquées en Chine et tournent entièrement autour du culte des ancêtres. La Chine ancienne et moderne est organisée socialement par la piété filiale confucéenne. Le post-marxisme a laissé la place à la French theory dans les universités. Ce qui a contribué, avec le taoïsme de Zhuangzi à la réception de la psychanalyse en Chine.",
+          "tags": [
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "oa-fr-early-china"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:7fb7913b2cf6099a",
+          "title": "中心劉釗教授獲評中國研究生導師發展共同體首届優秀研究生導師稱號",
+          "authors": [],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 中心動向",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13377",
+          "doi": "",
+          "published": "2026-04-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-news"
+          ],
+          "weight": 2,
+          "score": 19
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 6,
+      "items": [
+        {
+          "id": "doi:10.1017/s0075435826101610",
+          "title": "ALEX MULLEN and ANNA WILLI (Eds), Latinization, Local Languages, and Literacies in the Roman West (Oxford studies in ancient documents). Oxford: Oxford University Press, 2024. Pp. xxi + 487, illus., maps. isbn 9780191994760 ebook, 9780198887515 (hbk). £119.00. DOI 10.1093/9780191994760.001.000",
+          "authors": [
+            "Nicholas Zair"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101610",
+          "doi": "10.1017/s0075435826101610",
+          "published": "2026-04-23",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10335",
+          "title": "A Collection of Scholia to the Iliad",
+          "authors": [
+            "Maria Giovanna Sandri"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10335",
+          "doi": "10.1163/1568525x-bja10335",
+          "published": "2026-04-22",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This paper focuses on an anonymous collection of scholia to the Iliad transmitted as a self-standing commentary in manuscript Vaticanus gr. 1760 (early fourteenth century). This work, made at some point between the thirteenth and the early fourteenth century, partly draws on pre-existing works such as the bT scholia to the Iliad and Eustathius of Thessalonica’s Commentary on the Iliad . Yet, it also contains scholia for which no parallel source is found: while some of these scholia may be of a later period (possibly written by the compiler of this work himself), others look ancient. The antiquity of some scholia is suggested by the fact that they contain ancient doctrine that appears not to be otherwise preserved, thus implying that who wrote them had access to ancient sources that, at some point, got lost in the transmission. A scholium of this collection may also shed light…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10366",
+          "title": "The Soul on Trial",
+          "authors": [
+            "Enrico Piergiacomi"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10366",
+          "doi": "10.1163/1568525x-bja10366",
+          "published": "2026-04-22",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This paper revisits the fragment of Democritus in which the body accuses the soul of having led it into a poor state (68 B 159 DK). While previous scholars have reconstructed its content, I argue that there is more to be explored regarding its form and intention. My novel proposal is that Democritus’ image of the soul on trial may have been an Aesopic fable. In defence of this hypothesis, I will highlight that philosophers contemporary with Democritus engaged with the same genre, note the atomist’s interest in Aesop, and identify similarities between the soul on trial and selected Aesopic tales. I will also argue that this image of the trial can be seen as a heuristic-pedagogic device. Democritus’ Aesopic fable may have aimed to educate / persuade of the truth of his views through the appeal of poetic language.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10361",
+          "title": "Zwei Konjekturen zur Deutung von Anthologia Palatina 14.24",
+          "authors": [
+            "Manuel Glotzbach"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10361",
+          "doi": "10.1163/1568525x-bja10361",
+          "published": "2026-04-22",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Various solutions have been proposed for the difficult riddle in AP 14.24, none of which is entirely convincing. The readings of v. 1 ⟨ ⟩μεον and v. 4 πρόκνος have a decisive influence on the interpretation of the text. I suggest reading v. 1 Πορδάλεον and v. 4 Πρόκνης , and I consider Πάν ( θηρ )—a combination of Πάν and πάνθηρ —to be the overall solution.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s007543582610135x",
+          "title": "PATRICK GLAUTHIER, The Scientific Sublime in Imperial Rome: Manilius, Seneca, Lucan, and the Aetna. New York: Oxford University Press, 2025. Pp. viii + 298. isbn 9780197787557 (hbk): £78.00. 9780197787571 electronic pub.",
+          "authors": [
+            "Courtney A. Roby"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s007543582610135x",
+          "doi": "10.1017/s007543582610135x",
+          "published": "2026-04-21",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s007543582610149x",
+          "title": "JOSHUA HARTMAN and HELEN KAUFMANN (Eds), A Late Antique Poetics? The Jeweled Style Revisited (Sera Tela: Studies in Late Antique Literature and its Reception). London & New York: Bloomsbury Academic, 2023. Pp. xii + 312, illus. isbn 9781350346406 (hbk.), 9781350347144 (pbk), 9781350346413 (ebook), 9781350346420 (epub). £90.00.",
+          "authors": [
+            "Beatrice Bersani"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s007543582610149x",
+          "doi": "10.1017/s007543582610149x",
+          "published": "2026-04-20",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.4324/9781003426004-38",
+          "title": "Mothers and Motherhood in the Ancient Near East From Cuneiform Adoptions",
+          "authors": [
+            "Daniel Justel Vicente"
+          ],
+          "type": "chapter",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Routledge eBooks",
+          "publisher": "Routledge",
+          "url": "https://doi.org/10.4324/9781003426004-38",
+          "doi": "10.4324/9781003426004-38",
+          "published": "2026-04-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This study analyses the concept of “motherhood” based on the rich cuneiform documentation, and more specifically on adoption contracts. These texts, generally written in Sumerian and Akkadian, provide us with direct or indirect information about what people in the Ancient Near East understood by “motherhood.” Women feature prominently in this documentation, both as adopters, adoptees, and legal guardians who give their children up for adoption. The ideas proposed in the study are based on paradigmatic cases from the 2nd and 1st millennia bce and show the importance and complexity of motherhood, which was generally – but not always – desired.",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-assyriology-cuneiform"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

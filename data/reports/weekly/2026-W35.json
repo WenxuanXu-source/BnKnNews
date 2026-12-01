@@ -1,0 +1,305 @@
+{
+  "id": "2026-W35",
+  "type": "weekly",
+  "period": "2026-W35",
+  "range": {
+    "start": "2026-08-24",
+    "end": "2026-08-30"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 4,
+  "counts": {
+    "byField": {
+      "assyriology": 3,
+      "early-china": 1
+    },
+    "byLanguage": {
+      "fr": 2,
+      "zh": 1,
+      "en": 1
+    },
+    "byType": {
+      "article": 3,
+      "book": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 4 new items this week: 1 in Early China, 3 in Assyriology — 3 sources in 3 languages.",
+    "zh": "本週共收錄 4 條新動態：早期中國研究 1 條、亞述學 3 條，涵蓋 3 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "url:642d85a2ff20ba42",
+      "title": "劉釗先生著《破解文明的密碼——説字解詞（一）》出版",
+      "authors": [],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "復旦出土文獻中心 — 新出論著",
+      "publisher": "",
+      "url": "https://www.fdgwz.org.cn/Web/Show/13404",
+      "doi": "",
+      "published": "2026-08-27",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "fdgwz-books"
+      ],
+      "weight": 3,
+      "score": 66
+    },
+    {
+      "id": "url:0d009b61659164c7",
+      "title": "Typologie des écritures et définition de l'alphabet.",
+      "authors": [
+        "Remo Mugnaioni"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://hal.science/hal-05731624v1",
+      "doi": "",
+      "published": "2026-08-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Le mot alphabet désigne à la fois une famille historique de répertoires graphiques et, dans une acception plus stricte, un type de système d'écriture. Cette ambiguïté apparaît avec une particulière netteté lorsque l'on compare les écritures ouest-sémitiques, principalement consonantiques, aux alphabets grecs archaïques qui en héritent les caractères tout en réorganisant leur fonctionnement. Le présent article propose de fonder la comparaison sur les unités linguistiques que les oppositions graphiques distinguent effectivement et sur leur niveau de segmentation, plutôt que sur une succession évolutionniste des types d'écriture. Le cunéiforme suméro-akkadien et l'égyptien montrent qu'un même système peut articuler plusieurs fonctions graphiques; le linéaire B et le syllabaire chypriote permettent d'observer, à deux périodes différentes de l'histoire du grec, les contraintes et les…",
+      "tags": [
+        "hal",
+        "UNDEFINED"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
+      "id": "url:f3109495b9f2d068",
+      "title": "Le sacré en Mésopotamie",
+      "authors": [
+        "Remo Mugnaioni"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://hal.science/hal-05726646v1",
+      "doi": "",
+      "published": "2026-08-25",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "La notion de «sacré» ne correspond en Mésopotamie ni à un lexème unique ni à une opposition indigène stable entre sacré et profane. Elle peut néanmoins servir de catégorie analytique, à condition de la reconstruire à partir des opérations et des différences que les sources expriment effectivement. Cette étude part des vocabulaires sumériens et akkadiens de la pureté, de l'intégrité et de l'éclat -kug, sikil, dadag, ellu, ebbu, zakû, namru et la famille de qadāšu -puis examine les termes qui décrivent la manifestation de la puissance divine, notamment melim, melammu, namurratu, namrīru et puluḫtu. L'enquête se déplace ensuite vers les conditions de l'approche : purification, restrictions, accès au temple, qualification du sol, rites de fondation et induction de l'image cultuelle. L'ensemble conduit à définir le «sacré» non comme une substance, mais comme l'ensemble des différences de…",
+      "tags": [
+        "hal",
+        "UNDEFINED"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
+      "id": "doi:10.1080/00758914.2026.2693383",
+      "title": "The Assyrian–Egyptian–Babylonian transition in the southern Levant as seen from Megiddo: a response to recent suggestions",
+      "authors": [
+        "Golan Shalvi",
+        "Stefanos Gimatzidis",
+        "Danel Kahn",
+        "Anna Wodzińska",
+        "Mary Ownby",
+        "Ayelet Gilboa"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2026.2693383",
+      "doi": "10.1080/00758914.2026.2693383",
+      "published": "2026-08-24",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "url:642d85a2ff20ba42",
+          "title": "劉釗先生著《破解文明的密碼——説字解詞（一）》出版",
+          "authors": [],
+          "type": "book",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 新出論著",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13404",
+          "doi": "",
+          "published": "2026-08-27",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-books"
+          ],
+          "weight": 3,
+          "score": 66
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "url:0d009b61659164c7",
+          "title": "Typologie des écritures et définition de l'alphabet.",
+          "authors": [
+            "Remo Mugnaioni"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "HAL — assyriologie",
+          "publisher": "",
+          "url": "https://hal.science/hal-05731624v1",
+          "doi": "",
+          "published": "2026-08-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Le mot alphabet désigne à la fois une famille historique de répertoires graphiques et, dans une acception plus stricte, un type de système d'écriture. Cette ambiguïté apparaît avec une particulière netteté lorsque l'on compare les écritures ouest-sémitiques, principalement consonantiques, aux alphabets grecs archaïques qui en héritent les caractères tout en réorganisant leur fonctionnement. Le présent article propose de fonder la comparaison sur les unités linguistiques que les oppositions graphiques distinguent effectivement et sur leur niveau de segmentation, plutôt que sur une succession évolutionniste des types d'écriture. Le cunéiforme suméro-akkadien et l'égyptien montrent qu'un même système peut articuler plusieurs fonctions graphiques; le linéaire B et le syllabaire chypriote permettent d'observer, à deux périodes différentes de l'histoire du grec, les contraintes et les…",
+          "tags": [
+            "hal",
+            "UNDEFINED"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 46
+        },
+        {
+          "id": "url:f3109495b9f2d068",
+          "title": "Le sacré en Mésopotamie",
+          "authors": [
+            "Remo Mugnaioni"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "HAL — assyriologie",
+          "publisher": "",
+          "url": "https://hal.science/hal-05726646v1",
+          "doi": "",
+          "published": "2026-08-25",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "La notion de «sacré» ne correspond en Mésopotamie ni à un lexème unique ni à une opposition indigène stable entre sacré et profane. Elle peut néanmoins servir de catégorie analytique, à condition de la reconstruire à partir des opérations et des différences que les sources expriment effectivement. Cette étude part des vocabulaires sumériens et akkadiens de la pureté, de l'intégrité et de l'éclat -kug, sikil, dadag, ellu, ebbu, zakû, namru et la famille de qadāšu -puis examine les termes qui décrivent la manifestation de la puissance divine, notamment melim, melammu, namurratu, namrīru et puluḫtu. L'enquête se déplace ensuite vers les conditions de l'approche : purification, restrictions, accès au temple, qualification du sol, rites de fondation et induction de l'image cultuelle. L'ensemble conduit à définir le «sacré» non comme une substance, mais comme l'ensemble des différences de…",
+          "tags": [
+            "hal",
+            "UNDEFINED"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 46
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2693383",
+          "title": "The Assyrian–Egyptian–Babylonian transition in the southern Levant as seen from Megiddo: a response to recent suggestions",
+          "authors": [
+            "Golan Shalvi",
+            "Stefanos Gimatzidis",
+            "Danel Kahn",
+            "Anna Wodzińska",
+            "Mary Ownby",
+            "Ayelet Gilboa"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2693383",
+          "doi": "10.1080/00758914.2026.2693383",
+          "published": "2026-08-24",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

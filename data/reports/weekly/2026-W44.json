@@ -1,0 +1,975 @@
+{
+  "id": "2026-W44",
+  "type": "weekly",
+  "period": "2026-W44",
+  "range": {
+    "start": "2026-10-26",
+    "end": "2026-11-01"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 24,
+  "counts": {
+    "byField": {
+      "classics": 17,
+      "assyriology": 4,
+      "early-china": 3
+    },
+    "byLanguage": {
+      "fr": 1,
+      "en": 20,
+      "zh": 3
+    },
+    "byType": {
+      "article": 14,
+      "news": 2,
+      "talk": 1,
+      "review": 7
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 24 new items this week: 3 in Early China, 17 in Classics, 4 in Assyriology — 8 sources in 3 languages.",
+    "zh": "本週共收錄 24 條新動態：早期中國研究 3 條、希臘羅馬古典學 17 條、亞述學 4 條，涵蓋 8 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "url:f3651229530fd49a",
+      "title": "甲骨拼綴第173-174則【姚鎔燁】",
+      "authors": [
+        "鎔燁 姚"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/27745.html",
+      "doi": "",
+      "published": "2026-10-29",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第173則...",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
+    },
+    {
+      "id": "doi:10.1017/s0009840x2610362x",
+      "title": "EXPANDING THE WORLDS OF ROMAN WOMEN",
+      "authors": [
+        "Caitlin Gillespie"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x2610362x",
+      "doi": "10.1017/s0009840x2610362x",
+      "published": "2026-10-27",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1080/00758914.2026.2747576",
+      "title": "Depicting the dead: sculpted funerary portraits at Petra",
+      "authors": [
+        "Lucy Wadeson"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2026.2747576",
+      "doi": "10.1080/00758914.2026.2747576",
+      "published": "2026-10-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103552",
+      "title": "AQUILEIA AND NORICUM - Lorena Zanin, Alpine Connections. Aquileia and Noricum. (Roman Relations 2.) Pp. viii + 493, colour figs, b/w & colour ills, b/w & colour maps. Berlin and Boston: De Gruyter, 2025. Cased, £118.50. ISBN: 978-3-11-171045-7.",
+      "authors": [
+        "Fulvia Mainardis"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103552",
+      "doi": "10.1017/s0009840x26103552",
+      "published": "2026-10-26",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103515",
+      "title": "COURAGE AND MASCULINITY IN ANCIENT AND MEDIEVAL WARFARE - Jenn Finn (ed.), Brill’s Companion to Courage and Cowardice in Ancient Warfare. (Brill’s Companions to Classical Studies 12.) Pp. xx + 728, colour ills. Leiden and Boston: Brill, 2025. Cased, €221. ISBN: 978-90-04-74319-9. - Jaakkojuhani Peltonen / Elina Pyy / Jussi Rantala (edd.), War and Masculinity in Roman and Medieval Culture. Pp. viii + 209, ills. London and New York: Routledge, 2026. Cased, £145. ISBN: 978-1-032-84099-4.",
+      "authors": [
+        "Michael Taylor"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103515",
+      "doi": "10.1017/s0009840x26103515",
+      "published": "2026-10-26",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103746",
+      "title": "HELLENISTIC WONDER - Alessandro Giardini, Wonder and the Marvelous in Hellenistic Literature. ( Trends in Classics Supplementary Volume 197.) Pp. viii + 256. Berlin and Boston: De Gruyter, 2025. Cased, £109.50. ISBN: 978-3-11-914505-3.",
+      "authors": [
+        "Kathleen Kidder"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103746",
+      "doi": "10.1017/s0009840x26103746",
+      "published": "2026-10-26",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "url:f3651229530fd49a",
+          "title": "甲骨拼綴第173-174則【姚鎔燁】",
+          "authors": [
+            "鎔燁 姚"
+          ],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "先秦史研究室",
+          "publisher": "",
+          "url": "https://www.xianqin.org/blog/archives/27745.html",
+          "doi": "",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第173則...",
+          "tags": [
+            "甲骨学",
+            "甲骨缀合"
+          ],
+          "sourceIds": [
+            "xianqin"
+          ],
+          "weight": 2,
+          "score": 21
+        },
+        {
+          "id": "url:595029d4f096adad",
+          "title": "甲骨試綴第105則【秦楓】",
+          "authors": [
+            "muztach"
+          ],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "先秦史研究室",
+          "publisher": "",
+          "url": "https://www.xianqin.org/blog/archives/27741.html",
+          "doi": "",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "甲骨試綴第105則 秦楓 政治大學中文系博士生 A： 冬235 B：上博17645.797",
+          "tags": [
+            "甲骨缀合"
+          ],
+          "sourceIds": [
+            "xianqin"
+          ],
+          "weight": 2,
+          "score": 21
+        },
+        {
+          "id": "url:7234a485b8f40b7e",
+          "title": "中國社會科学院楊博先生來中心作講座",
+          "authors": [],
+          "type": "talk",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 學術講座",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13462",
+          "doi": "",
+          "published": "2026-10-28",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-talks"
+          ],
+          "weight": 1,
+          "score": 12
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 17,
+      "items": [
+        {
+          "id": "url:a2fc0ac58651c108",
+          "title": "Opus Camenarum colens",
+          "authors": [
+            "François Ploton-Nicollet",
+            "Laetitia Ciccolini",
+            "Benjamin Goldlust"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Mare et Martin",
+          "publisher": "Mare et Martin",
+          "url": "https://univoak.hal.science/hal-05872206v1",
+          "doi": "",
+          "published": "2026-10-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Ce volume de mélanges propose un vaste panorama de la littérature latine (et grecque) à la faveur d’une lecture personnelle des textes. Chaque contributeur a choisi, traduit et librement commenté une page qui lui tient particulièrement à cœur et qui entre en écho avec les sujets traités par Vincent Zarini en mettant en évidence ses tendances esthétiques, doctrinales et spirituelles les plus marquantes. Les auteurs – savants de réputation internationale, universitaires en exercice, jeunes docteurs, enseignants du second degré, tous professeurs et proches de Vincent Zarini – ont délibérément cultivé une liberté de ton, parfois même sous la forme de la confidence personnelle, qui donne à l’ouvrage une singularité par rapport aux ouvrages d’érudition classique. La littérature latine tardive, païenne et chrétienne, spécialité du dédicataire, est particulièrement représentée dans le volume,…",
+          "tags": [
+            "hal",
+            "OUV"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 46
+        },
+        {
+          "id": "doi:10.1163/1568525x-12347376",
+          "title": "Enacted “Gothic” Narrative",
+          "authors": [
+            "Anna Novokhatko"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-12347376",
+          "doi": "10.1163/1568525x-12347376",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The article questions the “Gothic” elements and their transformations from one medium to another in archaic and classical Greek culture. It considers some particularities of this narrative in Classical Greek drama, pointing out that the playwrights used the transmediality of these gloomy stories to bridge the spheres of politics, ritual, and culture on a popular level, to make complicated issues accessible to a mass audience, and thus to shape the opinion of the “masses” and in this way to participate in the social formation of reality. The interplay of humour, laughter, and the transmission of knowledge in Old Attic comedy is in focus of this article.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10400",
+          "title": "The Misanthrope’s Apology",
+          "authors": [
+            "Nathan Katkin"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10400",
+          "doi": "10.1163/1568525x-bja10400",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article explores ancient Greek arguments against and in defense of misanthropy. In the Demosthenic first speech Against Stephanus , Plato’s Phaedo , and Diodorus Siculus, misanthropes are criticized for withholding the material and emotional resources that they owe to their fellow human beings. That criticism is answered by Menander’s Dyscolus , ps.-Heraclitus’ seventh letter, and ps.-Hippocrates’ seventeenth letter. The protagonists of these texts insist that misanthropy is the correct affective reaction to the evils endemic to Greek society. Their hatred constitutes a claim that societal practices such as warfare, retributive justice, and slavery are ethical problems for every individual. Misanthropes reconceptualize these practices as the self-defeating, self-contradictory actions of humanity as a collective agent. In this sense, misanthropy achieves a distinctive moral…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1086/744124",
+          "title": "Kierkegaard, Socrates, and the Meaning of Life",
+          "authors": [
+            "Octavian Gabor"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744124",
+          "doi": "10.1086/744124",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/744148",
+          "title": "The Ordered Day: Quotidian Time and Forms of Life in Ancient Rome",
+          "authors": [
+            "Sasha-Mae Eccleston"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744148",
+          "doi": "10.1086/744148",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/744254",
+          "title": "Lucretian Receptions in Prose",
+          "authors": [
+            "Nathan Alexander Scott"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744254",
+          "doi": "10.1086/744254",
+          "published": "2026-10-28",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743978",
+          "title": "Martha Graham’s Greek Myth-Based Dances and Her Collaboration with Isamu Noguchi",
+          "authors": [
+            "Nina Papathanasopoulou"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743978",
+          "doi": "10.1086/743978",
+          "published": "2026-10-28",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0009840x2610362x",
+          "title": "EXPANDING THE WORLDS OF ROMAN WOMEN",
+          "authors": [
+            "Caitlin Gillespie"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x2610362x",
+          "doi": "10.1017/s0009840x2610362x",
+          "published": "2026-10-27",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009838826102006",
+          "title": "DIODORUS SICULUS AND HIS HOME TOWN OF AGYRIUM IN THE BIBLIOTHÊKÊ",
+          "authors": [
+            "Jessica Leigh McKenzie"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826102006",
+          "doi": "10.1017/s0009838826102006",
+          "published": "2026-10-27",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article argues that the eye-catching appearances of Diodorus Siculus’ home town of Agyrium in the Bibliothêkê Historikê— a town otherwise overlooked in the historical record — are not simply acts of self-promotion or aggrandizement. Rather, they were a response to contemporary actions taken by Roman elites against their provincial subjects during Diodorus’ lifetime, which stood in opposition to those behaviours of clemency and moderation that Diodorus portrays as necessary for a just and stable empire. The article analyses the three major appearances of Agyrium in the Bibliothêkê , demonstrating how Diodorus establishes his home town as bearing prosperous agriculture critical to Roman food security, as a ‘city of great renown’ on a par with Syracuse, Carthage and Corinth, and as a pious benefactor to its worthy neighbours. The article concludes that Diodorus’ glorification…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103552",
+          "title": "AQUILEIA AND NORICUM - Lorena Zanin, Alpine Connections. Aquileia and Noricum. (Roman Relations 2.) Pp. viii + 493, colour figs, b/w & colour ills, b/w & colour maps. Berlin and Boston: De Gruyter, 2025. Cased, £118.50. ISBN: 978-3-11-171045-7.",
+          "authors": [
+            "Fulvia Mainardis"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103552",
+          "doi": "10.1017/s0009840x26103552",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103515",
+          "title": "COURAGE AND MASCULINITY IN ANCIENT AND MEDIEVAL WARFARE - Jenn Finn (ed.), Brill’s Companion to Courage and Cowardice in Ancient Warfare. (Brill’s Companions to Classical Studies 12.) Pp. xx + 728, colour ills. Leiden and Boston: Brill, 2025. Cased, €221. ISBN: 978-90-04-74319-9. - Jaakkojuhani Peltonen / Elina Pyy / Jussi Rantala (edd.), War and Masculinity in Roman and Medieval Culture. Pp. viii + 209, ills. London and New York: Routledge, 2026. Cased, £145. ISBN: 978-1-032-84099-4.",
+          "authors": [
+            "Michael Taylor"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103515",
+          "doi": "10.1017/s0009840x26103515",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103746",
+          "title": "HELLENISTIC WONDER - Alessandro Giardini, Wonder and the Marvelous in Hellenistic Literature. ( Trends in Classics Supplementary Volume 197.) Pp. viii + 256. Berlin and Boston: De Gruyter, 2025. Cased, £109.50. ISBN: 978-3-11-914505-3.",
+          "authors": [
+            "Kathleen Kidder"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103746",
+          "doi": "10.1017/s0009840x26103746",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103758",
+          "title": "LEGAL HISTORIAN WRITINGS FROM THE PERSPECTIVE OF BYZANTINE LAW - Dieter Simon, Rechtshistorische Schriften. Antike und Mittelalter. Herausgegeben von Silvia Neye. In three volumes. (Forschungen zur byzantinischen Rechtsgeschichte. Neue Folge, 5.) Pp. xii + 2,198. Berlin and Boston: De Gruyter, 2025. Cased, £263. ISBN: 978-3-11-147334-5.",
+          "authors": [
+            "Thomas Ernst Van Bochove"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103758",
+          "doi": "10.1017/s0009840x26103758",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x2610345x",
+          "title": "NEW ACCESS TO THE FRAGMENTARY TRAGEDIANS - Andreas P. Antonopoulos / Stylianos Chronopoulos / Panagiota Taktikou / Anastasia Psomiadou / Aikaterini Giakimtsouki-Magaraki (edd.), Greek Fragmentary Tragedians Online, Part I: 6 th –5th century bc (FragTrag.1). URL: https://fragtrag1.upatras.gr, University of Patras Press. ISSN: 3057-4013 (last accessed 28/07/2026).",
+          "authors": [
+            "Maggie Tighe"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x2610345x",
+          "doi": "10.1017/s0009840x2610345x",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x2610359x",
+          "title": "THE MANY LIVES OF FLAVIUS AGRICOLA - Jeremy Hartnett, The Remarkable Life, Death, and Afterlife of an Ordinary Roman. A Social History. Pp. x + 194, ills. Cambridge: Cambridge University Press, 2024. Cased, £75, US$95 (Paper, £23.99, US$30.99). ISBN: 978-1-009-53606-6 (978-1-009-53609-7 pbk).",
+          "authors": [
+            "Lisa A. Hughes"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x2610359x",
+          "doi": "10.1017/s0009840x2610359x",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10380",
+          "title": "Rejecting the Naval Interpretation of the Naukraroi in Archaic Athens: the Case for Local Sacred Administrators",
+          "authors": [
+            "Mischa Piekosz"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10380",
+          "doi": "10.1163/1568525x-bja10380",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract One of the oldest attested institutions in archaic Athens was the naukraria —a unit of some sort that was led by the so-called naukraroi . These leaders, according to Herodotos, played a crucial role in ending Kylon’s coup around 630 BC . However, their exact competencies remain hotly contested. In this longstanding debate, one side argues, primarily based on etymological arguments and cherry-picked sources, that the naukraroi were responsible for the provision of ships to the polis , and may have even provided horses and served as military officers. According to this side, the naukrariai themselves were the regions where taxes were raised to pay for these military activities. As such, the naukraroi had naval, military and regional administrative responsibilities at once. The other side of this debate argues that the naukraroi were just local administrators, as the nearest…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-12347379",
+          "title": "In Future Issues (in alphabetical order)",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-12347379",
+          "doi": "10.1163/1568525x-12347379",
+          "published": "2026-10-26",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "doi:10.1080/00758914.2026.2747576",
+          "title": "Depicting the dead: sculpted funerary portraits at Petra",
+          "authors": [
+            "Lucy Wadeson"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2747576",
+          "doi": "10.1080/00758914.2026.2747576",
+          "published": "2026-10-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2744533",
+          "title": "Pastoral economy and mobility in the Edomite Plateau during the mid–late 4th millennium BC: New insights from northern Shawbak",
+          "authors": [
+            "Masatoshi Yamafuji"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2744533",
+          "doi": "10.1080/00758914.2026.2744533",
+          "published": "2026-10-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2732818",
+          "title": "Between function and meaning: the reuse of Bronze Age elements in Iron Age Hazor",
+          "authors": [
+            "Nitsan Shalom",
+            "Débora Sandhaus",
+            "Manuel Cimadevilla",
+            "Benedikt Hensel",
+            "Erik Eynikel",
+            "Igor Kreimerman"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2732818",
+          "doi": "10.1080/00758914.2026.2732818",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2735119",
+          "title": "Uncovering a Middle Islamic rural settlement in the Balqā region: chrono-typological, functional and petrographic insights into pottery evidence from Khirbat es-Sār",
+          "authors": [
+            "Piotr Makowski",
+            "Jacek Michniewicz"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2735119",
+          "doi": "10.1080/00758914.2026.2735119",
+          "published": "2026-10-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

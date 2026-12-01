@@ -1,0 +1,776 @@
+{
+  "id": "2026-02",
+  "type": "monthly",
+  "period": "2026-02",
+  "range": {
+    "start": "2026-02-01",
+    "end": "2026-02-28"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 17,
+  "counts": {
+    "byField": {
+      "classics": 4,
+      "early-china": 9,
+      "assyriology": 4
+    },
+    "byLanguage": {
+      "en": 13,
+      "fr": 2,
+      "zh": 1,
+      "de": 1
+    },
+    "byType": {
+      "article": 10,
+      "chapter": 3,
+      "book": 1,
+      "conference": 2,
+      "talk": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 17 new items this month: 9 in Early China, 4 in Classics, 4 in Assyriology — 10 sources in 4 languages.",
+    "zh": "本月共收錄 17 條新動態：早期中國研究 9 條、希臘羅馬古典學 4 條、亞述學 4 條，涵蓋 10 個來源、4 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/9781009272360",
+      "title": "Early Globalism and Chinese Literature",
+      "authors": [
+        "Yuanfei Wang",
+        "Victor H. Mair"
+      ],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009272360",
+      "doi": "10.1017/9781009272360",
+      "published": "2026-02-18",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Exploring 'early globalism and Chinese literature' through the lens of 'literary diffusion,' this Element analyzes two primary forms. The first is Buddhist literary diffusion, whose revolutionary impact on Chinese language and literature is illustrated through scriptural translation, transformation texts, and 'journey to the West' stories. The second, facilitated diffusion, engages with the maritime world, traced through the seafaring journey of Cinderella stories and the totalizing worldview in literature on Zheng He's voyages. The authors contend that early global literary diffusion left a lasting imprint on Chinese language, literature, and culture. This title is also available as Open Access on Cambridge Core.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-early-china-manuscripts"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.1525/ca.2026.102",
+      "title": "Hercules’ Affectus : The (In)Human Body in Seneca’s Hercules Furens",
+      "authors": [
+        "Simona Martorana"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Antiquity",
+      "publisher": "University of California Press",
+      "url": "https://doi.org/10.1525/ca.2026.102",
+      "doi": "10.1525/ca.2026.102",
+      "published": "2026-02-27",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "This article navigates the development of Hercules’ physical and psychological identity in Seneca’s Hercules Furens through the lens of affect theory (and germane theoretical approaches). By combining this theoretical framework with ancient philosophical and medical conceptions of the human body, Hercules’ fury is reinterpreted as an extreme example of embodied emotional experience. Thus, the borders between abstract and concrete appear blurred; Hercules’ “affective” objects—his weapons—become both prosthetic extensions of his body and hypostases of his emotions. By taking control of Hercules as a mind-body-object continuum, anger not only determines Hercules’ physical agency but also contributes to the reshaping of his identity tout court. The rupture of the distinctions between human affections and their concrete manifestations, between human agency and object agency, which…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-antiquity"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/9781009629348.004",
+      "title": "Explorations of Myth in Assyriology",
+      "authors": [
+        "Beate Pongratz‐Leisten"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009629348.004",
+      "doi": "10.1017/9781009629348.004",
+      "published": "2026-02-03",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Chapter II discusses former approaches to Mesopotamian mythology in Assyriology that conceived of myth as either ‘primitive’ and ‘mythopoeic’; as an explanation of natural phenomena and political realities; as a reflection of historical events; and as a negotiation of gender roles, as well as attempts towards outlining the intertextuality of mythical narratives.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1002/9781394446209.ch3",
+      "title": "Medicine and Healing in Early China",
+      "authors": [
+        "Dolly Yang"
+      ],
+      "type": "chapter",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Wiley eBooks",
+      "publisher": "Wiley",
+      "url": "https://doi.org/10.1002/9781394446209.ch3",
+      "doi": "10.1002/9781394446209.ch3",
+      "published": "2026-02-27",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This chapter focuses on the extraordinary development and transformation of medical theory and practice that took place between the 3rd century BCE and the 3rd century CE, namely, from the end of the Warring States period to the end of the Han dynasty. It begins with a brief outline of the social and political backdrop from which the new medical paradigm emerged. The chapter identifies that the concept of “medicine” in this period, relating as it does to a whole gamut of self-cultivation practices later known as yangsheng , is much broader than “what physicians did”. By the end of the Han, medical writings were produced on specific topics, such as the pulse, acupuncture and moxibustion, exogenous disease, and materia medica . All these texts laid a strong foundation for the theory and practice of Chinese medicine today.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1525/ca.2026.101",
+      "title": "The Cultural Politics of Wonder in the Letter of Aristeas",
+      "authors": [
+        "Max Leventhal"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Antiquity",
+      "publisher": "University of California Press",
+      "url": "https://doi.org/10.1525/ca.2026.101",
+      "doi": "10.1525/ca.2026.101",
+      "published": "2026-02-21",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "In this article I examine the Letter of Aristeas, a Hellenistic Jewish text which narrates the events surrounding the translation of the Hebrew Torah into Greek at the command of King Ptolemy Philadelphus. I explore the various Alexandrian and Jewish means for manufacturing the marvelous that are depicted in the text, focusing upon the material, technical, and artistic strategies employed, the specific impact upon audiences, and the relationships constructed between mortals and the divine. I demonstrate that the text engages deeply with—and brings into dialogue—both Greek and Jewish conceptualizations of wonder. Moreover, I argue that this juxtaposition of different modes of wonder production has a cultural-political point. Alexandrian works generate a deceptive form of wonder that has a negative influence on observers, whereas Jewish forms of wonder provide a positive counterpoint that…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-antiquity"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/phil-2024-0045",
+      "title": "Direkte und indirekte Überlieferung pferdemedizinischer Texte: Die Digesta artis mulomedicinalis des Vegetius und die Mulomedicina des Theodoricus Borgognoni",
+      "authors": [
+        "Lisa Sannicandro"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2024-0045",
+      "doi": "10.1515/phil-2024-0045",
+      "published": "2026-02-02",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Written after 1277, the Mulomedicina by the cleric and surgeon Theodoricus Borgognoni is a Medieval Latin treatise on equine medicine and plays an important role in the transmission of (late) ancient hippiatric knowledge in the Middle Ages. As a compilation of ancient and contemporary sources, it contains extensive excerpts from books 1 and 2 of the Digesta artis mulomedicinalis by Publius Vegetius Renatus (mid-5th century AD) and thus ensures a reliable indirect transmission of the late antique treatise, which in turn is a compilation of the Mulomedicina Chironis and Pelagonius’ Ars ueterinaria . Using a few examples, this article aims to show that the analysis of these excerpta contributes significantly to the clarification of loci critici in Vegetius’ text and that critical work on the indirect transmission can benefit from a comparison with the source.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 9,
+      "items": [
+        {
+          "id": "doi:10.1002/9781394446209.ch3",
+          "title": "Medicine and Healing in Early China",
+          "authors": [
+            "Dolly Yang"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Wiley eBooks",
+          "publisher": "Wiley",
+          "url": "https://doi.org/10.1002/9781394446209.ch3",
+          "doi": "10.1002/9781394446209.ch3",
+          "published": "2026-02-27",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This chapter focuses on the extraordinary development and transformation of medical theory and practice that took place between the 3rd century BCE and the 3rd century CE, namely, from the end of the Warring States period to the end of the Han dynasty. It begins with a brief outline of the social and political backdrop from which the new medical paradigm emerged. The chapter identifies that the concept of “medicine” in this period, relating as it does to a whole gamut of self-cultivation practices later known as yangsheng , is much broader than “what physicians did”. By the end of the Han, medical writings were produced on specific topics, such as the pulse, acupuncture and moxibustion, exogenous disease, and materia medica . All these texts laid a strong foundation for the theory and practice of Chinese medicine today.",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101086",
+          "title": "Aruna Gamage: Buddhaghosa, His Sources, and the Buddhist Others: Authority and Heterodoxy in Early Mahāvihāra Commentaries . (Studia Indologica Halensis 30.) Halle: Universitätsverlag Halle-Wittenberg, 2025. ISBN 978 3 86977 268 4.",
+          "authors": [
+            "Aleix Ruiz-Falqués"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101086",
+          "doi": "10.1017/s0041977x26101086",
+          "published": "2026-02-27",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/9781009272360",
+          "title": "Early Globalism and Chinese Literature",
+          "authors": [
+            "Yuanfei Wang",
+            "Victor H. Mair"
+          ],
+          "type": "book",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009272360",
+          "doi": "10.1017/9781009272360",
+          "published": "2026-02-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Exploring 'early globalism and Chinese literature' through the lens of 'literary diffusion,' this Element analyzes two primary forms. The first is Buddhist literary diffusion, whose revolutionary impact on Chinese language and literature is illustrated through scriptural translation, transformation texts, and 'journey to the West' stories. The second, facilitated diffusion, engages with the maritime world, traced through the seafaring journey of Cinderella stories and the totalizing worldview in literature on Zheng He's voyages. The authors contend that early global literary diffusion left a lasting imprint on Chinese language, literature, and culture. This title is also available as Open Access on Cambridge Core.",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-early-china-manuscripts"
+          ],
+          "weight": 2,
+          "score": 67
+        },
+        {
+          "id": "url:a023516af431a043",
+          "title": "Frontières en mouvement de l’Empire des Han occidentaux : ce que les données textuelles et de terrain nous révèlent des stratégies d’expansion au nord-ouest de ce jeune empire chinois",
+          "authors": [
+            "Arnaud Bertrand"
+          ],
+          "type": "conference",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "HAL — Chine ancienne",
+          "publisher": "",
+          "url": "https://shs.hal.science/halshs-05507514v1",
+          "doi": "",
+          "published": "2026-02-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 34
+        },
+        {
+          "id": "url:8f4bbda1b3c4f21e",
+          "title": "Supports d'écriture et les sources conservées ou disparues dans les mondes chinois et grec",
+          "authors": [
+            "Olivier Venture",
+            "Julien Zurbach"
+          ],
+          "type": "conference",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "HAL — Chine ancienne",
+          "publisher": "",
+          "url": "https://hal.science/hal-05531619v1",
+          "doi": "",
+          "published": "2026-02-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 34
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101050",
+          "title": "David Conrad (ed.): Great Sogolon’s House: Mande Epic from the Condé Bards of Fadama (Guinea) (Fontes Historiae Africanae, Sources of African History, 25.) London: The British Academy, marketed by Liverpool University Press, 2025. ISBN 978 1 83 624592 6.",
+          "authors": [
+            "Stephen Bulman"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101050",
+          "doi": "10.1017/s0041977x26101050",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101062",
+          "title": "David Pierdominici Leão: Breaking the Crown of Indra. The Pāṇḍyas and Their Dynastic Identity in the South Indian Context (Brill’s Indological Library.) Leiden: Brill, 2025. ISBN 978 90 04 72072 5.",
+          "authors": [
+            "Emmanuel Francis"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101062",
+          "doi": "10.1017/s0041977x26101062",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101098",
+          "title": "Xiaolu Ma: Transpatial Modernity: Chinese Cultural Encounters with Russia via Japan (1880–1930) Cambridge, MA and London: Harvard University Asia Center, 2024. ISBN 978 067429583 4.",
+          "authors": [
+            "Olga V. Solovieva"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101098",
+          "doi": "10.1017/s0041977x26101098",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "url:18c59d6702d908e4",
+          "title": "中國社會科學院研究員劉源先生來中心作講座",
+          "authors": [],
+          "type": "talk",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 學術講座",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13357",
+          "doi": "",
+          "published": "2026-02-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-talks"
+          ],
+          "weight": 1,
+          "score": 12
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "doi:10.1525/ca.2026.102",
+          "title": "Hercules’ Affectus : The (In)Human Body in Seneca’s Hercules Furens",
+          "authors": [
+            "Simona Martorana"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.102",
+          "doi": "10.1525/ca.2026.102",
+          "published": "2026-02-27",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "This article navigates the development of Hercules’ physical and psychological identity in Seneca’s Hercules Furens through the lens of affect theory (and germane theoretical approaches). By combining this theoretical framework with ancient philosophical and medical conceptions of the human body, Hercules’ fury is reinterpreted as an extreme example of embodied emotional experience. Thus, the borders between abstract and concrete appear blurred; Hercules’ “affective” objects—his weapons—become both prosthetic extensions of his body and hypostases of his emotions. By taking control of Hercules as a mind-body-object continuum, anger not only determines Hercules’ physical agency but also contributes to the reshaping of his identity tout court. The rupture of the distinctions between human affections and their concrete manifestations, between human agency and object agency, which…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.101",
+          "title": "The Cultural Politics of Wonder in the Letter of Aristeas",
+          "authors": [
+            "Max Leventhal"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.101",
+          "doi": "10.1525/ca.2026.101",
+          "published": "2026-02-21",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "In this article I examine the Letter of Aristeas, a Hellenistic Jewish text which narrates the events surrounding the translation of the Hebrew Torah into Greek at the command of King Ptolemy Philadelphus. I explore the various Alexandrian and Jewish means for manufacturing the marvelous that are depicted in the text, focusing upon the material, technical, and artistic strategies employed, the specific impact upon audiences, and the relationships constructed between mortals and the divine. I demonstrate that the text engages deeply with—and brings into dialogue—both Greek and Jewish conceptualizations of wonder. Moreover, I argue that this juxtaposition of different modes of wonder production has a cultural-political point. Alexandrian works generate a deceptive form of wonder that has a negative influence on observers, whereas Jewish forms of wonder provide a positive counterpoint that…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:ed5c19022dd46ffa",
+          "title": "Mémoire(s) de Langues anciennes à Lille : Alfred Ernout et Pierre Chantraine",
+          "authors": [
+            "Christophe Hugot"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Association des Professeurs de langues anciennes de l'Enseignement Supérieur",
+          "publisher": "Association des Professeurs de langues anciennes de l'Enseignement Supérieur",
+          "url": "https://hal.science/hal-05506443v1",
+          "doi": "",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "La découverte, dans le fonds de la Bibliothèque des sciences de l’Antiquité de l’Université de Lille, du manuscrit du Diplôme d’études supérieures soutenu par Pierre Chantraine en 1921 offre l’occasion de revenir sur les années de formation du linguiste, ainsi que sur la figure déterminante de l’un de ses professeurs : le Lillois Alfred Ernout. Cette rencontre augurera, à vingt ans d’intervalle, des trajectoires académiques parallèles, marquées par une contribution majeure à la linguistique historique.",
+          "tags": [
+            "hal",
+            "COUV"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 46
+        },
+        {
+          "id": "doi:10.1515/phil-2024-0045",
+          "title": "Direkte und indirekte Überlieferung pferdemedizinischer Texte: Die Digesta artis mulomedicinalis des Vegetius und die Mulomedicina des Theodoricus Borgognoni",
+          "authors": [
+            "Lisa Sannicandro"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2024-0045",
+          "doi": "10.1515/phil-2024-0045",
+          "published": "2026-02-02",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Written after 1277, the Mulomedicina by the cleric and surgeon Theodoricus Borgognoni is a Medieval Latin treatise on equine medicine and plays an important role in the transmission of (late) ancient hippiatric knowledge in the Middle Ages. As a compilation of ancient and contemporary sources, it contains extensive excerpts from books 1 and 2 of the Digesta artis mulomedicinalis by Publius Vegetius Renatus (mid-5th century AD) and thus ensures a reliable indirect transmission of the late antique treatise, which in turn is a compilation of the Mulomedicina Chironis and Pelagonius’ Ars ueterinaria . Using a few examples, this article aims to show that the analysis of these excerpta contributes significantly to the clarification of loci critici in Vegetius’ text and that critical work on the indirect transmission can benefit from a comparison with the source.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "doi:10.1080/00758914.2026.2626225",
+          "title": "Colonial-industrial heritage in Jordan: the case of the As-Safawi H5 pumping station",
+          "authors": [
+            "Shatha Mubaideen",
+            "David Petts",
+            "John B. Winterburn",
+            "Ali al-Manaser",
+            "Tobias Richter"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2626225",
+          "doi": "10.1080/00758914.2026.2626225",
+          "published": "2026-02-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2615592",
+          "title": "Beyond the battlefield: assessing cultural heritage damage in Tartus, Syria",
+          "authors": [
+            "Mariacarmela Montesanto",
+            "Nicodemo Abate",
+            "Marina Pucci"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2615592",
+          "doi": "10.1080/00758914.2026.2615592",
+          "published": "2026-02-09",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2025.2599022",
+          "title": "Locating the temple of Elagabal at Roman Emesa (Homs): a GIS analysis",
+          "authors": [
+            "Alex Hodge"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2025.2599022",
+          "doi": "10.1080/00758914.2025.2599022",
+          "published": "2026-02-06",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1017/9781009629348.004",
+          "title": "Explorations of Myth in Assyriology",
+          "authors": [
+            "Beate Pongratz‐Leisten"
+          ],
+          "type": "chapter",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009629348.004",
+          "doi": "10.1017/9781009629348.004",
+          "published": "2026-02-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Chapter II discusses former approaches to Mesopotamian mythology in Assyriology that conceived of myth as either ‘primitive’ and ‘mythopoeic’; as an explanation of natural phenomena and political realities; as a reflection of historical events; and as a negotiation of gender roles, as well as attempts towards outlining the intertextuality of mythical narratives.",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-assyriology-books"
+          ],
+          "weight": 3,
+          "score": 49
+        }
+      ]
+    }
+  ]
+}

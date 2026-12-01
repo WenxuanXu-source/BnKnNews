@@ -1,0 +1,652 @@
+{
+  "id": "2026-W13",
+  "type": "weekly",
+  "period": "2026-W13",
+  "range": {
+    "start": "2026-03-23",
+    "end": "2026-03-29"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 14,
+  "counts": {
+    "byField": {
+      "early-china": 11,
+      "classics": 3
+    },
+    "byLanguage": {
+      "en": 13,
+      "zh": 1
+    },
+    "byType": {
+      "article": 13,
+      "news": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 14 new items this week: 11 in Early China, 3 in Classics — 4 sources in 2 languages.",
+    "zh": "本週共收錄 14 條新動態：早期中國研究 11 條、希臘羅馬古典學 3 條，涵蓋 4 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1163/15685209-12341669",
+      "title": "An Almost Ordinary Town? Three Ninth- / Fifteenth-Century Fiscal Edicts at the Friday Mosque of Ardabīl",
+      "authors": [
+        "Georg Leube"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341669",
+      "doi": "10.1163/15685209-12341669",
+      "published": "2026-03-25",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This contribution presents three fiscal decrees that were formerly displayed at the minaret of the great mosque of Ardabīl. Two were inscribed in the name of uzun Ḥasan Aqquyunlu in 878 and 879, the third in the name of ʿAlī Ṣafawī in 899. This type of fiscal epigraphy was first introduced to the area of modern Iran under Jahānshāh Qaraquyunlu in the mid-ninth/fifteenth century. Contextualized within Qaraquyunlu and Aqquyunlu epigraphic practices, these three inscriptions suggest glimpses into the negotiation of local autonomy and imperial administration at Ardabīl as an ‘almost ordinary town’ preceding the rise of Ismāʿīl I .",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10353",
+      "title": "Theology and Ritual in the Orphic Hymnto Bacchus-Sun (Orphica frr. 539-545)",
+      "authors": [
+        "Marek Job"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10353",
+      "doi": "10.1163/1568525x-bja10353",
+      "published": "2026-03-25",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This paper seeks to discover the theological and ritual context of the so-called Hymn to Bacchus-Sun, fragments of which were quoted in Macrobius’ Saturnalia . According to the latest findings, writings created in antiquity under the name of the mythical Orpheus tended to expand the ancient religious discourse with extraordinary, foreign or marginal religious ideas. My interpretation of the hymn to Bacchus-Sun follows this trend. I am trying to prove that the inspiration for the poem can be found in Greek oracular literature and syncretic mystery rituals performed in Hellenistic Egypt.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101116",
+      "title": "Handsome prince means righteous rule? The Aqquyunlu occupation of Mardin by Ḥamza b. qara ʿUthmān in 835/1432 according to two epigraphic sources",
+      "authors": [
+        "Georg Leube"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101116",
+      "doi": "10.1017/s0041977x26101116",
+      "published": "2026-03-25",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This article reconstructs and contextualizes two inscriptions commemorating the Aqquyunlu occupation of Mardin in 835/1432 at the newly built main gate linking the town to the citadel. Inscription 835 Mardin was formerly displayed on three courses of stones in a framed area surmounting the gate facing the town. The gate collapsed at some point in the twentieth century. Due to the inclusion of its former location in the active military base inside Mardin’s citadel, it is unclear whether some of the stones displaying inscription 835 Mardin still exist among the rubble below its former location. Even before the collapse of the gate, the stones of inscription 835 Mardin had been reset out of their original sequence as documented in a unique photograph taken in 1911, which enables the reconstruction presented in this article. The gate surmounted by inscription 835 Mardin was closed…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341671",
+      "title": "Iqṭāʿ, suyūrghāl, tarkhan? Immunity and Decentred Power in Late Medieval Eurasia",
+      "authors": [
+        "Angus Russell"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341671",
+      "doi": "10.1163/15685209-12341671",
+      "published": "2026-03-25",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This article brings into dialogue otherwise discrete historiographical questions around landholding and immunity in post-Mongol Eurasia. Building on recent scholarship that explores the evolution of iqṭāʿ, suyūrghāl , and tarkhan under the Chinggisids and their successors, I interrogate how far these models were extended into northern Eurasia; Rus princes, I argue, appropriated Mongol ideas of immunity, but (contra Ostrowski) there is no direct evidence that iqṭāʿ was the basis for Muscovite land grants of pomestʹe and kormlenie . Tracing these currents, I suggest, offers fruitful insights for situating multiple regions (the Middle East, Central Asia, and the Slavic world) in an institutional space fostered by immunity. I then finish by asking how immunity—as a function of decentred authority—might provide a distinct way to understand inscriptions of power across supposed…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341672",
+      "title": "Muslim Industrial Workers in California: Two Tatar Memoirs from the Eve of the Great War",
+      "authors": [
+        "Allen J. Frank"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341672",
+      "doi": "10.1163/15685209-12341672",
+      "published": "2026-03-25",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Scholarship on the cultural history of Russia’s Tatar community has generally focused on the contribution of social and religious elites to the main currents that are generally assumed to define this history, including Islamic reformism and modernism. This paper examines the accounts of Tatar industrial workers who traveled as far, or even further, than their elite compatriots,—to California—and left us accounts of their observations though the lens of their status as workers. Their accounts reveal that among Tatars before 1917 social and religious reform, and adapting to global modernity, was not the exclusive preserve of social and economic elites.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341668",
+      "title": "Numismatic Sources for the Bani Khalid Emirate in Local and Regional Context, 1669–1795",
+      "authors": [
+        "Michael Talbot"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341668",
+      "doi": "10.1163/15685209-12341668",
+      "published": "2026-03-25",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This article examines two types of coinage issued by the Bani Khalid Emirate in the eighteenth century as sources for understanding regional political and economic relationships. It focuses on two coins from al-Hasaʾ, the ṭawīlat al-Ḥasāʾ, a copper larin, and a set of copper fulūs. These are analysed together with local documentary sources to explore three key topics First, I situate the currency within the eighteenth-century ‘copper boom’, which helps explain the issuance of copper larins long after silver ones had disappeared from the Persian Gulf and Arabian Sea. Second, I examine Khalidid coinage within broader development of ‘copper autonomies’ in the eastern Ottoman world and Iran. Third, this coinage sheds light on shifting relations with the Ottoman Empire, particularly through the inclusion or omission of the sultan’s name. Together, these coins offer insights into the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 11,
+      "items": [
+        {
+          "id": "doi:10.1163/15685209-12341669",
+          "title": "An Almost Ordinary Town? Three Ninth- / Fifteenth-Century Fiscal Edicts at the Friday Mosque of Ardabīl",
+          "authors": [
+            "Georg Leube"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341669",
+          "doi": "10.1163/15685209-12341669",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This contribution presents three fiscal decrees that were formerly displayed at the minaret of the great mosque of Ardabīl. Two were inscribed in the name of uzun Ḥasan Aqquyunlu in 878 and 879, the third in the name of ʿAlī Ṣafawī in 899. This type of fiscal epigraphy was first introduced to the area of modern Iran under Jahānshāh Qaraquyunlu in the mid-ninth/fifteenth century. Contextualized within Qaraquyunlu and Aqquyunlu epigraphic practices, these three inscriptions suggest glimpses into the negotiation of local autonomy and imperial administration at Ardabīl as an ‘almost ordinary town’ preceding the rise of Ismāʿīl I .",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101116",
+          "title": "Handsome prince means righteous rule? The Aqquyunlu occupation of Mardin by Ḥamza b. qara ʿUthmān in 835/1432 according to two epigraphic sources",
+          "authors": [
+            "Georg Leube"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101116",
+          "doi": "10.1017/s0041977x26101116",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article reconstructs and contextualizes two inscriptions commemorating the Aqquyunlu occupation of Mardin in 835/1432 at the newly built main gate linking the town to the citadel. Inscription 835 Mardin was formerly displayed on three courses of stones in a framed area surmounting the gate facing the town. The gate collapsed at some point in the twentieth century. Due to the inclusion of its former location in the active military base inside Mardin’s citadel, it is unclear whether some of the stones displaying inscription 835 Mardin still exist among the rubble below its former location. Even before the collapse of the gate, the stones of inscription 835 Mardin had been reset out of their original sequence as documented in a unique photograph taken in 1911, which enables the reconstruction presented in this article. The gate surmounted by inscription 835 Mardin was closed…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341671",
+          "title": "Iqṭāʿ, suyūrghāl, tarkhan? Immunity and Decentred Power in Late Medieval Eurasia",
+          "authors": [
+            "Angus Russell"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341671",
+          "doi": "10.1163/15685209-12341671",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article brings into dialogue otherwise discrete historiographical questions around landholding and immunity in post-Mongol Eurasia. Building on recent scholarship that explores the evolution of iqṭāʿ, suyūrghāl , and tarkhan under the Chinggisids and their successors, I interrogate how far these models were extended into northern Eurasia; Rus princes, I argue, appropriated Mongol ideas of immunity, but (contra Ostrowski) there is no direct evidence that iqṭāʿ was the basis for Muscovite land grants of pomestʹe and kormlenie . Tracing these currents, I suggest, offers fruitful insights for situating multiple regions (the Middle East, Central Asia, and the Slavic world) in an institutional space fostered by immunity. I then finish by asking how immunity—as a function of decentred authority—might provide a distinct way to understand inscriptions of power across supposed…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341672",
+          "title": "Muslim Industrial Workers in California: Two Tatar Memoirs from the Eve of the Great War",
+          "authors": [
+            "Allen J. Frank"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341672",
+          "doi": "10.1163/15685209-12341672",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Scholarship on the cultural history of Russia’s Tatar community has generally focused on the contribution of social and religious elites to the main currents that are generally assumed to define this history, including Islamic reformism and modernism. This paper examines the accounts of Tatar industrial workers who traveled as far, or even further, than their elite compatriots,—to California—and left us accounts of their observations though the lens of their status as workers. Their accounts reveal that among Tatars before 1917 social and religious reform, and adapting to global modernity, was not the exclusive preserve of social and economic elites.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341668",
+          "title": "Numismatic Sources for the Bani Khalid Emirate in Local and Regional Context, 1669–1795",
+          "authors": [
+            "Michael Talbot"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341668",
+          "doi": "10.1163/15685209-12341668",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article examines two types of coinage issued by the Bani Khalid Emirate in the eighteenth century as sources for understanding regional political and economic relationships. It focuses on two coins from al-Hasaʾ, the ṭawīlat al-Ḥasāʾ, a copper larin, and a set of copper fulūs. These are analysed together with local documentary sources to explore three key topics First, I situate the currency within the eighteenth-century ‘copper boom’, which helps explain the issuance of copper larins long after silver ones had disappeared from the Persian Gulf and Arabian Sea. Second, I examine Khalidid coinage within broader development of ‘copper autonomies’ in the eastern Ottoman world and Iran. Third, this coinage sheds light on shifting relations with the Ottoman Empire, particularly through the inclusion or omission of the sultan’s name. Together, these coins offer insights into the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341673",
+          "title": "Societal Conditions and Conditioning Associated with State Building Projects in Ancient Mesopotamia",
+          "authors": [
+            "Yi Samuel Chen"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341673",
+          "doi": "10.1163/15685209-12341673",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract State(-sponsored) building projects in ancient Mesopotamia were often represented by royal inscriptions as being in close association with a series of socio-economic governance measures. Approaching these representations from the theoretical perspective concerning the social production and construction of space, this study aims to trace and analyse the association between the building projects and the socio-economic measures in the inscriptions and other relevant textual sources, from Pre-Sargonic times to the Neo-Assyrian period. By gauging their varied degrees of association, this study argues that these measures served important functions in tempering the forces, relations, and processes involved in the social production and construction of space. This research reveals that the production of space not only necessitated societal conditions and conditioning but also served as…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341667",
+          "title": "The Price of Progress: Modernisation and Traditional Crafts and Cities in China",
+          "authors": [
+            "Yangwen Zheng"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341667",
+          "doi": "10.1163/15685209-12341667",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract More than a century of modernisation—163 years if we count from 1862 when the Tongzhi Restoration was launched—has injected new blood into the old Chinese civilisation and brought China into the orbit of a modern world. But at what cost? Scholars of China have researched and debated about modernisation from various perspectives. But few have asked: what has China lost in its quest for and in achieving modernity? This article takes a concrete look at the damage done by industrialisation and urbanisation, offering a glimpse into what has been lost. It argues that these processes have devastated traditional crafts and household/village industries, ruined traditional cities, and wrecked the urban landscape/environment. They have led to overconsumption that has and will continue to devastate the country. Conceptualising the cost of modernisation opens a unique window to interrogate…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341670",
+          "title": "The Wonders of Creation and the Destruction of Wonders: Reading the Landscape in Shirazi’s Tazkirat al-mulūk",
+          "authors": [
+            "Hannah L. Archambault"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341670",
+          "doi": "10.1163/15685209-12341670",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Rafiʿ al-Din Shirazi, a Bijapur Sultanate-based historian, describes the Deccan Sultanate armies’ destruction of the city of Vijayanagara following the Battle of Talikota (1565) in his Tazkirat al-mulūk (ca. 1611). Superficially, this violent account seems to align with narratives foregrounding Hindu-Muslim conflict and to undermine scholarship exploring early modern India’s cosmopolitan diversity. Read more carefully, Shirazi turns out to be struggling with a separate problem: that of human greed and its consequences. In Shirazi’s portraits of built and “wild” landscapes lay clear warnings—signs of God’s power and of human frailties. In an era of moral uncertainty, Vijayanagara’s fate was meant to remind Shirazi’s readers of their own precarious place within the Divine order. The article uses Shirazi’s epilogue, a description of various “wonders and rarities” [ ʿajāʾib o…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341666",
+          "title": "“The 72 Kinds”: The Cloth Classic, the Jiangnan Cotton Finishing Sector, and the Expansion of Cotton Dyeing in the Qing Dynasty",
+          "authors": [
+            "Rachel Silberstein"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341666",
+          "doi": "10.1163/15685209-12341666",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Though the topic of commercialization in the Qing dynasty cotton industry has been subject of much scholarship, little attention has been given to the improvements of finishing and dyeing in Jiangnan cottons over the course of this period. Using The Cloth Classic , a late eighteenth-/ early nineteenth-century cloth merchants’ compendium, this paper investigates the material basis and technical processes producing the “72 kinds” of cloth with particular focus on the expansion of the numbers of dye colors. It argues that three primary factors enabled this expansion: intensified use of certain dyestuffs and mordants; growing deployment of the “set dyeing” technique; and dyeworks color specialization. All three factors would have contributed to economic growth and improved living standards for those who could afford dyed cloth’s higher cost. However, in being enabled by the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101128",
+          "title": "The morphological pattern C 1 C 2 C 3 C 2 C 3 in Modern South Arabian",
+          "authors": [
+            "Giuliano Castagna"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101128",
+          "doi": "10.1017/s0041977x26101128",
+          "published": "2026-03-24",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Reduplication is a linguistic phenomenon whereby a segment, or a part thereof, is repeated to convey grammatical functions and as a means of lexical derivation. In Semitic, reduplication is widely attested and productive both in the nominal and the verbal systems. Modern South Arabian Languages (MSAL) are no exception, in that various reduplicated patterns are attested, among which the most common are C 1 C 2 C 1 C 2 , i.e. Soqotri ḥálḥal “gris” (Lonnet 2008: 130), Jibbali/Shehret xɔlxɔ́l “Brown-spotted grouper” (Castagna 2024: 9) from Proto-MSAL *√ xl(xl) “brown/grey”, and C 1 C 2 C 3 C 3 , i.e. Mehri həźīrūr “to go pale, green, yellow” (Johnstone 1987: 163), Jibbali/Shehret šəṣ́rɔ́r “yellow” (Johnstone 1981: 265) from Proto-MSAL *√ šṣ́r “(to be) yellow, green”. Another type, namely C 1 C 2 C 3 C 2 C 3 , has received little attention to date, despite its attestation in Modern…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:be27050f30ac02e4",
+          "title": "謝明文先生著《周代金文構形專題研究》出版",
+          "authors": [],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 中心動向",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13367",
+          "doi": "",
+          "published": "2026-03-24",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-news"
+          ],
+          "weight": 2,
+          "score": 19
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "doi:10.1163/1568525x-bja10353",
+          "title": "Theology and Ritual in the Orphic Hymnto Bacchus-Sun (Orphica frr. 539-545)",
+          "authors": [
+            "Marek Job"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10353",
+          "doi": "10.1163/1568525x-bja10353",
+          "published": "2026-03-25",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This paper seeks to discover the theological and ritual context of the so-called Hymn to Bacchus-Sun, fragments of which were quoted in Macrobius’ Saturnalia . According to the latest findings, writings created in antiquity under the name of the mythical Orpheus tended to expand the ancient religious discourse with extraordinary, foreign or marginal religious ideas. My interpretation of the hymn to Bacchus-Sun follows this trend. I am trying to prove that the inspiration for the poem can be found in Greek oracular literature and syncretic mystery rituals performed in Hellenistic Egypt.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10397",
+          "title": "Herodotus 2.101.1",
+          "authors": [
+            "Konstantine Panegyres"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10397",
+          "doi": "10.1163/1568525x-bja10397",
+          "published": "2026-03-24",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10393",
+          "title": "Primus in orbe deos fecit timor",
+          "authors": [
+            "Maxwell Hardy"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10393",
+          "doi": "10.1163/1568525x-bja10393",
+          "published": "2026-03-24",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,744 @@
+{
+  "id": "2026-W38",
+  "type": "weekly",
+  "period": "2026-W38",
+  "range": {
+    "start": "2026-09-14",
+    "end": "2026-09-20"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 16,
+  "counts": {
+    "byField": {
+      "classics": 14,
+      "assyriology": 2
+    },
+    "byLanguage": {
+      "en": 14,
+      "de": 2
+    },
+    "byType": {
+      "article": 12,
+      "chapter": 3,
+      "book": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 16 new items this week: 14 in Classics, 2 in Assyriology — 6 sources in 2 languages.",
+    "zh": "本週共收錄 16 條新動態：希臘羅馬古典學 14 條、亞述學 2 條，涵蓋 6 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1163/9789004769045",
+      "title": "Cicero, Leader of the Republic: Exemplary Statesmanship in Roman Historiography",
+      "authors": [
+        "Leanne Madelon Jansen"
+      ],
+      "type": "book",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "BRILL eBooks",
+      "publisher": "Brill",
+      "url": "https://doi.org/10.1163/9789004769045",
+      "doi": "10.1163/9789004769045",
+      "published": "2026-09-15",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 65
+    },
+    {
+      "id": "doi:10.1080/00758914.2026.2705641",
+      "title": "A re-evaluation of the typo-chronology, production and distribution of Palestinian coastal bag-shaped jars (LRA 5/6) in Late Antiquity",
+      "authors": [
+        "Itamar Taxel",
+        "Shulamit V. Terem"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2026.2705641",
+      "doi": "10.1080/00758914.2026.2705641",
+      "published": "2026-09-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    },
+    {
+      "id": "doi:10.1017/s0009838826101803",
+      "title": "ARISTOPHANES, PEACE 246",
+      "authors": [
+        "Giacomo Mancuso"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101803",
+      "doi": "10.1017/s0009838826101803",
+      "published": "2026-09-18",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract A conjecture in Aristophanes, Peace 246.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/s0009838826101645",
+      "title": "THE ANTINOOPOLIS CHARIOTEERS PAPYRUS: A LEAF FROM AN ILLUSTRATED CODEX OF THE ALEXANDER ROMANCE",
+      "authors": [
+        "Brent Nongbri"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101645",
+      "doi": "10.1017/s0009838826101645",
+      "published": "2026-09-18",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This essay argues that the illustrated papyrus fragment known as the ‘Antinoopolis charioteers’ is a folium from a codex containing an episode from the Alexander Romance . The few letters on both sides of the papyrus neatly align with the text of a chariot racing episode present in some versions of the Alexander Romance . The identification of the text in turn sheds light on the lost portions of the illustration and the codicology of the manuscript from which the fragment came. The identification of this papyrus pushes back by several centuries the tradition of illustrated manuscripts of the Alexander Romance and adds new data to the challenging textual history of this cluster of stories.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/s0009838826101578",
+      "title": "THE TABLE OF EUDEMIAN ETHICS II 3 (1220B38–1221A12) IN CONTEXT",
+      "authors": [
+        "Giulio Di Basilio"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101578",
+      "doi": "10.1017/s0009838826101578",
+      "published": "2026-09-18",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract In his new edition of the Greek text of Aristotle’s Eudemian Ethics , Rowe has excised the third column of the table of EE II 3. In this essay, I argue that a careful understanding of the argumentative approach Aristotle adopts in these sections provides strong grounds for rejecting Rowe’s editorial bracketing of the third column. My argument is divided into four parts. First, I contend that in EE II 3 Aristotle intends to expound the domains of the several character virtues by articulating their underlying πάθη. Next, I show that Aristotle employs the notion of paronymy to conduct the enquiry into character virtue at the level of the abstract quality and of the concrete individual who exhibits the relevant πάθος. I then turn to considering the specific difficulties involved in making sense of two lines of the table, namely the δίκαιον and the φρόνησις trio. On the whole, I…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/s0009838826101657",
+      "title": "WARDING OFF A ROMAN INVASION IN AETHIOPIA (UPPER NUBIA) WITH TALL ELEPHANT TALES? REVISITING PLINY, NATURALIS HISTORIA 6.186",
+      "authors": [
+        "Michael B. Charles"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101657",
+      "doi": "10.1017/s0009838826101657",
+      "published": "2026-09-18",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract It has recently been suggested that the Romans baulked at the idea of expanding their empire beyond Egypt into Aethiopia (Upper Nubia) during the principate of Nero because they were tricked into thinking that a powerful army equipped with war elephants awaited them. This discussion aims to demonstrate that such a view, based on a minority reading of Pliny, HN 6.186 that plumps for 3,000 elephants once being stationed on the island of Meroë, is difficult to support on both textual and contextual grounds.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 14,
+      "items": [
+        {
+          "id": "doi:10.1017/s0009838826101803",
+          "title": "ARISTOPHANES, PEACE 246",
+          "authors": [
+            "Giacomo Mancuso"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101803",
+          "doi": "10.1017/s0009838826101803",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract A conjecture in Aristophanes, Peace 246.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101645",
+          "title": "THE ANTINOOPOLIS CHARIOTEERS PAPYRUS: A LEAF FROM AN ILLUSTRATED CODEX OF THE ALEXANDER ROMANCE",
+          "authors": [
+            "Brent Nongbri"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101645",
+          "doi": "10.1017/s0009838826101645",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This essay argues that the illustrated papyrus fragment known as the ‘Antinoopolis charioteers’ is a folium from a codex containing an episode from the Alexander Romance . The few letters on both sides of the papyrus neatly align with the text of a chariot racing episode present in some versions of the Alexander Romance . The identification of the text in turn sheds light on the lost portions of the illustration and the codicology of the manuscript from which the fragment came. The identification of this papyrus pushes back by several centuries the tradition of illustrated manuscripts of the Alexander Romance and adds new data to the challenging textual history of this cluster of stories.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101578",
+          "title": "THE TABLE OF EUDEMIAN ETHICS II 3 (1220B38–1221A12) IN CONTEXT",
+          "authors": [
+            "Giulio Di Basilio"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101578",
+          "doi": "10.1017/s0009838826101578",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In his new edition of the Greek text of Aristotle’s Eudemian Ethics , Rowe has excised the third column of the table of EE II 3. In this essay, I argue that a careful understanding of the argumentative approach Aristotle adopts in these sections provides strong grounds for rejecting Rowe’s editorial bracketing of the third column. My argument is divided into four parts. First, I contend that in EE II 3 Aristotle intends to expound the domains of the several character virtues by articulating their underlying πάθη. Next, I show that Aristotle employs the notion of paronymy to conduct the enquiry into character virtue at the level of the abstract quality and of the concrete individual who exhibits the relevant πάθος. I then turn to considering the specific difficulties involved in making sense of two lines of the table, namely the δίκαιον and the φρόνησις trio. On the whole, I…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101657",
+          "title": "WARDING OFF A ROMAN INVASION IN AETHIOPIA (UPPER NUBIA) WITH TALL ELEPHANT TALES? REVISITING PLINY, NATURALIS HISTORIA 6.186",
+          "authors": [
+            "Michael B. Charles"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101657",
+          "doi": "10.1017/s0009838826101657",
+          "published": "2026-09-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract It has recently been suggested that the Romans baulked at the idea of expanding their empire beyond Egypt into Aethiopia (Upper Nubia) during the principate of Nero because they were tricked into thinking that a powerful army equipped with war elephants awaited them. This discussion aims to demonstrate that such a view, based on a minority reading of Pliny, HN 6.186 that plumps for 3,000 elephants once being stationed on the island of Meroë, is difficult to support on both textual and contextual grounds.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101621",
+          "title": "SOME QUOTATIONS AND ALLUSIONS IN ARISTOTLE’S ETHICS",
+          "authors": [
+            "Terence Irwin"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101621",
+          "doi": "10.1017/s0009838826101621",
+          "published": "2026-09-17",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Aristotle’s ethical works mention or quote passages from literary sources to illustrate points of ethical doctrine. Some of these illustrations may be purely decorative. Some may be proverbial, cited without reference to their sources. But in some cases a quotation from, or allusion to, a well-known source may convey to the audience or reader more than is actually said. In some cases Aristotle’s point is intelligible only to an audience who know the context. In other cases he conveys something that he does not say; the context is relevant to the doctrinal point. Either the relevance is a mere coincidence or it is probably intended by Aristotle and probably recognized by the audience. If the context is often relevant, the relevance is probably not a mere coincidence.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1093/oso/9780197834305.003.0017",
+          "title": "Anchoring Creativity in Greek Antiquity: Commentary on Moses Hadas (1900–1966)",
+          "authors": [
+            "Ineke Sluiter",
+            "Miguel John Versluys"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Oxford University Press eBooks",
+          "publisher": "Oxford University Press",
+          "url": "https://doi.org/10.1093/oso/9780197834305.003.0017",
+          "doi": "10.1093/oso/9780197834305.003.0017",
+          "published": "2026-09-17",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Moses Hadas, professor of Greek at Columbia University, lectured on creativity in 1958. Starting from the Greeks likely served as an anchoring strategy for the series organizers. Hadas takes an etic approach, using “creativity” as a modern lens for reconsidering ancient Greek examples. His insights are still relevant to current creativity debates, notably his idea that ancient Greek literature presented its contemporary audience with unheard-of possibilities that stimulated the imagination. The idea of Greek exceptionalism, however, is now highly contested. This commentary therefore identifies two alternative approaches to ancient creativity, which the authors think Hadas could easily have related to because he adopts similar strategies elsewhere in his academic output: the emic approach, studying conceptualizations of “creativity” among the ancient Greeks themselves, and the “global,”…",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-books"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0009838826101669",
+          "title": "DIVINE BINDING ON DELOS: THE DELIAN ARETALOGY OF SARAPIS AND LOCAL CURSE PRACTICE",
+          "authors": [
+            "Christopher S. Atkins"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101669",
+          "doi": "10.1017/s0009838826101669",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article shows that the Delian aretalogy of Sarapis portrays Sarapis as a tongue-binder, familiar from judicial curse tablets and binding spells, and interprets Sarapis’ display of aretê by binding within a Delian setting in light of material remains of curse practice on the island and the Cyclades. Even as Egyptian migrants and devotees of Sarapis asserted an ancestral Egyptian pedigree, they presented the god’s power in a way that resonated locally and inscribed their cult into ritual networks on Delos.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s000983882610175x",
+          "title": "PLATO, GORGIAS 448c2",
+          "authors": [
+            "Cătălin Enache"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s000983882610175x",
+          "doi": "10.1017/s000983882610175x",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article defends the transmitted text of a passage of Plato’s Gorgias against a suggestion first proposed by L.F. Heindorf in 1805 and adopted by all subsequent editors.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0075435826101865",
+          "title": "Palladas, Praxiteles’ Parian Eros and Constantine’s transformation of pagan images in Constantinople",
+          "authors": [
+            "Kevin W. Wilkinson"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101865",
+          "doi": "10.1017/s0075435826101865",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract An argument for locating Palladas’ floruit in the early fourth century, first advanced in 2009, has met with a mixed reception. This article buttresses the argument and continues the work of integrating this evidence into accounts of the early fourth century. The topic is Palladas’ ekphrastic epigrams, which exhibit an original theme of the gods transformed. It is argued here that these reflect Constantine’s widespread confiscation of temple statues, some of which were publicly destroyed while others were erected in Constantinople. The heart of the article considers the one Palladan ekphrasis that has seemed to some to be unrelated to the rest. Anth. Gr . 16.207 describes an Eros who is gentle and kind, but who is also master over land and sea. This statue, it is argued, was one of Constantine’s confiscations that had been erected in Constantinople, where it was transformed…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s007543582610183x",
+          "title": "Towards and beyond the ‘Fall’: rethinking Rome’s end",
+          "authors": [
+            "Mateusz Fafinski",
+            "Jakob Riemenschneider",
+            "Anna M. Sitz",
+            "Roland Steinacher"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s007543582610183x",
+          "doi": "10.1017/s007543582610183x",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0075435826101774",
+          "title": "VALÉRIE NAAS, Anecdotes artistiques chez Pline l’Ancien: la constitution d’un discours romain sur l’art. Rome et ses renaissances. Paris: Sorbonne Université Presses, 2023. Pp. 399. ISBN 9791023107432 (pbk): €28.00.",
+          "authors": [
+            "Nicola Barham"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101774",
+          "doi": "10.1017/s0075435826101774",
+          "published": "2026-09-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/9789004769045",
+          "title": "Cicero, Leader of the Republic: Exemplary Statesmanship in Roman Historiography",
+          "authors": [
+            "Leanne Madelon Jansen"
+          ],
+          "type": "book",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "BRILL eBooks",
+          "publisher": "Brill",
+          "url": "https://doi.org/10.1163/9789004769045",
+          "doi": "10.1163/9789004769045",
+          "published": "2026-09-15",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 65
+        },
+        {
+          "id": "doi:10.13109/9783666311901.7",
+          "title": "Auf unberührten Wegen (?) – Die Klassische Philologie vor neuen Herausforderungen: Eine Einführung",
+          "authors": [
+            "Henrike Arnold",
+            "Diego De Brasi",
+            "Brigitte Kappl"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Vandenhoeck & Ruprecht eBooks",
+          "publisher": "Vandenhoeck & Ruprecht",
+          "url": "https://doi.org/10.13109/9783666311901.7",
+          "doi": "10.13109/9783666311901.7",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-de-classics"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.13109/9783666311901.35",
+          "title": "Impulse aus den Krisen – Perspektiven für die Klassische Philologie",
+          "authors": [
+            "Bernhard Zimmermann"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Vandenhoeck & Ruprecht eBooks",
+          "publisher": "Vandenhoeck & Ruprecht",
+          "url": "https://doi.org/10.13109/9783666311901.35",
+          "doi": "10.13109/9783666311901.35",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-de-classics"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1080/00758914.2026.2705641",
+          "title": "A re-evaluation of the typo-chronology, production and distribution of Palestinian coastal bag-shaped jars (LRA 5/6) in Late Antiquity",
+          "authors": [
+            "Itamar Taxel",
+            "Shulamit V. Terem"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2705641",
+          "doi": "10.1080/00758914.2026.2705641",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2695571",
+          "title": "The ‘Mosque of the Prophet’ in Khaybar. The archaeology and history of an Arabian congregational mosque",
+          "authors": [
+            "Stephen McPhillips",
+            "Bruno Depreux",
+            "Vanessa Van Renterghem",
+            "Guillaume Chung-To",
+            "Sylvain Colin",
+            "Kévin Guadagnini",
+            "Heike Hansen",
+            "Saifi AlShilali",
+            "Hanna Lewis",
+            "Séverine Sanz-Laliberté",
+            "Fabrice Laliberté",
+            "Diaa Albukaai",
+            "Cassandra Furstos",
+            "Frank Preusser",
+            "Rémy Crassard",
+            "Munirah AlMushawh",
+            "Guillaume Charloux"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2695571",
+          "doi": "10.1080/00758914.2026.2695571",
+          "published": "2026-09-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "id": "2026-W31",
+  "type": "weekly",
+  "period": "2026-W31",
+  "range": {
+    "start": "2026-07-27",
+    "end": "2026-08-02"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 4,
+  "counts": {
+    "byField": {
+      "assyriology": 2,
+      "early-china": 2
+    },
+    "byLanguage": {
+      "en": 4
+    },
+    "byType": {
+      "article": 3,
+      "thesis": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 4 new items this week: 2 in Early China, 2 in Assyriology — 4 sources in 1 language.",
+    "zh": "本週共收錄 4 條新動態：早期中國研究 2 條、亞述學 2 條，涵蓋 4 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/eac.2026.10040",
+      "title": "Was Suicide the Only Ending?: Plural “Qu Yuan” Figures and Sima Qian’s Choice",
+      "authors": [
+        "Meihui Liu"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Early China",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/eac.2026.10040",
+      "doi": "10.1017/eac.2026.10040",
+      "published": "2026-07-27",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article reexamines the construction of Qu Yuan 屈原 personae in his Shi ji 史記 biography, the foundational yet problematic source for our understanding of both the figure and related poems. While scholars have long noted the biography’s inconsistencies, they have either dismissed the text as unreliable or attributed its flaws to authorial oversight or later interpolations, overlooking the formative role of Sima Qian’s 司馬遷 narrative. This study argues that these “defects” reflect the heterogeneity of Sima’s sources, particularly the first-person, self-expressive poems in the Chu ci 楚辭. By discarding the uncritical assumption that these poems were authored by a single historical Qu Yuan, we uncover a range of distinct personae, each responding differently to a shared plight. Sima selectively drew upon this diverse tradition to construct a relatively coherent figure of Qu Yuan,…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "early-china"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1007/s00407-026-00376-w",
+      "title": "Two old Babylonian multiplication tables",
+      "authors": [
+        "Mohannad Khalaf Jamen Al Shamari",
+        "Cécile Michel"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Archive for History of Exact Sciences",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05860747v1",
+      "doi": "10.1007/s00407-026-00376-w",
+      "published": "2026-07-29",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Old Babylonian cuneiform tablets containing multiplication tables were an essential tool in the education of scribes. Along with other numerical lists, these tables helped students to learn arithmetic and the sexagesimal (base-60) system. The two tablets published here, which are now in the Iraq Museum, contain multiplication tables for 3:20 and 8, respectively. They belong to Type III of the pedagogical material. Despite their provenance being unknown, stylistic and textual clues suggest that the tablets probably originated in southern Mesopotamia, possibly in Larsa. Overall, the tablets provide valuable insights into ancient Babylonian mathematical training and writing conventions.",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10050",
+      "title": "THE ACROPOLIS ARCHIVE OF SUSA IN CONTEXT: A REASSESSMENT WITHIN THE ELAMITE ADMINISTRATIVE TRADITION",
+      "authors": [
+        "Sorour Khorashadi",
+        "Seyed Aboutaleb Sajjadiyan"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10050",
+      "doi": "10.1017/irq.2026.10050",
+      "published": "2026-07-28",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "The Neo-Elamite archive of Susa, discovered in 1901 by the French archaeological mission led by Jacques de Morgan, is the last known administrative archive from the Neo-Elamite period. This archive provides valuable information on the political conditions and administrative structure of southwestern Iran during that time, especially in the aftermath of the devastating attack by the Assyrian king Ashurbanipal in 647 BCE. In this article, the archive is examined using two distinct approaches: an analysis of the content of the texts and an examination of their administrative formulae. A comparison between the Neo-Elamite texts from Susa and the Middle Elamite texts from Anshan reveals the evolution and advancement of Elamite bureaucracy, as well as the methods of recording, documenting, and redistributing materials within the Elamite state administration. Moreover, the content of the texts…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.6082/ay2zn-c9n25",
+      "title": "Recipe and Ritual: Material Substances for Supramundane Abilities in Medieval China",
+      "authors": [
+        "H. S. Sum Cheuk Shing"
+      ],
+      "type": "thesis",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "University of Chicago",
+      "publisher": "",
+      "url": "https://doi.org/10.6082/ay2zn-c9n25",
+      "doi": "10.6082/ay2zn-c9n25",
+      "published": "2026-08-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This dissertation interrogates the deployment of material substances (yao 藥) for supramundane abilities in middle-period China and the Eastern Silk Roads (600–1000 C.E.). I foreground recipe and ritual texts found in the Dunhuang manuscript corpus and analyze these sources together with canonically transmitted materials from the Buddhist, Daoist, and medical traditions. These texts arguably reflect the everyday concerns and desires of people in the Tang and Five Dynasties. In doing so, I excavate on-the-ground instantiations of users drawing on vernacular and technical expertise to use material substances, i.e., vegetal, animal, and/or mineral things, to achieve special powers beyond the functions of an average person and that lie outside our contemporary understanding of physical laws. In this study, recipe and ritual texts outline particularized assemblages of actions and ingredients…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-early-china-manuscripts"
+      ],
+      "weight": 2,
+      "score": 37
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.6082/ay2zn-c9n25",
+          "title": "Recipe and Ritual: Material Substances for Supramundane Abilities in Medieval China",
+          "authors": [
+            "H. S. Sum Cheuk Shing"
+          ],
+          "type": "thesis",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "University of Chicago",
+          "publisher": "",
+          "url": "https://doi.org/10.6082/ay2zn-c9n25",
+          "doi": "10.6082/ay2zn-c9n25",
+          "published": "2026-08-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This dissertation interrogates the deployment of material substances (yao 藥) for supramundane abilities in middle-period China and the Eastern Silk Roads (600–1000 C.E.). I foreground recipe and ritual texts found in the Dunhuang manuscript corpus and analyze these sources together with canonically transmitted materials from the Buddhist, Daoist, and medical traditions. These texts arguably reflect the everyday concerns and desires of people in the Tang and Five Dynasties. In doing so, I excavate on-the-ground instantiations of users drawing on vernacular and technical expertise to use material substances, i.e., vegetal, animal, and/or mineral things, to achieve special powers beyond the functions of an average person and that lie outside our contemporary understanding of physical laws. In this study, recipe and ritual texts outline particularized assemblages of actions and ingredients…",
+          "tags": [
+            "openalex",
+            "dissertation"
+          ],
+          "sourceIds": [
+            "oa-early-china-manuscripts"
+          ],
+          "weight": 2,
+          "score": 37
+        },
+        {
+          "id": "doi:10.1017/eac.2026.10040",
+          "title": "Was Suicide the Only Ending?: Plural “Qu Yuan” Figures and Sima Qian’s Choice",
+          "authors": [
+            "Meihui Liu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Early China",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/eac.2026.10040",
+          "doi": "10.1017/eac.2026.10040",
+          "published": "2026-07-27",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article reexamines the construction of Qu Yuan 屈原 personae in his Shi ji 史記 biography, the foundational yet problematic source for our understanding of both the figure and related poems. While scholars have long noted the biography’s inconsistencies, they have either dismissed the text as unreliable or attributed its flaws to authorial oversight or later interpolations, overlooking the formative role of Sima Qian’s 司馬遷 narrative. This study argues that these “defects” reflect the heterogeneity of Sima’s sources, particularly the first-person, self-expressive poems in the Chu ci 楚辭. By discarding the uncritical assumption that these poems were authored by a single historical Qu Yuan, we uncover a range of distinct personae, each responding differently to a shared plight. Sima selectively drew upon this diverse tradition to construct a relatively coherent figure of Qu Yuan,…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "early-china"
+          ],
+          "weight": 3,
+          "score": 49
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1007/s00407-026-00376-w",
+          "title": "Two old Babylonian multiplication tables",
+          "authors": [
+            "Mohannad Khalaf Jamen Al Shamari",
+            "Cécile Michel"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Archive for History of Exact Sciences",
+          "publisher": "",
+          "url": "https://shs.hal.science/halshs-05860747v1",
+          "doi": "10.1007/s00407-026-00376-w",
+          "published": "2026-07-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Old Babylonian cuneiform tablets containing multiplication tables were an essential tool in the education of scribes. Along with other numerical lists, these tables helped students to learn arithmetic and the sexagesimal (base-60) system. The two tablets published here, which are now in the Iraq Museum, contain multiplication tables for 3:20 and 8, respectively. They belong to Type III of the pedagogical material. Despite their provenance being unknown, stylistic and textual clues suggest that the tablets probably originated in southern Mesopotamia, possibly in Larsa. Overall, the tablets provide valuable insights into ancient Babylonian mathematical training and writing conventions.",
+          "tags": [
+            "hal",
+            "ART"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/irq.2026.10050",
+          "title": "THE ACROPOLIS ARCHIVE OF SUSA IN CONTEXT: A REASSESSMENT WITHIN THE ELAMITE ADMINISTRATIVE TRADITION",
+          "authors": [
+            "Sorour Khorashadi",
+            "Seyed Aboutaleb Sajjadiyan"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10050",
+          "doi": "10.1017/irq.2026.10050",
+          "published": "2026-07-28",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "The Neo-Elamite archive of Susa, discovered in 1901 by the French archaeological mission led by Jacques de Morgan, is the last known administrative archive from the Neo-Elamite period. This archive provides valuable information on the political conditions and administrative structure of southwestern Iran during that time, especially in the aftermath of the devastating attack by the Assyrian king Ashurbanipal in 647 BCE. In this article, the archive is examined using two distinct approaches: an analysis of the content of the texts and an examination of their administrative formulae. A comparison between the Neo-Elamite texts from Susa and the Middle Elamite texts from Anshan reveals the evolution and advancement of Elamite bureaucracy, as well as the methods of recording, documenting, and redistributing materials within the Elamite state administration. Moreover, the content of the texts…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

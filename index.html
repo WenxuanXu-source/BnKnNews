@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenxuan Xu's Academic News</title>
+  <meta name="description" content="A daily scan of new work in Early China studies, Greek and Roman Classics, and Assyriology, distilled into weekly and monthly reports.">
+  <link rel="canonical" href="https://news.wenxuanxu.uk/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wenxuan Xu's Academic News">
+  <meta property="og:title" content="Wenxuan Xu's Academic News">
+  <meta property="og:description" content="New books, articles, reviews and scholarly news in Early China, Classics and Assyriology — gathered daily, reported weekly and monthly.">
+  <meta property="og:url" content="https://news.wenxuanxu.uk/">
+  <meta property="og:image" content="https://news.wenxuanxu.uk/assets/images/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Wenxuan Xu's Academic News" href="feed.xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('wxnews-theme');
+        if (!theme) theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        var lang = localStorage.getItem('wxnews-lang');
+        if (lang === 'zh' || lang === 'en') document.documentElement.dataset.lang = lang;
+      } catch (error) {}
+    })();
+  </script>
+  <script type="module" src="assets/js/site.js"></script>
+</head>
+<body data-page="home" data-title-en="Wenxuan Xu's Academic News" data-title-zh="文軒學術動態">
+  <a class="skip-link" href="#main"><span class="lang-en">Skip to content</span><span class="lang-zh">跳至正文</span></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><img src="assets/favicon/favicon.svg" alt="" width="38" height="38"></span>
+        <span class="brand-text">
+          <span class="brand-name">Wenxuan Xu's Academic News</span>
+          <span class="brand-sub">news.wenxuanxu.uk</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page" data-i18n="nav.latest">Latest</a>
+        <a href="weekly.html" data-i18n="nav.weekly">Weekly</a>
+        <a href="monthly.html" data-i18n="nav.monthly">Monthly</a>
+        <a href="sources.html" data-i18n="nav.sources">Sources</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="controls">
+        <button class="chip" type="button" data-lang-toggle aria-label="Switch language">繁中</button>
+        <button class="chip icon-only" type="button" data-theme-toggle aria-label="Switch theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="plaque" aria-labelledby="site-title">
+        <div class="plaque-main">
+          <span class="plaque-mark"><img src="assets/favicon/favicon.svg" alt="" width="64" height="64"></span>
+          <div>
+            <h1 id="site-title">Wenxuan Xu's Academic News</h1>
+            <p class="plaque-domain">news.wenxuanxu.uk</p>
+            <p class="plaque-note" data-i18n="hero.note">A quiet daily scan of new books, articles, reviews, talks and announcements in Early China studies, Greek and Roman Classics, and Assyriology — gathered from journals, repositories and scholarly feeds, then distilled into weekly and monthly reports.</p>
+            <p class="plaque-updated" data-updated></p>
+          </div>
+        </div>
+        <div class="plaque-fields" aria-label="Fields">
+          <span class="field-line"><span class="field-dot early-china" aria-hidden="true"></span><span data-i18n="field.early-china">Early China</span></span>
+          <span class="field-line"><span class="field-dot classics" aria-hidden="true"></span><span data-i18n="field.classics">Greek &amp; Roman Classics</span></span>
+          <span class="field-line"><span class="field-dot assyriology" aria-hidden="true"></span><span data-i18n="field.assyriology">Assyriology</span></span>
+        </div>
+      </section>
+
+      <div class="stats">
+        <div class="stat"><b data-stat="total">—</b><span data-i18n="stats.total">Items tracked</span></div>
+        <div class="stat"><b data-stat="thisWeek">—</b><span data-i18n="stats.week">This week</span></div>
+        <div class="stat"><b data-stat="thisMonth">—</b><span data-i18n="stats.month">This month</span></div>
+        <div class="stat"><b data-stat="sources">—</b><span data-i18n="stats.sources">Sources</span></div>
+      </div>
+
+      <section id="week-card" class="week-card" hidden></section>
+
+      <div class="section-head">
+        <div>
+          <p class="eyebrow" data-i18n="latest.eyebrow">Latest</p>
+          <h2 data-i18n="latest.title">Recent signals</h2>
+          <p class="lead" data-i18n="latest.lead">The last twelve months, newest first.</p>
+        </div>
+        <a class="link-arrow" href="weekly.html"><span data-i18n="latest.archive">Weekly archive</span> →</a>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Filter by field"></div>
+        <label class="search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="search" type="search" autocomplete="off" data-i18n-attr="placeholder:latest.search;aria-label:latest.search" placeholder="Search titles, authors, venues">
+        </label>
+      </div>
+
+      <div id="latest-list" class="item-list" aria-live="polite">
+        <div class="empty"><span class="lang-en">Loading…</span><span class="lang-zh">載入中…</span></div>
+      </div>
+
+      <div class="more-wrap">
+        <button id="load-more" class="btn" type="button" data-i18n="latest.loadMore" hidden>Load more</button>
+      </div>
+
+      <noscript>
+        <div class="empty">This digest loads its archive with JavaScript. The underlying JSON is available in <a href="data/manifest.json">data/manifest.json</a>.</div>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/favicon/favicon.svg" alt="" width="26" height="26">
+          <span>Wenxuan Xu's Academic News · <span class="mono">news.wenxuanxu.uk</span></span>
+        </div>
+        <p class="footer-note lang-en">Metadata only. Every entry links to its publisher, repository or source.</p>
+        <p class="footer-note lang-zh">僅收錄詮釋資料，每條均連結至原出版方、資料庫或來源。</p>
+      </div>
+      <div>
+        <div class="footer-links">
+          <a href="https://www.wenxuanxu.uk" target="_blank" rel="noopener noreferrer">Main site</a>
+          <a href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="feed.xml">RSS</a>
+          <a href="mailto:bunkenjo@gmail.com">Email</a>
+        </div>
+        <p class="footer-note">© <span data-year>2026</span> Wenxuan Xu</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

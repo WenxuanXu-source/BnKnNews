@@ -1,0 +1,416 @@
+{
+  "id": "2026-W19",
+  "type": "weekly",
+  "period": "2026-W19",
+  "range": {
+    "start": "2026-05-04",
+    "end": "2026-05-10"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 6,
+  "counts": {
+    "byField": {
+      "early-china": 2,
+      "classics": 4
+    },
+    "byLanguage": {
+      "en": 4,
+      "zh": 1,
+      "de": 1
+    },
+    "byType": {
+      "book": 2,
+      "chapter": 1,
+      "article": 3
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 6 new items this week: 2 in Early China, 4 in Classics — 5 sources in 3 languages.",
+    "zh": "本週共收錄 6 條新動態：早期中國研究 2 條、希臘羅馬古典學 4 條，涵蓋 5 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.4324/9781003784401",
+      "title": "Genres of Chinese Intellectual Thought",
+      "authors": [
+        "Ning Liu"
+      ],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003784401",
+      "doi": "10.4324/9781003784401",
+      "published": "2026-05-07",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This book explores the forms through which Chinese intellectual thought is expressed. It systematically addresses the crucial question of how Chinese thought is articulated according to different conventions and examines the historical interplay between literary genres and philosophy in China. In premodern China, language and thought are deeply intertwined. Pre-modern Chinese thought has a unique logic and cognitive structure. The distinct genre traditions that developed throughout China's long history have shaped the fundamental modes of expressing that thought. This study investigates the expressive forms and cognitive frameworks of Chinese thought through the historical dynamics of genre and philosophy, offering groundbreaking insights into the articulation of Chinese thought. The book will be essential reading for scholars and students of Chinese and East Asian studies, especially…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-early-china-manuscripts"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.1017/s0075435826101634",
+      "title": "ELENA MUÑIZ-GRIJALVO and ALBERTO DEL CAMPO TEJEDOR (Eds), Processions and the Construction of Communities in Antiquity: History and Comparative Perspectives (Routledge monographs in classical studies). London & New York: Routledge, 2023. Pp. xi + 256, illus., maps. isbn 9781032294490 (hbk); 9781032294506 (pbk); 9781003301646, 9781000892604, 9781000892574 (electronic book). £135.00.",
+      "authors": [
+        "Jörg Rüpke"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435826101634",
+      "doi": "10.1017/s0075435826101634",
+      "published": "2026-05-05",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "url:eac9009659f6e526",
+      "title": "張小豔女士著《敦煌佛教疑僞經叢考》出版",
+      "authors": [],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "復旦出土文獻中心 — 新出論著",
+      "publisher": "",
+      "url": "https://www.fdgwz.org.cn/Web/Show/13380",
+      "doi": "",
+      "published": "2026-05-07",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "fdgwz-books"
+      ],
+      "weight": 3,
+      "score": 66
+    },
+    {
+      "id": "doi:10.1515/phil-2025-0030",
+      "title": "Re-evaluating a conjecture at Hor. Carm. 2.20",
+      "authors": [
+        "Roberto Proverbio"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2025-0030",
+      "doi": "10.1515/phil-2025-0030",
+      "published": "2026-05-05",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This paper examines a philological problem within Horace’s Carm. 2.20, namely the textual variant at l. 13. Presenting the manuscript tradition, which offers notior and ocior , the discussion highlights the interpretative difficulties arising from each. Subsequently, Richard Bentley’s conjectural emendation, tutior , is introduced and advocated for. The argument posits that tutior not only addresses the immediate semantic and stylistic issues but also enriches the ode’s meaning through intratextual resonance with Horace’s engagement with Pindar in Carm. 4.2, and Bacchic poetics in Carm . 2.19.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0075435826101543",
+      "title": "TOMMASO SPINELLI, Statius and Ovid: Poetics, Politics, and Intermediality in the Thebaid . Cambridge and New York: Cambridge University Press, 2024. Pp. x + 293. isbn 9781009282215 (hbk): £85.00. 9781009282208 (ebook).",
+      "authors": [
+        "Helen Lovatt"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435826101543",
+      "doi": "10.1017/s0075435826101543",
+      "published": "2026-05-04",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.13109/9783666311789.281",
+      "title": "(No) Blood in the Bloodshed: Blood in Battle Narratives in Greek and Roman Historiography",
+      "authors": [
+        "Julia Hoffmann-Salz"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Vandenhoeck & Ruprecht eBooks",
+      "publisher": "Vandenhoeck & Ruprecht",
+      "url": "https://doi.org/10.13109/9783666311789.281",
+      "doi": "10.13109/9783666311789.281",
+      "published": "2026-05-06",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 45
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.4324/9781003784401",
+          "title": "Genres of Chinese Intellectual Thought",
+          "authors": [
+            "Ning Liu"
+          ],
+          "type": "book",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Routledge eBooks",
+          "publisher": "Routledge",
+          "url": "https://doi.org/10.4324/9781003784401",
+          "doi": "10.4324/9781003784401",
+          "published": "2026-05-07",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This book explores the forms through which Chinese intellectual thought is expressed. It systematically addresses the crucial question of how Chinese thought is articulated according to different conventions and examines the historical interplay between literary genres and philosophy in China. In premodern China, language and thought are deeply intertwined. Pre-modern Chinese thought has a unique logic and cognitive structure. The distinct genre traditions that developed throughout China's long history have shaped the fundamental modes of expressing that thought. This study investigates the expressive forms and cognitive frameworks of Chinese thought through the historical dynamics of genre and philosophy, offering groundbreaking insights into the articulation of Chinese thought. The book will be essential reading for scholars and students of Chinese and East Asian studies, especially…",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-early-china-manuscripts"
+          ],
+          "weight": 2,
+          "score": 67
+        },
+        {
+          "id": "url:eac9009659f6e526",
+          "title": "張小豔女士著《敦煌佛教疑僞經叢考》出版",
+          "authors": [],
+          "type": "book",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 新出論著",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13380",
+          "doi": "",
+          "published": "2026-05-07",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-books"
+          ],
+          "weight": 3,
+          "score": 66
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "doi:10.13109/9783666311789.281",
+          "title": "(No) Blood in the Bloodshed: Blood in Battle Narratives in Greek and Roman Historiography",
+          "authors": [
+            "Julia Hoffmann-Salz"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Vandenhoeck & Ruprecht eBooks",
+          "publisher": "Vandenhoeck & Ruprecht",
+          "url": "https://doi.org/10.13109/9783666311789.281",
+          "doi": "10.13109/9783666311789.281",
+          "published": "2026-05-06",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0075435826101634",
+          "title": "ELENA MUÑIZ-GRIJALVO and ALBERTO DEL CAMPO TEJEDOR (Eds), Processions and the Construction of Communities in Antiquity: History and Comparative Perspectives (Routledge monographs in classical studies). London & New York: Routledge, 2023. Pp. xi + 256, illus., maps. isbn 9781032294490 (hbk); 9781032294506 (pbk); 9781003301646, 9781000892604, 9781000892574 (electronic book). £135.00.",
+          "authors": [
+            "Jörg Rüpke"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101634",
+          "doi": "10.1017/s0075435826101634",
+          "published": "2026-05-05",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0030",
+          "title": "Re-evaluating a conjecture at Hor. Carm. 2.20",
+          "authors": [
+            "Roberto Proverbio"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0030",
+          "doi": "10.1515/phil-2025-0030",
+          "published": "2026-05-05",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This paper examines a philological problem within Horace’s Carm. 2.20, namely the textual variant at l. 13. Presenting the manuscript tradition, which offers notior and ocior , the discussion highlights the interpretative difficulties arising from each. Subsequently, Richard Bentley’s conjectural emendation, tutior , is introduced and advocated for. The argument posits that tutior not only addresses the immediate semantic and stylistic issues but also enriches the ode’s meaning through intratextual resonance with Horace’s engagement with Pindar in Carm. 4.2, and Bacchic poetics in Carm . 2.19.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0075435826101543",
+          "title": "TOMMASO SPINELLI, Statius and Ovid: Poetics, Politics, and Intermediality in the Thebaid . Cambridge and New York: Cambridge University Press, 2024. Pp. x + 293. isbn 9781009282215 (hbk): £85.00. 9781009282208 (ebook).",
+          "authors": [
+            "Helen Lovatt"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101543",
+          "doi": "10.1017/s0075435826101543",
+          "published": "2026-05-04",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

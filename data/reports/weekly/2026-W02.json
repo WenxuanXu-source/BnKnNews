@@ -1,0 +1,166 @@
+{
+  "id": "2026-W02",
+  "type": "weekly",
+  "period": "2026-W02",
+  "range": {
+    "start": "2026-01-05",
+    "end": "2026-01-11"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 2,
+  "counts": {
+    "byField": {
+      "early-china": 2
+    },
+    "byLanguage": {
+      "en": 2
+    },
+    "byType": {
+      "book": 1,
+      "article": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 2 new items this week: 2 in Early China — 2 sources in 1 language.",
+    "zh": "本週共收錄 2 條新動態：早期中國研究 2 條，涵蓋 2 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/9781009019866",
+      "title": "Convict Politics: From Utopia to Serfdom in Early China (221 BCE – 23 CE)",
+      "authors": [
+        "Liang Cai"
+      ],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009019866",
+      "doi": "10.1017/9781009019866",
+      "published": "2026-01-09",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "In this innovative history, Liang Cai examines newly excavated manuscripts alongside traditional sources to explore convict politics in the early Chinese empires, proposing a new framework for understanding Confucian discussions of law and legal practice. While a substantial number of convict laborers helped operate the local bureaucratic apparatus in early China, the central court re-employed numerous previously convicted men as high officials. She argues that convict politics emerged, because, while the system often criminalized individuals, including the innocent, it was simultaneously juxtaposed with redemption policies and frequent amnesties in pursuit of a crime-free utopia. This dual system paralyzed the justice system, provoking intense Confucian criticism and resulting in a deep-seated skepticism toward law in the Chinese tradition, with a long-lasting political legacy.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-early-china-manuscripts"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.1017/s0041977x25100864",
+      "title": "Shared innovations and the “Tangut-Horpa clade”: a demonstration of Neogrammarian principles in language classification",
+      "authors": [
+        "Yunfan Lai",
+        "Shuya Zhang"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x25100864",
+      "doi": "10.1017/s0041977x25100864",
+      "published": "2026-01-07",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This paper conducts a comprehensive exploration of methodology in historical linguistics, focusing on language subgrouping. Employing Tangut, a severely eroded medieval language, as a case study, it scrutinizes previous linguistic analyses that depart from the rigorous Neogrammarian method, specifically referencing Beaudouin (2023). These non-compliant analyses have impeded recent progress in understanding the genetic relationships within Burmo-Qiangic, a field marked by prolonged debates and with gradual advancement recently. In a subsequent step, adhering to Neogrammarian principles, namely, Ausnahmslosigkeit der Lautgesetze and positive shared innovations in language subgrouping, the paper discusses the plausibility of, as well as the good practice to argue for, a “Tangut-Horpa clade” within the Gyalrongic branch of Burmo-Qiangic. By advocating for the universality of these…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1017/9781009019866",
+          "title": "Convict Politics: From Utopia to Serfdom in Early China (221 BCE – 23 CE)",
+          "authors": [
+            "Liang Cai"
+          ],
+          "type": "book",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009019866",
+          "doi": "10.1017/9781009019866",
+          "published": "2026-01-09",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "In this innovative history, Liang Cai examines newly excavated manuscripts alongside traditional sources to explore convict politics in the early Chinese empires, proposing a new framework for understanding Confucian discussions of law and legal practice. While a substantial number of convict laborers helped operate the local bureaucratic apparatus in early China, the central court re-employed numerous previously convicted men as high officials. She argues that convict politics emerged, because, while the system often criminalized individuals, including the innocent, it was simultaneously juxtaposed with redemption policies and frequent amnesties in pursuit of a crime-free utopia. This dual system paralyzed the justice system, provoking intense Confucian criticism and resulting in a deep-seated skepticism toward law in the Chinese tradition, with a long-lasting political legacy.",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-early-china-manuscripts"
+          ],
+          "weight": 2,
+          "score": 67
+        },
+        {
+          "id": "doi:10.1017/s0041977x25100864",
+          "title": "Shared innovations and the “Tangut-Horpa clade”: a demonstration of Neogrammarian principles in language classification",
+          "authors": [
+            "Yunfan Lai",
+            "Shuya Zhang"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25100864",
+          "doi": "10.1017/s0041977x25100864",
+          "published": "2026-01-07",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This paper conducts a comprehensive exploration of methodology in historical linguistics, focusing on language subgrouping. Employing Tangut, a severely eroded medieval language, as a case study, it scrutinizes previous linguistic analyses that depart from the rigorous Neogrammarian method, specifically referencing Beaudouin (2023). These non-compliant analyses have impeded recent progress in understanding the genetic relationships within Burmo-Qiangic, a field marked by prolonged debates and with gradual advancement recently. In a subsequent step, adhering to Neogrammarian principles, namely, Ausnahmslosigkeit der Lautgesetze and positive shared innovations in language subgrouping, the paper discusses the plausibility of, as well as the good practice to argue for, a “Tangut-Horpa clade” within the Gyalrongic branch of Burmo-Qiangic. By advocating for the universality of these…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

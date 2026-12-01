@@ -1,0 +1,694 @@
+{
+  "id": "2026-W49",
+  "type": "weekly",
+  "period": "2026-W49",
+  "range": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 15,
+  "counts": {
+    "byField": {
+      "classics": 12,
+      "assyriology": 1,
+      "early-china": 2
+    },
+    "byLanguage": {
+      "en": 13,
+      "de": 2
+    },
+    "byType": {
+      "review": 9,
+      "article": 6
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 15 new items this week: 2 in Early China, 12 in Classics, 1 in Assyriology — 6 sources in 2 languages.",
+    "zh": "本週共收錄 15 條新動態：早期中國研究 2 條、希臘羅馬古典學 12 條、亞述學 1 條，涵蓋 6 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/jch.2026.10165",
+      "title": "Sons of Heaven: Family and Dynasty in Ming China. By Craig Clunas. London: Reaktion Books, 2026. 336 pp. $35/£20 (cloth, *e-Book).",
+      "authors": [
+        "Ellen Soulliere"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10165",
+      "doi": "10.1017/jch.2026.10165",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "url:d2857ec19175f669",
+      "title": "Time, tense, and genre in ancient Greek literature",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
+      "doi": "",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10059",
+      "title": "THE KAREZ (QANAT) LANDSCAPE OF THE ERBIL PLAIN",
+      "authors": [
+        "Mehrnoush Soroush",
+        "Jason Ur"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10059",
+      "doi": "10.1017/irq.2026.10059",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This paper presents a detailed map of the karez ( qanat ) landscape of the Erbil Plain in the Kurdistan Region of Iraq—a historic water management system whose traces have been almost entirely lost to modern development. We approached this study with the idea that the loss of the material remains of the karez systems should not prevent us from trying to understand the physical and social aspects of this heritage. We developed a methodology based on declassified CORONA imagery and archival cadastral maps of Iraq from the 1940s, to reconstruct the physical structure of the karez systems, to examine their spatial distribution, and to offer a historical reconstruction of the two main phases of karez development. This study suggests that the density of the archaeological remains of karez systems is the result of consecutive phases of karez construction and destruction sustained over several…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103874",
+      "title": "A GUIDE TO ROMAN TOWNS IN BRITAIN - Richard Hingley , Roman Britain in Twenty Towns. A Visitor’s Guide. Illustrations by Christina Unwin. Pp. xiv + 332, colour ills, colour maps. London and New York: Bloomsbury Academic, 2026. Paper, £19.99. ISBN: 978-1-350-52011-0.",
+      "authors": [
+        "Sadie Watson"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103874",
+      "doi": "10.1017/s0009840x26103874",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103904",
+      "title": "FUN RIDES, FANTASY AND BADASS BABES: THE PLAYFUL SIDE OF CLASSICAL RECEPTION",
+      "authors": [
+        "Sylvie Magerstädt"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103904",
+      "doi": "10.1017/s0009840x26103904",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103801",
+      "title": "GERMANICUS BETWEEN HISTORY AND MEMORY - Paweł Sawiński / Adam Ziółkowski (edd.), Germanicus Caesar. History and Memory. (Studies in Ancient Monarchies 8.) Pp. 170, colour figs, b/w & colour ills. Stuttgart: Franz Steiner, 2023. Cased, €46. ISBN: 978-3-515-13440-8.",
+      "authors": [
+        "Gregory Rowe"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103801",
+      "doi": "10.1017/s0009840x26103801",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1017/jch.2026.10165",
+          "title": "Sons of Heaven: Family and Dynasty in Ming China. By Craig Clunas. London: Reaktion Books, 2026. 336 pp. $35/£20 (cloth, *e-Book).",
+          "authors": [
+            "Ellen Soulliere"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10165",
+          "doi": "10.1017/jch.2026.10165",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2025.10064",
+          "title": "The Adoption Plan: China and the Remaking of Global Humanitarianism. By Jack Neubauer. New York: Columbia University Press, 2025. 316 pp. $35.00 (paper).",
+          "authors": [
+            "Margaret Tillman"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2025.10064",
+          "doi": "10.1017/jch.2025.10064",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 12,
+      "items": [
+        {
+          "id": "url:d2857ec19175f669",
+          "title": "Time, tense, and genre in ancient Greek literature",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
+          "doi": "",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103874",
+          "title": "A GUIDE TO ROMAN TOWNS IN BRITAIN - Richard Hingley , Roman Britain in Twenty Towns. A Visitor’s Guide. Illustrations by Christina Unwin. Pp. xiv + 332, colour ills, colour maps. London and New York: Bloomsbury Academic, 2026. Paper, £19.99. ISBN: 978-1-350-52011-0.",
+          "authors": [
+            "Sadie Watson"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103874",
+          "doi": "10.1017/s0009840x26103874",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103904",
+          "title": "FUN RIDES, FANTASY AND BADASS BABES: THE PLAYFUL SIDE OF CLASSICAL RECEPTION",
+          "authors": [
+            "Sylvie Magerstädt"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103904",
+          "doi": "10.1017/s0009840x26103904",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103801",
+          "title": "GERMANICUS BETWEEN HISTORY AND MEMORY - Paweł Sawiński / Adam Ziółkowski (edd.), Germanicus Caesar. History and Memory. (Studies in Ancient Monarchies 8.) Pp. 170, colour figs, b/w & colour ills. Stuttgart: Franz Steiner, 2023. Cased, €46. ISBN: 978-3-515-13440-8.",
+          "authors": [
+            "Gregory Rowe"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103801",
+          "doi": "10.1017/s0009840x26103801",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103710",
+          "title": "ISLAND EPIGRAPHY - Krzysztof Nawotka / Agnieszka Wojciechowska (edd.), Ancient Epigraphic Culture on the Aegean and Ionian Islands. Pp. x + 278, b/w & colour figs, maps. London and New York: Bloomsbury Academic, 2026. Cased, £90. ISBN: 978-1-350-44765-3.",
+          "authors": [
+            "Elizabeth A. Meyer"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103710",
+          "doi": "10.1017/s0009840x26103710",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103886",
+          "title": "MEMORY AND MEMORIES IN RITUAL, IN SPACE, AND THROUGH TIME",
+          "authors": [
+            "Elizabeth Minchin"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103886",
+          "doi": "10.1017/s0009840x26103886",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103576",
+          "title": "NEW APPROACHES TO TEACHING THE ODYSSEY - Lillian E. Doherty (ed.), Approaches to Teaching Homer’s Odyssey. Pp. x + 228. New York: The Modern Language Association of America, 2026. Paper, US＄38. ISBN: 978-1-60329-710-3.",
+          "authors": [
+            "Laura Jenkinson-Brown"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103576",
+          "doi": "10.1017/s0009840x26103576",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103813",
+          "title": "REVISITING CAESAR’S GAUL - Michel Reddé , La Gaule devant César. Ce que révèle l’archéologie. Pp. 290, b/w & colour ills, b/w & colour maps. Paris: Les Belles Lettres, 2025. Paper, €26.50. ISBN: 978-2-251-45789-5.",
+          "authors": [
+            "Ian Ralston"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103813",
+          "doi": "10.1017/s0009840x26103813",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103916",
+          "title": "ROMAN RELIGION IN THE DANUBIAN PROVINCES: CHANGING PERSPECTIVES IN RESEARCH",
+          "authors": [
+            "Nirvana Silnović",
+            "Csaba Szabó"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103916",
+          "doi": "10.1017/s0009840x26103916",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009838826101876",
+          "title": "‘A THOUSAND FUTURES’: GALEN ON PREDICTION AND PROGNŌSIS",
+          "authors": [
+            "Claire Hall"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101876",
+          "doi": "10.1017/s0009838826101876",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Medical prediction was a central concept of Galenic medicine. Scholars usually examine it through Galen’s On Prognosis , which narrates a series of case studies from his time in Rome, culminating in a cure for the Emperor Marcus Aurelius. In this article, I show that we can know significantly more about Galen’s theory of medical prediction if we read On Prognosis in parallel with his commentaries, particularly the Commentary on Hippocrates’ Prognostic and the Commentary on Hippocrates’ Prorrhetic. Doing so allows us to see how Galen expanded Hippocratic notions of prediction. Unlike the Hippocratics, Galen referred to medical prediction consistently as prognōsis , a technical term that designated it as a science ( tekhnē ). Although prognōsis could be compared to other forms of future-prediction including divination, Galen believed that it stood out in that crowded field,…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1515/phil-2026-0007",
+          "title": "Herodotus on the geography of Egypt. Some text critical remarks on Hdt. 2.5.1",
+          "authors": [
+            "Jan Radicke"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2026-0007",
+          "doi": "10.1515/phil-2026-0007",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In chapter 2.5.1 Herodotus talks about the Nile valley. He fuses two sources, the priests’ report and Hecataeus’ Periegesis (implicitly). In addition, he tries to outdo them by adding some observations of his own. He contends that the alluvial land created by the Nile is more than what Hecataeus and the priests said it to be. However, the transmitted text presents difficulties as to the area designated by Herodotus. The phrase καὶ τὰ κατύπερθε ἔτι τῆς λίμνης ταύτης μέχρι τριῶν ἡμερέων πλόου, τῆς [τῶν corr. Richards] πέρι ἐκεῖνοι οὐδὲν ἔτι τοιόνδε ἔλεγον, ἔστι δὲ ἕτερον τοιοῦτον must refer to the section of the Nile south of the Fayum area up to an unknown point, but this is in contrast to the area Herodotus talks about in 2.10.1 (second part of a ring composition) and elsewhere and also causes a gap within the description. The following article proposes that emending the text…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0057",
+          "title": "Priscae uestigia fraudis ... quae iubeant ? (Verg. Ecl . 4.31–33): Interpretative Issues and a Conjecture on the Text",
+          "authors": [
+            "Giacomo Dettoni"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0057",
+          "doi": "10.1515/phil-2025-0057",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/irq.2026.10059",
+          "title": "THE KAREZ (QANAT) LANDSCAPE OF THE ERBIL PLAIN",
+          "authors": [
+            "Mehrnoush Soroush",
+            "Jason Ur"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10059",
+          "doi": "10.1017/irq.2026.10059",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This paper presents a detailed map of the karez ( qanat ) landscape of the Erbil Plain in the Kurdistan Region of Iraq—a historic water management system whose traces have been almost entirely lost to modern development. We approached this study with the idea that the loss of the material remains of the karez systems should not prevent us from trying to understand the physical and social aspects of this heritage. We developed a methodology based on declassified CORONA imagery and archival cadastral maps of Iraq from the 1940s, to reconstruct the physical structure of the karez systems, to examine their spatial distribution, and to offer a historical reconstruction of the two main phases of karez development. This study suggests that the density of the archaeological remains of karez systems is the result of consecutive phases of karez construction and destruction sustained over several…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

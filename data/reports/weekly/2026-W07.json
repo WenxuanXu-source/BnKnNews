@@ -1,0 +1,466 @@
+{
+  "id": "2026-W07",
+  "type": "weekly",
+  "period": "2026-W07",
+  "range": {
+    "start": "2026-02-09",
+    "end": "2026-02-15"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 7,
+  "counts": {
+    "byField": {
+      "early-china": 5,
+      "classics": 1,
+      "assyriology": 1
+    },
+    "byLanguage": {
+      "fr": 2,
+      "en": 5
+    },
+    "byType": {
+      "conference": 2,
+      "chapter": 1,
+      "article": 4
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 7 new items this week: 5 in Early China, 1 in Classics, 1 in Assyriology — 4 sources in 2 languages.",
+    "zh": "本週共收錄 7 條新動態：早期中國研究 5 條、希臘羅馬古典學 1 條、亞述學 1 條，涵蓋 4 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/s0041977x26101050",
+      "title": "David Conrad (ed.): Great Sogolon’s House: Mande Epic from the Condé Bards of Fadama (Guinea) (Fontes Historiae Africanae, Sources of African History, 25.) London: The British Academy, marketed by Liverpool University Press, 2025. ISBN 978 1 83 624592 6.",
+      "authors": [
+        "Stephen Bulman"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101050",
+      "doi": "10.1017/s0041977x26101050",
+      "published": "2026-02-11",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "url:ed5c19022dd46ffa",
+      "title": "Mémoire(s) de Langues anciennes à Lille : Alfred Ernout et Pierre Chantraine",
+      "authors": [
+        "Christophe Hugot"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Association des Professeurs de langues anciennes de l'Enseignement Supérieur",
+      "publisher": "Association des Professeurs de langues anciennes de l'Enseignement Supérieur",
+      "url": "https://hal.science/hal-05506443v1",
+      "doi": "",
+      "published": "2026-02-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "La découverte, dans le fonds de la Bibliothèque des sciences de l’Antiquité de l’Université de Lille, du manuscrit du Diplôme d’études supérieures soutenu par Pierre Chantraine en 1921 offre l’occasion de revenir sur les années de formation du linguiste, ainsi que sur la figure déterminante de l’un de ses professeurs : le Lillois Alfred Ernout. Cette rencontre augurera, à vingt ans d’intervalle, des trajectoires académiques parallèles, marquées par une contribution majeure à la linguistique historique.",
+      "tags": [
+        "hal",
+        "COUV"
+      ],
+      "sourceIds": [
+        "hal-classics"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
+      "id": "doi:10.1080/00758914.2026.2615592",
+      "title": "Beyond the battlefield: assessing cultural heritage damage in Tartus, Syria",
+      "authors": [
+        "Mariacarmela Montesanto",
+        "Nicodemo Abate",
+        "Marina Pucci"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2026.2615592",
+      "doi": "10.1080/00758914.2026.2615592",
+      "published": "2026-02-09",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101062",
+      "title": "David Pierdominici Leão: Breaking the Crown of Indra. The Pāṇḍyas and Their Dynastic Identity in the South Indian Context (Brill’s Indological Library.) Leiden: Brill, 2025. ISBN 978 90 04 72072 5.",
+      "authors": [
+        "Emmanuel Francis"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101062",
+      "doi": "10.1017/s0041977x26101062",
+      "published": "2026-02-11",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101098",
+      "title": "Xiaolu Ma: Transpatial Modernity: Chinese Cultural Encounters with Russia via Japan (1880–1930) Cambridge, MA and London: Harvard University Asia Center, 2024. ISBN 978 067429583 4.",
+      "authors": [
+        "Olga V. Solovieva"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101098",
+      "doi": "10.1017/s0041977x26101098",
+      "published": "2026-02-11",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "url:a023516af431a043",
+      "title": "Frontières en mouvement de l’Empire des Han occidentaux : ce que les données textuelles et de terrain nous révèlent des stratégies d’expansion au nord-ouest de ce jeune empire chinois",
+      "authors": [
+        "Arnaud Bertrand"
+      ],
+      "type": "conference",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "HAL — Chine ancienne",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05507514v1",
+      "doi": "",
+      "published": "2026-02-12",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-early-china"
+      ],
+      "weight": 2,
+      "score": 34
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 5,
+      "items": [
+        {
+          "id": "url:a023516af431a043",
+          "title": "Frontières en mouvement de l’Empire des Han occidentaux : ce que les données textuelles et de terrain nous révèlent des stratégies d’expansion au nord-ouest de ce jeune empire chinois",
+          "authors": [
+            "Arnaud Bertrand"
+          ],
+          "type": "conference",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "HAL — Chine ancienne",
+          "publisher": "",
+          "url": "https://shs.hal.science/halshs-05507514v1",
+          "doi": "",
+          "published": "2026-02-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 34
+        },
+        {
+          "id": "url:8f4bbda1b3c4f21e",
+          "title": "Supports d'écriture et les sources conservées ou disparues dans les mondes chinois et grec",
+          "authors": [
+            "Olivier Venture",
+            "Julien Zurbach"
+          ],
+          "type": "conference",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "HAL — Chine ancienne",
+          "publisher": "",
+          "url": "https://hal.science/hal-05531619v1",
+          "doi": "",
+          "published": "2026-02-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 34
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101050",
+          "title": "David Conrad (ed.): Great Sogolon’s House: Mande Epic from the Condé Bards of Fadama (Guinea) (Fontes Historiae Africanae, Sources of African History, 25.) London: The British Academy, marketed by Liverpool University Press, 2025. ISBN 978 1 83 624592 6.",
+          "authors": [
+            "Stephen Bulman"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101050",
+          "doi": "10.1017/s0041977x26101050",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101062",
+          "title": "David Pierdominici Leão: Breaking the Crown of Indra. The Pāṇḍyas and Their Dynastic Identity in the South Indian Context (Brill’s Indological Library.) Leiden: Brill, 2025. ISBN 978 90 04 72072 5.",
+          "authors": [
+            "Emmanuel Francis"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101062",
+          "doi": "10.1017/s0041977x26101062",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101098",
+          "title": "Xiaolu Ma: Transpatial Modernity: Chinese Cultural Encounters with Russia via Japan (1880–1930) Cambridge, MA and London: Harvard University Asia Center, 2024. ISBN 978 067429583 4.",
+          "authors": [
+            "Olga V. Solovieva"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101098",
+          "doi": "10.1017/s0041977x26101098",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "url:ed5c19022dd46ffa",
+          "title": "Mémoire(s) de Langues anciennes à Lille : Alfred Ernout et Pierre Chantraine",
+          "authors": [
+            "Christophe Hugot"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Association des Professeurs de langues anciennes de l'Enseignement Supérieur",
+          "publisher": "Association des Professeurs de langues anciennes de l'Enseignement Supérieur",
+          "url": "https://hal.science/hal-05506443v1",
+          "doi": "",
+          "published": "2026-02-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "La découverte, dans le fonds de la Bibliothèque des sciences de l’Antiquité de l’Université de Lille, du manuscrit du Diplôme d’études supérieures soutenu par Pierre Chantraine en 1921 offre l’occasion de revenir sur les années de formation du linguiste, ainsi que sur la figure déterminante de l’un de ses professeurs : le Lillois Alfred Ernout. Cette rencontre augurera, à vingt ans d’intervalle, des trajectoires académiques parallèles, marquées par une contribution majeure à la linguistique historique.",
+          "tags": [
+            "hal",
+            "COUV"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 46
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1080/00758914.2026.2615592",
+          "title": "Beyond the battlefield: assessing cultural heritage damage in Tartus, Syria",
+          "authors": [
+            "Mariacarmela Montesanto",
+            "Nicodemo Abate",
+            "Marina Pucci"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2615592",
+          "doi": "10.1080/00758914.2026.2615592",
+          "published": "2026-02-09",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

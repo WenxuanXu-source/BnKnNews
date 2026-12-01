@@ -1,0 +1,489 @@
+{
+  "id": "2026-W46",
+  "type": "weekly",
+  "period": "2026-W46",
+  "range": {
+    "start": "2026-11-09",
+    "end": "2026-11-15"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 9,
+  "counts": {
+    "byField": {
+      "classics": 8,
+      "assyriology": 1
+    },
+    "byLanguage": {
+      "en": 8,
+      "fr": 1
+    },
+    "byType": {
+      "review": 6,
+      "chapter": 1,
+      "article": 2
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 9 new items this week: 8 in Classics, 1 in Assyriology — 4 sources in 2 languages.",
+    "zh": "本週共收錄 9 條新動態：希臘羅馬古典學 8 條、亞述學 1 條，涵蓋 4 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "url:59c2e389d58c88f6",
+      "title": "Carmina Latina epigraphica IV. Volumen 1. Carmina in provinciis reperta",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.15",
+      "doi": "",
+      "published": "2026-11-15",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:044f8be7f84e9b19",
+      "title": "L’architecture des pyramides",
+      "authors": [
+        "Franck Monnier",
+        "Emmanuel Laroze"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Citadelles & Mazenod",
+      "publisher": "Citadelles & Mazenod",
+      "url": "https://shs.hal.science/halshs-05861295v1",
+      "doi": "",
+      "published": "2026-11-12",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "hal",
+        "COUV"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 44
+    },
+    {
+      "id": "url:fe5260b37cb48367",
+      "title": "Revenge in Seneca’s tragedies: anger, philosophy, and the feminine",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.14",
+      "doi": "",
+      "published": "2026-11-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:03b99022f4318e5d",
+      "title": "Marathon und Salamis: die Entscheidungsschlachten der Perserkriege",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.13",
+      "doi": "",
+      "published": "2026-11-13",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:7d7f64eebc636a51",
+      "title": "Early Christianity in Rome: literary, historical, and archaeological traditions",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.12",
+      "doi": "",
+      "published": "2026-11-12",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:ef057f92f64ea6d0",
+      "title": "Les savoirs de l’invisible: de la météorologie ancienne à la philosophie platonicienne",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.11",
+      "doi": "",
+      "published": "2026-11-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 8,
+      "items": [
+        {
+          "id": "url:59c2e389d58c88f6",
+          "title": "Carmina Latina epigraphica IV. Volumen 1. Carmina in provinciis reperta",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.15",
+          "doi": "",
+          "published": "2026-11-15",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:fe5260b37cb48367",
+          "title": "Revenge in Seneca’s tragedies: anger, philosophy, and the feminine",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.14",
+          "doi": "",
+          "published": "2026-11-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:03b99022f4318e5d",
+          "title": "Marathon und Salamis: die Entscheidungsschlachten der Perserkriege",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.13",
+          "doi": "",
+          "published": "2026-11-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:7d7f64eebc636a51",
+          "title": "Early Christianity in Rome: literary, historical, and archaeological traditions",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.12",
+          "doi": "",
+          "published": "2026-11-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:ef057f92f64ea6d0",
+          "title": "Les savoirs de l’invisible: de la météorologie ancienne à la philosophie platonicienne",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.11",
+          "doi": "",
+          "published": "2026-11-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "doi:10.1086/744604",
+          "title": "A New Etruscan Archaeology: Twenty-First Century Techniques and Methods",
+          "authors": [
+            "Ulla Rajala"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744604",
+          "doi": "10.1086/744604",
+          "published": "2026-11-10",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/744605",
+          "title": "The Materiality of Ancient Greek Identities, 9th to 2nd Centuries BCE",
+          "authors": [
+            "Aura Piccioni"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744605",
+          "doi": "10.1086/744605",
+          "published": "2026-11-10",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103503",
+          "title": "ROOTS OF ROMAN REPUBLICAN DRAMA - Jessica Clarke, A New History of Ancient Roman Theatre. Pp. iv + 304. Liverpool: Liverpool University Press, 2025. Cased, £120. ISBN: 978-1-83624-519-3. - T.P. Wiseman, The Lost History of Roman Theatre. Pp. xviii + 306, ills. Princeton and Oxford: Princeton University Press, 2025. Cased, £38, US$45. ISBN: 978-0-691-27323-5.",
+          "authors": [
+            "George W.M. Harrison"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103503",
+          "doi": "10.1017/s0009840x26103503",
+          "published": "2026-11-09",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "url:044f8be7f84e9b19",
+          "title": "L’architecture des pyramides",
+          "authors": [
+            "Franck Monnier",
+            "Emmanuel Laroze"
+          ],
+          "type": "chapter",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Citadelles & Mazenod",
+          "publisher": "Citadelles & Mazenod",
+          "url": "https://shs.hal.science/halshs-05861295v1",
+          "doi": "",
+          "published": "2026-11-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "COUV"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

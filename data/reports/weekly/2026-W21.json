@@ -1,0 +1,435 @@
+{
+  "id": "2026-W21",
+  "type": "weekly",
+  "period": "2026-W21",
+  "range": {
+    "start": "2026-05-18",
+    "end": "2026-05-24"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 6,
+  "counts": {
+    "byField": {
+      "early-china": 3,
+      "classics": 2,
+      "assyriology": 1
+    },
+    "byLanguage": {
+      "en": 4,
+      "it": 1,
+      "fr": 1
+    },
+    "byType": {
+      "article": 4,
+      "conference": 1,
+      "book": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 6 new items this week: 3 in Early China, 2 in Classics, 1 in Assyriology — 6 sources in 3 languages.",
+    "zh": "本週共收錄 6 條新動態：早期中國研究 3 條、希臘羅馬古典學 2 條、亞述學 1 條，涵蓋 6 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/9781108884037",
+      "title": "Meritocracy in Early Chinese Political Thought",
+      "authors": [
+        "Eirik Lang Harris"
+      ],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781108884037",
+      "doi": "10.1017/9781108884037",
+      "published": "2026-05-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This Element explores a range of conceptions of politically relevant merit found in the philosophical texts of pre-Qin China (before 221BCE). It demonstrates both that the role accorded to political merit was substantial and that the ideas of what constituted politically relevant merit were heavily contested. Through a focus on four texts, the Xunzi, the Mozi, the Laozi, and the Han Feizi, it sketches out a long-standing debate over questions including the appropriate source of merit, the relationship between political merit and moral merit, and how merit should be nurtured and directed in the political arena. In doing so, it hopes to show why contemporary discussions of Asian-inspired political meritocracy, its promise, and its perils, are impoverished if they limit themselves to 'Confucian' notions of meritocracy rather than exploring more fully the wider variety on offer.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.60923/issn.2532-8816/23602",
+      "title": "Philo-L1: L’emendatio dei testi latini come problema di denoising",
+      "authors": [
+        "Giuseppe Ferrara"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "it",
+      "languages": [
+        "it"
+      ],
+      "venue": "Umanistica Digitale",
+      "publisher": "University of Bologna",
+      "url": "https://doi.org/10.60923/issn.2532-8816/23602",
+      "doi": "10.60923/issn.2532-8816/23602",
+      "published": "2026-05-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "L’emendazione dei testi letterari antichi rappresenta una delle sfide più complesse della filologia classica. I modelli esistenti per semplificare questo task (Latin BERT e Logion) adottano un approccio di tipo fill-mask che presenta alcuni limiti significativi. Questo contributo introduce Philo-L1, un LLM di tipo seq2seq di circa 297 milioni di parametri basato sull'architettura T5, che tratta l'emendatio dei testi letterari latini come un task di generazione di testo con denoising dell’input del modello, e Ianus AI, la piattaforma web pensata per il suo utilizzo. Philo-L1, ottenuto dal fine-tuning di Philo-1-preview (a sua volta, risultato del fine-tuning di PhilTa), è stato addestrato su un dataset sintetico di circa 5 milioni di coppie di frasi contenenti nove classi di corruttele: errori paleografici, di pronuncia, di divisio, di inversione, di eco, saut du même au même, errori da…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-it-classics"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1080/00758914.2026.2662802",
+      "title": "Reframing the Desert. Studies in the Ancient Near East and North Arabia in Honour of David Kennedy",
+      "authors": [
+        "Rocco Palermo"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2026.2662802",
+      "doi": "10.1080/00758914.2026.2662802",
+      "published": "2026-05-20",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101177",
+      "title": "Scholarly authority and the reception of a “well-known problem” of Quranic philology",
+      "authors": [
+        "Shuaib Ally"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101177",
+      "doi": "10.1017/s0041977x26101177",
+      "published": "2026-05-22",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This study shows how authority can affect the reception of texts and ideas in Islamic history by tracing responses Ṣalāḥ al-Dīn al-Ṣafaḍī (d. 764/1363) received to a letter he had sent his contemporaries about a philological problem in the Quran. The response of the most well-regarded scholar, Taqī al-Dīn al-Subkī (d. 756/1355), gained renown, despite later scholars often disagreeing with its content. Al-Subkī’s answer went through a process of canonization: it was promoted by various scholars and in diverse genres of literature, alongside the concomitant sidelining of the contributions of other, lesser-known, correspondents, despite the recognized merit of their responses. The attention paid to al-Subkī’s answer is also contrasted with the lack of attention paid to exchanges al-Ṣafaḍī had with other scholars on similar philological problems. This study shows how al-Subkī came…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.56078/atlantide.2033",
+      "title": "Revitalisation de la notation chiffrée de Jean-Jacques Rousseau en Chine",
+      "authors": [
+        "Na Zhang"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Atlantide",
+      "publisher": "",
+      "url": "https://doi.org/10.56078/atlantide.2033",
+      "doi": "10.56078/atlantide.2033",
+      "published": "2026-05-20",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "L’article traite de l’adaptation puis de la généralisation en Chine au début du xxe siècle de la notation musicale proposée par Jean-Jacques Rousseau en 1742, dite « notation chiffrée » (connue en Chine sous sous l’appellation jianpu 简谱, « notation simplifiée ») : après avoir été un échec en Europe, elle est passée par le Japon, où elle n’a pas été retenue malgré les nombreux apports de la modernité occidentale introduits au Japon ; elle n’a pas non plus pénétré en Corée qui s’était émancipée de la Chine en créant sa propre écriture (hangul) et ses propres notations, adaptées des notations anciennes chinoises. La notation chiffrée de Rousseau, qui fera l’objet d’un premier temps, est une méthode qui utilise les chiffres de 1 à 7 pour représenter les sept sons d’une échelle diatonique, à savoir do, ré, mi, fa, sol, la, si. Le phénomène de sinisation de la notation préconisée par Rousseau…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-fr-early-china"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "url:6d97bdb69367e809",
+      "title": "Rei nos pulchritudo trahit' (Columella III, 20, 4): Variety of Vines and Aesthetic Pleasure",
+      "authors": [
+        "Maëlys Blandenet"
+      ],
+      "type": "conference",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — philologie classique",
+      "publisher": "",
+      "url": "https://hal.science/hal-05796860v1",
+      "doi": "",
+      "published": "2026-05-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-classics"
+      ],
+      "weight": 2,
+      "score": 34
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "doi:10.1017/s0041977x26101177",
+          "title": "Scholarly authority and the reception of a “well-known problem” of Quranic philology",
+          "authors": [
+            "Shuaib Ally"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101177",
+          "doi": "10.1017/s0041977x26101177",
+          "published": "2026-05-22",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This study shows how authority can affect the reception of texts and ideas in Islamic history by tracing responses Ṣalāḥ al-Dīn al-Ṣafaḍī (d. 764/1363) received to a letter he had sent his contemporaries about a philological problem in the Quran. The response of the most well-regarded scholar, Taqī al-Dīn al-Subkī (d. 756/1355), gained renown, despite later scholars often disagreeing with its content. Al-Subkī’s answer went through a process of canonization: it was promoted by various scholars and in diverse genres of literature, alongside the concomitant sidelining of the contributions of other, lesser-known, correspondents, despite the recognized merit of their responses. The attention paid to al-Subkī’s answer is also contrasted with the lack of attention paid to exchanges al-Ṣafaḍī had with other scholars on similar philological problems. This study shows how al-Subkī came…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.56078/atlantide.2033",
+          "title": "Revitalisation de la notation chiffrée de Jean-Jacques Rousseau en Chine",
+          "authors": [
+            "Na Zhang"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Atlantide",
+          "publisher": "",
+          "url": "https://doi.org/10.56078/atlantide.2033",
+          "doi": "10.56078/atlantide.2033",
+          "published": "2026-05-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "L’article traite de l’adaptation puis de la généralisation en Chine au début du xxe siècle de la notation musicale proposée par Jean-Jacques Rousseau en 1742, dite « notation chiffrée » (connue en Chine sous sous l’appellation jianpu 简谱, « notation simplifiée ») : après avoir été un échec en Europe, elle est passée par le Japon, où elle n’a pas été retenue malgré les nombreux apports de la modernité occidentale introduits au Japon ; elle n’a pas non plus pénétré en Corée qui s’était émancipée de la Chine en créant sa propre écriture (hangul) et ses propres notations, adaptées des notations anciennes chinoises. La notation chiffrée de Rousseau, qui fera l’objet d’un premier temps, est une méthode qui utilise les chiffres de 1 à 7 pour représenter les sept sons d’une échelle diatonique, à savoir do, ré, mi, fa, sol, la, si. Le phénomène de sinisation de la notation préconisée par Rousseau…",
+          "tags": [
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "oa-fr-early-china"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/9781108884037",
+          "title": "Meritocracy in Early Chinese Political Thought",
+          "authors": [
+            "Eirik Lang Harris"
+          ],
+          "type": "book",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781108884037",
+          "doi": "10.1017/9781108884037",
+          "published": "2026-05-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This Element explores a range of conceptions of politically relevant merit found in the philosophical texts of pre-Qin China (before 221BCE). It demonstrates both that the role accorded to political merit was substantial and that the ideas of what constituted politically relevant merit were heavily contested. Through a focus on four texts, the Xunzi, the Mozi, the Laozi, and the Han Feizi, it sketches out a long-standing debate over questions including the appropriate source of merit, the relationship between political merit and moral merit, and how merit should be nurtured and directed in the political arena. In doing so, it hopes to show why contemporary discussions of Asian-inspired political meritocracy, its promise, and its perils, are impoverished if they limit themselves to 'Confucian' notions of meritocracy rather than exploring more fully the wider variety on offer.",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 67
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.60923/issn.2532-8816/23602",
+          "title": "Philo-L1: L’emendatio dei testi latini come problema di denoising",
+          "authors": [
+            "Giuseppe Ferrara"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "it",
+          "languages": [
+            "it"
+          ],
+          "venue": "Umanistica Digitale",
+          "publisher": "University of Bologna",
+          "url": "https://doi.org/10.60923/issn.2532-8816/23602",
+          "doi": "10.60923/issn.2532-8816/23602",
+          "published": "2026-05-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "L’emendazione dei testi letterari antichi rappresenta una delle sfide più complesse della filologia classica. I modelli esistenti per semplificare questo task (Latin BERT e Logion) adottano un approccio di tipo fill-mask che presenta alcuni limiti significativi. Questo contributo introduce Philo-L1, un LLM di tipo seq2seq di circa 297 milioni di parametri basato sull'architettura T5, che tratta l'emendatio dei testi letterari latini come un task di generazione di testo con denoising dell’input del modello, e Ianus AI, la piattaforma web pensata per il suo utilizzo. Philo-L1, ottenuto dal fine-tuning di Philo-1-preview (a sua volta, risultato del fine-tuning di PhilTa), è stato addestrato su un dataset sintetico di circa 5 milioni di coppie di frasi contenenti nove classi di corruttele: errori paleografici, di pronuncia, di divisio, di inversione, di eco, saut du même au même, errori da…",
+          "tags": [
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "oa-it-classics"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:6d97bdb69367e809",
+          "title": "Rei nos pulchritudo trahit' (Columella III, 20, 4): Variety of Vines and Aesthetic Pleasure",
+          "authors": [
+            "Maëlys Blandenet"
+          ],
+          "type": "conference",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "HAL — philologie classique",
+          "publisher": "",
+          "url": "https://hal.science/hal-05796860v1",
+          "doi": "",
+          "published": "2026-05-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 34
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1080/00758914.2026.2662802",
+          "title": "Reframing the Desert. Studies in the Ancient Near East and North Arabia in Honour of David Kennedy",
+          "authors": [
+            "Rocco Palermo"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2662802",
+          "doi": "10.1080/00758914.2026.2662802",
+          "published": "2026-05-20",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

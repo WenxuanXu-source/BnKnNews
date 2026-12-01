@@ -1,0 +1,1091 @@
+{
+  "id": "2025-W50",
+  "type": "weekly",
+  "period": "2025-W50",
+  "range": {
+    "start": "2025-12-08",
+    "end": "2025-12-14"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 28,
+  "counts": {
+    "byField": {
+      "classics": 1,
+      "assyriology": 1,
+      "early-china": 26
+    },
+    "byLanguage": {
+      "de": 2,
+      "en": 25,
+      "fr": 1
+    },
+    "byType": {
+      "article": 27,
+      "conference": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 28 new items this week: 26 in Early China, 1 in Classics, 1 in Assyriology — 4 sources in 3 languages.",
+    "zh": "本週共收錄 28 條新動態：早期中國研究 26 條、希臘羅馬古典學 1 條、亞述學 1 條，涵蓋 4 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.7817/jaos.145.4.2025.ar033",
+      "title": "Final Part of the Mongol Text of the 1413 Tyr Trilingual Inscription",
+      "authors": [
+        "Pavel Rykin"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "JAOS",
+      "publisher": "American Oriental Society",
+      "url": "https://doi.org/10.7817/jaos.145.4.2025.ar033",
+      "doi": "10.7817/jaos.145.4.2025.ar033",
+      "published": "2025-12-11",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "This is the last of a series of papers presenting a new approach to reading the Preclassical Mongol inscription on the 1413 Tyr stele, now at the Vladimir K. Arseniev Museum of Far Eastern History (Vladivostok, Russia). The stele contains texts carved in three languages: Chinese, Jurchen, and Mongol. The Jurchen and Mongol texts are very close to each other in content, as well as in the grammatical structure of words and sentences. For this reason, some missing and previously illegible parts of the Mongol text can be reconstructed and read on the basis of the Jurchen version. The first three parts of the Mongol inscription have already been discussed in previous publications, where some of the lacunae in the Mongol text of lines two to twelve were successfully filled in through comparison with the corresponding better-preserved parts of the Jurchen text, in combination with a more…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jaos"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.11576/lgnrw-8662",
+      "title": "Rez. V. Solfen: Ovid mal anders. Erprobung der narratologischen Interpretation im Lateinunterricht (Klassische Philologie 2). Berlin / London / Münster / Wien / Zürich 2023",
+      "authors": [
+        "Simon, Frank-Joachim"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Latein und Griechisch in Nordrhein-Westfalen",
+      "publisher": "",
+      "url": "https://doi.org/10.11576/lgnrw-8662",
+      "doi": "10.11576/lgnrw-8662",
+      "published": "2025-12-13",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-de-classics"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1515/za-2025-0017",
+      "title": "Multiple Partitives in Hittite",
+      "authors": [
+        "Andrei Sideltsev"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/za-2025-0017",
+      "doi": "10.1515/za-2025-0017",
+      "published": "2025-12-12",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract The paper deals with the multiple partitive construction in Hittite. It involves two or more clauses that each employ either a wh -element ( kui -) or a demonstrative ( kā - “this”, apā - “that”). I review the previous analyses and show that wh -elements in multiple partitives are a special class of wh -indeterminates (a class of elements including relative, interrogative and indefinite pronouns).",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "za"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.7817/jaos.145.4.2025.ar035",
+      "title": "Forming the Knowledge of Fragrance in Song Dynasty Catalogues of Incense",
+      "authors": [
+        "Qian Jia"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "JAOS",
+      "publisher": "American Oriental Society",
+      "url": "https://doi.org/10.7817/jaos.145.4.2025.ar035",
+      "doi": "10.7817/jaos.145.4.2025.ar035",
+      "published": "2025-12-11",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "What was counted as incense in medieval China is a challenging question to answer. Despite its early importation in the first century, incense remained highly exclusive in China for a millennium. It was not until the Song dynasty that this treasured commodity became widely accessible and fully known. Tracing the knowledge formation of incense, this article argues that Song scholar-officials defined incense systematically for the first time in Chinese history with a new genre, xiangpu (catalogues of incense), and revolutionized China’s sensibility of scents. Relying primarily on the textual tradition, records of incense before the Song are a mixture of fact and fancy. The Song xiangpu texts separated facts about the commodity from fanciful stories and defined incense with botanic knowledge of the aromatics and their complex formulations. These writings and the resultant booming incense…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jaos"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.7817/jaos.145.4.2025.bc002",
+      "title": "Neglected Source for the Death of Badr al-Jamālī, the Elevation to the Vizierate of al-Afḍal, and the Highly Contentious Succession to the Fatimid Imam-Caliph al-Mustanṣir",
+      "authors": [
+        "Paul E. Walker"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "JAOS",
+      "publisher": "American Oriental Society",
+      "url": "https://doi.org/10.7817/jaos.145.4.2025.bc002",
+      "doi": "10.7817/jaos.145.4.2025.bc002",
+      "published": "2025-12-11",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "The History of the Patriarchs of the Copic Church contains an account written by a contemporary of the events surrounding the highly disputed succession to the Fatimid imam-caliph al-Mustanṣir. It provides some important details concerning what happened that were not previously recognized and have not been discussed in earlier scholarship.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jaos"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.7817/jaos.145.4.2025.ra002",
+      "title": "New Bactrian Documents from the Hindukush",
+      "authors": [
+        "Julian Kreidl"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "JAOS",
+      "publisher": "American Oriental Society",
+      "url": "https://doi.org/10.7817/jaos.145.4.2025.ra002",
+      "doi": "10.7817/jaos.145.4.2025.ra002",
+      "published": "2025-12-11",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Bactrian Documents IV contains a new edition of Bactrian birchbark letters from the Afghanistan-Pakistan border region. In this review article distinct orthographical and phonological features found in these documents as well as etymologies for words such as αϸτοοαλγο and φοσαρο are discussed.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jaos"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 26,
+      "items": [
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ar033",
+          "title": "Final Part of the Mongol Text of the 1413 Tyr Trilingual Inscription",
+          "authors": [
+            "Pavel Rykin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ar033",
+          "doi": "10.7817/jaos.145.4.2025.ar033",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "This is the last of a series of papers presenting a new approach to reading the Preclassical Mongol inscription on the 1413 Tyr stele, now at the Vladimir K. Arseniev Museum of Far Eastern History (Vladivostok, Russia). The stele contains texts carved in three languages: Chinese, Jurchen, and Mongol. The Jurchen and Mongol texts are very close to each other in content, as well as in the grammatical structure of words and sentences. For this reason, some missing and previously illegible parts of the Mongol text can be reconstructed and read on the basis of the Jurchen version. The first three parts of the Mongol inscription have already been discussed in previous publications, where some of the lacunae in the Mongol text of lines two to twelve were successfully filled in through comparison with the corresponding better-preserved parts of the Jurchen text, in combination with a more…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ar035",
+          "title": "Forming the Knowledge of Fragrance in Song Dynasty Catalogues of Incense",
+          "authors": [
+            "Qian Jia"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ar035",
+          "doi": "10.7817/jaos.145.4.2025.ar035",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "What was counted as incense in medieval China is a challenging question to answer. Despite its early importation in the first century, incense remained highly exclusive in China for a millennium. It was not until the Song dynasty that this treasured commodity became widely accessible and fully known. Tracing the knowledge formation of incense, this article argues that Song scholar-officials defined incense systematically for the first time in Chinese history with a new genre, xiangpu (catalogues of incense), and revolutionized China’s sensibility of scents. Relying primarily on the textual tradition, records of incense before the Song are a mixture of fact and fancy. The Song xiangpu texts separated facts about the commodity from fanciful stories and defined incense with botanic knowledge of the aromatics and their complex formulations. These writings and the resultant booming incense…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.bc002",
+          "title": "Neglected Source for the Death of Badr al-Jamālī, the Elevation to the Vizierate of al-Afḍal, and the Highly Contentious Succession to the Fatimid Imam-Caliph al-Mustanṣir",
+          "authors": [
+            "Paul E. Walker"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.bc002",
+          "doi": "10.7817/jaos.145.4.2025.bc002",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "The History of the Patriarchs of the Copic Church contains an account written by a contemporary of the events surrounding the highly disputed succession to the Fatimid imam-caliph al-Mustanṣir. It provides some important details concerning what happened that were not previously recognized and have not been discussed in earlier scholarship.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ra002",
+          "title": "New Bactrian Documents from the Hindukush",
+          "authors": [
+            "Julian Kreidl"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ra002",
+          "doi": "10.7817/jaos.145.4.2025.ra002",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Bactrian Documents IV contains a new edition of Bactrian birchbark letters from the Afghanistan-Pakistan border region. In this review article distinct orthographical and phonological features found in these documents as well as etymologies for words such as αϸτοοαλγο and φοσαρο are discussed.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ar030",
+          "title": "Oracular Law in Bīt-Baḫiāni?",
+          "authors": [
+            "Dylan R. Johnson"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ar030",
+          "doi": "10.7817/jaos.145.4.2025.ar030",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Legal documents from the Neo-Assyrian period attest to a wide range of social and administrative authorities who function as judges—from local officials to the king himself. A set of three texts from outside the Assyrian heartland (Gūzāna and Kannuʾ) are unique in that they describe judgments rendered by the god Hadad/ Adad. To explain how a deity could decide a case, some have suggested that they were resolved through oracular means—a practice otherwise unattested in the Syro-Mesopotamian legal corpus. I contend that these are not cases resolved by mantic specialists, but rather by local authorities who oversaw the local economic, administrative, and legal institutions of the city. By contextualizing these trial records in the legal-administrative archives of Bīt-Baḫiāni/land of Gūzāna, I show that the judicial agency attributed to Hadad/Adad was modeled on the representation of…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ar034",
+          "title": "Reconstructed Morphology of Old Chinese and Word Classes in Warring States Chinese",
+          "authors": [
+            "Lukáš Zádrapa"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ar034",
+          "doi": "10.7817/jaos.145.4.2025.ar034",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Reacting to some recent debates on the issue, this article is conceived as a systematic evaluation of the potential contribution of reconstructed morphology of Old Chinese to our understanding and description of word classes in Warring States Chinese. It deals with the the evidence for Old Chinese morphology at our disposal, its essential properties, and its relationship to word classes and word-class flexibility in the language of the Warring States period. It comes to the conclusion that given both the present state of the field and the inherent nature of Old Chinese morphology itself, it is advisable not to overestimate the connection between the two systems and thus the importance of reconstructed morphology for the study of word classes at least in the Warring States era. The article suggests that it might be more appropriate to treat the mix of root words and derived words as a…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r046",
+          "title": "Review of A Catalog of Benevolent Items: Li Shizhen’s Compendium of Classical Chinese Knowledge. Selected Entries from the Ben Cao Gang Mu",
+          "authors": [
+            "Yan Liu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r046",
+          "doi": "10.7817/jaos.145.4.2025.r046",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "A Catalog of Benevolent Items: Li Shizhen’s Compendium of Classical Chinese Knowledge. Selected Entries from the Ben Cao Gang Mu. Translated, edited, and introduced by Paul U. unSchuLD. univerSitY of caLifornia PreSS, 2024. Pp. 410. $95, £80 (cloth); $29.95, £25 (paper, ebook).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r038",
+          "title": "Review of Descendants of a Lesser God: Regional Power in Old and Middle Kingdom Egypt",
+          "authors": [
+            "Julia Troche",
+            "Brandie Robb"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r038",
+          "doi": "10.7817/jaos.145.4.2025.r038",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Descendants of a Lesser God: Regional Power in Old and Middle Kingdom Egypt. By Alejandro Jiménez-Serrano. The American Univeraity in Cairo Preaa, 2023. Pp. xv + 294, illus. $65, £60 (cloth); $64.99 (ebook).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r047",
+          "title": "Review of Dictionary of Taoist Internal Alchemy",
+          "authors": [
+            "Tyler Feezell"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r047",
+          "doi": "10.7817/jaos.145.4.2025.r047",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Dictionary of Taoist Internal Alchemy. By Fabrizio Pregadio. Handbook of Oriental Studies, 4, vol. 38. Brill, 2024. Pp. xxx + 440. $229, €199 (cloth, ebook).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r039",
+          "title": "Review of Hajj Travelogues: Texts and Contexts from the 12th Century until 1950",
+          "authors": [
+            "Alastair Hamilton"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r039",
+          "doi": "10.7817/jaos.145.4.2025.r039",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Hajj Travelogues: Texts and Contexts from the 12th Century until 1950. By Richard van Leeuwen. Handbook of Oriental Studies, I, vol. 180. Brill, 2024. Pp. xv + 1060. $331.33 (cloth and ebook).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r043",
+          "title": "Review of Johann Michael Wansleben’s Travels in Turkey, 1673–1676: An Annotated Edition of His French Report",
+          "authors": [
+            "Pascale Barthe"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r043",
+          "doi": "10.7817/jaos.145.4.2025.r043",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Johann Michael Wansleben’s Travels in Turkey, 1673–1676: An Annotated Edition of His French Report. Edited by Alastair Hamilton and Maurits van den Boogert. The History of Oriental Studies, vol. 13. Brill, 2023. Pp. ix + 250. $144.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r035",
+          "title": "Review of Luwili: Hittite-Luwian Ritual Texts Attributed to Puriyanni, Kuwattalla and Šilalluḫi (CTH 758–763)",
+          "authors": [
+            "David Sasseville"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r035",
+          "doi": "10.7817/jaos.145.4.2025.r035",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Luwili: Hittite-Luwian Ritual Texts Attributed to Puriyanni, Kuwattalla and Šilalluḫi (CTH 758–763). By Ilya Yakubovich and Alice Mouton, in cooperation with Laura Puértolas Rubio. Studien zu den Boğazköy-Texten, vols. 72.1, 72.2. Harrassowitz Verlag, 2023. Pp. xv + 473; 500. €178.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r037",
+          "title": "Review of Recycling for Death: Coffin Reuse in Ancient Egypt and the Theban Royal Caches",
+          "authors": [
+            "Joshua Aaron Roberson"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r037",
+          "doi": "10.7817/jaos.145.4.2025.r037",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Recycling for Death: Coffin Reuse in Ancient Egypt and the Theban Royal Caches. By Kara Cooney. The American University in Cairo Press, 2024. Pp. x + 464, illus. $125, £100 (cloth); $124.99 (ebook).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r042",
+          "title": "Review of Scripts and Scripture: Writing and Religion in Arabia circa 500–700 CE",
+          "authors": [
+            "Valentina Grasso",
+            "Nadja Abuhussein"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r042",
+          "doi": "10.7817/jaos.145.4.2025.r042",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Scripts and Scripture: Writing and Religion in Arabia circa 500–700 CE. Edited by Fred M. Donner and Rebecca Hasselbach-Andee. LAMINE, vol. 3. The Oriental Institute, 2022. Pp. xxii + 287. $44.95 (paper); $36 (ebook); open access.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r036",
+          "title": "Review of Studies in Hittite Economic Administration: A New Edition of the Hittite Palace-Temple Administrative Corpus and Research on Allied Texts Found at Ḫattuša",
+          "authors": [
+            "Tayfun Bilgin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r036",
+          "doi": "10.7817/jaos.145.4.2025.r036",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Studies in Hittite Economic Administration: A New Edition of the Hittite Palace-Temple Administrative Corpus and Research on Allied Texts Found at Ḫattuša. By James M. Burgin. 2 vols. Studien zu den Boğazköy-Texten, vols. 70, 71. Harrassowitz Verlag, 2022. Pp. xx + 666 (vol. 1), xxi + 650 (vol. 2). €120 each.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.br003",
+          "title": "Review of The Assyrians",
+          "authors": [
+            "Gary Beckman"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.br003",
+          "doi": "10.7817/jaos.145.4.2025.br003",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "The Assyrians. By Paul Collins. Lost Civilizations. Reaktion Books, 2024. Pp. 206, illus. $25. [Distributed by University of Chicago Press]",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r040",
+          "title": "Review of The Formation of Post-Classical Philosophy in Islam",
+          "authors": [
+            "Dustin D. Klinger"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r040",
+          "doi": "10.7817/jaos.145.4.2025.r040",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "The Formation of Post-Classical Philosophy in Islam. By Frank Griffel. Oxford UniversyY Press, 2021. Pp. x + 651. $160, £117.50.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.br004",
+          "title": "Review of The Nubian Pharaohs of Egypt: Their Lives and Afterlives",
+          "authors": [
+            "Kate Eaton"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.br004",
+          "doi": "10.7817/jaos.145.4.2025.br004",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "The Nubian Pharaohs of Egypt: Their Lives and Afterlives. By Aidan DodSon. The American University in Cairo Press, 2023. Pp. xiv + 213, illus. $35.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r041",
+          "title": "Review of The Rise of Critical Islam: 10th–13th Century Legal Debate",
+          "authors": [
+            "Maron Holmes Katz"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r041",
+          "doi": "10.7817/jaos.145.4.2025.r041",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "The Rise of Critical Islam: 10th–13th Century Legal Debate. By Youcef L. Soufi. Oxford University Press, 2023. Pp. ix + 274. $110, £71.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r044",
+          "title": "Review of The Rise of Modern Chinese Thought",
+          "authors": [
+            "Don J. Wyatt"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r044",
+          "doi": "10.7817/jaos.145.4.2025.r044",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "The Rise of Modern Chinese Thought. By Wang Hui. Edited by Michael Gibbs Hill. Harvard University Press, 2023. Pp. xxviii + 1059. $75 (cloth).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.r045",
+          "title": "Review of Twenty-Nine Goodbyes: An Introduction to Chinese Poetry",
+          "authors": [
+            "Lucas Klein"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.r045",
+          "doi": "10.7817/jaos.145.4.2025.r045",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Twenty-Nine Goodbyes: An Introduction to Chinese Poetry. By Timothy Billings. Fordham University Press, 2024. Pp. x + 187. $24.95 (cloth); $23.99 (ebook).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ar032",
+          "title": "The Phonology of rr and r in Khotanese",
+          "authors": [
+            "Alessandro Del Tomba"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ar032",
+          "doi": "10.7817/jaos.145.4.2025.ar032",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "This article is the second installment of a study examining the origin and development of rr and r in Khotanese. Determining the phonological values of these two rhotic sounds remains complex, much like interpreting their palaeography. Drawing on the conclusions from the first installment published in 2025, this article aims to clarify their phonological and phonetic values in initial and internal position. Through an examination of synchronic and diachronic evidence, the study argues that rr and r were distinct phonemes in Old Khotanese. In an unattested stage, rr was likely a geminate consonant, which later degeminates into /r/ in Archaic Khotanese, while Old Khotanese r functionally corresponds to an alveolar tap/flap /ɾ/ but was also realized as a retroflex flap [ɽ] or approximant [ɻ] (if not a retroflex phoneme). The article further traces the development of r and rr from the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.bc003",
+          "title": "Travels of Tang Emperor Xuanzong (r. 712–756)",
+          "authors": [
+            "Paul W. Kroll"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.bc003",
+          "doi": "10.7817/jaos.145.4.2025.bc003",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Emperor Xuanzong, the most celebrated and ultimately tragic of Tang rulers, was also its most peripatetic. The table given here provides the dates and destinations of his many travels.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ar031",
+          "title": "Why Syntax Matters",
+          "authors": [
+            "Stephen R. Burge"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ar031",
+          "doi": "10.7817/jaos.145.4.2025.ar031",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Although many classical exegetes devote a significant amount of time to debating aspects of the grammar and syntax of the Quran, such exegetical discussions have received relatively little attention in the scholarly literature. This article explores discussions of Q 2:185 in five exegeses, namely, those of al-Ṭabarī (d. 310/923), al-Ṭūsī (d. 460/1067), al-Zamakhsharī (d. 538/1134), Fakhr al-Dīn al-Rāzī (d. 606/1210), and al-Qurṭubī (d. 671/1273). The syntax and structure of Q 2:185, which forms the last verse within the Quran’s so-called fasting pericope, generated a number of debates, and this article focuses on three: (1) the syntactic relationship between the first two words (shahr Ramaḍān) and the rest of the verse; (2) the reason for the repetition of the concession (rukhṣa) granted to those who are sick or traveling; and (3) the way al-Zamakhsharī uses rhetorical…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.7817/jaos.145.4.2025.ar029",
+          "title": "“Khnum Is Against Us”",
+          "authors": [
+            "Gad Barnea"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "JAOS",
+          "publisher": "American Oriental Society",
+          "url": "https://doi.org/10.7817/jaos.145.4.2025.ar029",
+          "doi": "10.7817/jaos.145.4.2025.ar029",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "According to the Elephantine Yahwists’ own dramatic portrayal, the figure of a certain Ḥananiah played a key role in the misfortunes they experienced following his arrival in Egypt in or around 419 bce. Therefore, understanding who this person was and how he might have helped cause these calamities can provide important context to the analysis of the final decades of this community. This article looks at all available evidence—textual, linguistic, and archeological data, both internal and external to Egypt—and comes to the conclusion that Ḥananiah was, in all probability, a scion of the Sanballat dynasty, an aristocrat and future governor of Samaria, who is known from various mid-fourth-century BCE documents discovered in Palestine. The identification of this eminently unique and dramatic character in Egypt at an exceptionally critical time in the satrapy has important implications,…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jaos"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:1ac022763574c9aa",
+          "title": "Pratiques épigraphiques et littératie dans la Chine ancienne",
+          "authors": [
+            "Olivier Venture"
+          ],
+          "type": "conference",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "HAL — Chine ancienne",
+          "publisher": "",
+          "url": "https://hal.science/hal-05531614v1",
+          "doi": "",
+          "published": "2025-12-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 34
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.11576/lgnrw-8662",
+          "title": "Rez. V. Solfen: Ovid mal anders. Erprobung der narratologischen Interpretation im Lateinunterricht (Klassische Philologie 2). Berlin / London / Münster / Wien / Zürich 2023",
+          "authors": [
+            "Simon, Frank-Joachim"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Latein und Griechisch in Nordrhein-Westfalen",
+          "publisher": "",
+          "url": "https://doi.org/10.11576/lgnrw-8662",
+          "doi": "10.11576/lgnrw-8662",
+          "published": "2025-12-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "oa-de-classics"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1515/za-2025-0017",
+          "title": "Multiple Partitives in Hittite",
+          "authors": [
+            "Andrei Sideltsev"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/za-2025-0017",
+          "doi": "10.1515/za-2025-0017",
+          "published": "2025-12-12",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract The paper deals with the multiple partitive construction in Hittite. It involves two or more clauses that each employ either a wh -element ( kui -) or a demonstrative ( kā - “this”, apā - “that”). I review the previous analyses and show that wh -elements in multiple partitives are a special class of wh -indeterminates (a class of elements including relative, interrogative and indefinite pronouns).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "za"
+          ],
+          "weight": 3,
+          "score": 49
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "id": "2026-W04",
+  "type": "weekly",
+  "period": "2026-W04",
+  "range": {
+    "start": "2026-01-19",
+    "end": "2026-01-25"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 5,
+  "counts": {
+    "byField": {
+      "early-china": 2,
+      "assyriology": 2,
+      "classics": 1
+    },
+    "byLanguage": {
+      "en": 4,
+      "de": 1
+    },
+    "byType": {
+      "article": 5
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 5 new items this week: 2 in Early China, 1 in Classics, 2 in Assyriology — 4 sources in 2 languages.",
+    "zh": "本週共收錄 5 條新動態：早期中國研究 2 條、希臘羅馬古典學 1 條、亞述學 2 條，涵蓋 4 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/s0041977x25101006",
+      "title": "The non-human mystics of Islam: animals as pious worshippers in early Sufism",
+      "authors": [
+        "Arin Salamah-Qudsi"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x25101006",
+      "doi": "10.1017/s0041977x25101006",
+      "published": "2026-01-23",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Animals appear in different kinds of sources in medieval Islam, from the Quran to animal fables and works of belles-lettres . This article benefits from previous research on Islam’s attitude towards animals, specifically from the viewpoint of the ascetic-mystical stream of Islam during its classical stage. It examines animals in early Sufi narrative material from three perspectives. The first is the theological-ethical perspective that both questions Sufi morals in approaching animals and animality as well as the allegorical use of animals to portray the human psyche. The second perspective is the narrative angle that examines narrative tropes that use animals as a literary device to enhance human piety. The third perspective is ontological and it examines animals as active agents and practitioners of Sufi piety who share bonds and cosmic interconnectedness with human devotees.…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/phil-2024-0050",
+      "title": "LE INEDITE SCHOLAE PRIVATAE IN PUBLII PAPINII STATII THEBAIDA DI GRONOVIUS (BERLIN, STAATSBIBLIOTHEK-PREUßISCHER KULTURBESITZ, MS. LAT. 4° 522). PRIMI SONDAGGI: TEBAIDE 5",
+      "authors": [
+        "Baruch Martínez Zepeda"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2024-0050",
+      "doi": "10.1515/phil-2024-0050",
+      "published": "2026-01-21",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This article presents the editio princeps of the commentum perpetuum entitled Scholae privatae in Publii Papinii Statii Thebaida by Johannes Fredericus Gronovius (Berlin, Staatsbibliothek-Preußischer Kulturbesitz, Ms. lat. 4° 522). The edition is limited to the portion concerning Book 5.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15692124-12341356",
+      "title": "Prayer from the Past: Ritual Practice and Scribal Imagination in BM 40474 and the Psalms",
+      "authors": [
+        "Spencer J. Elliott"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern Religions",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15692124-12341356",
+      "doi": "10.1163/15692124-12341356",
+      "published": "2026-01-22",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract In a Neo-Babylonian prayer to Marduk ( BM 40474), there is a curious inclusion of two colophons indicating competing identities of the speaker. The first colophon identifies the speaker as a non-specific “weary and bound man,” while the second introduces the speaker as Nabû-šuma-ukīn, an unattested “son of Nebuchadnezzar.” Much like David in the Psalms, nothing in the body of the prayer can serve to support the historicity of the claimed speaker. The general application of the prayer to a “weary and bound man” appears to be an earlier framework for the prayer, with Nabû-šuma-ukīn’s colophon added later. I will argue that the addition of the second colophon reflects scholarly uses of the Babylonian past which portray royalty as exemplary religious figures. In the Psalms and in BM 40474, writing prayer was both an act of recording religious practice, and a means of scholarly…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janer"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0041977x25101018",
+      "title": "“Gift” in Gāndhārī epigraphical sources. A comparative analysis of G. dana-, danamuha - and deyadhaṃma-",
+      "authors": [
+        "Alessandro Giudice"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x25101018",
+      "doi": "10.1017/s0041977x25101018",
+      "published": "2026-01-20",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This article examines the lexicon for “gift” in the Gāndhārī epigraphical corpus, focusing on three key word-forms: G. dana-, danamuha - and deyadhaṃma -. These terms, which denote the meaning of “gift”, appear 36, 111 and 14 times respectively (both as single words and as compound constituents) in Gāndhārī inscriptions currently recorded in the CKI. Despite their frequent appearance, existing scholarship has primarily restricted itself to identifying their synonymous functions or analysing their grammatical construction in the case of the two compounds. No comprehensive study has yet catalogued all occurrences of these word-forms, traced their semantic development or examined the reasons behind their changing usage over time. This article addresses this gap by providing a complete inventory of the occurrences of these word-forms in the Gāndhārī epigraphical corpus and…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/irq.2025.10039",
+      "title": "ALAN RALPH MILLARD (1937–2024)",
+      "authors": [
+        "Piotr Bienkowski"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2025.10039",
+      "doi": "10.1017/irq.2025.10039",
+      "published": "2026-01-20",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 45
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1017/s0041977x25101006",
+          "title": "The non-human mystics of Islam: animals as pious worshippers in early Sufism",
+          "authors": [
+            "Arin Salamah-Qudsi"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25101006",
+          "doi": "10.1017/s0041977x25101006",
+          "published": "2026-01-23",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Animals appear in different kinds of sources in medieval Islam, from the Quran to animal fables and works of belles-lettres . This article benefits from previous research on Islam’s attitude towards animals, specifically from the viewpoint of the ascetic-mystical stream of Islam during its classical stage. It examines animals in early Sufi narrative material from three perspectives. The first is the theological-ethical perspective that both questions Sufi morals in approaching animals and animality as well as the allegorical use of animals to portray the human psyche. The second perspective is the narrative angle that examines narrative tropes that use animals as a literary device to enhance human piety. The third perspective is ontological and it examines animals as active agents and practitioners of Sufi piety who share bonds and cosmic interconnectedness with human devotees.…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x25101018",
+          "title": "“Gift” in Gāndhārī epigraphical sources. A comparative analysis of G. dana-, danamuha - and deyadhaṃma-",
+          "authors": [
+            "Alessandro Giudice"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25101018",
+          "doi": "10.1017/s0041977x25101018",
+          "published": "2026-01-20",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article examines the lexicon for “gift” in the Gāndhārī epigraphical corpus, focusing on three key word-forms: G. dana-, danamuha - and deyadhaṃma -. These terms, which denote the meaning of “gift”, appear 36, 111 and 14 times respectively (both as single words and as compound constituents) in Gāndhārī inscriptions currently recorded in the CKI. Despite their frequent appearance, existing scholarship has primarily restricted itself to identifying their synonymous functions or analysing their grammatical construction in the case of the two compounds. No comprehensive study has yet catalogued all occurrences of these word-forms, traced their semantic development or examined the reasons behind their changing usage over time. This article addresses this gap by providing a complete inventory of the occurrences of these word-forms in the Gāndhārī epigraphical corpus and…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1515/phil-2024-0050",
+          "title": "LE INEDITE SCHOLAE PRIVATAE IN PUBLII PAPINII STATII THEBAIDA DI GRONOVIUS (BERLIN, STAATSBIBLIOTHEK-PREUßISCHER KULTURBESITZ, MS. LAT. 4° 522). PRIMI SONDAGGI: TEBAIDE 5",
+          "authors": [
+            "Baruch Martínez Zepeda"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2024-0050",
+          "doi": "10.1515/phil-2024-0050",
+          "published": "2026-01-21",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article presents the editio princeps of the commentum perpetuum entitled Scholae privatae in Publii Papinii Statii Thebaida by Johannes Fredericus Gronovius (Berlin, Staatsbibliothek-Preußischer Kulturbesitz, Ms. lat. 4° 522). The edition is limited to the portion concerning Book 5.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1163/15692124-12341356",
+          "title": "Prayer from the Past: Ritual Practice and Scribal Imagination in BM 40474 and the Psalms",
+          "authors": [
+            "Spencer J. Elliott"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern Religions",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15692124-12341356",
+          "doi": "10.1163/15692124-12341356",
+          "published": "2026-01-22",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract In a Neo-Babylonian prayer to Marduk ( BM 40474), there is a curious inclusion of two colophons indicating competing identities of the speaker. The first colophon identifies the speaker as a non-specific “weary and bound man,” while the second introduces the speaker as Nabû-šuma-ukīn, an unattested “son of Nebuchadnezzar.” Much like David in the Psalms, nothing in the body of the prayer can serve to support the historicity of the claimed speaker. The general application of the prayer to a “weary and bound man” appears to be an earlier framework for the prayer, with Nabû-šuma-ukīn’s colophon added later. I will argue that the addition of the second colophon reflects scholarly uses of the Babylonian past which portray royalty as exemplary religious figures. In the Psalms and in BM 40474, writing prayer was both an act of recording religious practice, and a means of scholarly…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janer"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/irq.2025.10039",
+          "title": "ALAN RALPH MILLARD (1937–2024)",
+          "authors": [
+            "Piotr Bienkowski"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2025.10039",
+          "doi": "10.1017/irq.2025.10039",
+          "published": "2026-01-20",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    }
+  ]
+}

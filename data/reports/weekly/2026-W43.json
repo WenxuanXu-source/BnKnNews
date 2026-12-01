@@ -1,0 +1,455 @@
+{
+  "id": "2026-W43",
+  "type": "weekly",
+  "period": "2026-W43",
+  "range": {
+    "start": "2026-10-19",
+    "end": "2026-10-25"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 7,
+  "counts": {
+    "byField": {
+      "classics": 4,
+      "early-china": 1,
+      "assyriology": 2
+    },
+    "byLanguage": {
+      "en": 6,
+      "de": 1
+    },
+    "byType": {
+      "article": 7
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 7 new items this week: 1 in Early China, 4 in Classics, 2 in Assyriology — 5 sources in 2 languages.",
+    "zh": "本週共收錄 7 條新動態：早期中國研究 1 條、希臘羅馬古典學 4 條、亞述學 2 條，涵蓋 5 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/jch.2026.10131",
+      "title": "From Individual to Lineage Identity: Huizhou Merchants and the Rise of Genealogies in Ming China",
+      "authors": [
+        "Xin Yu"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10131",
+      "doi": "10.1017/jch.2026.10131",
+      "published": "2026-10-20",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article examines how Huizhou merchants shaped their identities during their economic ascent from the fifteenth century onward. Because commerce carried a stigma in Confucian ideology, they shifted the basis of self-presentation from mercantile success to moral excellence. This produced a competition in virtue, where the moral capital accumulated in a single lifetime could not rival that amassed across generations. Merchants therefore redirected identity claims from personal virtue to membership in lineages where virtue had been cultivated over generations. In doing so, they moved the foundation of identity from individual achievement to collective lineage affiliation. This shift provides a new explanation for the rise of lineages and genealogies from the perspective of identity formation. By underscoring the initiative, creativity, and adaptability of merchants in driving…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0009838826102031",
+      "title": "COMMISSIONES MERAS AND HARENAM SINE CALCE : SUETONIUS, CALIGVLA 53.2",
+      "authors": [
+        "G.W. Pigman III"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826102031",
+      "doi": "10.1017/s0009838826102031",
+      "published": "2026-10-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Despite the consensus that commissiones meras in Caligula’s disparagement of Seneca (Suet. Calig. 53.2 ) means ‘mere school exercises’ or the like, there is no firm evidence that commissio does indicate a speaking competition, much less a speech delivered at such a competition. Since it is not possible to be certain which Seneca was disparaged by Caligula, appeal to the style of father or son is not helpful for interpreting the barb, but the context in which it was hurled is. Caligula scorned Seneca’s style because it was too restrained and too elegant, not the menacing weapon that Caligula wielded. He was consumed with winning, whether in speaking or chariot racing. Since commissio most frequently refers to the beginning of public games, this article argues that Caligula uses it figuratively—‘mere beginnings’. This interpretation becomes more plausible with Justus Lipsius’s…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1080/00758914.2026.2742106",
+      "title": "The Roman bridges in Jarash (Gerasa), Jordan: a re-examination of their design, chronology and function",
+      "authors": [
+        "David D. Boyer"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2026.2742106",
+      "doi": "10.1080/00758914.2026.2742106",
+      "published": "2026-10-20",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    },
+    {
+      "id": "doi:10.1017/s0009838826101839",
+      "title": "LEGAL PRINCIPLES: (RE)POSITIONING ROME’S LEGAL HISTORY IN TACITUS’ ANNALS 3.25–8",
+      "authors": [
+        "K.P.S. Janssen"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101839",
+      "doi": "10.1017/s0009838826101839",
+      "published": "2026-10-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract In the third book of his Annals , Tacitus interrupts his account of Tiberius’ reign to present an extensive digression on Roman legal history, beginning with humanity’s earliest days during the proverbial ‘Golden Age’, and ending in the Early Principate. This article posits that the passage is central to our understanding of Tacitus’ legal thinking, and suggests that his handling of existing narrative traditions allows him to present a notably sceptical approach to the law. By comparing Tacitus’ account of Roman legal history to that of other authors, and placing it within the wider context of legal themes within his work, it becomes clear that he presents the law not as an inherently civilizing force but rather as a potential tool for oppression. However, this does not mean that the legal excursus amounts to little more than a straightforward narrative of legal decline:…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10370",
+      "title": "Archytas’ On Law and Justice (Stob. 4.1.135-138, 4.5.61)",
+      "authors": [
+        "Ákos Tussay"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10370",
+      "doi": "10.1163/1568525x-bja10370",
+      "published": "2026-10-23",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Archytas of Tarentum was a prominent philosopher of the Classical period from whom regrettably limited genuine material is preserved. The scholarly community accepts only four fragments to be the genuine work of Archytas and regards the vast majority of the Archytean corpus as pseudo-Pythagorean forgeries. In this paper, I challenge this majority view and argue for the Archytean origin of On Law and Justice , five fragments handed down in Stobaeus’ fifth-century CE Anthology . In the course of my demonstration, I produce three compelling textual arguments, overlooked by classical scholarship, suggesting strong agreement with the genuine fragments and testimonia. I also propose an alternative reading for the fragments, according to which On Law and Justice ought to be regarded as a treatise predominantly concerned with moral psychology.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/phil-2026-0014",
+      "title": "Note testuali alla Laus Serenae di Claudiano ( carm. min . 30, vv. 37, 38, 205 b, 214)",
+      "authors": [
+        "Lisa Longoni"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2026-0014",
+      "doi": "10.1515/phil-2026-0014",
+      "published": "2026-10-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article examines four textual problems in the panegyric that Claudian dedicated to Serena, the wife of Stilicho and niece of the Emperor Theodosius. The cases under consideration concern the choice between the variants hoc , haec , and te (v. 37), between nomen and numen (v. 38), and between lumina and limina (v. 214); the question of the authenticity of v. 205 b is also addressed. Although the Laus Serenae is included in the collection of the carmina minora , it presents itself as a proper imperial panegyric addressed to a woman and contains important ideological messages. Starting from the issues raised by the textual tradition, this article aims to highlight the poet’s attention to conveying, with varying degrees of explicitness, some of these propagandistic messages: Serena’s royal lineage, Stilicho’s role as the sole guarantor of the Empire’s salvation, Serena’s…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/jch.2026.10131",
+          "title": "From Individual to Lineage Identity: Huizhou Merchants and the Rise of Genealogies in Ming China",
+          "authors": [
+            "Xin Yu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10131",
+          "doi": "10.1017/jch.2026.10131",
+          "published": "2026-10-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines how Huizhou merchants shaped their identities during their economic ascent from the fifteenth century onward. Because commerce carried a stigma in Confucian ideology, they shifted the basis of self-presentation from mercantile success to moral excellence. This produced a competition in virtue, where the moral capital accumulated in a single lifetime could not rival that amassed across generations. Merchants therefore redirected identity claims from personal virtue to membership in lineages where virtue had been cultivated over generations. In doing so, they moved the foundation of identity from individual achievement to collective lineage affiliation. This shift provides a new explanation for the rise of lineages and genealogies from the perspective of identity formation. By underscoring the initiative, creativity, and adaptability of merchants in driving…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "doi:10.1163/1568525x-bja10370",
+          "title": "Archytas’ On Law and Justice (Stob. 4.1.135-138, 4.5.61)",
+          "authors": [
+            "Ákos Tussay"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10370",
+          "doi": "10.1163/1568525x-bja10370",
+          "published": "2026-10-23",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Archytas of Tarentum was a prominent philosopher of the Classical period from whom regrettably limited genuine material is preserved. The scholarly community accepts only four fragments to be the genuine work of Archytas and regards the vast majority of the Archytean corpus as pseudo-Pythagorean forgeries. In this paper, I challenge this majority view and argue for the Archytean origin of On Law and Justice , five fragments handed down in Stobaeus’ fifth-century CE Anthology . In the course of my demonstration, I produce three compelling textual arguments, overlooked by classical scholarship, suggesting strong agreement with the genuine fragments and testimonia. I also propose an alternative reading for the fragments, according to which On Law and Justice ought to be regarded as a treatise predominantly concerned with moral psychology.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0009838826102031",
+          "title": "COMMISSIONES MERAS AND HARENAM SINE CALCE : SUETONIUS, CALIGVLA 53.2",
+          "authors": [
+            "G.W. Pigman III"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826102031",
+          "doi": "10.1017/s0009838826102031",
+          "published": "2026-10-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Despite the consensus that commissiones meras in Caligula’s disparagement of Seneca (Suet. Calig. 53.2 ) means ‘mere school exercises’ or the like, there is no firm evidence that commissio does indicate a speaking competition, much less a speech delivered at such a competition. Since it is not possible to be certain which Seneca was disparaged by Caligula, appeal to the style of father or son is not helpful for interpreting the barb, but the context in which it was hurled is. Caligula scorned Seneca’s style because it was too restrained and too elegant, not the menacing weapon that Caligula wielded. He was consumed with winning, whether in speaking or chariot racing. Since commissio most frequently refers to the beginning of public games, this article argues that Caligula uses it figuratively—‘mere beginnings’. This interpretation becomes more plausible with Justus Lipsius’s…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101839",
+          "title": "LEGAL PRINCIPLES: (RE)POSITIONING ROME’S LEGAL HISTORY IN TACITUS’ ANNALS 3.25–8",
+          "authors": [
+            "K.P.S. Janssen"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101839",
+          "doi": "10.1017/s0009838826101839",
+          "published": "2026-10-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In the third book of his Annals , Tacitus interrupts his account of Tiberius’ reign to present an extensive digression on Roman legal history, beginning with humanity’s earliest days during the proverbial ‘Golden Age’, and ending in the Early Principate. This article posits that the passage is central to our understanding of Tacitus’ legal thinking, and suggests that his handling of existing narrative traditions allows him to present a notably sceptical approach to the law. By comparing Tacitus’ account of Roman legal history to that of other authors, and placing it within the wider context of legal themes within his work, it becomes clear that he presents the law not as an inherently civilizing force but rather as a potential tool for oppression. However, this does not mean that the legal excursus amounts to little more than a straightforward narrative of legal decline:…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1515/phil-2026-0014",
+          "title": "Note testuali alla Laus Serenae di Claudiano ( carm. min . 30, vv. 37, 38, 205 b, 214)",
+          "authors": [
+            "Lisa Longoni"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2026-0014",
+          "doi": "10.1515/phil-2026-0014",
+          "published": "2026-10-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines four textual problems in the panegyric that Claudian dedicated to Serena, the wife of Stilicho and niece of the Emperor Theodosius. The cases under consideration concern the choice between the variants hoc , haec , and te (v. 37), between nomen and numen (v. 38), and between lumina and limina (v. 214); the question of the authenticity of v. 205 b is also addressed. Although the Laus Serenae is included in the collection of the carmina minora , it presents itself as a proper imperial panegyric addressed to a woman and contains important ideological messages. Starting from the issues raised by the textual tradition, this article aims to highlight the poet’s attention to conveying, with varying degrees of explicitness, some of these propagandistic messages: Serena’s royal lineage, Stilicho’s role as the sole guarantor of the Empire’s salvation, Serena’s…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1080/00758914.2026.2742106",
+          "title": "The Roman bridges in Jarash (Gerasa), Jordan: a re-examination of their design, chronology and function",
+          "authors": [
+            "David D. Boyer"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2742106",
+          "doi": "10.1080/00758914.2026.2742106",
+          "published": "2026-10-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2707039",
+          "title": "An Abbasid inscription from the Jordanian Harrah dated to 171 AH / 788 CE",
+          "authors": [
+            "Abdullah Saad Alhatlani",
+            "Ali al-Manaser"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2707039",
+          "doi": "10.1080/00758914.2026.2707039",
+          "published": "2026-10-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

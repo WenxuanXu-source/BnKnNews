@@ -1,0 +1,3164 @@
+{
+  "id": "2026-W40",
+  "type": "weekly",
+  "period": "2026-W40",
+  "range": {
+    "start": "2026-09-28",
+    "end": "2026-10-04"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 97,
+  "counts": {
+    "byField": {
+      "classics": 38,
+      "early-china": 29,
+      "assyriology": 30
+    },
+    "byLanguage": {
+      "en": 97
+    },
+    "byType": {
+      "review": 3,
+      "article": 94
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 97 new items this week: 29 in Early China, 38 in Classics, 30 in Assyriology — 8 sources in 1 language.",
+    "zh": "本週共收錄 97 條新動態：早期中國研究 29 條、希臘羅馬古典學 38 條、亞述學 30 條，涵蓋 8 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/eac.2026.10038",
+      "title": "On Deng Sui 鄧綏, A Complex Figure",
+      "authors": [
+        "Michael Nylan"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Early China",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/eac.2026.10038",
+      "doi": "10.1017/eac.2026.10038",
+      "published": "2026-10-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Study of the early rhetoric commenting on the reign of Empress Deng Sui 鄧綏 (in supreme power, 106–121) should cause us to rethink the stereotypes some have long entertained about successful female rulers, such as Wu Zetian 武則天 (r. 690–705) and Cixi Taihou 慈禧太后 (regent, 1861–1908), which do not reflect the Han gender norms. The essay argues that Deng Sui, in her own self-conscious and independent way, managed still to adhere faithfully to the Eastern Han gender norms of her time, while refusing to bow to inconvenient court conventions. Like many other learned women of her time—that her confidant and advisor was Ban Zhao 班昭 (45–116) is hardly coincidental—she knew how to deploy classical learning to achieve her own goals; and her reign, like that of Dowager Empress Lü 呂 (d. 180 bce ) of Western Han, won high praise for its capable governing of the realm.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "early-china"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103382",
+      "title": "VIEWING LATE ANTIQUITY THROUGH A NEW LENS - Carlos Machado / Rowan Munnery / Rebecca Sweetman (edd.), Lived Spaces in Late Antiquity. Pp. xii + 342, ills, maps. London and New York: Routledge, 2024. Cased, £125, US＄180. ISBN: 978-1-138-38530-6.",
+      "authors": [
+        "Antonio Lopez Garcia"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103382",
+      "doi": "10.1017/s0009840x26103382",
+      "published": "2026-09-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10058",
+      "title": "FROM THE COLLECTIONS OF THE IRAQ MUSEUM: NEW UR III TABLETS PRIMARILY FROM THE UMMA REGION",
+      "authors": [
+        "Abather Rahi Saadoon",
+        "Noemi Borrelli",
+        "Maurizio Viano"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10058",
+      "doi": "10.1017/irq.2026.10058",
+      "published": "2026-10-02",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "The study provides the edition of fifteen tablets from the Iraq Museum, which are dated to the Ur III period. The provenience of the tablets has been established based on internal evidence, allowing to conclude that the majority of the texts come from the Umma region. The documents under consideration deal primarily with the administration of agriculture and the movement of associated by-products. The texts display interesting peculiarities, including the use of problematic date formulas, unorthographic spellings, and notably, the mention of toponyms so far unknown. We were able to determine that some of these tablets originated from a non-institutional setting. This setting was likely that of royal estates that functioned outside the constraints of the provincial administration – such as the estate of the Princess Šat-Eštar – a phenomenon that exemplifies the complexity of the economy…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103485",
+      "title": "DOGS IN ROMAN BRITAIN - Robin Fleming, Thinking with Dogs in Roman Britain. Lived Experience, Inequality, and Ritual in a Roman Province. Pp. xvi + 277, b/w & colour ills, b/w & colour maps. Oxford: Oxford University Press, 2026. Cased, £35. ISBN: 978-0-19-893894-1.",
+      "authors": [
+        "Jason Lundock"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103485",
+      "doi": "10.1017/s0009840x26103485",
+      "published": "2026-09-29",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103412",
+      "title": "ROMAN PRIESTS AND THEIR INTERPRETERS - Alex A. Antoniou , Roman Priests from Republic to Empire. Values, Expectations, Representations. Pp. xviii + 326, ills. Oxford: Oxford University Press, 2025. Cased, £99. ISBN: 978-0-19-898369-9. - Jörg Rüpke , Studies on Roman Priests and Priesthoods. Fasti sacerdotum IV. (Potsdamer Altertumswissenschaftliche Beiträge 90.) Pp. 198. Stuttgart: Franz Steiner, 2026. Paper, €50. ISBN: 978-3-515-14012-6.",
+      "authors": [
+        "James B. Rives"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103412",
+      "doi": "10.1017/s0009840x26103412",
+      "published": "2026-09-29",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10053",
+      "title": "ANTIQUITIES DEALERS IN BAGHDAD AND CUNEIFORM TABLETS FROM KISH IN THE EARLY 20TH CENTURY",
+      "authors": [
+        "Nadia Ait Said-Ghanem"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10053",
+      "doi": "10.1017/irq.2026.10053",
+      "published": "2026-10-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "When Kish began to be excavated by the French archaeologist Henri de Genouillac in 1912, cuneiform tablets from Tell Uhaimir had already been in circulation on the antiquities market since 1910. Offers made by dealers in Baghdad and Paris in this period indicate that the site was being explored by local teams even before then. In an attempt to rebuild a timeline of the appearance of Kish artefacts on the antiquities market in the early 20th century, this article delves into the correspondence of the antiquities dealer Ibrahim Elias Gejou. It follows his offers of Kish tablets through letters currently held in three institutions, the British Museum, the Yale Babylonian Collection, and the Louvre Museum. The story of these artefacts’ dispersal between 1909 and 1935 highlights an understudied facet of explorations at Kish, and places the independent archaeological work of Iraqis at the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 29,
+      "items": [
+        {
+          "id": "doi:10.1017/eac.2026.10038",
+          "title": "On Deng Sui 鄧綏, A Complex Figure",
+          "authors": [
+            "Michael Nylan"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Early China",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/eac.2026.10038",
+          "doi": "10.1017/eac.2026.10038",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Study of the early rhetoric commenting on the reign of Empress Deng Sui 鄧綏 (in supreme power, 106–121) should cause us to rethink the stereotypes some have long entertained about successful female rulers, such as Wu Zetian 武則天 (r. 690–705) and Cixi Taihou 慈禧太后 (regent, 1861–1908), which do not reflect the Han gender norms. The essay argues that Deng Sui, in her own self-conscious and independent way, managed still to adhere faithfully to the Eastern Han gender norms of her time, while refusing to bow to inconvenient court conventions. Like many other learned women of her time—that her confidant and advisor was Ban Zhao 班昭 (45–116) is hardly coincidental—she knew how to deploy classical learning to achieve her own goals; and her reign, like that of Dowager Empress Lü 呂 (d. 180 bce ) of Western Han, won high praise for its capable governing of the realm.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "early-china"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10122",
+          "title": "To Rule All Under Heaven: A History of Classical China from Confucius to the First Emperor. ByAndrew Seth Meyer. Oxford: Oxford University Press, 2026. 584 pp. $34.99 (cloth), $23.99 (eBook)",
+          "authors": [
+            "Boqun Zhou"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10122",
+          "doi": "10.1017/jch.2026.10122",
+          "published": "2026-09-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10121",
+          "title": "The Sino-Soviet Alliance, the Korean War, and the Predicament of the CCP’s Attack Plans for Taiwan, 1949–50",
+          "authors": [
+            "Zhihua Shen",
+            "Thomas Burnham"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10121",
+          "doi": "10.1017/jch.2026.10121",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Drawing on archival materials from the Republic of China (Taiwan), the People’s Republic of China (PRC), the United States, and the former Soviet Union, this article discusses why the PRC’s 1949–50 strike plans for Taiwan went unfulfilled. What prevented the Chinese Communist Party (CCP) from “liberating” Taiwan was the fact that it lacked sufficient naval and air power to overwhelm the comparatively better equipped Kuomintang (KMT). The only way to overcome this disparity in a timely manner was to call upon Soviet assistance. In early 1949, seeking to incorporate China into the Soviet Union’s sphere of influence, Joseph Stalin resolved to support the CCP’s seizure of power. At the same time, he adopted a policy of indirectly assisting the CCP’s preparations to take Taiwan. This was also when US strategy in Asia became focused on preventing the PRC and the Soviet Union from…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10130",
+          "title": "A History of Uyghur Buddhism. By Johan Elverskog. New York: Columbia University Press, 2024. 296 pp. $140 (cloth), $25 (paper), $34.99 (eBook).",
+          "authors": [
+            "Kirill Solonin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10130",
+          "doi": "10.1017/jch.2026.10130",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10149",
+          "title": "A Hundred Flowers: How Literature Shaped Maoism. By Dayton Lekner. New York: Cambridge University Press, 2026. 268 pp. $149.95 (cloth), $45 (eBook).",
+          "authors": [
+            "Ping Zhu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10149",
+          "doi": "10.1017/jch.2026.10149",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10123",
+          "title": "Biographical Traditions in Early Modern East Asia, 1500–1900. Edited by Ihor Pidhainy and Ann Waltner. Cham, Switzerland: Palgrave Macmillan, 2025. 156 pp. $139.99 (cloth), $109 (eBook).",
+          "authors": [
+            "Mara Yue Du"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10123",
+          "doi": "10.1017/jch.2026.10123",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10129",
+          "title": "Bronze Mirrors in Ancient China: Artistry and Technique. By Kin Sum Li. Seattle: University of Washington Press, 2015. 272 pp. $ 70 (cloth). - The Allure of the Mirror: Mass Consumption of Fine Things in the Han Empire. By Yanlong Guo. New York: Columbia University Press, 2025. 376 pp. $65 (cloth), $64.99 (eBook).",
+          "authors": [
+            "Olivia Anna Milburn"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10129",
+          "doi": "10.1017/jch.2026.10129",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10155",
+          "title": "Confucian Gods: An Archaeology of Devotional Practice. By Thomas Wilson. Oxford: Oxford University Press, 2026. 200 pp. $105 (cloth), *e-book available.",
+          "authors": [
+            "Paul Katz"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10155",
+          "doi": "10.1017/jch.2026.10155",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10124",
+          "title": "Convict Politics: From Utopia to Serfdom in Early China (221 BCE–23 CE). By Liang Cai. Cambridge: Cambridge University Press, 2026. xvi + 427 pp. $145 (hardback), $145 (digital).",
+          "authors": [
+            "Paul R. Goldin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10124",
+          "doi": "10.1017/jch.2026.10124",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10137",
+          "title": "Creative Belonging: The Qiang and Multiethnic Imagination in Modern China. By Yanshuo Zhang. Ann Arbor: University of Michigan Press, 2026. 305 pp. $39.95 (paper).",
+          "authors": [
+            "Magnus Fiskesjö"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10137",
+          "doi": "10.1017/jch.2026.10137",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10132",
+          "title": "Early Globalism and Chinese Literature. By Yuanfei Wang and Victor H. Mair. Cambridge: Cambridge University Press, 2026. 91 pp. $ 70 (cloth), $23 (paper), $23 (eBook), available Open Access.",
+          "authors": [
+            "Scott W. Gregory"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10132",
+          "doi": "10.1017/jch.2026.10132",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10136",
+          "title": "Eyes and Ears: Secret Agent Work in Cold War China. By Michael Schoenhals. Cambridge, UK: Cambridge University Press, 2026. xv + 255 pp. $115 (hardcover); $38.00 (paperback and eBook).",
+          "authors": [
+            "Brian DeMare"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10136",
+          "doi": "10.1017/jch.2026.10136",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10143",
+          "title": "Gendered Memories: An Imaginary Museum for Ding Ling and Chinese Female Revolutionary Martyrs. By Xian Wang. Ann Arbor: University of Michigan Press, 2025. 287 pp. $80 (cloth), $29.95 (paperback), Open Access (eBook).",
+          "authors": [
+            "Hung-Yok Ip"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10143",
+          "doi": "10.1017/jch.2026.10143",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10138",
+          "title": "Kingly Splendor: Court Art and Materiality in Han China. By Allison R. Miller. New York: Columbia University Press, 2021. xii + 348 pp. $65 (cloth), $64.99 (eBook).",
+          "authors": [
+            "Rebecca Robinson"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10138",
+          "doi": "10.1017/jch.2026.10138",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10119",
+          "title": "Money God Temples in Taiwan: Transcendence and Metaphysics in Chinese Religion. By Fabian Graham. Routledge Research on Taiwan Series. Abingdon: Taylor and Francis, 2025. 206 pp. $200 (cloth), $49.59 (eBook).",
+          "authors": [
+            "Michael E. Naparstek"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10119",
+          "doi": "10.1017/jch.2026.10119",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10156",
+          "title": "Playing with Plays: Drama and Early Modern Chinese Media Ecologies. By Yinghui Wu. Leiden; Boston: Brill, 2026. xii + 280 pp. €25.00 (*e-book) €109.00 (hardback).",
+          "authors": [
+            "Ming Tak Ted Hui"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10156",
+          "doi": "10.1017/jch.2026.10156",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10154",
+          "title": "Reinventing Examination and the State in Twentieth-Century China and Taiwan. By Shioon Chu. Cambridge and London: Harvard University Asia Center, 2025. 283 pp. $49.95 (hardcover).",
+          "authors": [
+            "Julia C. Strauss"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10154",
+          "doi": "10.1017/jch.2026.10154",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10147",
+          "title": "Religious Change in Post-Mao China: Toward a New Sociology of Religion. By Yanfei Sun. Chicago: University of Chicago Press, 2026. 320 pp. $115 (cloth), $32.50 (paper), $31.99 (eBook).",
+          "authors": [
+            "Anna Sun"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10147",
+          "doi": "10.1017/jch.2026.10147",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10106",
+          "title": "Remaking the Earth, Exhausting the People: The Burden of Conversation in Modern China. By Micah S. Muscolino. Seattle: University Press of Washington, 2025. 318 pp. $110 (cloth), $35 (paper).",
+          "authors": [
+            "Felix Wemheuer"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10106",
+          "doi": "10.1017/jch.2026.10106",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10152",
+          "title": "Revolutionary Natures: Grassroots Environmental Histories of China’s Mao Era. Edited by Micah Muscolino. Seattle: University of Washington Press, 2026. 332 pp. $110 (cloth), $35 (paper).",
+          "authors": [
+            "Mark Baker"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10152",
+          "doi": "10.1017/jch.2026.10152",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10127",
+          "title": "Sustaining Landscapes: Governance and Ecology in Chinese Visual Culture, 960–1368 CE. By Gerui Wang. Hong Kong: Hong Kong University Press, 2025. 220 pp. $56 (cloth).",
+          "authors": [
+            "Ruth Mostern"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10127",
+          "doi": "10.1017/jch.2026.10127",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10145",
+          "title": "Teaching and Transformation in Popular Confucian Literature of the Late Qing. Katherine L Alexander. Ann Arbor: University of Michigan Press, 2025. 261 pp. $100 (cloth), $34.95 (paper), eBook.",
+          "authors": [
+            "Peter Thilly"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10145",
+          "doi": "10.1017/jch.2026.10145",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10135",
+          "title": "The Dialogues of Confucius: The Complete Text. Translated, annotated, and introduced by Brian Bruya and Wenwen Li. Princeton: Princeton University Press, 2026. 616 pp. $45 (cloth), $45 (eBook).",
+          "authors": [
+            "Michael Hunter"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10135",
+          "doi": "10.1017/jch.2026.10135",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10142",
+          "title": "The Fall of the Tang: Gao Pian’s Trials of Allegiance. By Franciscus Verellen. Cambridge: Cambridge University Press, 2026. xxi + 335 pp. $130 (cloth or eBook).",
+          "authors": [
+            "David A. Graff"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10142",
+          "doi": "10.1017/jch.2026.10142",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10139",
+          "title": "The Many Faces of Anonymity: Portraitists of the Canton. By Winnie Wong. Chicago: University of Chicago Press, 2026. 288 pp. $50.00 (cloth), $54.99 (eBook), $54.55 (PDF), $12.50 (eBook, 45 days), $12.50 (PDF, 45 days).",
+          "authors": [
+            "Dawn Odell"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10139",
+          "doi": "10.1017/jch.2026.10139",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10128",
+          "title": "The Stage in the Temple: Ritual Opera in Village Shanxi. By David Johnson. Berkeley: University of California Press, 2022. 190 pp. $25 (paper), $24.95 (eBook).",
+          "authors": [
+            "Alia Goehr"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10128",
+          "doi": "10.1017/jch.2026.10128",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10146",
+          "title": "Transborder Fugitives, Extradition, and Political Crimes in Modern China. By Jenny Huangfu Day. New York: Cambridge University Press, 2026. 301 pp. $130 (cloth), $130 (eBook).",
+          "authors": [
+            "Xiaoqun Xu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10146",
+          "doi": "10.1017/jch.2026.10146",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10133",
+          "title": "Venice and the Mongols: The Eurasian Exchange that Transformed the Medieval World. By Nicola Di Cosmo & Lorenzo Pubblici. Princeton: Princeton University Press, 2026. 368 pp. $35.00/£30.00 (cloth, eBook)",
+          "authors": [
+            "Michael Hope"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10133",
+          "doi": "10.1017/jch.2026.10133",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10157",
+          "title": "Wading Barefoot through a Mountain Stream: The Travel Diaries of Xu Xiake (1587–1641). Edited by James Hargett. Seattle: University of Washington Press, 2026. 678 pp. $110 (cloth), $35 (paper).",
+          "authors": [
+            "Ihor Pidhainy"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10157",
+          "doi": "10.1017/jch.2026.10157",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 38,
+      "items": [
+        {
+          "id": "doi:10.1525/ca.2026.45.2.509",
+          "title": "Aristotle’s Tereus: Birds, Humans, and Theater in the History of Animals",
+          "authors": [
+            "Naomi Weiss"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.509",
+          "doi": "10.1525/ca.2026.45.2.509",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "In Book 8 of the History of Animals, Aristotle concludes his discussion of birds’ seasonal metamorphoses by quoting ten lines about the hoopoe from a tragedy. I show how this fragment—the longest poetic quotation in Aristotle’s extant biological works—is intricately related to his account of how birds change in form, color, and voice. I then propose that, through these verses, Aristotle activates a long poetic tradition of using birds, especially Tereus the hoopoe and Procne the nightingale, to explore questions of human ontology. This tradition is evident in Greek drama, where we can trace a conceptual line between Aristotle’s approach and not just Sophocles’ Tereus but also Aristophanes’ Birds and Euripides’ Helen. Finally, I explore the possibility that, in their focus on human as much as avian transformation, the verses about the hoopoe capture an essential part of Aristotle’s…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.45.2.445",
+          "title": "Jugurthine Silence",
+          "authors": [
+            "Daniel Sutton"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.445",
+          "doi": "10.1525/ca.2026.45.2.445",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This article argues that silence is a central theme in Sallust’s Bellum Iugurthinum. It explores the ways Sallust’s Jugurtha is characterized by his silences, the ways that Sallust silences Jugurtha within the narrative, and the ways that silence dominates Sallust’s understanding of what history is. The article links this motif of silence with Sallust’s triumviral context and with republican thought—both ancient and modern—on the role of language. It shows that Sallust’s Jugurtha offers a response to Ciceronian accounts of silence, which have deep similarities with Philip Pettit’s argument about “enfranchised silence.” Jugurtha models a defiant form of silence which disrupts republican discourse and demonstrates his power: what I call “Jugurthine silence.” It is this kind of defiant silence which Sallust is especially interested in, and—as becomes clearest in his descriptions of…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.45.2.307",
+          "title": "Lampreys and the Birth of Imperial Jurisdiction",
+          "authors": [
+            "Zachary Herz"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.307",
+          "doi": "10.1525/ca.2026.45.2.307",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Imperial authors frequently discuss an equestrian courtier of Augustus named Vedius Pollio, who enjoyed feeding his slaves to specially trained lampreys. This story persists over two centuries of Latin literature and often centers around Pollio’s interactions with Augustus, who prevented him from executing an enslaved child in this way and then razed Pollio’s house after his death. I argue that the Pollio story worked to explain or justify increasing supervision of elite households in the Augustan period, and in particular a swath of new legislation restricting enslavers’ autonomy. I compare this legislation to Augustus’ marriage laws, in order to demonstrate how Pollio might render an innovative jurisdictional scheme into something both morally correct and ambiguously traditional. At the same time, I engage with a more theoretical literature on legal pluralism to show how “nonlegal”…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.45.2.338",
+          "title": "Looking for Achates in the Roman Literary Imagination: An Enslaver’s Fiction in Vergil’s Aeneid",
+          "authors": [
+            "Christopher J. Londa"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.338",
+          "doi": "10.1525/ca.2026.45.2.338",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "The enigmatic figure of Achates in Vergil’s Aeneid becomes far more intelligible when viewed through the lens of Roman slavery. This paper argues that Achates instantiates the archetype of the “faithful slave” or “faithful freedman” in Vergil’s text. The paper connects Achates’s salient attributes—fidelity, omnipresence, invisibility, surrogacy, and isolation—to hallmarks of the “faithful slave or freedman” trope and to habits of thought endemic to Roman enslaving practices. This study of Achates illustrates how the mentalities of enslavement still inflect Roman literature even when its texts do not mark slavery as their subject.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.45.2.366",
+          "title": "Lucius’ Line of Flight: Molecularity, Becoming-Animal, and Interminability in Apuleius’ Metamorphoses",
+          "authors": [
+            "Brian Lush"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.366",
+          "doi": "10.1525/ca.2026.45.2.366",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This essay undertakes a non-teleological exploration of Lucius’ escapes, physical intensities, and transformations in Apuleius’ Metamorphoses informed by the theoretical collaboration of Gilles Deleuze and Felix Guattari. Combining a tactic of “following” with the “components of expression” of Kafka’s oeuvre, and drawing mainly upon the theoretical assemblage developed in Anti-Oedipus and A Thousand Plateaus, this reading first addresses Lucius’ emergent state of evasion and molecularity prior to his asinine metamorphosis. Attention then turns to Lucius’ becoming-animal, tracing his “line of flight” from established modes of social, linguistic, and physical organization, and attending in particular to the areas of eating, expression, running, and hurting as sites of physical intensity specific to Lucius’ unique human-asinine hybridity. Finally, this exploration of Metamorphoses moves to…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.45.2.421",
+          "title": "Metamorphic Rock: Ovid’s Lithosphere and the Speeds of Geohuman Time in the Metamorphoses",
+          "authors": [
+            "Francesca Martelli"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.421",
+          "doi": "10.1525/ca.2026.45.2.421",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Alongside the stories that Ovid’s Metamorphoses tells of humans turning into other kinds of living being, the poem also recounts tales of human transformation into the elemental matter of terrestrial life: water, earth and rock, air and fire. In this article, I discuss the significance of the tales of human metamorphosis into rock, and I argue that contemporary discourses of the Anthropocene can help us make sense of these stories. The Anthropocene names a geological era in which human technoscience has so thoroughly transformed the earth’s atmosphere as to become legible in its lithosphere, imprinting humanity on its geological strata. Ovid’s stories of human metamorphosis into rock and stone provide ready parables for the Anthropocene’s parsing of geohuman hybridization, and resonate especially powerfully with its account of the inconcinnities brought about by the co-imbrication of…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.45.2.269",
+          "title": "The Goddess of Silence: Revisiting the Ritual of Tacita Muta",
+          "authors": [
+            "Domenico Giordani"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.269",
+          "doi": "10.1525/ca.2026.45.2.269",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "In Ovid’s Fasti, Tacita Muta takes center stage in a ritual where women cast a silencing spell. Yet the ritual’s meaning and goals do not align with the foundation of her cult, traditionally attributed to Numa, or with its aition. Both rest on dominant values: the notion that women are naturally talkative and the expectation that they should stay silent. This paper contends that Tacita Muta’s silencing role in the ritual arises from the way a subaltern group—here, women—reworks the oppressive Numan cult and its myth into a folk magic practice. Through this, the female participants push back against male-dominated systems that shut them out of linguistic agency. By blending close textual analysis with insights from social history and anthropology, the paper aims to uncover underlying tensions in the text. Thus, it sheds light on the construction of mythical meaning and reveals competing…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1525/ca.2026.45.2.476",
+          "title": "“The Heroism of the Stuck”: Gender, Class, and Ambiguous Loss in the Odyssey",
+          "authors": [
+            "Erika L. Weiberg"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.45.2.476",
+          "doi": "10.1525/ca.2026.45.2.476",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "The Odyssey is a poem keenly attuned to the affective experiences of certain characters’ grief, ambiguous loss, endurance, and resilience. This article shows that the Odyssey represents Penelope’s affective “stuckedness” in the face of uncertain loss through its use of narrative and verbal repetition, interruptions, symbols, and similes. In addition, it demonstrates that the poem portrays Penelope’s strategy of waiting the suitors out in Books 18–21 as heroic and parallel to Odysseus’ heroic endurance and resilience. Anthropologist Ghassan Hage has argued that this discourse of “heroized stuckedness” in modern contexts is no neutral representation of affect but maintains political hierarchies and social structures. This article argues that the Odyssey’s depiction of Penelope’s heroized immobility and resilience likewise works to maintain both the patriarchal ideology of the poem and a…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1086/742803",
+          "title": "A Lover of Convention: Empedocles’ Naturalizing Account of Conventional Language",
+          "authors": [
+            "Leon Wash"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742803",
+          "doi": "10.1086/742803",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743284",
+          "title": "Alexandreia Troas in the Hellenistic Period: War, Finance, and Civic Identity",
+          "authors": [
+            "Christina DiFabio"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743284",
+          "doi": "10.1086/743284",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742298",
+          "title": "An Unknown Roman Temple in Cyprus? Reading the Architectural Fragments from Latsithkia (District Limassol, Cyprus)",
+          "authors": [
+            "Anna Urszula Kordas",
+            "Szymon Popławski",
+            "Monika Rekowska",
+            "Aleksandra Brzozowska-Jawornicka"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742298",
+          "doi": "10.1086/742298",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742787",
+          "title": "Aristophanes and the Persecution of Intellectuals in Classical Athens",
+          "authors": [
+            "D. David Williams"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742787",
+          "doi": "10.1086/742787",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742605",
+          "title": "Asking Different Questions: 3D Scanning and the Refinement of the Typological Method in Hadrianic Portraiture",
+          "authors": [
+            "Julia Lenaghan",
+            "Lee Ann Riccardi"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742605",
+          "doi": "10.1086/742605",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742796",
+          "title": "At the Dawn of History: The Late Pre-Islamic Age in South-Eastern Arabia",
+          "authors": [
+            "Guillaume Gernez"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742796",
+          "doi": "10.1086/742796",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742798",
+          "title": "Bir el Knissia at Carthage: A Martyrial Basilica Complex. Second and Final Report",
+          "authors": [
+            "Elizabeth Fentress"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742798",
+          "doi": "10.1086/742798",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743586",
+          "title": "Books Available for Review",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743586",
+          "doi": "10.1086/743586",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742273",
+          "title": "Castellaraccio di Monteverdi (Civitella Paganico, Grosseto): A Deserted Medieval Village of the Ardenghesca",
+          "authors": [
+            "Alessandro Sebastiani",
+            "Alessandro Carabia",
+            "Cleo Barbafiera",
+            "Massimo De Benetti",
+            "Marta De Pari",
+            "Matteo Penco",
+            "Luisa Russo",
+            "Alessandra Serra"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742273",
+          "doi": "10.1086/742273",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742797",
+          "title": "Contribution à l’épigraphie et à l’histoire de la Béotie hellénistique: De la destruction de Thèbes à la bataille de Pydna",
+          "authors": [
+            "Thierry Lucas"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742797",
+          "doi": "10.1086/742797",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743282",
+          "title": "Death and Burial Within the Ancient Levant (4500–550 BCE): Challenging the Normative",
+          "authors": [
+            "Ryan M. Seidemann"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743282",
+          "doi": "10.1086/743282",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742309",
+          "title": "Divus Hadrianus, Divus Constantius Chlorus, and the Apotheosis of Hercules: The Tondo Reliefs of the Arch of Constantine",
+          "authors": [
+            "Susan Wood"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742309",
+          "doi": "10.1086/742309",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743587",
+          "title": "Experiencing Childhood in Ancient Athens: Material Culture, Iconography, Burials, and Social Identity in the 9th to 4th Centuries BCE",
+          "authors": [
+            "Jenifer Neils"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743587",
+          "doi": "10.1086/743587",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/744316",
+          "title": "Front Cover",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744316",
+          "doi": "10.1086/744316",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/744050",
+          "title": "Front Cover",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744050",
+          "doi": "10.1086/744050",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742801",
+          "title": "Hatred and Its Uses: Plato and the Stoic Education of Aversion",
+          "authors": [
+            "Phillip Mitsis"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742801",
+          "doi": "10.1086/742801",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743283",
+          "title": "Intent on the Paleolithic: Papers in Honour of Prof. Dr. Wil Roebroeks",
+          "authors": [
+            "Metin I. Eren"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743283",
+          "doi": "10.1086/743283",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742795",
+          "title": "La necropoli di Strozzacapponi (Perugia – Corciano)",
+          "authors": [
+            "Alessandro Sebastiani"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742795",
+          "doi": "10.1086/742795",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742799",
+          "title": "Late Roman Portraits to the Fall of Rome: Constantine I to Romulus Augustulus (306–486). With a contribution by Charalambos Bakirtzis and Pelli Mastora: Mosaic Portraits in the Mausoleum of Constantine in the Rotunda of Thessaloniki",
+          "authors": [
+            "Rachel Catherine Patt"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742799",
+          "doi": "10.1086/742799",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743584",
+          "title": "Modern Etruscans: Close Encounters with a Distant Past",
+          "authors": [
+            "Sinclair W. Bell"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743584",
+          "doi": "10.1086/743584",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743425",
+          "title": "Mycenaeans in Messenia: Princes of Pylos, from Kalamata to Los Angeles and Athens",
+          "authors": [
+            "Sarah P. Morris"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743425",
+          "doi": "10.1086/743425",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742757",
+          "title": "Philosophical Wondering in Plato’s Symposium",
+          "authors": [
+            "Gabriel Richardson Lear"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742757",
+          "doi": "10.1086/742757",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742794",
+          "title": "Sacred Landscapes in Central Italy: Votive Deposits and Sanctuaries (400 BC–AD 400)",
+          "authors": [
+            "Hannah Smagh"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742794",
+          "doi": "10.1086/742794",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742755",
+          "title": "Shame and Moral Progress in Seneca’s Letters to Lucilius",
+          "authors": [
+            "Bart Van Wassenhove"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742755",
+          "doi": "10.1086/742755",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742198",
+          "title": "Shopping Local and Trusted Traders: Identifying Production Zones and Trade Routes of Northern Italian Terra Sigillata Using Similarity Indices",
+          "authors": [
+            "James Page"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742198",
+          "doi": "10.1086/742198",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742738",
+          "title": "Stoics on Epochē",
+          "authors": [
+            "Eric Brown"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742738",
+          "doi": "10.1086/742738",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742802",
+          "title": "The Metaphysical Temper and the Perils of Profanation: Thucydides’ Presentation of the Athenian Character and Plato’s Symposium",
+          "authors": [
+            "Tobias Joho"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742802",
+          "doi": "10.1086/742802",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103382",
+          "title": "VIEWING LATE ANTIQUITY THROUGH A NEW LENS - Carlos Machado / Rowan Munnery / Rebecca Sweetman (edd.), Lived Spaces in Late Antiquity. Pp. xii + 342, ills, maps. London and New York: Routledge, 2024. Cased, £125, US＄180. ISBN: 978-1-138-38530-6.",
+          "authors": [
+            "Antonio Lopez Garcia"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103382",
+          "doi": "10.1017/s0009840x26103382",
+          "published": "2026-09-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103485",
+          "title": "DOGS IN ROMAN BRITAIN - Robin Fleming, Thinking with Dogs in Roman Britain. Lived Experience, Inequality, and Ritual in a Roman Province. Pp. xvi + 277, b/w & colour ills, b/w & colour maps. Oxford: Oxford University Press, 2026. Cased, £35. ISBN: 978-0-19-893894-1.",
+          "authors": [
+            "Jason Lundock"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103485",
+          "doi": "10.1017/s0009840x26103485",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103412",
+          "title": "ROMAN PRIESTS AND THEIR INTERPRETERS - Alex A. Antoniou , Roman Priests from Republic to Empire. Values, Expectations, Representations. Pp. xviii + 326, ills. Oxford: Oxford University Press, 2025. Cased, £99. ISBN: 978-0-19-898369-9. - Jörg Rüpke , Studies on Roman Priests and Priesthoods. Fasti sacerdotum IV. (Potsdamer Altertumswissenschaftliche Beiträge 90.) Pp. 198. Stuttgart: Franz Steiner, 2026. Paper, €50. ISBN: 978-3-515-14012-6.",
+          "authors": [
+            "James B. Rives"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103412",
+          "doi": "10.1017/s0009840x26103412",
+          "published": "2026-09-29",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 30,
+      "items": [
+        {
+          "id": "doi:10.1017/irq.2026.10058",
+          "title": "FROM THE COLLECTIONS OF THE IRAQ MUSEUM: NEW UR III TABLETS PRIMARILY FROM THE UMMA REGION",
+          "authors": [
+            "Abather Rahi Saadoon",
+            "Noemi Borrelli",
+            "Maurizio Viano"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10058",
+          "doi": "10.1017/irq.2026.10058",
+          "published": "2026-10-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "The study provides the edition of fifteen tablets from the Iraq Museum, which are dated to the Ur III period. The provenience of the tablets has been established based on internal evidence, allowing to conclude that the majority of the texts come from the Umma region. The documents under consideration deal primarily with the administration of agriculture and the movement of associated by-products. The texts display interesting peculiarities, including the use of problematic date formulas, unorthographic spellings, and notably, the mention of toponyms so far unknown. We were able to determine that some of these tablets originated from a non-institutional setting. This setting was likely that of royal estates that functioned outside the constraints of the provincial administration – such as the estate of the Princess Šat-Eštar – a phenomenon that exemplifies the complexity of the economy…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/irq.2026.10053",
+          "title": "ANTIQUITIES DEALERS IN BAGHDAD AND CUNEIFORM TABLETS FROM KISH IN THE EARLY 20TH CENTURY",
+          "authors": [
+            "Nadia Ait Said-Ghanem"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10053",
+          "doi": "10.1017/irq.2026.10053",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "When Kish began to be excavated by the French archaeologist Henri de Genouillac in 1912, cuneiform tablets from Tell Uhaimir had already been in circulation on the antiquities market since 1910. Offers made by dealers in Baghdad and Paris in this period indicate that the site was being explored by local teams even before then. In an attempt to rebuild a timeline of the appearance of Kish artefacts on the antiquities market in the early 20th century, this article delves into the correspondence of the antiquities dealer Ibrahim Elias Gejou. It follows his offers of Kish tablets through letters currently held in three institutions, the British Museum, the Yale Babylonian Collection, and the Louvre Museum. The story of these artefacts’ dispersal between 1909 and 1935 highlights an understudied facet of explorations at Kish, and places the independent archaeological work of Iraqis at the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/irq.2026.10055",
+          "title": "THE FORGOTTEN WORKERS OF KISH: IRAQI ARCHAEOLOGICAL LABOUR IN EARLY 20 TH -CENTURY HILLAH",
+          "authors": [
+            "Eleanor Robson"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10055",
+          "doi": "10.1017/irq.2026.10055",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "In this article I explore the experience of excavation for Iraqi archaeological workers in the first decades of the twentieth century, using the site of Kish as a case study. I draw upon published and archival sources from the brief French-funded work at Kish in 1912 and the Oxford-Field Museum Expedition of 1923–33, situating them within an increasingly rich historiography of late Ottoman and Mandate Iraq. A key aim is simply to identify and acknowledge the central contribution of Iraqi labour to Assyriology and archaeology. But I also hope to contribute methodologically to the history of these disciplines in four interrelated ways. I foreground the structural violence embedded in labour relations between Western expedition leaders and Iraqi workers in colonial contexts, and their long-term repercussions. In particular, I reveal how archaeological labourers became the subjects of…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1086/742707",
+          "title": "A Grammar of the Hittite Language: Part I: Reference Grammar",
+          "authors": [
+            "Elisabeth Rieken"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742707",
+          "doi": "10.1086/742707",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743431",
+          "title": "Archaizing, Paradigmatic, Enigmatic – A Look at “Babylonian Ceremonial Script”",
+          "authors": [
+            "Klaus Wagensonner"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743431",
+          "doi": "10.1086/743431",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742821",
+          "title": "Armenians in the Byzantine Empire: Identity, Assimilation and Alienation from 867 to 1098",
+          "authors": [
+            "Stephen H. Rapp"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742821",
+          "doi": "10.1086/742821",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742936",
+          "title": "As Night Falls: Eighteenth-Century Ottoman Cities After Dark",
+          "authors": [
+            "İpek Hüner"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742936",
+          "doi": "10.1086/742936",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742968",
+          "title": "Beyond the Binary: Gender and Legal Personhood in Islamic Law",
+          "authors": [
+            "Tobias Scheunchen"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742968",
+          "doi": "10.1086/742968",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742488",
+          "title": "Byzantium: Economy, Society, Institutions 600–1100",
+          "authors": [
+            "John Haldon"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742488",
+          "doi": "10.1086/742488",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742933",
+          "title": "City of Culture 2600 bc: Early Mesopotamian History and Archaeology at Abu Salabikh",
+          "authors": [
+            "Emily Zeran"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742933",
+          "doi": "10.1086/742933",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742822",
+          "title": "Exploring the Kitáb-i-Aqdas: The Laws and Teachings of the Bahá’í Faith",
+          "authors": [
+            "John Walbridge"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742822",
+          "doi": "10.1086/742822",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743014",
+          "title": "Finding God in Nineveh: Mapping a Motif in Judean and Egyptian Literature",
+          "authors": [
+            "Joseph Cross"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743014",
+          "doi": "10.1086/743014",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/744211",
+          "title": "Front Cover",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/744211",
+          "doi": "10.1086/744211",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742863",
+          "title": "Handbook of Rasulid Yemen (13th–15th Centuries ce)",
+          "authors": [
+            "Daniel Mahoney"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742863",
+          "doi": "10.1086/742863",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743074",
+          "title": "Healthmaking in Ancient Egypt: The Social Determinants of Health at Deir el-Medina",
+          "authors": [
+            "Jonny Russell"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743074",
+          "doi": "10.1086/743074",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742634",
+          "title": "Inventing Laziness: The Culture of Productivity in Late Ottoman Society",
+          "authors": [
+            "Owen Green"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742634",
+          "doi": "10.1086/742634",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742825",
+          "title": "Islam, Literature and Society in Mongol Anatolia",
+          "authors": [
+            "Ahmet Karamustafa"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742825",
+          "doi": "10.1086/742825",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742758",
+          "title": "Living with the Law: Gender and Community among the Jews of Medieval Egypt",
+          "authors": [
+            "Phillip I. Lieberman"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742758",
+          "doi": "10.1086/742758",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742744",
+          "title": "Mechanisms of Social Dependency in the Early Islamic Empire",
+          "authors": [
+            "Elizabeth Urban"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742744",
+          "doi": "10.1086/742744",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742745",
+          "title": "Najrān en Arabie – La ville des 200 martyrs chrétiens : Histoire et archéologie antiques et médiévales",
+          "authors": [
+            "Peter Stein"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742745",
+          "doi": "10.1086/742745",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742969",
+          "title": "Royal Women at Ugarit: Reconceiving the House of the Father",
+          "authors": [
+            "Josué J. Justel"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742969",
+          "doi": "10.1086/742969",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742823",
+          "title": "Striving in the Path of God: Jihad and Martyrdom in Islamic Thought",
+          "authors": [
+            "David Cook"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742823",
+          "doi": "10.1086/742823",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742723",
+          "title": "The Archaeological Context of the Demotic–Aramaic Amherst Papyrus (“Papyrus Amherst 63”)",
+          "authors": [
+            "Kim Ryholt"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742723",
+          "doi": "10.1086/742723",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742824",
+          "title": "The Book of Disputation: A Mudejar Religious-Philosophical Treatise against Christians and Jews",
+          "authors": [
+            "Mohamad Ballan"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742824",
+          "doi": "10.1086/742824",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743177",
+          "title": "The Colors of Power: An Outline of Purple Dye Production in the Iron Age Levant",
+          "authors": [
+            "Golan Shalvi",
+            "Ayelet Gilboa"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743177",
+          "doi": "10.1086/743177",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/743149",
+          "title": "The Old Dongola Stela of Thutmose III",
+          "authors": [
+            "Dawid F. Wieczorek"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/743149",
+          "doi": "10.1086/743149",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742938",
+          "title": "The Order and Disorder of Communication: Pamphlets and Polemics in the Seventeenth-Century Ottoman Empire",
+          "authors": [
+            "Selim S. Kuru"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742938",
+          "doi": "10.1086/742938",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742935",
+          "title": "The Riddle of Ibn al-Zubayr’s Earliest Coinage, 681–683 CE",
+          "authors": [
+            "Mehdy Shaddel"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742935",
+          "doi": "10.1086/742935",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742633",
+          "title": "The naṣraptu (Crucible) and its Parts: An Investigation into Babylonian Divination and Archaeological Artifacts",
+          "authors": [
+            "Yoram Cohen",
+            "Yehonatan Hershkovitz"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742633",
+          "doi": "10.1086/742633",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742864",
+          "title": "Unfree Lives: Slaves at the Najahid and Rasulid Courts of Yemen",
+          "authors": [
+            "Daniel Mahoney"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742864",
+          "doi": "10.1086/742864",
+          "published": "2026-10-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "id": "2026-W05",
+  "type": "weekly",
+  "period": "2026-W05",
+  "range": {
+    "start": "2026-01-26",
+    "end": "2026-02-01"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 4,
+  "counts": {
+    "byField": {
+      "early-china": 1,
+      "classics": 1,
+      "assyriology": 2
+    },
+    "byLanguage": {
+      "en": 3,
+      "de": 1
+    },
+    "byType": {
+      "chapter": 1,
+      "article": 3
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 4 new items this week: 1 in Early China, 1 in Classics, 2 in Assyriology — 4 sources in 2 languages.",
+    "zh": "本週共收錄 4 條新動態：早期中國研究 1 條、希臘羅馬古典學 1 條、亞述學 2 條，涵蓋 4 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/9781009273831.005",
+      "title": "Concepts in Early Chinese Philosophy",
+      "authors": [
+        "Franklin Perkins"
+      ],
+      "type": "chapter",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009273831.005",
+      "doi": "10.1017/9781009273831.005",
+      "published": "2026-01-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "In early Chinese philosophy, the work done by concepts is not explained by appeal to abstract entities or mental representations but rather through the appropriate use of names. In this chapter, I attempt to follow the contours and coherence of early Chinese views centring on two key terms: míng 名 (names) and lèi 類 (categories/kinds). After introducing the key terms and general context, I develop a systematic account of names from the ‘Correcting Names’ chapter of the third-century BCE Confucian text the Xunzi . I then examine the more sceptical views found in the Zhuangzi . The last part of the chapter turns to debates about the proper categorization of things, particularly as they appear in later parts of the Mozi . Early Chinese discussions of the proper use of names tend to privilege social factors over epistemic ones, drawing attention to the ways in which concepts create social…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/phil-2024-0054",
+      "title": "Direkte und indirekte Überlieferung pferdemedizinischer Texte: Die Digesta artis mulomedicinalis des Vegetius und die Mulomedicina des Theodoricus Borgognoni",
+      "authors": [
+        "Lisa Sannicandro"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2024-0054",
+      "doi": "10.1515/phil-2024-0054",
+      "published": "2026-01-29",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Written after 1277, the Mulomedicina by the cleric and surgeon Theodoricus Borgognoni is a Medieval Latin treatise on equine medicine and plays an important role in the transmission of (late) ancient hippiatric knowledge in the Middle Ages. As a compilation of ancient and contemporary sources, it contains extensive excerpts from books 1 and 2 of the Digesta artis mulomedicinalis by Publius Vegetius Renatus (mid-5th century AD) and thus ensures a reliable indirect transmission of the late antique treatise, which in turn is a compilation of the Mulomedicina Chironis and Pelagonius’ Ars ueterinaria . Using a few examples, this article aims to show that the analysis of these excerpta contributes significantly to the clarification of loci critici in Vegetius’ text and that critical work on the indirect transmission can benefit from a comparison with the source.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/janeh-2025-0023",
+      "title": "Once Again on Bastam as the “Small City of Rusa”: Reassessing the Meaning and Function of URU.TUR in Urartian Epigraphy",
+      "authors": [
+        "Annarita Stefania Bonfanti",
+        "Roberto Dan"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern History",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/janeh-2025-0023",
+      "doi": "10.1515/janeh-2025-0023",
+      "published": "2026-01-26",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This article examines the Urartian expression URU.TUR, attested only under Rusa, son of Argišti. Traditionally identified with the fortress of Bastam, the formula is shown here to designate a separate royal estate, m Rusa=i URU.TUR, founded opposite the citadel. The decisive evidence comes from the newly discovered Aq Chay Dam inscription, which describes Rusa’s foundation of a settlement with orchards and vineyards “in front of the fortress”. Philological analysis underscores the difference between dynastic toponyms in - ḫinili , which institutionalize kingship, and the simple genitive of m Rusa=i URU.TUR, which emphasizes personal possession and agency. Comparison with the Neo-Assyrian formula URU MEŠ TUR MEŠ , used from Sennacherib onward for dependent settlements, suggests that Urartian scribes creatively adapted an Assyrian model into a singular monumental toponym. This…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janeh"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1080/00758914.2025.2603021",
+      "title": "Empire and Excavation: Critical Perspectives on Archaeology in British-Period Cyprus, 1878–1960",
+      "authors": [
+        "Georgia Andreou"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2025.2603021",
+      "doi": "10.1080/00758914.2025.2603021",
+      "published": "2026-01-26",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/9781009273831.005",
+          "title": "Concepts in Early Chinese Philosophy",
+          "authors": [
+            "Franklin Perkins"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009273831.005",
+          "doi": "10.1017/9781009273831.005",
+          "published": "2026-01-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "In early Chinese philosophy, the work done by concepts is not explained by appeal to abstract entities or mental representations but rather through the appropriate use of names. In this chapter, I attempt to follow the contours and coherence of early Chinese views centring on two key terms: míng 名 (names) and lèi 類 (categories/kinds). After introducing the key terms and general context, I develop a systematic account of names from the ‘Correcting Names’ chapter of the third-century BCE Confucian text the Xunzi . I then examine the more sceptical views found in the Zhuangzi . The last part of the chapter turns to debates about the proper categorization of things, particularly as they appear in later parts of the Mozi . Early Chinese discussions of the proper use of names tend to privilege social factors over epistemic ones, drawing attention to the ways in which concepts create social…",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1515/phil-2024-0054",
+          "title": "Direkte und indirekte Überlieferung pferdemedizinischer Texte: Die Digesta artis mulomedicinalis des Vegetius und die Mulomedicina des Theodoricus Borgognoni",
+          "authors": [
+            "Lisa Sannicandro"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2024-0054",
+          "doi": "10.1515/phil-2024-0054",
+          "published": "2026-01-29",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Written after 1277, the Mulomedicina by the cleric and surgeon Theodoricus Borgognoni is a Medieval Latin treatise on equine medicine and plays an important role in the transmission of (late) ancient hippiatric knowledge in the Middle Ages. As a compilation of ancient and contemporary sources, it contains extensive excerpts from books 1 and 2 of the Digesta artis mulomedicinalis by Publius Vegetius Renatus (mid-5th century AD) and thus ensures a reliable indirect transmission of the late antique treatise, which in turn is a compilation of the Mulomedicina Chironis and Pelagonius’ Ars ueterinaria . Using a few examples, this article aims to show that the analysis of these excerpta contributes significantly to the clarification of loci critici in Vegetius’ text and that critical work on the indirect transmission can benefit from a comparison with the source.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1515/janeh-2025-0023",
+          "title": "Once Again on Bastam as the “Small City of Rusa”: Reassessing the Meaning and Function of URU.TUR in Urartian Epigraphy",
+          "authors": [
+            "Annarita Stefania Bonfanti",
+            "Roberto Dan"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern History",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/janeh-2025-0023",
+          "doi": "10.1515/janeh-2025-0023",
+          "published": "2026-01-26",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article examines the Urartian expression URU.TUR, attested only under Rusa, son of Argišti. Traditionally identified with the fortress of Bastam, the formula is shown here to designate a separate royal estate, m Rusa=i URU.TUR, founded opposite the citadel. The decisive evidence comes from the newly discovered Aq Chay Dam inscription, which describes Rusa’s foundation of a settlement with orchards and vineyards “in front of the fortress”. Philological analysis underscores the difference between dynastic toponyms in - ḫinili , which institutionalize kingship, and the simple genitive of m Rusa=i URU.TUR, which emphasizes personal possession and agency. Comparison with the Neo-Assyrian formula URU MEŠ TUR MEŠ , used from Sennacherib onward for dependent settlements, suggests that Urartian scribes creatively adapted an Assyrian model into a singular monumental toponym. This…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janeh"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1080/00758914.2025.2603021",
+          "title": "Empire and Excavation: Critical Perspectives on Archaeology in British-Period Cyprus, 1878–1960",
+          "authors": [
+            "Georgia Andreou"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2025.2603021",
+          "doi": "10.1080/00758914.2025.2603021",
+          "published": "2026-01-26",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

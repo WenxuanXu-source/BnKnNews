@@ -1,0 +1,194 @@
+# Wenxuan Xu's Academic News
+
+A static, dependency-free digest of new work in **Early China studies**, **Greek and Roman Classics**, and **Assyriology**.
+
+- Site: <https://news.wenxuanxu.uk>
+- Main site: <https://www.wenxuanxu.uk>
+- Feed: [`feed.xml`](feed.xml)
+- Data index: [`data/manifest.json`](data/manifest.json)
+
+The daily scan collects metadata from journals, indexes, repositories and scholarly feeds, normalises and de-duplicates it, and writes weekly and monthly reports. The site reads the JSON directly in the browser; there is no database, no framework and no build step.
+
+## How it works
+
+```
+sources.json ──► adapters ──► normalise ──► merge/dedupe ──► month buckets
+                                                               │
+                                     ┌─────────────────────────┴──────────┐
+                                     ▼                                    ▼
+                              weekly/monthly reports                 feed.xml
+                                     │                                    │
+                                     └────────────► manifest.json ◄───────┘
+                                                         │
+                                                    static site
+```
+
+1. **Collect.** Each enabled source is queried through its best interface:
+   - `crossref` — journal ISSNs, articles and reviews.
+   - `openalex` — books, chapters, dissertations, multilingual title/abstract searches.
+   - `hal` — French scholarship.
+   - `rss` — feeds (e.g. 先秦史研究室).
+   - `html-table`, `html-cards`, `html-links` — small curated listings (e.g. 复旦大学出土文献与古文字研究中心, BMCR).
+2. **Normalise.** One item shape for every record: stable ID, title, authors, type, fields, language, venue, DOI/URL, publication date, `firstSeen`, summary, source IDs, score.
+3. **Merge.** DOI-first identity, then URL/title hash. Duplicates are merged; the earliest publication date and first observation are kept.
+4. **Report.** Items are bucketed by ISO week and calendar month. Reports contain bilingual leads, counts by field/language/type, highlights and field sections.
+5. **Publish.** `scripts/run.mjs` writes `data/` and `feed.xml`; GitHub Actions commits them only when content changes.
+
+Writes are content-stable: items have no mutable `updated` timestamp, month files use the newest `firstSeen`, and reports are only rewritten when their stable content changes. This avoids daily empty commits.
+
+## Repository layout
+
+```
+index.html                 latest stream, stats, current weekly card
+weekly.html monthly.html   report archives by year
+report.html?type=&id=      single weekly/monthly report
+sources.html               source registry
+about.html 404.html
+assets/css/site.css        flat editorial theme, dark/light
+assets/js/i18n.js          EN / Traditional Chinese strings
+assets/js/site.js          data loading and rendering
+assets/favicon/            icon set shared with the main site
+data/sources.json          field definitions + source registry
+data/items/YYYY-MM.json    item buckets by month
+data/reports/weekly/       YYYY-Www.json snapshots
+data/reports/monthly/      YYYY-MM.json snapshots
+data/manifest.json         counts, month index, report index
+feed.xml                   RSS 2.0, latest 80 items
+scripts/                   ingestion, reporting, local server
+tests/                     unit tests (node:test)
+.github/workflows/         daily digest workflow
+CNAME                      news.wenxuanxu.uk
+```
+
+## Data schema
+
+An item:
+
+```json
+{
+  "id": "doi:10.1017/s0009840x26103874",
+  "title": "A Guide to Roman Towns in Britain",
+  "authors": ["Sadie Watson"],
+  "type": "review",
+  "fields": ["classics"],
+  "language": "en",
+  "languages": ["en"],
+  "venue": "The Classical Review",
+  "publisher": "Cambridge University Press (CUP)",
+  "url": "https://doi.org/10.1017/s0009840x26103874",
+  "doi": "10.1017/s0009840x26103874",
+  "published": "2026-11-30",
+  "firstSeen": "2026-11-30T17:41:44.270Z",
+  "summary": "",
+  "tags": ["journal"],
+  "sourceIds": ["classical-review"],
+  "weight": 3,
+  "score": 56
+}
+```
+
+A month file:
+
+```json
+{ "month": "2026-11", "updated": "2026-11-30T17:41:44.270Z", "count": 119, "items": [] }
+```
+
+A report:
+
+```json
+{
+  "id": "2026-W48",
+  "type": "weekly",
+  "period": "2026-W48",
+  "range": { "start": "2026-11-23", "end": "2026-11-29" },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 47,
+  "counts": { "byField": {}, "byLanguage": {}, "byType": {} },
+  "lead": { "en": "…", "zh": "…" },
+  "summary": null,
+  "highlights": [],
+  "sections": []
+}
+```
+
+`summary` is filled only when an optional summariser is configured. `generated` and `summary` are excluded when deciding whether a report has changed.
+
+## Local commands
+
+Requires Node 20 or newer. No `npm install` is needed.
+
+```bash
+node scripts/run.mjs              # scan, merge, reports, feed, manifest
+node scripts/sniff.mjs            # scan only
+node scripts/report.mjs           # rebuild reports/feed from stored items
+node scripts/check-sources.mjs    # validate sources without writing
+node scripts/serve.mjs            # preview at http://localhost:4173
+node --test                       # unit tests
+```
+
+Useful flags and environment variables:
+
+```bash
+node scripts/sniff.mjs --only=early-china,bmcr --dry-run
+node scripts/check-sources.mjs --field=assyriology
+PORT=5000 node scripts/serve.mjs
+
+CONTACT_EMAIL=bunkenjo@gmail.com   # Crossref/OpenAlex polite pool
+OPENALEX_API_KEY=...               # optional, raises OpenAlex limits
+SNIFF_DELAY_MS=150                 # delay between requests
+OPENAI_API_KEY=...                 # enables optional report summaries
+OPENAI_BASE_URL=...                # OpenAI-compatible endpoint
+OPENAI_MODEL=...                   # model name
+```
+
+## Adding a source
+
+Append an object to `sources` in [`data/sources.json`](data/sources.json). Minimal examples:
+
+```json
+{
+  "id": "toung-pao",
+  "name": "T'oung Pao",
+  "field": "early-china",
+  "language": "en",
+  "type": "crossref",
+  "issn": "0082-5433",
+  "defaultType": "article",
+  "lookbackDays": 365,
+  "weight": 3,
+  "enabled": true
+}
+```
+
+```json
+{
+  "id": "oa-de-classics",
+  "name": "OpenAlex · German Classics",
+  "field": "classics",
+  "language": "de",
+  "type": "openalex",
+  "query": "klassische Philologie",
+  "searchMode": "title_abstract",
+  "lookbackDays": 365,
+  "perPage": 10,
+  "weight": 2,
+  "enabled": true
+}
+```
+
+For HTML listings, `html-table` takes `titleCell`/`dateCell`; `html-cards` takes `blockSplit`, `linkPattern`, `datePattern`; `html-links` takes `linkPattern`, optional `titlePattern`, and `datePattern`. Undated entries are skipped. Run `node scripts/check-sources.mjs --only=<id>` before enabling a new source.
+
+Sources publishing preprints, generic repository copies or machine-generated content are excluded through blocklists in `scripts/lib/adapters.mjs`.
+
+## Deployment
+
+1. Push this folder as its own repository (or to a `docs/`-style root used by Pages).
+2. In **Settings → Pages**, deploy from the repository root.
+3. The included `CNAME` points the site at `news.wenxuanxu.uk`; add the usual DNS records for the apex/subdomain.
+4. Enable Actions. `.github/workflows/digest.yml` runs daily at `21:30 UTC`, executes the tests, scans sources, and commits only changed `data/` and `feed.xml` files.
+
+Optional repository secrets: `CONTACT_EMAIL`, `OPENALEX_API_KEY`, `OPENAI_API_KEY`, `OPENAI_BASE_URL`, `OPENAI_MODEL`.
+
+## Design notes
+
+The plaque, icon and palette follow the main site at a plainer register: local serif and mono faces, one accent colour, one colour per field, dark and light themes, English and Traditional Chinese. There are no external fonts, trackers or cookies. Metadata is linked, never mirrored.

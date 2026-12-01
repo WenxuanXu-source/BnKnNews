@@ -1,0 +1,1002 @@
+{
+  "id": "2026-W34",
+  "type": "weekly",
+  "period": "2026-W34",
+  "range": {
+    "start": "2026-08-17",
+    "end": "2026-08-23"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 25,
+  "counts": {
+    "byField": {
+      "early-china": 13,
+      "assyriology": 11,
+      "classics": 1
+    },
+    "byLanguage": {
+      "en": 14,
+      "de": 11
+    },
+    "byType": {
+      "thesis": 1,
+      "article": 22,
+      "chapter": 2
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 25 new items this week: 13 in Early China, 1 in Classics, 11 in Assyriology — 6 sources in 2 languages.",
+    "zh": "本週共收錄 25 條新動態：早期中國研究 13 條、希臘羅馬古典學 1 條、亞述學 11 條，涵蓋 6 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1163/15685322-11203001",
+      "title": "Governing through Local Tongues: Frontier Administration and “Barbarian” Management in Early Imperial South China",
+      "authors": [
+        "Yifan Zheng"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "T'oung Pao",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685322-11203001",
+      "doi": "10.1163/15685322-11203001",
+      "published": "2026-08-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Governance in the southern frontier of early imperial China was not a simply the transplantation of a northern template, but an ongoing practice of “translation” across speech, tax and labor obligations, and social status. This article examines a judicial dossier preserved among the Zoumalou Western Han manuscripts excavated from Changsha, to reveal how the early empire governed populations labeled “Man-Yi” through local speech and differentiated institutional arrangements. Building on existing studies and focusing on two interpreters, the article brings Chu speech, commuted obligations, and judicial writing into a single analytical framework. It argues that “translation” was not merely a technique of linguistic communication, but also part of a mechanism of administrative legibility through which empire made difference recordable, taxable, and traceable. By reconstructing the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "toung-pao"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/phil-2025-0018",
+      "title": "The Olive Oil Comparison in Plato’s Theaetetus 144b2‒6",
+      "authors": [
+        "Nathasja Roggo-van Luijn",
+        "Anna Pavani"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2025-0018",
+      "doi": "10.1515/phil-2025-0018",
+      "published": "2026-08-18",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3003",
+      "title": "A New Look at the Ritual of Palliya (CTH 475)",
+      "authors": [
+        "Gary Beckman"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3003",
+      "doi": "10.1515/aofo-2026-3003",
+      "published": "2026-08-18",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract A new edition of a ritual performed for the Storm-god Teššup by King Palliya of Kizzuwatna (later Classical Cilicia), certainly one of the compositions comprising the wave of Hurro-Luwian influence from this region on the Hittite royal cult early in the New Kingdom. The verbs in the beginning of the text are in the preterite tense, which befits the description of the past actions of Palliya, but soon they shift into the present-future in setting forth the prescriptive rite to be performed in Hatti.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685322-11203009",
+      "title": "Patterns of Governance: Xu Kai’s Philosophical Philology in Tenth-Century China",
+      "authors": [
+        "Rickard Gustavsson"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "T'oung Pao",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685322-11203009",
+      "doi": "10.1163/15685322-11203009",
+      "published": "2026-08-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article examines the Shuowen jiezi xizhuan 說文解字繫傳 by the Southern Tang official Xu Kai 徐鍇 (920–974) to show how tenth-century philological inquiry evolved into a form of philosophical philology—a sustained reflection on the relationship between language and Confucian thought. Situating this method within the philological tradition, the article argues that Xu Kai developed his approach in critical response to lexicographic trends since the Han and as part of a broader revival of antiquarian interest in ancient scripts ( guwen 古文) during the tenth century. Focusing on the Cuozong 錯綜 chapter, the article shows how Xu Kai systematically links character structure to models of governance, ethical norms, and cosmic principles. This culminates in a vision of ideal governance grounded in cosmic alignment, moral rectitude, and institutional order—all expressed through the script…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "toung-pao"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1163/15685322-11203008",
+      "title": "Reading the Most Difficult Text of All Time: Obscurity in the Chinese Literary Tradition and the Legacy of Fan Zongshi’s Garden of the Jiang Governor’s Residence",
+      "authors": [
+        "Nathan Vedal"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "T'oung Pao",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685322-11203008",
+      "doi": "10.1163/15685322-11203008",
+      "published": "2026-08-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article examines the reception of a Tang prose piece widely held to be indecipherable: Fan Zongshi’s Garden of the Jiang Governor’s Residence . Despite its perceived unreadability, the text continued to circulate and attract critical attention for centuries. The glorification of this work among late Ming proponents of idiosyncratic writing, as well as among text critical Qing philologists, highlights the rise of “obscurity” ( se 澀) as a literary value and an analytical category, and reveals a connection between the literary culture of late Ming and the philological scholarship of mid Qing.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "toung-pao"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1163/15685322-11203003",
+      "title": "Rethinking Middle-Period Huaben Stories: Miscellanies and Literary Sightseeing",
+      "authors": [
+        "Xiaoqiao Ling"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "T'oung Pao",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685322-11203003",
+      "doi": "10.1163/15685322-11203003",
+      "published": "2026-08-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article investigates late sixteenth-century miscellanies that juxtapose texts of diverse literary forms with lengthy romantic classical tales across upper and lower panels on the page. Sharing extensive intertextuality with a tight-knit Jiangnan-based textual community, these miscellanies fostered a spatial, immersive reading experience akin to sightseeing. Literary encounters with textual segments across registers and throughout the volume reveal a generative potential, offering insight into the textual dynamics that shaped mid-sixteenth-century huaben stories before their incorporation into early seventeenth-century literati collections by Feng Menglong and Ling Mengchu. These late Ming miscellanies thus provide a valuable lens for understanding the productive possibilities of leisurely reading among Jiangnan men of letters.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "toung-pao"
+      ],
+      "weight": 3,
+      "score": 49
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 13,
+      "items": [
+        {
+          "id": "doi:10.5282/edoc.37553",
+          "title": "Research on early transmitted texts and excavated documents in Chinese classical studies",
+          "authors": [
+            "Sutong Hao"
+          ],
+          "type": "thesis",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Electronic Theses of LMU Munich (Ludwig-Maximilians-Universität München)",
+          "publisher": "Ludwig-Maximilians-Universität München",
+          "url": "https://doi.org/10.5282/edoc.37553",
+          "doi": "10.5282/edoc.37553",
+          "published": "2026-08-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This book is a dissertation submitted to Ludwig-Maximilians-Universität München, which is dedicated to an in-depth research on early transmitted texts and excavated documents in Chinese Classical Studies. Chapter I discusses that among the ancient and enduring civilizations of the East and West, the classical traditions of China and Europe stand out as preeminent representatives. However, the challenges currently facing both Western and Chinese classical studies require us to undertake two significant tasks: first, we must modernize classical scholarship and restore genuine connections between the modern world and classical traditions; and second, we must decisively move beyond Eurocentric biases and foster a cross-epochal and cross-cultural dialogue between Chinese and Western classical traditions, in order to design a new paradigm for global classical studies. In the context of…",
+          "tags": [
+            "openalex",
+            "dissertation"
+          ],
+          "sourceIds": [
+            "oa-early-china-manuscripts"
+          ],
+          "weight": 2,
+          "score": 37
+        },
+        {
+          "id": "doi:10.1163/15685322-11203001",
+          "title": "Governing through Local Tongues: Frontier Administration and “Barbarian” Management in Early Imperial South China",
+          "authors": [
+            "Yifan Zheng"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203001",
+          "doi": "10.1163/15685322-11203001",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Governance in the southern frontier of early imperial China was not a simply the transplantation of a northern template, but an ongoing practice of “translation” across speech, tax and labor obligations, and social status. This article examines a judicial dossier preserved among the Zoumalou Western Han manuscripts excavated from Changsha, to reveal how the early empire governed populations labeled “Man-Yi” through local speech and differentiated institutional arrangements. Building on existing studies and focusing on two interpreters, the article brings Chu speech, commuted obligations, and judicial writing into a single analytical framework. It argues that “translation” was not merely a technique of linguistic communication, but also part of a mechanism of administrative legibility through which empire made difference recordable, taxable, and traceable. By reconstructing the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11203009",
+          "title": "Patterns of Governance: Xu Kai’s Philosophical Philology in Tenth-Century China",
+          "authors": [
+            "Rickard Gustavsson"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203009",
+          "doi": "10.1163/15685322-11203009",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines the Shuowen jiezi xizhuan 說文解字繫傳 by the Southern Tang official Xu Kai 徐鍇 (920–974) to show how tenth-century philological inquiry evolved into a form of philosophical philology—a sustained reflection on the relationship between language and Confucian thought. Situating this method within the philological tradition, the article argues that Xu Kai developed his approach in critical response to lexicographic trends since the Han and as part of a broader revival of antiquarian interest in ancient scripts ( guwen 古文) during the tenth century. Focusing on the Cuozong 錯綜 chapter, the article shows how Xu Kai systematically links character structure to models of governance, ethical norms, and cosmic principles. This culminates in a vision of ideal governance grounded in cosmic alignment, moral rectitude, and institutional order—all expressed through the script…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11203008",
+          "title": "Reading the Most Difficult Text of All Time: Obscurity in the Chinese Literary Tradition and the Legacy of Fan Zongshi’s Garden of the Jiang Governor’s Residence",
+          "authors": [
+            "Nathan Vedal"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203008",
+          "doi": "10.1163/15685322-11203008",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines the reception of a Tang prose piece widely held to be indecipherable: Fan Zongshi’s Garden of the Jiang Governor’s Residence . Despite its perceived unreadability, the text continued to circulate and attract critical attention for centuries. The glorification of this work among late Ming proponents of idiosyncratic writing, as well as among text critical Qing philologists, highlights the rise of “obscurity” ( se 澀) as a literary value and an analytical category, and reveals a connection between the literary culture of late Ming and the philological scholarship of mid Qing.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11203003",
+          "title": "Rethinking Middle-Period Huaben Stories: Miscellanies and Literary Sightseeing",
+          "authors": [
+            "Xiaoqiao Ling"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203003",
+          "doi": "10.1163/15685322-11203003",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article investigates late sixteenth-century miscellanies that juxtapose texts of diverse literary forms with lengthy romantic classical tales across upper and lower panels on the page. Sharing extensive intertextuality with a tight-knit Jiangnan-based textual community, these miscellanies fostered a spatial, immersive reading experience akin to sightseeing. Literary encounters with textual segments across registers and throughout the volume reveal a generative potential, offering insight into the textual dynamics that shaped mid-sixteenth-century huaben stories before their incorporation into early seventeenth-century literati collections by Feng Menglong and Ling Mengchu. These late Ming miscellanies thus provide a valuable lens for understanding the productive possibilities of leisurely reading among Jiangnan men of letters.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11203002",
+          "title": "The Musical Performance of Gentlemanly (shi 士) Identities in Tenth–Fourteenth Century China",
+          "authors": [
+            "Zach Berge-Becker"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203002",
+          "doi": "10.1163/15685322-11203002",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In tenth–fourteenth century China, music makers ranged from stigmatized low-status occupational practitioners like artisans ( gong 工) and entertainers ( lingren 伶人) to the high-status, cultured gentlemen ( shi 士) who stigmatized them. Historians generally understand these groups as existing at opposing ends of the social hierarchy, readily distinguished by their distinct lives and livelihoods. However, these social and symbolic boundaries were not so clear-cut: some men labeled gentlemen earned their living through musical performance; some men categorized as artisans and entertainers were conversant in the classics and adhered to gentlemanly norms; some music makers were accepted as gentlemen by certain observers but not others. This article examines how music makers deployed repertoires of norms, behaviors, objects, and worldviews to signal gentlemanly identities to others,…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11203010",
+          "title": "The Retired Kingship in Đại Việt during the Trần Dynasty (1226–1400)",
+          "authors": [
+            "Vĩ An Lư"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203010",
+          "doi": "10.1163/15685322-11203010",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The retired kingship of the Trần dynasty (1226–1400) was a unique phenomenon in the history of Đại Việt. Over the course of 175 years and thirteen reigns, eight kings abdicated the throne yet continued to rule concurrently with their successors. This system of retired kingship lasted for a total of 110 years, representing more than two-thirds of the dynasty’s duration. Under this arrangement, Trần kings often abdicated early, transferring the throne to a successor while taking the title of retired king. Despite relinquishing the throne, they retained nearly absolute power and continued to make all major decisions for the royal court. In contrast, successor kings served largely as nominal rulers, acting as apprentice monarchs under the direction of the retired king. The coexistence of two rulers—the senior (retired) king and the successor (reigning) king—highlights the dual…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11203004",
+          "title": "Dictionary of Taoist Internal Alchemy, by Fabrizio Pregadio",
+          "authors": [
+            "Catherine Despeux"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203004",
+          "doi": "10.1163/15685322-11203004",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.4324/9781003677505-15",
+          "title": "Education and disinformation in early Chinese thought",
+          "authors": [
+            "Scott Cook"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Routledge eBooks",
+          "publisher": "Routledge",
+          "url": "https://doi.org/10.4324/9781003677505-15",
+          "doi": "10.4324/9781003677505-15",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "A variety of ancient adages oft quoted in Warring States philosophical texts have it that “a multitude of mouths can melt even bronze” 眾口鑠金, and “several people alone can manifest a [non-existent] tiger” 三人成虎. While we now live in an age in which disinformation, aided by modern social media and artificial intelligence, is particularly severe, the problem of disinformation itself has been with us for as long as society has existed, and the question of how to combat it was certainly on the minds of Warring States philosophers. These thinkers identified the locus of susceptibility to disinformation in the tendency for us to become blinded by “having things we value externally” 外有所重, in the form of prejudices, aversions, and other sources of preoccupation. With this in mind, they sought ways to educate people to overcome such preoccupations and achieve greater clarity through the…",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685322-11203007",
+          "title": "L’écriture comme acte politique dans la Chine du XIe siècle : Le concours de 1057, by Rong Hengying",
+          "authors": [
+            "Alain Arrault"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203007",
+          "doi": "10.1163/15685322-11203007",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685322-11203005",
+          "title": "Place and Performance in Ancient Greece, Rome, and China, by Hans Beck and Griet Vankeerberghen (eds.)",
+          "authors": [
+            "Alexander Beecroft"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203005",
+          "doi": "10.1163/15685322-11203005",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685322-11203006",
+          "title": "The Confucius Chronicles: A Guide to the Texts That Made the Legend, by Wai-yee Li (tr. and ed.)",
+          "authors": [
+            "Paul R. Goldin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11203006",
+          "doi": "10.1163/15685322-11203006",
+          "published": "2026-08-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1007/978-3-032-24692-9_5",
+          "title": "Emotions as Webs of Connectivity in Early China",
+          "authors": [
+            "Curie Virág"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The New Antiquity",
+          "publisher": "",
+          "url": "https://doi.org/10.1007/978-3-032-24692-9_5",
+          "doi": "10.1007/978-3-032-24692-9_5",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1515/phil-2025-0018",
+          "title": "The Olive Oil Comparison in Plato’s Theaetetus 144b2‒6",
+          "authors": [
+            "Nathasja Roggo-van Luijn",
+            "Anna Pavani"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0018",
+          "doi": "10.1515/phil-2025-0018",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 11,
+      "items": [
+        {
+          "id": "doi:10.1515/aofo-2026-3003",
+          "title": "A New Look at the Ritual of Palliya (CTH 475)",
+          "authors": [
+            "Gary Beckman"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-3003",
+          "doi": "10.1515/aofo-2026-3003",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract A new edition of a ritual performed for the Storm-god Teššup by King Palliya of Kizzuwatna (later Classical Cilicia), certainly one of the compositions comprising the wave of Hurro-Luwian influence from this region on the Hittite royal cult early in the New Kingdom. The verbs in the beginning of the text are in the preterite tense, which befits the description of the past actions of Palliya, but soon they shift into the present-future in setting forth the prescriptive rite to be performed in Hatti.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-3007",
+          "title": "Another Failed Reform?",
+          "authors": [
+            "Marta Pallavidini"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-3007",
+          "doi": "10.1515/aofo-2026-3007",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract The Hittite Law Collection has seen multiple editions and extensive scholarly analysis. Of the 29 manuscripts in the series “if a man,” one – KBo. 6.4 (CTH 291.III) – conveys a text that markedly diverges from the others. The document referred to as Parallel Text (PT) comprises roughly 50 paragraphs that closely align with the Standard Text of the Law Collection. However, the Parallel Text has notable discrepancies in substance, and certain aspects indicating that it is an expansion of the Standard Text can be discerned. This study intends to examine the similarities and contrasts between the Standard Text and the Parallel Text, while also highlighting the distinctive features of the latter. I will specifically address whether the text signifies an unsuccessful reform and examine the reasons for its failure. Additionally, I will contemplate the purpose(s) and provenance of the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-3006",
+          "title": "Joins and Additions to the Hittite Corpus (I)",
+          "authors": [
+            "Adam Kryszeń"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-3006",
+          "doi": "10.1515/aofo-2026-3006",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract The paper offers new joins and additions to the Hittite festival corpus. The proposed joins concern celebrations across the Hittite calendar year, from the festival of the month (CTH 591), through the autumn nuntarriyašḫa- festival (CTH 626), the spring an.daḫ.šum festival (CTH 608) to the spring and autumn festival in Zippalanda (CTH 592). In each case, the transliteration, and a photomontage of the joined fragments are provided. Additionally, the context and the attribution of the fragments to a particular composition is discussed.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-3005",
+          "title": "Lighting Up the Deity",
+          "authors": [
+            "Clement Hazan",
+            "Amir Gilan"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-3005",
+          "doi": "10.1515/aofo-2026-3005",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This essay examines the use of red wool combined with scented oil in Hittite evocation rituals. Building on Haas’s earlier work, it proposes that the wool was soaked in oil to enhance its sheen, a process that, within the framework of analogical magic, served to intensify the gods’ radiance and thereby revitalize them. It further argues that this rutilant piece of wool should be identified with another key device used in evocation rituals, the uliḫi- , which would have been attached to the head of the divine image, manifesting the radiant aura of the newly “activated” deity. Finally, the essay considers the broader role of radiance in Hittite religion, offering a new perspective on the use of red wool and scented oil in Hittite rituals.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-2002",
+          "title": "New Texts Relating to Ur-Šulpaʾe, a Lionkeeper",
+          "authors": [
+            "Wafaa Hadi Zwaid"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-2002",
+          "doi": "10.1515/aofo-2026-2002",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article studies four previously unpublished Ur III administrative texts from the Iri-Saĝrig province that were confiscated and are now preserved in the Iraq Museum, Baghdad. The texts record rations of meat (carcasses of oxen and sheep) as fodder for lions, bread, and soup received by Ur-Šulpaʾe, a lionkeeper ( sipa ur-mah ), under the supervision of Niridagal and Ur-Enlila. The texts date to Šu-Suʾen 6/III.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-3009",
+          "title": "Notes on Midas City in Western Phrygia",
+          "authors": [
+            "Geoffrey D. Summers"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-3009",
+          "doi": "10.1515/aofo-2026-3009",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This paper examines archaeological, sculptural, architectural, epigraphic and historical evidence in an attempt to gain a better understanding of the cultic centre at Midas City from the Late Bronze Age to the Middle Iron Age. Firstly, evidence for a Hittite date for the relief sculptures on the rockface beside the so-called “Processional Way” leading up to the Midas City plateau is examined. It is suggested that these reliefs might have belonged to a Hittite sanctuary to the Stag-God of the Countryside, possibly attributable to the Great King Tudḫaliya IV. Secondly, further consideration is given to the date of the Upper Defences around the citadel. Relationships between the kingdoms of Phrygia and Lydia and the possible impact of the Cimmerian invasion(s) are then discussed with particular regard to the likely date of the Upper Defences and the supposed Cimmerian threat.…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-3008",
+          "title": "Notes on the Cultic Context of the Late Old Babylonian Title lu₂ sag.ne lugal",
+          "authors": [
+            "Nathan Steinmeyer"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-3008",
+          "doi": "10.1515/aofo-2026-3008",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract The title lu₂ sag.ne lugal – often read lu₂ ka.kešda lugal – is known from a handful of tablets from Sippar, Nippur, and Dūr-Abīešuḫ, primarily dating to the Late Old Babylonian period. While a few suggestions have been made regarding the meaning of this title, the discussion remains ongoing. This is especially the case with regard to the Dūr-Abīešuḫ corpus, in which most attestations are found. The present study provides a systematic analysis of the individuals who held this title and argues that it must be understood within the context of the Nippur and Sippar cults of this time.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-3004",
+          "title": "Oaths of Allegiance to a Moral Order",
+          "authors": [
+            "Yitzhaq Feder"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-3004",
+          "doi": "10.1515/aofo-2026-3004",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article reevaluates the term māmītu (“oath-curse”) in Šurpu III. Applying it to transgressions has perplexed scholars, prompting divergent views: some posit an ancestral oath to a moral code (cf. Deuteronomy 27), others reject any oath link. Moving beyond purely semantic or inferred-belief approaches, I use a two-fold method: (1) reconstructing the scribal editing of Šurpu III to show how reuse of earlier sources generated semantic fluidity around māmītu ; (2) reassessing cross-cultural evidence for oaths of allegiance to moral codes from ancient and ethnographic data. These comparisons illuminate perceived ties between norm violations and supernatural sanctions. Together, they ground a new account of māmītu ’s exceptional usage in Šurpu: a metonymic process whereby the term can denote both cause (oath/commitment) and effect (curse/sanction).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-2001",
+          "title": "“Ends” in Empires",
+          "authors": [
+            "Shana Zaia"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-2001",
+          "doi": "10.1515/aofo-2026-2001",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Many studies of the ends of Mesopotamian empires consider the underlying and immediate causes that contributed to the fall of the political state and what happened in its aftermath. While modern scholars have the external perspectives and comparative data needed for these evaluations, the populations living through (and beyond) collapse did not have this vantage point. This study explores what people living in the Neo-Assyrian and Neo-Babylonian Empires considered an “end” and identifies three means of engagement with it: conceptualizing their empires as infallible; collecting and instrumentalizing information about historical kingdoms; and grappling with potential catastrophe in creative spaces.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1515/aofo-2026-frontmatter1",
+          "title": "Frontmatter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Altorientalische Forschungen",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/aofo-2026-frontmatter1",
+          "doi": "10.1515/aofo-2026-frontmatter1",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aof"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2707026",
+          "title": "Sheikh Sha ‘ leh, a complex site in the Nablus area (Palestine): preliminary observations",
+          "authors": [
+            "Laura Vié",
+            "H. Madinah",
+            "J. Yasin"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2707026",
+          "doi": "10.1080/00758914.2026.2707026",
+          "published": "2026-08-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        }
+      ]
+    }
+  ]
+}

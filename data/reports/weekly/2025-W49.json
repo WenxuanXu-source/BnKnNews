@@ -1,0 +1,596 @@
+{
+  "id": "2025-W49",
+  "type": "weekly",
+  "period": "2025-W49",
+  "range": {
+    "start": "2025-12-01",
+    "end": "2025-12-07"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 11,
+  "counts": {
+    "byField": {
+      "early-china": 5,
+      "assyriology": 3,
+      "classics": 3
+    },
+    "byLanguage": {
+      "zh": 1,
+      "en": 9,
+      "de": 1
+    },
+    "byType": {
+      "cfp": 1,
+      "article": 6,
+      "chapter": 4
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 11 new items this week: 5 in Early China, 3 in Classics, 3 in Assyriology — 6 sources in 3 languages.",
+    "zh": "本週共收錄 11 條新動態：早期中國研究 5 條、希臘羅馬古典學 3 條、亞述學 3 條，涵蓋 6 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/s0041977x25100980",
+      "title": "Khotanese dīñ - “overthink” and Avestan daēnā - “view, vision”",
+      "authors": [
+        "Doug Hitch",
+        "Mehrdad Derafshi"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x25100980",
+      "doi": "10.1017/s0041977x25100980",
+      "published": "2025-12-05",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Two new folios from the Old Khotanese epic Buddhist poem the Book of Zambasta have recently come to light. One folio contains the word dīñu which is thrice attested elsewhere in both Old ( dīñi, dīña ) and Late Khotanese ( dīñä ) and has been puzzling. The new attestation provides context which helps to establish the approximate meaning of the word. It also provides a new shape (- u ) which establishes the morphology. Most shapes (- u, -i, -ä ) attest a second singular imperative middle of dīñ - “to overthink”. This finding improves the translation of several passages. dīñ - appears to be a denominal verb from * dīnā - “thought”, cognate to Avestan daēnā - “view, vision” and related to Vedic dhī - “think, reflect”. The semantic development appears to be “see” → “think” → “overthink”.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/9789004749290_005",
+      "title": "“Standing Your Ground”: Discourses of Courage on the Battlefield in Greek and Roman Historiography",
+      "authors": [
+        "Lidewij van Gils",
+        "Luuk Huitink"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "BRILL eBooks",
+      "publisher": "Brill",
+      "url": "https://doi.org/10.1163/9789004749290_005",
+      "doi": "10.1163/9789004749290_005",
+      "published": "2025-12-02",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This chapter surveys the main roles which “courage” as displayed on the battlefield plays in the works of some of the main Greek and Roman historiographers. It considers how historians use “courage” in their explanations of victory and defeat and how, in doing so, they often go against popular discourse on “courage” as defined by heroic exploits. It also goes into the role of “courage” in generals’ prebattle harangues and other types of speeches which historians record. It shows how some historians bring courageous acts to life in their narratives. Finally, it zooms in on some problematic aspects, such as the place of “courage” in civil wars and national defeats.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/za-2025-0015",
+      "title": "Eine Sammeltafel Assurbanipals mit Hymnen an die Göttinnen Ištar von Arbela, Nanāja/Tašmētu und Ištar von Ninive",
+      "authors": [
+        "Felix Müller"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/za-2025-0015",
+      "doi": "10.1515/za-2025-0015",
+      "published": "2025-12-04",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract The Neo-Assyrian collection tablet K 3477(+)3582 comprises three hymns to different goddesses. The first contains a hitherto unidentified praise of the warrior-goddess Ištar of Arbela. The second text is dedicated to Nanāja/Tašmētu and her husband Nabû, and the third most probably to Ištar of Nineveh. The information provided by the tablet’s colophon indicates that the manuscript was written by or on behalf of Ashurbanipal and subsequently deposited in the Emašmaš temple in Nineveh. This paper presents an updated edition and a discussion of the hymns.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "za"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/irq.2025.10023",
+      "title": "TWO INSCRIBED CYLINDERS OF NEBUCHADNEZZAR II FROM THE ZIGGURAT OF KISH",
+      "authors": [
+        "Ahmed Ali Jawad",
+        "Hussein Fleih Al-Ammari"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2025.10023",
+      "doi": "10.1017/irq.2025.10023",
+      "published": "2025-12-03",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Two barrel cylinders bearing a royal inscription belonging to King Nebuchadnezzar II (604-562 BC) were found by chance on the surface of Tell Al-Uhaimir, which includes the remains of the ziggurat of the ancient city of Kish. Both cylinders bear the same text, which relates to the restoration work of the ziggurat é.u 6 .nir.ki.tuš.maḫ, whose name means “House, temple-tower, exalted abode” and is dedicated to the god Zababa and the goddess Ishtar. This is the first foundation text documenting the construction works of King Nebuchadnezzar II to restore the ziggurat of the god Zababa in Kish.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0041977x25100943",
+      "title": "Valkhā chronology revisited: new plates and new questions",
+      "authors": [
+        "Dániel Balogh"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x25100943",
+      "doi": "10.1017/s0041977x25100943",
+      "published": "2025-12-03",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract This article contains editions of three new copperplate charters of the kings of Valkhā who, in the late fourth and early fifth centuries ce, ruled a territory situated to the north of the Vākāṭaka kingdom along the Narmadā river. Ramesh and Tewari, the editors of the famous Bagh hoard of plates discovered in 1982, furnished a straightforward chronology of five successive Valkhā rulers on the basis of 32 plates known to them. However, one of the plates edited here flatly contradicts the sequence they proposed. It turns out that the dating of several previously known Valkhā charters is also controversial. It has been suggested by other scholars that there were, in fact, two kings of Valkhā by the name of Rudradāsa as well as two by the name of Bhuluṇḍa. A reinvestigation of old data combined with the newly edited plates confirms the former and shows a high likelihood of the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/irq.2025.10036",
+      "title": "A SALVAGE ARCHAEOLOGICAL EXCAVATION AT THE SASANIAN SITE OF GATWA-SÛR (ERBIL PROVINCE, KURDISTAN REGION OF IRAQ); A NEWLY DISCOVERED EARLY CHRISTIAN BURIAL IN THE MOUNTAINS OF SORAN",
+      "authors": [
+        "Francesc Xavier Garcia-Ramis",
+        "Alicia Gluitz",
+        "Aziz Zebari Mohamad",
+        "Abdulwahab Soliman",
+        "Anna Bach Gómez",
+        "Miquel Molist Montaña"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2025.10036",
+      "doi": "10.1017/irq.2025.10036",
+      "published": "2025-12-02",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "The excavation of the site of Gatwa-sûr in the Zagros region of the Kurdistan region of Iraq has provided valuable insights into Early Christian burial practices in Northern Iraq during the Sasanian period. The discovery of an earthenware coffin adorned with symbols that highlight the presence of Christian oriented groups in the region provides new data on burial customs under Sasanian rule. This archaeological evidence strengthens our knowledge of the coexistence of different religious faiths within the Sasanian Empire. Despite the challenges posed by repeated disturbances to the burial site over ancient and modern times, the recovered skeletal remains offer crucial evidence for understanding the health, lifestyle, and demographic profile of individuals during this era. Anthropological analysis revealed common ailments such as tooth loss, degenerative osteoarthritis, osteoporosis, and…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 5,
+      "items": [
+        {
+          "id": "url:f3d4981301eb4981",
+          "title": "“中國古典學——利用古文字研究上古音的方法與實踐”學術研討會召开",
+          "authors": [],
+          "type": "cfp",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 學術會議",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/12337",
+          "doi": "",
+          "published": "2025-12-06",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-conferences"
+          ],
+          "weight": 1,
+          "score": 27
+        },
+        {
+          "id": "doi:10.1017/s0041977x25100980",
+          "title": "Khotanese dīñ - “overthink” and Avestan daēnā - “view, vision”",
+          "authors": [
+            "Doug Hitch",
+            "Mehrdad Derafshi"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25100980",
+          "doi": "10.1017/s0041977x25100980",
+          "published": "2025-12-05",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Two new folios from the Old Khotanese epic Buddhist poem the Book of Zambasta have recently come to light. One folio contains the word dīñu which is thrice attested elsewhere in both Old ( dīñi, dīña ) and Late Khotanese ( dīñä ) and has been puzzling. The new attestation provides context which helps to establish the approximate meaning of the word. It also provides a new shape (- u ) which establishes the morphology. Most shapes (- u, -i, -ä ) attest a second singular imperative middle of dīñ - “to overthink”. This finding improves the translation of several passages. dīñ - appears to be a denominal verb from * dīnā - “thought”, cognate to Avestan daēnā - “view, vision” and related to Vedic dhī - “think, reflect”. The semantic development appears to be “see” → “think” → “overthink”.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x25100943",
+          "title": "Valkhā chronology revisited: new plates and new questions",
+          "authors": [
+            "Dániel Balogh"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25100943",
+          "doi": "10.1017/s0041977x25100943",
+          "published": "2025-12-03",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This article contains editions of three new copperplate charters of the kings of Valkhā who, in the late fourth and early fifth centuries ce, ruled a territory situated to the north of the Vākāṭaka kingdom along the Narmadā river. Ramesh and Tewari, the editors of the famous Bagh hoard of plates discovered in 1982, furnished a straightforward chronology of five successive Valkhā rulers on the basis of 32 plates known to them. However, one of the plates edited here flatly contradicts the sequence they proposed. It turns out that the dating of several previously known Valkhā charters is also controversial. It has been suggested by other scholars that there were, in fact, two kings of Valkhā by the name of Rudradāsa as well as two by the name of Bhuluṇḍa. A reinvestigation of old data combined with the newly edited plates confirms the former and shows a high likelihood of the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x25100876",
+          "title": "All lines lead to Proto-Arabic: a review article on Jonathan Owens, Arabic and the Case against Linearity in Historical Linguistics (Oxford: Oxford University Press, 2023)",
+          "authors": [
+            "Ahmad Al-Jallad"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25100876",
+          "doi": "10.1017/s0041977x25100876",
+          "published": "2025-12-02",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract This is an extended review of Jonathan Owens, Arabic and the Case against Linearity in Historical Linguistics (Oxford: Oxford University Press, 2023) that addresses several important issues in the methodology of historical Arabic linguistics.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/9789004748156_006",
+          "title": "Co-authorship without Authors? Some Perspectives from Early China",
+          "authors": [
+            "Martin Kern"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "BRILL eBooks",
+          "publisher": "Brill",
+          "url": "https://doi.org/10.1163/9789004748156_006",
+          "doi": "10.1163/9789004748156_006",
+          "published": "2025-12-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "doi:10.1163/9789004749290_005",
+          "title": "“Standing Your Ground”: Discourses of Courage on the Battlefield in Greek and Roman Historiography",
+          "authors": [
+            "Lidewij van Gils",
+            "Luuk Huitink"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "BRILL eBooks",
+          "publisher": "Brill",
+          "url": "https://doi.org/10.1163/9789004749290_005",
+          "doi": "10.1163/9789004749290_005",
+          "published": "2025-12-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This chapter surveys the main roles which “courage” as displayed on the battlefield plays in the works of some of the main Greek and Roman historiographers. It considers how historians use “courage” in their explanations of victory and defeat and how, in doing so, they often go against popular discourse on “courage” as defined by heroic exploits. It also goes into the role of “courage” in generals’ prebattle harangues and other types of speeches which historians record. It shows how some historians bring courageous acts to life in their narratives. Finally, it zooms in on some problematic aspects, such as the place of “courage” in civil wars and national defeats.",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/9789004749290_006",
+          "title": "“Deserted by His Men, He Fell” (Tacitus, Annals 3.20.2): Paradigms of Courage and Cowardice in Roman Historiography",
+          "authors": [
+            "Rhiannon Ash"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "BRILL eBooks",
+          "publisher": "Brill",
+          "url": "https://doi.org/10.1163/9789004749290_006",
+          "doi": "10.1163/9789004749290_006",
+          "published": "2025-12-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1515/9783111707020-011",
+          "title": "175Narratives of Failure: The Botched Campaigns Against Hatra in Roman Historiography",
+          "authors": [
+            "Ted Kaizer"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "De Gruyter eBooks",
+          "publisher": "De Gruyter",
+          "url": "https://doi.org/10.1515/9783111707020-011",
+          "doi": "10.1515/9783111707020-011",
+          "published": "2025-12-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This paper studies the accounts by two Greek historians of the Roman empire, Cassius Dio and Herodian, of the unsuccessful attempts by the emperors Trajan and Septimius Severus to conquer Hatra, a fortified town in northern Mesopotamia situated in the Parthian sphere of influence. It will serve as a case study of the representation of imperial failure in the classical sources which were composed around the same time that, albeit ephemerally, words and rituals by a representative of the imperial power finally ‘made Rome’ at Hatra.",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "doi:10.1515/za-2025-0015",
+          "title": "Eine Sammeltafel Assurbanipals mit Hymnen an die Göttinnen Ištar von Arbela, Nanāja/Tašmētu und Ištar von Ninive",
+          "authors": [
+            "Felix Müller"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/za-2025-0015",
+          "doi": "10.1515/za-2025-0015",
+          "published": "2025-12-04",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract The Neo-Assyrian collection tablet K 3477(+)3582 comprises three hymns to different goddesses. The first contains a hitherto unidentified praise of the warrior-goddess Ištar of Arbela. The second text is dedicated to Nanāja/Tašmētu and her husband Nabû, and the third most probably to Ištar of Nineveh. The information provided by the tablet’s colophon indicates that the manuscript was written by or on behalf of Ashurbanipal and subsequently deposited in the Emašmaš temple in Nineveh. This paper presents an updated edition and a discussion of the hymns.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "za"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/irq.2025.10023",
+          "title": "TWO INSCRIBED CYLINDERS OF NEBUCHADNEZZAR II FROM THE ZIGGURAT OF KISH",
+          "authors": [
+            "Ahmed Ali Jawad",
+            "Hussein Fleih Al-Ammari"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2025.10023",
+          "doi": "10.1017/irq.2025.10023",
+          "published": "2025-12-03",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Two barrel cylinders bearing a royal inscription belonging to King Nebuchadnezzar II (604-562 BC) were found by chance on the surface of Tell Al-Uhaimir, which includes the remains of the ziggurat of the ancient city of Kish. Both cylinders bear the same text, which relates to the restoration work of the ziggurat é.u 6 .nir.ki.tuš.maḫ, whose name means “House, temple-tower, exalted abode” and is dedicated to the god Zababa and the goddess Ishtar. This is the first foundation text documenting the construction works of King Nebuchadnezzar II to restore the ziggurat of the god Zababa in Kish.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/irq.2025.10036",
+          "title": "A SALVAGE ARCHAEOLOGICAL EXCAVATION AT THE SASANIAN SITE OF GATWA-SÛR (ERBIL PROVINCE, KURDISTAN REGION OF IRAQ); A NEWLY DISCOVERED EARLY CHRISTIAN BURIAL IN THE MOUNTAINS OF SORAN",
+          "authors": [
+            "Francesc Xavier Garcia-Ramis",
+            "Alicia Gluitz",
+            "Aziz Zebari Mohamad",
+            "Abdulwahab Soliman",
+            "Anna Bach Gómez",
+            "Miquel Molist Montaña"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2025.10036",
+          "doi": "10.1017/irq.2025.10036",
+          "published": "2025-12-02",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "The excavation of the site of Gatwa-sûr in the Zagros region of the Kurdistan region of Iraq has provided valuable insights into Early Christian burial practices in Northern Iraq during the Sasanian period. The discovery of an earthenware coffin adorned with symbols that highlight the presence of Christian oriented groups in the region provides new data on burial customs under Sasanian rule. This archaeological evidence strengthens our knowledge of the coexistence of different religious faiths within the Sasanian Empire. Despite the challenges posed by repeated disturbances to the burial site over ancient and modern times, the recovered skeletal remains offer crucial evidence for understanding the health, lifestyle, and demographic profile of individuals during this era. Anthropological analysis revealed common ailments such as tooth loss, degenerative osteoarthritis, osteoporosis, and…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

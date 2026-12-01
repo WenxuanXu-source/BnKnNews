@@ -1,0 +1,341 @@
+{
+  "id": "2026-W33",
+  "type": "weekly",
+  "period": "2026-W33",
+  "range": {
+    "start": "2026-08-10",
+    "end": "2026-08-16"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 5,
+  "counts": {
+    "byField": {
+      "classics": 5
+    },
+    "byLanguage": {
+      "en": 5
+    },
+    "byType": {
+      "article": 5
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 5 new items this week: 5 in Classics — 2 sources in 1 language.",
+    "zh": "本週共收錄 5 條新動態：希臘羅馬古典學 5 條，涵蓋 2 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1163/1568525x-bja10412",
+      "title": "Constitutional Aspects of the Triumph of C. Pomptinus in 54 BC",
+      "authors": [
+        "Jakub Gruchalski"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10412",
+      "doi": "10.1163/1568525x-bja10412",
+      "published": "2026-08-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This paper re-examines the constitutional irregularities surrounding the triumph of C. Pomptinus in 54 BC . It argues that the public thanksgivings ( supplicationes ) for Pomptinus’ victories in Transalpine Gaul, long assumed to have been decreed by the senate in the teeth of Caesar’s faction, were in fact never ratified. Instead, they were unilaterally proclaimed by the consul M. Bibulus through an edict designed to obstruct Caesar’s legislation. The paper then turns to the lex Sulpicia , which finally enabled Pomptinus to enter the city in triumph. The highly unusual circumstances of the law’s passage—the only recorded instance in Roman history of a voting assembly convened before dawn—are explained as a stratagem to forestall obstruction by means of obnuntiatio , a device central to the political warfare at Rome in the mid-50s.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0075435826101750",
+      "title": "JAMES Q. WHITMAN, From Masters of Slaves to Lords of Lands: The Transformation of Ownership in the Western World (Studies in Legal History). Cambridge and New York: Cambridge University Press, 2025. Pp. lx + 440. isbn 9781009497534 (hbk): £35.00. 9781009497565 (pbk). 9781009497541 electronic book.",
+      "authors": [
+        "Carlo Pelloso"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435826101750",
+      "doi": "10.1017/s0075435826101750",
+      "published": "2026-08-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10409",
+      "title": "Miscarriages of Justice",
+      "authors": [
+        "K.P.S. (Renske) Janssen"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10409",
+      "doi": "10.1163/1568525x-bja10409",
+      "published": "2026-08-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Throughout Tacitus’ works, the author frequently includes passages related to the law, the importance of which has increasingly been acknowledged in recent years. In particular, Tacitus devotes significant attention to the many different ways in which the enforcement and application of the law could malfunction. The collection and categorisation of these different types of breakdowns of the Roman legal order, it will be argued, can shed an important light on Tacitus’ legal thinking and the way in which he relates to wider judicial debates of his time. It will be suggested that Tacitus imbues his texts with a distinct, but ultimately nuanced, sense of legal scepticism and that he, rather than providing his readers with clear-cut answers, challenges them to carefully consider how the law ought to function and how they themselves should relate to it.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10430",
+      "title": "Vibius Crispus on Domitian and Flies",
+      "authors": [
+        "David Woods"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10430",
+      "doi": "10.1163/1568525x-bja10430",
+      "published": "2026-08-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract It is argued that the story of how the emperor Domitian used to spend his time alone killing flies with a stylus has no historical basis but was invented by someone to explain the wit of a celebrated reply by the senator Vibius Crispus to the question of whether there was anyone in the palace with Domitian when he or she did not properly understand the wit of this reply. The reply that there was not even a fly in with Domitian, except perhaps in his wrestling-room, seems to have contained a pun between the Latin noun musca ‘fly’ and the Greek noun μύσχον ‘genital part’. However, this pun seems to have gone generally unrecognised as such because of the rarity of the Greek noun.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10385",
+      "title": "Wormwood without Honey: a Case Study on Pliny the Elder’s Rejection of Lucretius",
+      "authors": [
+        "Nathaniel Fleury Solley"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10385",
+      "doi": "10.1163/1568525x-bja10385",
+      "published": "2026-08-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Though he scarcely mentions Lucretius by name, Pliny showcases the difference of his encyclopedic project from Lucretius’ method of describing nature for the sensitive reader. Pliny’s rejection of the poet-philosopher surfaces through the Preface of the Natural History and the discussion of wormwood in Book 27 (27.45-53). Lucretius’ comparison of his poetry to honey that hides the taste of wormwood depends on the reader ingesting (in the wormwood) the philosophy of nature, whereas Pliny encourages the selective application of nature’s remedies through his use of indices. This contrast illuminates Pliny’s authorial strategy. By positioning wormwood as just one of the myriad plants with beneficial properties for humans, Pliny subverts Lucretius’ simplified representation of wormwood as a key to an understanding of nature, instead prioritizing the multifarious discoveries enabled…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 5,
+      "items": [
+        {
+          "id": "doi:10.1163/1568525x-bja10412",
+          "title": "Constitutional Aspects of the Triumph of C. Pomptinus in 54 BC",
+          "authors": [
+            "Jakub Gruchalski"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10412",
+          "doi": "10.1163/1568525x-bja10412",
+          "published": "2026-08-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper re-examines the constitutional irregularities surrounding the triumph of C. Pomptinus in 54 BC . It argues that the public thanksgivings ( supplicationes ) for Pomptinus’ victories in Transalpine Gaul, long assumed to have been decreed by the senate in the teeth of Caesar’s faction, were in fact never ratified. Instead, they were unilaterally proclaimed by the consul M. Bibulus through an edict designed to obstruct Caesar’s legislation. The paper then turns to the lex Sulpicia , which finally enabled Pomptinus to enter the city in triumph. The highly unusual circumstances of the law’s passage—the only recorded instance in Roman history of a voting assembly convened before dawn—are explained as a stratagem to forestall obstruction by means of obnuntiatio , a device central to the political warfare at Rome in the mid-50s.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0075435826101750",
+          "title": "JAMES Q. WHITMAN, From Masters of Slaves to Lords of Lands: The Transformation of Ownership in the Western World (Studies in Legal History). Cambridge and New York: Cambridge University Press, 2025. Pp. lx + 440. isbn 9781009497534 (hbk): £35.00. 9781009497565 (pbk). 9781009497541 electronic book.",
+          "authors": [
+            "Carlo Pelloso"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101750",
+          "doi": "10.1017/s0075435826101750",
+          "published": "2026-08-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10409",
+          "title": "Miscarriages of Justice",
+          "authors": [
+            "K.P.S. (Renske) Janssen"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10409",
+          "doi": "10.1163/1568525x-bja10409",
+          "published": "2026-08-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Throughout Tacitus’ works, the author frequently includes passages related to the law, the importance of which has increasingly been acknowledged in recent years. In particular, Tacitus devotes significant attention to the many different ways in which the enforcement and application of the law could malfunction. The collection and categorisation of these different types of breakdowns of the Roman legal order, it will be argued, can shed an important light on Tacitus’ legal thinking and the way in which he relates to wider judicial debates of his time. It will be suggested that Tacitus imbues his texts with a distinct, but ultimately nuanced, sense of legal scepticism and that he, rather than providing his readers with clear-cut answers, challenges them to carefully consider how the law ought to function and how they themselves should relate to it.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10430",
+          "title": "Vibius Crispus on Domitian and Flies",
+          "authors": [
+            "David Woods"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10430",
+          "doi": "10.1163/1568525x-bja10430",
+          "published": "2026-08-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract It is argued that the story of how the emperor Domitian used to spend his time alone killing flies with a stylus has no historical basis but was invented by someone to explain the wit of a celebrated reply by the senator Vibius Crispus to the question of whether there was anyone in the palace with Domitian when he or she did not properly understand the wit of this reply. The reply that there was not even a fly in with Domitian, except perhaps in his wrestling-room, seems to have contained a pun between the Latin noun musca ‘fly’ and the Greek noun μύσχον ‘genital part’. However, this pun seems to have gone generally unrecognised as such because of the rarity of the Greek noun.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10385",
+          "title": "Wormwood without Honey: a Case Study on Pliny the Elder’s Rejection of Lucretius",
+          "authors": [
+            "Nathaniel Fleury Solley"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10385",
+          "doi": "10.1163/1568525x-bja10385",
+          "published": "2026-08-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Though he scarcely mentions Lucretius by name, Pliny showcases the difference of his encyclopedic project from Lucretius’ method of describing nature for the sensitive reader. Pliny’s rejection of the poet-philosopher surfaces through the Preface of the Natural History and the discussion of wormwood in Book 27 (27.45-53). Lucretius’ comparison of his poetry to honey that hides the taste of wormwood depends on the reader ingesting (in the wormwood) the philosophy of nature, whereas Pliny encourages the selective application of nature’s remedies through his use of indices. This contrast illuminates Pliny’s authorial strategy. By positioning wormwood as just one of the myriad plants with beneficial properties for humans, Pliny subverts Lucretius’ simplified representation of wormwood as a key to an understanding of nature, instead prioritizing the multifarious discoveries enabled…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

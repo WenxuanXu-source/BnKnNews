@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report — Wenxuan Xu's Academic News</title>
+  <meta name="description" content="A weekly or monthly digest of new research in Early China, Classics and Assyriology.">
+  <link id="canonical" rel="canonical" href="https://news.wenxuanxu.uk/report.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Wenxuan Xu's Academic News">
+  <meta property="og:title" content="Report — Wenxuan Xu's Academic News">
+  <meta property="og:description" content="A weekly or monthly digest of new research in Early China, Classics and Assyriology.">
+  <meta property="og:image" content="https://news.wenxuanxu.uk/assets/images/og-default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Wenxuan Xu's Academic News" href="feed.xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('wxnews-theme');
+        if (!theme) theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.dataset.theme = theme;
+        var lang = localStorage.getItem('wxnews-lang');
+        if (lang === 'zh' || lang === 'en') document.documentElement.dataset.lang = lang;
+      } catch (error) {}
+    })();
+  </script>
+  <script type="module" src="assets/js/site.js"></script>
+</head>
+<body data-page="report" data-title-en="Report — Wenxuan Xu's Academic News" data-title-zh="報告 — 文軒學術動態">
+  <a class="skip-link" href="#main"><span class="lang-en">Skip to content</span><span class="lang-zh">跳至正文</span></a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><img src="assets/favicon/favicon.svg" alt="" width="38" height="38"></span>
+        <span class="brand-text">
+          <span class="brand-name">Wenxuan Xu's Academic News</span>
+          <span class="brand-sub">news.wenxuanxu.uk</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" data-i18n="nav.latest">Latest</a>
+        <a href="weekly.html" data-i18n="nav.weekly">Weekly</a>
+        <a href="monthly.html" data-i18n="nav.monthly">Monthly</a>
+        <a href="sources.html" data-i18n="nav.sources">Sources</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="controls">
+        <button class="chip" type="button" data-lang-toggle aria-label="Switch language">繁中</button>
+        <button class="chip icon-only" type="button" data-theme-toggle aria-label="Switch theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <div id="report-root">
+        <div class="empty"><span class="lang-en">Loading report…</span><span class="lang-zh">正在載入報告…</span></div>
+      </div>
+      <noscript>
+        <div class="empty">Reports are rendered with JavaScript. Raw data lives in <a href="data/reports/">data/reports/</a>.</div>
+      </noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/favicon/favicon.svg" alt="" width="26" height="26">
+          <span>Wenxuan Xu's Academic News · <span class="mono">news.wenxuanxu.uk</span></span>
+        </div>
+        <p class="footer-note lang-en">Metadata only. Every entry links to its publisher, repository or source.</p>
+        <p class="footer-note lang-zh">僅收錄詮釋資料，每條均連結至原出版方、資料庫或來源。</p>
+      </div>
+      <div>
+        <div class="footer-links">
+          <a href="https://www.wenxuanxu.uk" target="_blank" rel="noopener noreferrer">Main site</a>
+          <a href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="feed.xml">RSS</a>
+          <a href="mailto:bunkenjo@gmail.com">Email</a>
+        </div>
+        <p class="footer-note">© <span data-year>2026</span> Wenxuan Xu</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

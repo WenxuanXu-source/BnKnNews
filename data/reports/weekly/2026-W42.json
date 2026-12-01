@@ -1,0 +1,896 @@
+{
+  "id": "2026-W42",
+  "type": "weekly",
+  "period": "2026-W42",
+  "range": {
+    "start": "2026-10-12",
+    "end": "2026-10-18"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 22,
+  "counts": {
+    "byField": {
+      "early-china": 9,
+      "classics": 13
+    },
+    "byLanguage": {
+      "en": 21,
+      "de": 1
+    },
+    "byType": {
+      "article": 16,
+      "review": 6
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 22 new items this week: 9 in Early China, 13 in Classics — 6 sources in 2 languages.",
+    "zh": "本週共收錄 22 條新動態：早期中國研究 9 條、希臘羅馬古典學 13 條，涵蓋 6 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/eac.2026.10043",
+      "title": "Illness and the Cosmic Body in the Fourth Century bce",
+      "authors": [
+        "Constance A. Cook"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Early China",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/eac.2026.10043",
+      "doi": "10.1017/eac.2026.10043",
+      "published": "2026-10-16",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract A comparison of two body cosmograms in fourth century bce bamboo manuscripts stored in Tsinghua University reveals overlapping conceptions of how the human body is controlled by supernatural forces, albeit adapted to different social contexts. A “cosmogram,” in this context, is a graphically or textually described pattern depicting the interconnection of the spirit world, including agents of time and space, with the structure of the human body. One manuscript, the * Wu ji 五紀 ( The Five Guidelines ), reflects government-level hierarchy and a scholarly readership concerned with the role of moral prosocial behavior and sustaining a balanced cosmic order. The other manuscript, the *Shi fa 筮法 ( Stalk Divination ), reflects householder-level hierarchy and a specialist group of literate diviners concerned with managing the forces influencing a particular person. Both manuscripts…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "early-china"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103497",
+      "title": "PLATO AND THE NEOPLATONISTS - James M. Ambury, Neoplatonic Pedagogy and the Alcibiades I. Crafting the Contemplative. Pp. xiv + 238. Cambridge: Cambridge University Press, 2024. Cased, £85, US$110. ISBN: 978-1-009-10021-2.",
+      "authors": [
+        "Robbert M. Van Den Berg"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103497",
+      "doi": "10.1017/s0009840x26103497",
+      "published": "2026-10-15",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103588",
+      "title": "A NEW LOEB OF SOME OF CICERO’S SPEECHES - Andrew R. Dyck (ed., trans.), Cicero VI: Orations. Pro Quinctio, Pro Roscio Amerino, Pro Roscio Comoedo, Pro Tullio, De Lege Agraria. (Loeb Classical Library 240.) Pp. xxxiv + 576. Cambridge, MA and London: Harvard University Press, 2025. Cased, £24.95. ISBN: 978-0-674-99767-7.",
+      "authors": [
+        "Leonardo Costantini"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103588",
+      "doi": "10.1017/s0009840x26103588",
+      "published": "2026-10-13",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103606",
+      "title": "DAMNATIO MEMORIAE IN THE ROMAN EMPIRE - Stéphane Benoist / Sabine Lefebvre / Christine Hoët-Van Cauwenberghe / Anne Daguet-Gagey (edd.), L’ abolitio memoriae à Rome et dans le monde romain (1 er s. av. n. è.–IV e S. de n. è.). Pp. 555, b/w & colour ills, colour maps. Villeneuve d’Ascq: Presses Universitaires du Septentrion, 2025. Paper, €33. ISBN: 978-2-7574-4508-2.",
+      "authors": [
+        "Nicolas Laubry"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103606",
+      "doi": "10.1017/s0009840x26103606",
+      "published": "2026-10-13",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103540",
+      "title": "FICTIVE KINSHIP AND THE CHALLENGES OF EPIGRAPHY - Gaia Gianni, All in the Family. Childhood and Fictive Kinship in Roman Society. Pp. xvi + 286, b/w & colour ills. Ann Arbor: University of Michigan Press, 2025. Cased, US$90. ISBN: 978-0-472-13361-1 (978-0-472-90516-4 open access).",
+      "authors": [
+        "Evan Jewell"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103540",
+      "doi": "10.1017/s0009840x26103540",
+      "published": "2026-10-13",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103618",
+      "title": "HISTORIOGRAPHY AND LITERARY CRITICISM",
+      "authors": [
+        "Antonio Iacoviello"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103618",
+      "doi": "10.1017/s0009840x26103618",
+      "published": "2026-10-13",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 9,
+      "items": [
+        {
+          "id": "doi:10.1017/eac.2026.10043",
+          "title": "Illness and the Cosmic Body in the Fourth Century bce",
+          "authors": [
+            "Constance A. Cook"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Early China",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/eac.2026.10043",
+          "doi": "10.1017/eac.2026.10043",
+          "published": "2026-10-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract A comparison of two body cosmograms in fourth century bce bamboo manuscripts stored in Tsinghua University reveals overlapping conceptions of how the human body is controlled by supernatural forces, albeit adapted to different social contexts. A “cosmogram,” in this context, is a graphically or textually described pattern depicting the interconnection of the spirit world, including agents of time and space, with the structure of the human body. One manuscript, the * Wu ji 五紀 ( The Five Guidelines ), reflects government-level hierarchy and a scholarly readership concerned with the role of moral prosocial behavior and sustaining a balanced cosmic order. The other manuscript, the *Shi fa 筮法 ( Stalk Divination ), reflects householder-level hierarchy and a specialist group of literate diviners concerned with managing the forces influencing a particular person. Both manuscripts…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "early-china"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685209-12341679",
+          "title": "A “Sect” for Whom? The Rise of a New Islamic Movement in Taozhou, Gansu (1890–1914)",
+          "authors": [
+            "Marie-Paule Hille"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341679",
+          "doi": "10.1163/15685209-12341679",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract At the end of the nineteenth century, an Islamic movement emerged in Taozhou (Gansu), initially rooted in the Jinxingtang School (1890) and formally known as the Xidaotang from 1908 onward. Challenging established Sufi institutions, the movement’s ritual practices and doctrinal positions were soon contested and provoked accusations of heterodoxy. As the movement became institutionalized, these attacks were brought before the judicial courts, casting imperial authorities as arbiters of Muslim orthodoxy. Over time, the movement gradually gained recognition as part of Islamic orthodoxy and emerged as a potential and opportunistic ally to Muslim warlords in broader struggles for religious and politico-economic hegemony. This case study offers an instructive lens with which to examine how local actors deploy the notion of “sect” to delegitimize a new Islamic movement during a period…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341690",
+          "title": "Islamic Sectarianism in China: A Neglected Problem",
+          "authors": [
+            "Mohammed Turki A. Alsudairi",
+            "Aaron Nathan Glasserman",
+            "Noriko Unno"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341690",
+          "doi": "10.1163/15685209-12341690",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This introduction to the special issue dives into the often overlooked and politically charged topic of Islamic sects and sectarianism in China. Although Islam in China is often viewed as a single, uniform block, it has actually been defined over the centuries by fluid borders, shifting labels like \"old\" and \"new\" sects, and intricate social and political pressures. Through critical engagement with Ma Tong’s now classic taxonomy of China’s sects, the six papers in this collection adopt a multi-layered perspective on the problem of organized intra-Islamic diversity. They investigate how diverse Muslim groups, religious leaders, and state institutions—ranging from imperial times to the modern era across regions including Xinjiang—have negotiated boundaries and constructed sectarian identities from the top down and the bottom up.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341678",
+          "title": "People of the Mosque: the Social Foundations of Islamic Sectarianism in China",
+          "authors": [
+            "Aaron Nathan Glasserman"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341678",
+          "doi": "10.1163/15685209-12341678",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article explains why Islamic ritual has long been a source of controversy in China, not just as a marker of Muslim difference from the cultural mainstream but also as a matter of dispute within the Islamic fold. Previous studies examining ritual rules on mosque stelae across late imperial China have interpreted these writings as evidence of scholastic disagreement over scripture. This article shifts the focus from the scriptural basis of ritual rules to the social context in which they were prescribed. Claims about ritual were commonly inscribed alongside contracts and administrative regulations, forming complex sets of agreements. These congregational compacts constituted the mosque congregation as a property-owning corporate entity dominated by local Muslim elites. Where congregations coexisted near one another, distinctive definitions of normative Islamic practice not…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341677",
+          "title": "The Akhunds of Kashgar: Sufi Rivalries in Qing Xinjiang",
+          "authors": [
+            "David Brophy"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341677",
+          "doi": "10.1163/15685209-12341677",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The Qing conquest of Xinjiang in the mid-eighteenth century significantly disrupted the region’s established networks of religious authority. With the charismatic “khoja” lineages of the Tarim Basin Naqshbandiyya removed from the scene, networks of “akhund” disciples were left to carry on the tradition. While a persistent White Hat / Black Hat (or White Mountain / Black Mountain) rivalry is a prominent theme in scholarship on Qing Xinjiang, that scholarship is yet to explore the ways this rivalry was expressed in local religious narratives set down during the Qing period itself. The focus of this article is a body of hagiographies written by members of these surviving akhund families, representing the standpoint of rival factions of the Tarim Basin Naqshbandiyya, or ʿIshqiyya as they came to refer to themselves. I ask, firstly, how these texts adapt and reshape a historical…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341680",
+          "title": "The Concept of Ṭarīqa and Its Social Implication: Discourses of the Four Great Sufi Orders and Muslim Fraternity in Northwest China",
+          "authors": [
+            "Tatsuya Nakanishi"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341680",
+          "doi": "10.1163/15685209-12341680",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper explores how and why Sino-phone Muslims developed various interpretations about the four great menhuan s ( ṭarīqa s) during the 19th and 20th centuries. It elucidates how the variation of interpretations about ṭarīqa was correlated with tensions among Chinese Sufi orders and their struggles against anti-Sufi reformists. It also clarifies how Chinese Sufis’ consideration of ṭarīqa involved a kind of union among Muslims beyond a Sufi order. By this case study, I hope to suggest how we may overcome the widespread dichotomy in Sufi studies between doctrinal and sociopolitical aspects of Sufism.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685209-12341681",
+          "title": "Unifying (and Dividing) the Believers: The Sectarian Governance of Muslims in the People’s Republic of China",
+          "authors": [
+            "Mohammed Turki A. Alsudairi"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341681",
+          "doi": "10.1163/15685209-12341681",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The article explores how and why the Chinese Party-state manages its Muslim subjects/citizens through sectarian governance—a type of statecraft aimed at safeguarding the inherited sectarian configuration of Muslim communities through various classificatory and sectarianized discourses and practices. It argues that this governance originates from the Party-state’s encounter with the Northwest’s culture of sectarianism, itself born from the ambitious yet violent and traumatic project of the Muslim warlords in the 1920s–1940s to impose confessional unity across the Islamic landscape. The article looks at the Party-state’s discordant efforts to subjugate and manage this culture across the Maoist and post-Maoist eras, and traces how these attempts yielded eventually to a theoretical framework and set of bureaucratic and interventionist practices that, in amalgamation, came to…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x2610130x",
+          "title": "Longobardo and the essence of the Dao : a study of the Linghun daoti shuo ( c. 1636)",
+          "authors": [
+            "Daniel Canaris"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x2610130x",
+          "doi": "10.1017/s0041977x2610130x",
+          "published": "2026-10-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The Sicilian Jesuit Niccolò Longobardo (1565–1655), who succeeded Matteo Ricci (1552–1610) as superior of the Jesuit China mission, is famed for opposing his predecessor’s engagement with Confucianism. While his Western-language writings have been well studied, his Chinese-language treatise on the soul, Linghun daoti shuo 靈魂道體說 (Explanation of the Rational Soul and the Essence of the Way, c. 1636), has attracted little attention. This text rehearses similar points about the metaphysical chasm between Chinese and Western conceptions of the first principle found in his earlier writings, but remarkably shifts the focus of his discussion from li 理 (principle) to daoti 道體 (essence of the Dao ). This article proposes a new theory for this conceptual shift and explores the value of Longobardo’s quirky and polemical synthesis of Chinese thought for giving voice to less mainstream…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/eac.2026.10045",
+          "title": "Units, Assemblages, Compilations: The “Composite Nature of Early Chinese Texts” Reconsidered",
+          "authors": [
+            "Zhuming Yao"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Early China",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/eac.2026.10045",
+          "doi": "10.1017/eac.2026.10045",
+          "published": "2026-10-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The “composite nature of early Chinese texts” is a familiar way of thinking about textual formation in early China. It highlights how a text is comprised of small, movable textual units called “building blocks,” how an assemblage of building blocks stands either on its own or as part of a larger whole, and how a composite structure is the “norm” rather than exception in early Chinese writings. Since its inception, the “composite nature” has garnered wide recognition; at the same time, the notion exhibits some conceptual inadequacy, which has come to surface in its applications. This article joins a small but growing number of critiques to further reconsider the notion of the “composite nature” by examining the conditions that make compositeness the norm in early Chinese writings. It points to a basic order of textuality, a kind of architectonics, as I call it, that informs,…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "early-china"
+          ],
+          "weight": 3,
+          "score": 49
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 13,
+      "items": [
+        {
+          "id": "doi:10.1017/s0009840x26103497",
+          "title": "PLATO AND THE NEOPLATONISTS - James M. Ambury, Neoplatonic Pedagogy and the Alcibiades I. Crafting the Contemplative. Pp. xiv + 238. Cambridge: Cambridge University Press, 2024. Cased, £85, US$110. ISBN: 978-1-009-10021-2.",
+          "authors": [
+            "Robbert M. Van Den Berg"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103497",
+          "doi": "10.1017/s0009840x26103497",
+          "published": "2026-10-15",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009838826101918",
+          "title": "ILLEGITIMATE GODS IN LUCIAN, CICERO AND PLUTARCH: CONNECTING SCEPTICISM AND RELIGION",
+          "authors": [
+            "Bram Demulder"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101918",
+          "doi": "10.1017/s0009838826101918",
+          "published": "2026-10-15",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article analyses the philosophical discourse on illegitimate gods in Lucian’s Concilium deorum, Cicero’s De natura deorum and Plutarch’s Amatorius. Lucian describes certain gods as bastards ( νόθοι ) who have been illegally registered ( παρέγγραπτοι ) in the divine community. Similar descriptions occur in Cicero and Plutarch, although textual transmission has obscured this. The references to illegitimate gods in these three texts should be interpreted as engaging in different ways with so-called sorites paradoxes. Academic sceptics used such paradoxes to point out the vagueness of the concept ‘god’ in Stoic theology. As the example of illegitimate gods is invoked with a similar goal in a negative, sceptical context by Cicero and in a positive defence of religion by Plutarch, it shows how scepticism could be reconciled with religion. Once this intellectual background is…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101906",
+          "title": "SAPPHO’S EPITHALAMIA AND THE LESBIAN ADONIA",
+          "authors": [
+            "Fernando Gorab Leme"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101906",
+          "doi": "10.1017/s0009838826101906",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article concerns the paradoxical state of Sappho’s wedding poems: while her epithalamia are exceptional when set alongside the remainder of her work and her transgressive persona, several songs became identified with the genre. This article distinguishes between wedding songs, songs sung at weddings, and songs about weddings, to explore how public performance is easily mistaken for wedding performance. By discussing the tenuous grounds behind the theory that epithalamia closed her metrical books, I read frr. 27 and 30 as being connected to the Lesbian Adonia. These poems were concerned with the divine wedding of Aphrodite and Adonis, rather than with wedding rites.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101979",
+          "title": "TEXTUAL MISPLACEMENT IN ARISTOTLE’S METAPHYSICS 12",
+          "authors": [
+            "Mohammad Habibollahi"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101979",
+          "doi": "10.1017/s0009838826101979",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Aristotle discusses intellect in Metaph. 12.9. This chapter, however, seems incomplete, because a question posed in it (1074b36–8) remains unaddressed. Another passage (1072b14–30) in Metaph. 12.7 seems to address a similar topic, yet appears extraneous to its present chapter. This article argues that the placing of the aforementioned passage within Metaph. 12.7 is incorrect, and that its original position is actually at the end of Metaph. 12.9. This alternative reading offers a better understanding of 1072b14–30, and has the potential to finalize the unfinished discussion in Metaph. 12.9.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101864",
+          "title": "THE RHETOR’S WINK, OR: TOO CLEVER FOR SALLUST ( INV. CIC. 5, AD CAES. SEN. 2.9.2, SALL. CAT. 14.2)",
+          "authors": [
+            "Christopher B. Krebs"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101864",
+          "doi": "10.1017/s0009838826101864",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The denigration of Cicero at Inu. Cic . 5 is not just indebted to Rutilius Lupus’ translation of a fragment of Lycurgus ( Rhet. Lat. Min . page 11 Halm); it also modifies a second model, Sall. Cat . 14.2, in a way that cleverly puns on that modification. This is an additional argument for a date of composition after Bellum Catilinae (and thus against its authenticity), while offering further evidence of its polysemous play; and the comparison with the second epistula further suggests the latter’s dependence upon the invective, while missing its subtler point.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101955",
+          "title": "TROJAN CICERO: A NOTE ON PHILIPPICS 2.55",
+          "authors": [
+            "João Paulo Simões Valério"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101955",
+          "doi": "10.1017/s0009838826101955",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This note highlights the presence of a previously unnoticed hypodochmiac clausula in Cic. Phil. 2.55, which introduces a tragic element towards the end of the sentence. This feature complements the established reading of the passage in light of ancient tragedy. It will be argued that Cicero employed this tragic dimension to emphasize Antony’s moral degeneracy and foreshadow the Civil War he would provoke in 44 b.c .",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103588",
+          "title": "A NEW LOEB OF SOME OF CICERO’S SPEECHES - Andrew R. Dyck (ed., trans.), Cicero VI: Orations. Pro Quinctio, Pro Roscio Amerino, Pro Roscio Comoedo, Pro Tullio, De Lege Agraria. (Loeb Classical Library 240.) Pp. xxxiv + 576. Cambridge, MA and London: Harvard University Press, 2025. Cased, £24.95. ISBN: 978-0-674-99767-7.",
+          "authors": [
+            "Leonardo Costantini"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103588",
+          "doi": "10.1017/s0009840x26103588",
+          "published": "2026-10-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103606",
+          "title": "DAMNATIO MEMORIAE IN THE ROMAN EMPIRE - Stéphane Benoist / Sabine Lefebvre / Christine Hoët-Van Cauwenberghe / Anne Daguet-Gagey (edd.), L’ abolitio memoriae à Rome et dans le monde romain (1 er s. av. n. è.–IV e S. de n. è.). Pp. 555, b/w & colour ills, colour maps. Villeneuve d’Ascq: Presses Universitaires du Septentrion, 2025. Paper, €33. ISBN: 978-2-7574-4508-2.",
+          "authors": [
+            "Nicolas Laubry"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103606",
+          "doi": "10.1017/s0009840x26103606",
+          "published": "2026-10-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103540",
+          "title": "FICTIVE KINSHIP AND THE CHALLENGES OF EPIGRAPHY - Gaia Gianni, All in the Family. Childhood and Fictive Kinship in Roman Society. Pp. xvi + 286, b/w & colour ills. Ann Arbor: University of Michigan Press, 2025. Cased, US$90. ISBN: 978-0-472-13361-1 (978-0-472-90516-4 open access).",
+          "authors": [
+            "Evan Jewell"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103540",
+          "doi": "10.1017/s0009840x26103540",
+          "published": "2026-10-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103618",
+          "title": "HISTORIOGRAPHY AND LITERARY CRITICISM",
+          "authors": [
+            "Antonio Iacoviello"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103618",
+          "doi": "10.1017/s0009840x26103618",
+          "published": "2026-10-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103539",
+          "title": "USING AND ABUSING THE ANCIENT OLYMPICS - Thomas Heine Nielsen, Use and Abuse of the Ancient Olympics by the Classical Greek City-States. (Nikephoros Beihefte 23.) Pp. 162, ills, map. Hildesheim: Weidmann, 2024. Paper, €39.80. ISBN: 978-3-615-00468-7.",
+          "authors": [
+            "David H. J. Larmour"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103539",
+          "doi": "10.1017/s0009840x26103539",
+          "published": "2026-10-13",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009838826101797",
+          "title": "NEW SEXUAL PUNS IN PLATO’S SYMPOSIUM : HICCUPS, SNEEZES AND PAUSANIAS",
+          "authors": [
+            "J.B. Kennedy"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101797",
+          "doi": "10.1017/s0009838826101797",
+          "published": "2026-10-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract No consensus has been reached about the humorous banter in the sneezing and hiccups passages in Plato’s Symposium (185d2–e5, 189a1–c1). Drawing on the work of Craik, Henderson and others, as well as new evidence from the Hippocratic Corpus and Aristophanes’ plays, this article shows they involve unsuspected medical puns and name puns with vulgar, sexual significance.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0020",
+          "title": "Playing with Menander’s Play: Martial’s Apophoreta 187 (with a Note on Propertius’ Cynthia , Apoph . 189)",
+          "authors": [
+            "Ana Lóio"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0020",
+          "doi": "10.1515/phil-2025-0020",
+          "published": "2026-10-12",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In the book cycle in the Apophoreta (183–196), Martial (re)reads Greco-Latin literature through a Saturnalian lens with the aim of challenging the traditional valuation of genres and ennobling his choice of epigram. This article focuses on the epigram for Menander’s Thais (187), which discusses the play in terms reminiscent of Latin love elegy. This study associates poem 187 with the Greco-Latin tradition of composing epigrams on poets and their books, especially that of forging poetic tituli . As in these examples from the tradition, poem 187 manipulates fundamental elements of the identification of poet and work and welcomes philological debate. Martial’s presentation of the erotic pair Menander-Thais enters scholarly polemic by correcting the name of the beloved, and does so in terms that allow for ambiguity between woman and book. That ambiguity applies also to Propertius’…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "bnkn-news",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wenxuan Xu's Academic News — a static digest of new work in Early China, Greek & Roman Classics, and Assyriology.",
+  "homepage": "https://news.wenxuanxu.uk/",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "run": "node scripts/run.mjs",
+    "digest": "node scripts/run.mjs",
+    "sniff": "node scripts/sniff.mjs",
+    "report": "node scripts/report.mjs",
+    "check": "node scripts/check-sources.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

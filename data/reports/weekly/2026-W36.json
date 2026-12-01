@@ -1,0 +1,709 @@
+{
+  "id": "2026-W36",
+  "type": "weekly",
+  "period": "2026-W36",
+  "range": {
+    "start": "2026-08-31",
+    "end": "2026-09-06"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 15,
+  "counts": {
+    "byField": {
+      "assyriology": 4,
+      "classics": 10,
+      "early-china": 1
+    },
+    "byLanguage": {
+      "en": 14,
+      "und": 1
+    },
+    "byType": {
+      "chapter": 1,
+      "conference": 1,
+      "article": 12,
+      "book": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 15 new items this week: 1 in Early China, 10 in Classics, 4 in Assyriology — 7 sources in 2 languages.",
+    "zh": "本週共收錄 15 條新動態：早期中國研究 1 條、希臘羅馬古典學 10 條、亞述學 4 條，涵蓋 7 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/s0041977x26101293",
+      "title": "The gate to speech: Smṛtijñānakīrti’s Smra ba’i sgo mtshon cha lta bu /* Vacanamukhāyudhopama and his use of the Abhidharma philosophy of language",
+      "authors": [
+        "Xiaonan Li"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101293",
+      "doi": "10.1017/s0041977x26101293",
+      "published": "2026-09-03",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract In the early eleventh century, the peripatetic Indian scholar Smṛtijñānakīrti – Dran pa ye shes grags pa in Tibetan – overcame great hardship and many obstacles before ultimately arriving in the central Tibetan region after which he moved on to the Khams area of western Sichuan province. Among a good number of other works, there he authored a profoundly influential grammatical treatise titled Smra ba’i sgo mtshon cha lta bu (* Vacanamukhāyudhopama ), which can be translated as Gate to Speech which is like a Weapon . This article seeks to disclose that this work takes inter alia several interesting philosophical ideas that were derived from Abhidharma literature as its theoretical foundation. Accordingly, we will proceed by examining two aspects of this work: first, its notion of the so-called nāmapadavyañjanakāya and, secondly, its theories related to the formation and…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.4324/9781003328421",
+      "title": "The Animal World of the Ancient Greeks",
+      "authors": [
+        "Kenneth F. Kitchell",
+        "Katia Margariti"
+      ],
+      "type": "book",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003328421",
+      "doi": "10.4324/9781003328421",
+      "published": "2026-09-03",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This book offers a modern, accessible, engaging overview of the interactions betweenancient Greeks and animals in all phases of their life, both inside and outside of the walls of the ancient polis. The field of ancient animal studies has exhibited rapid growth in recent years, typicallyfocusing on individual animals or on animals in ancient religion or art; however, there has been no modern book that offers an overview of how animals pervaded ancient Greek life. This volume fills that gap, delving into areas such as what separates humans from animals, the difference between wild, domesticated, and tame, and pointing out parallels between the Greeks’ views and our own today. It studies the roles of animals in the houses, streets, speech, and literature of the ancient Greeks. It also examines the various levels of intimacy between animals and humans, ranging from animals as dire enemies…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-classics-books"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.1515/janeh-2026-0009",
+      "title": "Balmunamḫe of Larsa: Research History and New Letters",
+      "authors": [
+        "Sasha Yeranin"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern History",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/janeh-2026-0009",
+      "doi": "10.1515/janeh-2026-0009",
+      "published": "2026-09-04",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract The life of Balmunamḫe, son of Sîn-nūr-mātim, has been the subject of a century-long research that began in the 1910s with the first editions of Old Babylonian cuneiform texts from Larsa (modern Tell Senkereh), and which continues to this day due to the discovery and publication of new texts (legal and administrative documents, royal, business and private letters). After a brief overview of the research history, the article focuses on a group of 10 recently published or reedited letters from the State Hermitage Museum (DV-15058, 15059, 15230, 15233), the Yale Babylonian Collection (YBC 7566, NBC 7348, 8696), the Princeton Theological Seminary (PTS 256) and the M. Schøyen Collection (MS 3642, 3771). Eight of the letters shed new light on the multifaceted role of Balmunamḫe as a high-ranking official and manager of the economic institution “the House”; two other letters offer…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janeh"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15692124-12341359",
+      "title": "A Fertility Incubation with a Twist: a New Reading of the ‘Dream of Kurigalzu’",
+      "authors": [
+        "Michael Jursa"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern Religions",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15692124-12341359",
+      "doi": "10.1163/15692124-12341359",
+      "published": "2026-09-03",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This paper offers a new interpretation of BM 47749, first published by I. L. Finkel over four decades ago. The text deals with a fertility incubation ritual undertaken by King Kurigalzu whose success is predicated on the ostentatious beating of the woman Qatantu, presumably Kurigalzu’s queen, in the Great Gates ( bābu rabû ) of Ezida and Esangila. This leads to Nabû’s wiping ( kuppuru ) of Kurigalzu’s entry in the Tablet of Sins ( ṭuppi ḫīṭāti ) and the promise of an heir. The text comes from Babylon; it is a fragment of a putative Kurigalzu Epic and can probably be assigned to the growing corpus of Late Babylonian Priestly Literature on account of some linguistic clues and certain motifs.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janer"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10388",
+      "title": "Apollo and Dionysus",
+      "authors": [
+        "Zsolt Adorjáni"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10388",
+      "doi": "10.1163/1568525x-bja10388",
+      "published": "2026-09-02",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This paper argues for a hitherto unexplored source of Callimachus’ Hymn to Apollo: the famous dramatic fragment of Pratinas. This text, widely considered to have been part of a satyr-drama, shows a dramatic and rhetoric character that is in many respects similar to Callimachus’ Hymn. The keen musico-aesthetical criticism in the fragment offers a new take on the long-standing controversy concerning the epilogue of the Hymn. The correspondence between hymn and satyr-drama, Apollo and Dionysus, proves to be another conscious innuendo with many layers of significance.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10383",
+      "title": "Portraying Characters and Shaping the Narrative through Water: Chaereas and the Sea in Chariton’s Novel",
+      "authors": [
+        "Cristiano Minuto"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10383",
+      "doi": "10.1163/1568525x-bja10383",
+      "published": "2026-09-02",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract The aim of this paper is to investigate how the sea in Chariton of Aphrodisias’ novel is skilfully used to portray the character of the hero (namely, Chaereas) and arrange an elaborate narrative. As the analysis will try to show, through the references to the sea in relation to Chaereas, Chariton highlights some peculiar features of his hero and weaves a complex network of cross-references, which strengthen the connection between Chaereas and other characters of the novel and introduce events which have a proleptic function, or compel the reader to re-examine previous passages. Moreover, Chariton’s peculiar use of the sea will be highlighted through a comparison with the other extant Greek novels.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/s0041977x26101293",
+          "title": "The gate to speech: Smṛtijñānakīrti’s Smra ba’i sgo mtshon cha lta bu /* Vacanamukhāyudhopama and his use of the Abhidharma philosophy of language",
+          "authors": [
+            "Xiaonan Li"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101293",
+          "doi": "10.1017/s0041977x26101293",
+          "published": "2026-09-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In the early eleventh century, the peripatetic Indian scholar Smṛtijñānakīrti – Dran pa ye shes grags pa in Tibetan – overcame great hardship and many obstacles before ultimately arriving in the central Tibetan region after which he moved on to the Khams area of western Sichuan province. Among a good number of other works, there he authored a profoundly influential grammatical treatise titled Smra ba’i sgo mtshon cha lta bu (* Vacanamukhāyudhopama ), which can be translated as Gate to Speech which is like a Weapon . This article seeks to disclose that this work takes inter alia several interesting philosophical ideas that were derived from Abhidharma literature as its theoretical foundation. Accordingly, we will proceed by examining two aspects of this work: first, its notion of the so-called nāmapadavyañjanakāya and, secondly, its theories related to the formation and…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 10,
+      "items": [
+        {
+          "id": "doi:10.4324/9781003328421",
+          "title": "The Animal World of the Ancient Greeks",
+          "authors": [
+            "Kenneth F. Kitchell",
+            "Katia Margariti"
+          ],
+          "type": "book",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Routledge eBooks",
+          "publisher": "Routledge",
+          "url": "https://doi.org/10.4324/9781003328421",
+          "doi": "10.4324/9781003328421",
+          "published": "2026-09-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This book offers a modern, accessible, engaging overview of the interactions betweenancient Greeks and animals in all phases of their life, both inside and outside of the walls of the ancient polis. The field of ancient animal studies has exhibited rapid growth in recent years, typicallyfocusing on individual animals or on animals in ancient religion or art; however, there has been no modern book that offers an overview of how animals pervaded ancient Greek life. This volume fills that gap, delving into areas such as what separates humans from animals, the difference between wild, domesticated, and tame, and pointing out parallels between the Greeks’ views and our own today. It studies the roles of animals in the houses, streets, speech, and literature of the ancient Greeks. It also examines the various levels of intimacy between animals and humans, ranging from animals as dire enemies…",
+          "tags": [
+            "openalex",
+            "book"
+          ],
+          "sourceIds": [
+            "oa-classics-books"
+          ],
+          "weight": 2,
+          "score": 67
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10388",
+          "title": "Apollo and Dionysus",
+          "authors": [
+            "Zsolt Adorjáni"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10388",
+          "doi": "10.1163/1568525x-bja10388",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper argues for a hitherto unexplored source of Callimachus’ Hymn to Apollo: the famous dramatic fragment of Pratinas. This text, widely considered to have been part of a satyr-drama, shows a dramatic and rhetoric character that is in many respects similar to Callimachus’ Hymn. The keen musico-aesthetical criticism in the fragment offers a new take on the long-standing controversy concerning the epilogue of the Hymn. The correspondence between hymn and satyr-drama, Apollo and Dionysus, proves to be another conscious innuendo with many layers of significance.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10383",
+          "title": "Portraying Characters and Shaping the Narrative through Water: Chaereas and the Sea in Chariton’s Novel",
+          "authors": [
+            "Cristiano Minuto"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10383",
+          "doi": "10.1163/1568525x-bja10383",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The aim of this paper is to investigate how the sea in Chariton of Aphrodisias’ novel is skilfully used to portray the character of the hero (namely, Chaereas) and arrange an elaborate narrative. As the analysis will try to show, through the references to the sea in relation to Chaereas, Chariton highlights some peculiar features of his hero and weaves a complex network of cross-references, which strengthen the connection between Chaereas and other characters of the novel and introduce events which have a proleptic function, or compel the reader to re-examine previous passages. Moreover, Chariton’s peculiar use of the sea will be highlighted through a comparison with the other extant Greek novels.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-12347370",
+          "title": "Selbst die Götter sind erbittlich",
+          "authors": [
+            "Jonas Schollmeyer"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-12347370",
+          "doi": "10.1163/1568525x-12347370",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper argues that the reading λιστοί , transmitted in Plato’s quote of Hom. Il. 9.497 in Pl. R. 364d6, is preferable to the reading στρεπτοί given by the Homeric manuscripts. As a ἅπαξ λεγόμενον, λιστοί presents the lectio difficilior and better suits the general motif of Iliad book 9. The attempt to dismiss λιστοί as an invention of Plato’s relies on a narrow conception of the term’s meaning and disregards the context of the quotation. The claim that λιστοί is actually a valuable pre-Alexandrian variant receives further support from a famous passage in Apollonius Rhodius, in which Apollo appears to the Argonauts as the rising sun, with the relevant lines forming the acrostic ΛΙΣΤΑ . The intentional character of this acrostic is supported both by Apollonius’s reception of the acrostic tradition and by its connection to two other acrostics in Apollonius, whose…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10419",
+          "title": "Tragedy and Politics in Horace, Odes 1.6",
+          "authors": [
+            "Lucrezia Sperindio"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10419",
+          "doi": "10.1163/1568525x-bja10419",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article foregrounds Horace’s underexplored engagement with tragedy in Odes 1.6, arguing that this interaction exceeds the conventional limits of recusatio and engages with both literary and political discourses of the period. First, by qualifying Ulysses as duplex (line 7), the poem not only humorously debases the epic genre but also participates in ancient debates about Odysseus/Ulysses, possibly originating in Greek tragedy. Second, the reference to Varius’ Thyestes (line 8) may suggest an intertextual dialogue with tragic treatments of the saga of the Pelopids and its prominence in contemporary political discourse. Third, I point out further tragic references in the last two stanzas of the poem. The generic disavowal of Homeric epic feeds into the panegyrical intent of this poem, to honour Agrippa/Augustus. However, Odysseus/Ulysses’ duplicitousness and the violent…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10371",
+          "title": "Μέδος and Kάµον in Priscus",
+          "authors": [
+            "Cameron Barnes"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10371",
+          "doi": "10.1163/1568525x-bja10371",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract In his account of a visit to Attila’s court in 449 CE , Priscus refers to two beverages ( µέδος and κάµον ) provided to the embassy from Constantinople by villagers north of the Danube. Although these terms are sometimes seen as Hunnic, Priscus describes his hosts simply as βάρβαροι . As both words have good Indo-European cognates, they are probably not from the language of the Huns. The evidence that κάµον is a term from an unknown Pannonian tongue is equally weak. Both µέδος and κάµον may in fact be ordinary fifth-century Latin nouns in Greek form.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:66d85969f22be265",
+          "title": "LatinMusic: Computational Atlas of Medieval and Classical Musical Performance",
+          "authors": [
+            "Xavier Fresquet"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "und",
+          "languages": [
+            "und"
+          ],
+          "venue": "HAL — philologie classique",
+          "publisher": "",
+          "url": "https://hal.science/hal-05644203v1",
+          "doi": "",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Computational philological analysis of musical mentions and performance scenes in Latin literature (the Accented Latin Vulgate and the Tesserae Classical Corpus, approx. 750 texts). Includes an NLP pipeline using Latin BERT for lemmatization, inflectional analysis, and a custom Latin Musical Lexicon to identify individual musical passages and complex performance scenes.,Analyse philologique computationnelle des mentions musicales et des scènes de performance dans la littérature latine (la Vulgate latine accentuée et le Corpus classique Tesserae, environ 750 textes). Comprend un pipeline PNL utilisant Latin BERT pour la lemmatisation, l'analyse flexionnelle et un lexique musical latin personnalisé pour identifier les passages musicaux individuels et les scènes de performance complexes.",
+          "tags": [
+            "hal",
+            "SOFTWARE"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 46
+        },
+        {
+          "id": "doi:10.1163/1568525x-12347375",
+          "title": "In Future Issues (in alphabetical order)",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-12347375",
+          "doi": "10.1163/1568525x-12347375",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10403",
+          "title": "Nestor’s Emotional Appeal: Iliad 1.282-284 Revisited",
+          "authors": [
+            "Sebastiaan R. van der Mije"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10403",
+          "doi": "10.1163/1568525x-bja10403",
+          "published": "2026-09-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "url:188bea134fcba3fb",
+          "title": "La réception de Paulin de Nole et de Prudence dans la littérature latine tardive et médiévale",
+          "authors": [
+            "Michele Cutino",
+            "Benjamin Goldlust",
+            "Vincent Zarini"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Brepols",
+          "publisher": "Brepols",
+          "url": "https://univoak.hal.science/hal-05872808v1",
+          "doi": "",
+          "published": "2026-09-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Le présent volume réunit les actes d’un colloque international organisé sur la réception de Paulin de Nole et de Prudence dans la littérature latine tardive et médiévale les 12 et 13 octobre 2023 à Besançon, à l’Université de Franche-Comté, sous la codirection de Michele Cutino (Université de Strasbourg), Benjamin Goldlust (Université de Franche-Comté) et Vincent Zarini (Sorbonne Université), et sous l’égide de l’Institut des Sciences et Techniques de l’Antiquité de l’Université de Franche-Comté (ISTA, UR 4011), du Laboratoire de Théologie catholique et Sciences religieuses de l’Université de Strasbourg (UR 4377), de l’ANR-DFG PoBLAM (Poésie biblique latine antique et médiévale) et du GIS (Groupement d’Intérêt Scientifique) – GIRPAM (Groupe international de recherche sur la poésie de l’Antiquité tardive et du Moyen-Âge). Le fait est que les œuvres de Prudence et de Paulin de Nole ont…",
+          "tags": [
+            "hal",
+            "PROCEEDINGS"
+          ],
+          "sourceIds": [
+            "hal-classics"
+          ],
+          "weight": 2,
+          "score": 46
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "doi:10.1515/janeh-2026-0009",
+          "title": "Balmunamḫe of Larsa: Research History and New Letters",
+          "authors": [
+            "Sasha Yeranin"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern History",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/janeh-2026-0009",
+          "doi": "10.1515/janeh-2026-0009",
+          "published": "2026-09-04",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The life of Balmunamḫe, son of Sîn-nūr-mātim, has been the subject of a century-long research that began in the 1910s with the first editions of Old Babylonian cuneiform texts from Larsa (modern Tell Senkereh), and which continues to this day due to the discovery and publication of new texts (legal and administrative documents, royal, business and private letters). After a brief overview of the research history, the article focuses on a group of 10 recently published or reedited letters from the State Hermitage Museum (DV-15058, 15059, 15230, 15233), the Yale Babylonian Collection (YBC 7566, NBC 7348, 8696), the Princeton Theological Seminary (PTS 256) and the M. Schøyen Collection (MS 3642, 3771). Eight of the letters shed new light on the multifaceted role of Balmunamḫe as a high-ranking official and manager of the economic institution “the House”; two other letters offer…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janeh"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15692124-12341359",
+          "title": "A Fertility Incubation with a Twist: a New Reading of the ‘Dream of Kurigalzu’",
+          "authors": [
+            "Michael Jursa"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern Religions",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15692124-12341359",
+          "doi": "10.1163/15692124-12341359",
+          "published": "2026-09-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This paper offers a new interpretation of BM 47749, first published by I. L. Finkel over four decades ago. The text deals with a fertility incubation ritual undertaken by King Kurigalzu whose success is predicated on the ostentatious beating of the woman Qatantu, presumably Kurigalzu’s queen, in the Great Gates ( bābu rabû ) of Ezida and Esangila. This leads to Nabû’s wiping ( kuppuru ) of Kurigalzu’s entry in the Tablet of Sins ( ṭuppi ḫīṭāti ) and the promise of an heir. The text comes from Babylon; it is a fragment of a putative Kurigalzu Epic and can probably be assigned to the growing corpus of Late Babylonian Priestly Literature on account of some linguistic clues and certain motifs.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janer"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/9781009532396.004",
+          "title": "Egypt : An Mediterranean History",
+          "authors": [
+            "Damien Agut-Labordère",
+            "Miguel John Versluys"
+          ],
+          "type": "chapter",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press",
+          "publisher": "Cambridge University Press",
+          "url": "https://hal.science/hal-05734933v1",
+          "doi": "10.1017/9781009532396.004",
+          "published": "2026-08-31",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "The history of Egypt has always had strong Mediterranean characteristics. Traditionally, however, scholars have neglected or set apart the Mediterranean face of Egyptian society. The aim of this article, therefore, is to illustrate and analyse their entangled historical development. To that end we provide a longue durée overview of the relations between Egypt and the Mediterranean, from the Bronze Age to the Roman period. A history of approximately two millennia has been divided into seven different periods that appear meaningful in terms of the changes that occurred in these mutual relations and influences. Linking with recent debates on the impact of increasing connectivity, or globalization, in the ancient world, our Braudelian overview shows how the ecology of connectivity patterned socio-cultural and political history, throughout this entire period, as a history of joining up.",
+          "tags": [
+            "hal",
+            "COUV"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:1daf45ac87400fc9",
+          "title": "Experimentation and Modelling Of Heat Transfer Dynamics Between Connected Pottery Kilns In Southwest Asia (4th-3rd mill. BCE)",
+          "authors": [
+            "Claire Padovani",
+            "Frédéric Lefevre",
+            "Marc Kabemba Yangie",
+            "Marc Clausse"
+          ],
+          "type": "conference",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "HAL — assyriologie",
+          "publisher": "",
+          "url": "https://hal.science/hal-05732528v1",
+          "doi": "",
+          "published": "2026-08-31",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "In Southwest Asia, pottery production started during the second half of the 8th millennium BCE, with clay material fired in hearths and single-chamber firing structures. By the second half of the 7th millennium BCE, kilns were adopted [1]. These installations are characterised by the differentiation of heat production and heat transmission areas to the clay material [2,3], and represent a technological innovation as they operate on the control of thermodynamic principles, like heat transfer through directed flow of combustion gases. However, they did not replace earlier firing structures, but rather coexisted with them within diverse pyrotechnological traditions. Recently, in Iraq, several pottery workshops equipped with connected kilns have been excavated. They consist of multiple firing structures functionally linked by underground ducts that enable the transfer of heat from one kiln…",
+          "tags": [
+            "hal",
+            "COMM"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 36
+        }
+      ]
+    }
+  ]
+}

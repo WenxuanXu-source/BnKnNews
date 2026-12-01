@@ -1,0 +1,1382 @@
+{
+  "id": "2026-W14",
+  "type": "weekly",
+  "period": "2026-W14",
+  "range": {
+    "start": "2026-03-30",
+    "end": "2026-04-05"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 38,
+  "counts": {
+    "byField": {
+      "classics": 16,
+      "early-china": 10,
+      "assyriology": 12
+    },
+    "byLanguage": {
+      "en": 31,
+      "ja": 5,
+      "zh": 2
+    },
+    "byType": {
+      "article": 35,
+      "news": 1,
+      "cfp": 1,
+      "chapter": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 38 new items this week: 10 in Early China, 16 in Classics, 12 in Assyriology — 11 sources in 3 languages.",
+    "zh": "本週共收錄 38 條新動態：早期中國研究 10 條、希臘羅馬古典學 16 條、亞述學 12 條，涵蓋 11 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.17983/301561",
+      "title": "Haneda Tōru and the Early Shōwa Court: A Study Employing the Diary of Haneda Tōru and The Diary of Hyakutake Saburō as Source Materials",
+      "authors": [
+        "Kenya WATANABE"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "ja",
+      "languages": [
+        "ja"
+      ],
+      "venue": "THE TŌYŌSHI-KENKYŪ : The journal of Oriental Researches",
+      "publisher": "Kyoto University",
+      "url": "https://doi.org/10.17983/301561",
+      "doi": "10.17983/301561",
+      "published": "2026-03-31",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "toyoshi-kenkyu"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10356",
+      "title": "Nec fama fefellit",
+      "authors": [
+        "Melissande Tomcik"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10356",
+      "doi": "10.1163/1568525x-bja10356",
+      "published": "2026-04-01",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract In Valerius Flaccus’ Argonautica Pelias sends Jason off on the quest for the golden fleece under the false pretense of avenging Phrixus’ murder by Aeetes. The reader soon finds out that Phrixus was in fact hospitably welcomed by Aeetes and died of natural death in Colchis, but Jason does not realize the full extent of the lie until later in the epic. This article reviews the hints about Phrixus’ fate and retraces both the readers’ and the Argonauts’ cognitive progression from Pelias’ initial lie to their full realization of the truth.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1086/740168",
+      "title": ": Arabic Textual Sources for the Crusades",
+      "authors": [
+        "Robert Haug"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Near Eastern Studies",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/740168",
+      "doi": "10.1086/740168",
+      "published": "2026-04-01",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jnes"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10346",
+      "title": "The African Proconsulate of L. Valerius Catullus Messallinus",
+      "authors": [
+        "Sebastian Ruciński"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10346",
+      "doi": "10.1163/1568525x-bja10346",
+      "published": "2026-04-01",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Since 1882, scholarly literature has embraced the thesis formulated by Charles Tissot that L. Valerius Catullus Messallinus could have acted as a proconsul of Africa in the times of Domitian. The basis for this claim would be the ancient scholium to Juvenal’s Satire 4, which Tissot found in the materials left by Bartolomeo Borghesi. It turns out, however, that the text quoted by Tissot is not of ancient origin, but that it is a fragment of the first Renaissance commentary on the Letters of Pliny the Younger, authored by Giovanni Maria Cattaneo. Moreover, this author did not suggest that Catullus Messallinus served as the proconsul of Africa, but linked the figure of the senator from the time of Domitian with Catullus, the governor of Crete and Cyrenaica, mentioned by Josephus towards the end of Bellum Judaicum .",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1525/ca.2026.103",
+      "title": "Cato’s Colonial Paradox and the Struggle over Libya’s Geography in Pharsalia 9",
+      "authors": [
+        "Rhoda Zoe"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Antiquity",
+      "publisher": "University of California Press",
+      "url": "https://doi.org/10.1525/ca.2026.103",
+      "doi": "10.1525/ca.2026.103",
+      "published": "2026-03-31",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "This paper explores how imperial expansion operates as a vehicle for environmental change in Lucan’s account of Cato’s Libyan desert march in Pharsalia 9. Lucan’s attempts to preserve Cato’s ethical standing in light of his opposition to Caesarian imperialism lead the march to inhabit a colonial paradox: the march has all the markers of a colonial expedition, except for extractable resources or habitable territory. This conditions Lucan’s ostensible presentation of Libya, which, I argue, constructs what Johannes Fabian labels an allochronic discourse to frame Libya as a timeless Golden Age impervious to the Roman army. But the Roman incursion into Libya disrupts this framing, inducting Libya into Roman time. Ultimately, Libya’s winds and snakes repel the army, disrupting Cato’s Stoic worldview and setting a limit to Roman epic imperium. The Libyan desert serves as a test case for the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-antiquity"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.17983/301560",
+      "title": "Miscellaneous Records of the Wooden Bridge 板橋雜記 and Its Legacy in the Edo and Meiji Eras: Interpretations of the Jinling Pleasure Quarters in the Late Ming Dynasty",
+      "authors": [
+        "Weigong YANG"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "ja",
+      "languages": [
+        "ja"
+      ],
+      "venue": "THE TŌYŌSHI-KENKYŪ : The journal of Oriental Researches",
+      "publisher": "Kyoto University",
+      "url": "https://doi.org/10.17983/301560",
+      "doi": "10.17983/301560",
+      "published": "2026-03-31",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "toyoshi-kenkyu"
+      ],
+      "weight": 3,
+      "score": 47
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 10,
+      "items": [
+        {
+          "id": "url:901ce61f2d3fb916",
+          "title": "中心張小艶教授參與主編的《敦煌文獻語言大詞典》榮獲第六届中國出版政府獎圖書獎",
+          "authors": [],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 中心動向",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13372",
+          "doi": "",
+          "published": "2026-04-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-news"
+          ],
+          "weight": 2,
+          "score": 19
+        },
+        {
+          "id": "url:240b63bbaea15684",
+          "title": "復旦大學古文字專業師生參加第三届“武夷論壇”之“武夷論道：戰國文字新認識”",
+          "authors": [],
+          "type": "cfp",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 學術會議",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13371",
+          "doi": "",
+          "published": "2026-04-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-conferences"
+          ],
+          "weight": 1,
+          "score": 27
+        },
+        {
+          "id": "doi:10.1007/978-3-032-00106-1_4",
+          "title": "Revisiting the Date of Daodejing in Light of the Guodian Manuscript",
+          "authors": [
+            "Zhi Chen",
+            "Yiwen Qiao"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Dao companions to Chinese philosophy",
+          "publisher": "Springer Nature (Netherlands)",
+          "url": "https://doi.org/10.1007/978-3-032-00106-1_4",
+          "doi": "10.1007/978-3-032-00106-1_4",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-manuscripts"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.17983/301561",
+          "title": "Haneda Tōru and the Early Shōwa Court: A Study Employing the Diary of Haneda Tōru and The Diary of Hyakutake Saburō as Source Materials",
+          "authors": [
+            "Kenya WATANABE"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "ja",
+          "languages": [
+            "ja"
+          ],
+          "venue": "THE TŌYŌSHI-KENKYŪ : The journal of Oriental Researches",
+          "publisher": "Kyoto University",
+          "url": "https://doi.org/10.17983/301561",
+          "doi": "10.17983/301561",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toyoshi-kenkyu"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.17983/301560",
+          "title": "Miscellaneous Records of the Wooden Bridge 板橋雜記 and Its Legacy in the Edo and Meiji Eras: Interpretations of the Jinling Pleasure Quarters in the Late Ming Dynasty",
+          "authors": [
+            "Weigong YANG"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "ja",
+          "languages": [
+            "ja"
+          ],
+          "venue": "THE TŌYŌSHI-KENKYŪ : The journal of Oriental Researches",
+          "publisher": "Kyoto University",
+          "url": "https://doi.org/10.17983/301560",
+          "doi": "10.17983/301560",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toyoshi-kenkyu"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.17983/301562",
+          "title": "The Makhdūmzāda Family at the Core of the Kohqand Khanate",
+          "authors": [
+            "Yayoi KAWAHARA"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "ja",
+          "languages": [
+            "ja"
+          ],
+          "venue": "THE TŌYŌSHI-KENKYŪ : The journal of Oriental Researches",
+          "publisher": "Kyoto University",
+          "url": "https://doi.org/10.17983/301562",
+          "doi": "10.17983/301562",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toyoshi-kenkyu"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.17983/301563",
+          "title": "The Relationship between Foreign Capital and the Beijing Government of the Republic of China Concerning the Management of a Railway Loan during the Administration of Yuan Shikai: The Case of Shanghai-Hangzhou-Ningbo Railway",
+          "authors": [
+            "Minoru SANO"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "ja",
+          "languages": [
+            "ja"
+          ],
+          "venue": "THE TŌYŌSHI-KENKYŪ : The journal of Oriental Researches",
+          "publisher": "Kyoto University",
+          "url": "https://doi.org/10.17983/301563",
+          "doi": "10.17983/301563",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toyoshi-kenkyu"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x25100785",
+          "title": "BSO volume 89 issue 1 Cover and Back matter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25100785",
+          "doi": "10.1017/s0041977x25100785",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/s0041977x25100773",
+          "title": "BSO volume 89 issue 1 Cover and Front matter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x25100773",
+          "doi": "10.1017/s0041977x25100773",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.34382/0002005357",
+          "title": "清華簡（八）所収文献解題 : 『攝命』『邦家之政』『邦家處位』『治邦之道』『心是謂中』『天下之道』『八氣五味五祀五行之屬』『虞夏殷周之治』",
+          "authors": [
+            "Miki Nakamura"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "ja",
+          "languages": [
+            "ja"
+          ],
+          "venue": "立命館白川靜記念東洋文字文化研究所紀要",
+          "publisher": "",
+          "url": "https://doi.org/10.34382/0002005357",
+          "doi": "10.34382/0002005357",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "oa-ja-early-china"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 16,
+      "items": [
+        {
+          "id": "doi:10.1163/1568525x-bja10356",
+          "title": "Nec fama fefellit",
+          "authors": [
+            "Melissande Tomcik"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10356",
+          "doi": "10.1163/1568525x-bja10356",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract In Valerius Flaccus’ Argonautica Pelias sends Jason off on the quest for the golden fleece under the false pretense of avenging Phrixus’ murder by Aeetes. The reader soon finds out that Phrixus was in fact hospitably welcomed by Aeetes and died of natural death in Colchis, but Jason does not realize the full extent of the lie until later in the epic. This article reviews the hints about Phrixus’ fate and retraces both the readers’ and the Argonauts’ cognitive progression from Pelias’ initial lie to their full realization of the truth.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-bja10346",
+          "title": "The African Proconsulate of L. Valerius Catullus Messallinus",
+          "authors": [
+            "Sebastian Ruciński"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10346",
+          "doi": "10.1163/1568525x-bja10346",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Since 1882, scholarly literature has embraced the thesis formulated by Charles Tissot that L. Valerius Catullus Messallinus could have acted as a proconsul of Africa in the times of Domitian. The basis for this claim would be the ancient scholium to Juvenal’s Satire 4, which Tissot found in the materials left by Bartolomeo Borghesi. It turns out, however, that the text quoted by Tissot is not of ancient origin, but that it is a fragment of the first Renaissance commentary on the Letters of Pliny the Younger, authored by Giovanni Maria Cattaneo. Moreover, this author did not suggest that Catullus Messallinus served as the proconsul of Africa, but linked the figure of the senator from the time of Domitian with Catullus, the governor of Crete and Cyrenaica, mentioned by Josephus towards the end of Bellum Judaicum .",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1086/739817",
+          "title": ": Epic Events: Classics and the Politics of Time in the United States since 9/11",
+          "authors": [
+            "Carol Atack"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/739817",
+          "doi": "10.1086/739817",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/739752",
+          "title": ": Untangling Blackness in Greek Antiquity",
+          "authors": [
+            "Ariana Rodriguez"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/739752",
+          "doi": "10.1086/739752",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740008",
+          "title": "A Transmedial Perspective on Humor: Jokes in Greek Comedy and on Vases",
+          "authors": [
+            "Naomi Scott"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740008",
+          "doi": "10.1086/740008",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/739816",
+          "title": "And You Ask Me Why? The Problem with Euripides Andromache 397–98, and an Interpretation",
+          "authors": [
+            "Luca Valle Salazar"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/739816",
+          "doi": "10.1086/739816",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740009",
+          "title": "Bella … plus quam civ-Iliaca ? On a Pun in Lucan Bellum civile 1.1 and a Topos of Latin Epic Proems",
+          "authors": [
+            "Stefano Poletti"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740009",
+          "doi": "10.1086/740009",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/739957",
+          "title": "Does Lucius Meet Meroe (Apul. Met . 1.21)? Rethinking the First Embedded Story in Apuleius’ Golden Ass",
+          "authors": [
+            "K. F. B. Fletcher"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/739957",
+          "doi": "10.1086/739957",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741678",
+          "title": "Front Cover",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741678",
+          "doi": "10.1086/741678",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/739931",
+          "title": "Passing the Salt, Again: The Legend of Carthage’s Destruction in Medieval North Africa",
+          "authors": [
+            "Christopher Saladin"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/739931",
+          "doi": "10.1086/739931",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740091",
+          "title": "Suetonius’ Invective against Divus Julius through Transmedial Ekphrasis of Caesar’s Body",
+          "authors": [
+            "Darja Šterbenc Erker"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740091",
+          "doi": "10.1086/740091",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740046",
+          "title": "The Jewels of the Mind: Plutarch as a Teacher in Coniugalia praecepta 145A–146A",
+          "authors": [
+            "Laurens van der Wiel"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740046",
+          "doi": "10.1086/740046",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740044",
+          "title": "What Is Transmediality?",
+          "authors": [
+            "Martin T. Dinter"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740044",
+          "doi": "10.1086/740044",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1525/ca.2026.103",
+          "title": "Cato’s Colonial Paradox and the Struggle over Libya’s Geography in Pharsalia 9",
+          "authors": [
+            "Rhoda Zoe"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Antiquity",
+          "publisher": "University of California Press",
+          "url": "https://doi.org/10.1525/ca.2026.103",
+          "doi": "10.1525/ca.2026.103",
+          "published": "2026-03-31",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "This paper explores how imperial expansion operates as a vehicle for environmental change in Lucan’s account of Cato’s Libyan desert march in Pharsalia 9. Lucan’s attempts to preserve Cato’s ethical standing in light of his opposition to Caesarian imperialism lead the march to inhabit a colonial paradox: the march has all the markers of a colonial expedition, except for extractable resources or habitable territory. This conditions Lucan’s ostensible presentation of Libya, which, I argue, constructs what Johannes Fabian labels an allochronic discourse to frame Libya as a timeless Golden Age impervious to the Roman army. But the Roman incursion into Libya disrupts this framing, inducting Libya into Roman time. Ultimately, Libya’s winds and snakes repel the army, disrupting Cato’s Stoic worldview and setting a limit to Roman epic imperium. The Libyan desert serves as a test case for the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-antiquity"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s007543582610152x",
+          "title": "JEFFREY P. ULRICH, The Shadow of an Ass: Philosophical Choice and Aesthetical Experience in Apuleius’s Metamorphoses . Ann Arbor: University of Michigan Press, 2024. Pp. xvi + 364, illus. isbn 9780472133567. £68/US$85.",
+          "authors": [
+            "Marco Palone"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s007543582610152x",
+          "doi": "10.1017/s007543582610152x",
+          "published": "2026-03-30",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0075435826101439",
+          "title": "PAUL W. JACOBS, The Lives of a Roman Neighborhood: Tracing the Imprint of the Past, from 500 BCE to the Present. Cambridge and New York: Cambridge University Press, 2023. Pp xi + 245, illus., maps, plans, plates. isbn 9781316512630 (hbk). £75.00/US$106.00.",
+          "authors": [
+            "Rabun M. Taylor"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Roman Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0075435826101439",
+          "doi": "10.1017/s0075435826101439",
+          "published": "2026-03-30",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jrs"
+          ],
+          "weight": 3,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 12,
+      "items": [
+        {
+          "id": "doi:10.1086/740168",
+          "title": ": Arabic Textual Sources for the Crusades",
+          "authors": [
+            "Robert Haug"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740168",
+          "doi": "10.1086/740168",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/739854",
+          "title": ": History and Memory in the Abbasid Caliphate: Writing the Past in Medieval Arabic Literature",
+          "authors": [
+            "Boaz Shoshan"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/739854",
+          "doi": "10.1086/739854",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740395",
+          "title": ": In Plain Sight: Muslims in the Latin Kingdom of Jerusalem",
+          "authors": [
+            "Thomas A. Carlson"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740395",
+          "doi": "10.1086/740395",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740244",
+          "title": ": Jerusalem Through the Ages: From Its Beginnings to the Crusades",
+          "authors": [
+            "Gideon Avni"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740244",
+          "doi": "10.1086/740244",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740294",
+          "title": ": Origins of the Just War: Military Ethics and Culture in the Ancient Near East",
+          "authors": [
+            "Niv Allon"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740294",
+          "doi": "10.1086/740294",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740333",
+          "title": ": Qur’ān Translation as a Modern Phenomenon",
+          "authors": [
+            "Bruce B. Lawrence"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740333",
+          "doi": "10.1086/740333",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740307",
+          "title": ": T-Stems in Soqotri: A Contribution to Semitic Detransitivising Derivation",
+          "authors": [
+            "Miranda J. Morris"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740307",
+          "doi": "10.1086/740307",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740295",
+          "title": "Copy-Paste in the Theban Necropolis: Textual and Iconographic Parallels between Rekhmire’s jnw -scene and Hatshepsut’s Pwnt Inscriptions",
+          "authors": [
+            "Marwan Kilani"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740295",
+          "doi": "10.1086/740295",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741646",
+          "title": "Front Cover",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741646",
+          "doi": "10.1086/741646",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/739844",
+          "title": "On Researching and Teaching Mesopotamian Law",
+          "authors": [
+            "Martha T. Roth"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/739844",
+          "doi": "10.1086/739844",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740158",
+          "title": "Poetry in Progress: Drafts from Muḥibbī’s (Süleymān I) Poems",
+          "authors": [
+            "Ercan Akyol",
+            "Serkan Derin"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740158",
+          "doi": "10.1086/740158",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740022",
+          "title": "The Late 3 rd and Early 2 nd Millennium bc Temple at the Kızılkaya Ridge of the Amuq Valley (Hatay, Türkiye)",
+          "authors": [
+            "Murat Akar",
+            "Müge Bulu",
+            "Ulaş Avşar"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Near Eastern Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740022",
+          "doi": "10.1086/740022",
+          "published": "2026-04-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jnes"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "2026-W11",
+  "type": "weekly",
+  "period": "2026-W11",
+  "range": {
+    "start": "2026-03-09",
+    "end": "2026-03-15"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 3,
+  "counts": {
+    "byField": {
+      "early-china": 2,
+      "assyriology": 1
+    },
+    "byLanguage": {
+      "en": 3
+    },
+    "byType": {
+      "article": 3
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 3 new items this week: 2 in Early China, 1 in Assyriology — 2 sources in 1 language.",
+    "zh": "本週共收錄 3 條新動態：早期中國研究 2 條、亞述學 1 條，涵蓋 2 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/s0041977x26101025",
+      "title": "The development of Sanskrit velars into Gāndhārī",
+      "authors": [
+        "Julien Baley",
+        "Alan Avdagic"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101025",
+      "doi": "10.1017/s0041977x26101025",
+      "published": "2026-03-09",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract As a language of religious and administrative importance in the early centuries of the common era, Gāndhārī came to be a donor into its neighbouring languages, such as Tocharian and Chinese. Consequently, advances in Gāndhārī historical phonology can help us discover new loanwords, refine our understanding of the historical phonology of its neighbouring languages, and eventually improve our understanding of the relationship between the communities that spoke those languages. One unresolved problem in the study of Gāndhārī phonology is the development of Sanskrit unaspirated velar stops: the relative paucity of data and variation in spelling have left previous researchers hesitant regarding the developments of those stops and their phonetic realization. In the present article, we take a bird’s eye view and analyse the development of these velars across the whole edited corpus;…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10044",
+      "title": "EDITORIAL 2025",
+      "authors": [
+        "Augusta McMahon",
+        "Mark Weeden"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10044",
+      "doi": "10.1017/irq.2026.10044",
+      "published": "2026-03-09",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101049",
+      "title": "Robert Morton: Sir Rutherford Alcock: First British Minister to Japan (1859–1865), Consul (1844–1859) and Minister (1865–1870) to China Amsterdam: Amsterdam University Press, 2024. ISBN 978 94 6372 529 3.",
+      "authors": [
+        "Mayuko Sano"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101049",
+      "doi": "10.1017/s0041977x26101049",
+      "published": "2026-03-09",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1017/s0041977x26101025",
+          "title": "The development of Sanskrit velars into Gāndhārī",
+          "authors": [
+            "Julien Baley",
+            "Alan Avdagic"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101025",
+          "doi": "10.1017/s0041977x26101025",
+          "published": "2026-03-09",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract As a language of religious and administrative importance in the early centuries of the common era, Gāndhārī came to be a donor into its neighbouring languages, such as Tocharian and Chinese. Consequently, advances in Gāndhārī historical phonology can help us discover new loanwords, refine our understanding of the historical phonology of its neighbouring languages, and eventually improve our understanding of the relationship between the communities that spoke those languages. One unresolved problem in the study of Gāndhārī phonology is the development of Sanskrit unaspirated velar stops: the relative paucity of data and variation in spelling have left previous researchers hesitant regarding the developments of those stops and their phonetic realization. In the present article, we take a bird’s eye view and analyse the development of these velars across the whole edited corpus;…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/s0041977x26101049",
+          "title": "Robert Morton: Sir Rutherford Alcock: First British Minister to Japan (1859–1865), Consul (1844–1859) and Minister (1865–1870) to China Amsterdam: Amsterdam University Press, 2024. ISBN 978 94 6372 529 3.",
+          "authors": [
+            "Mayuko Sano"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101049",
+          "doi": "10.1017/s0041977x26101049",
+          "published": "2026-03-09",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/irq.2026.10044",
+          "title": "EDITORIAL 2025",
+          "authors": [
+            "Augusta McMahon",
+            "Mark Weeden"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10044",
+          "doi": "10.1017/irq.2026.10044",
+          "published": "2026-03-09",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1169 @@
+{
+  "id": "2026-W27",
+  "type": "weekly",
+  "period": "2026-W27",
+  "range": {
+    "start": "2026-06-29",
+    "end": "2026-07-05"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 31,
+  "counts": {
+    "byField": {
+      "assyriology": 3,
+      "classics": 28
+    },
+    "byLanguage": {
+      "fr": 1,
+      "en": 29,
+      "de": 1
+    },
+    "byType": {
+      "article": 31
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 31 new items this week: 28 in Classics, 3 in Assyriology — 6 sources in 3 languages.",
+    "zh": "本週共收錄 31 條新動態：希臘羅馬古典學 28 條、亞述學 3 條，涵蓋 6 個來源、3 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1163/1568525x-bja10375",
+      "title": "The Sociolinguistics of Exile",
+      "authors": [
+        "Sólveig Hilmarsdóttir"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10375",
+      "doi": "10.1163/1568525x-bja10375",
+      "published": "2026-07-03",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article explores whether we see increased foreign language influence on Ovid’s language in exile. This is done by examining Greek vocabulary use diachronically across Ovid’s entire corpus. Contrary to what we might have expected, Ovid’s residence in the Greek-speaking city of Tomis did not lead to an increased use of Greek loanwords but to a significant decrease. Through a sociolinguistic analysis that compares Ovid’s increasingly Latinate poetry post-exile with the lack of code-switching in Cicero’s letters from exile, it is argued that Ovid’s demoted position on the linguistic marketplace, his loss of elite membership and linguistic insecurity made him stick closer to the language standard ( sermo purus ) and to take fewer linguistic risks.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.47245/archimede.0013.ds2.02",
+      "title": "Comprendre les noms babyloniens sans les traduire ? Une introduction aux principes de l’onomastique akkadienne du IIe millénaire av. J.-C.",
+      "authors": [
+        "Nele Ziegler"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Archimède : archéologie et histoire ancienne",
+      "publisher": "",
+      "url": "https://hal.science/hal-05701501v1",
+      "doi": "10.47245/archimede.0013.ds2.02",
+      "published": "2026-06-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Dans le cadre d’une conférence interdisciplinaire sur Les noms propres : intraduits ou intraduisibles, l’article veut introduire les non-spécialistes dans les principes de l’onomastique babylonienne de la première moitié du iie millénaire av. J.-C. Les noms étaient compréhensibles aux contemporains et lorsqu’ils ne l’étaient pas ou plus, notamment des toponymes anciens, des renominations ou des traductions purent être proposées. Les noms furent donnés aux enfants en bas âge, les circonstances précises ou les motivations ne sont que rarement connues. Les noms pouvaient être abrégés, exceptionnellement changés.,As part of an interdisciplinary conference on proper names: Les noms propres : intraduits ou intradui- sibles, this article introduces non-Assyriologists to the principles of Babylonian onomastics in the early second millennium BCE. Names were understandable to contemporaries, and…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/phil-2025-0007",
+      "title": "COMMENTO ALLE NOTE A TEBAIDE 5 DELLE SCHOLAE PRIVATAE IN PUBLII PAPINII STATII THEBAIDA DI GRONOVIUS (BERLIN, STAATSBIBLIOTHEK-PREUßISCHER KULTURBESITZ, MS. LAT. 4° 522)",
+      "authors": [
+        "Baruch Martínez Zepeda"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2025-0007",
+      "doi": "10.1515/phil-2025-0007",
+      "published": "2026-07-02",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article offers a commentary on the section devoted to Statius, Thebaid 5 in Johannes Fredericus Gronovius’s Scholae privatae in Publii Papinii Statii Thebaida (Berlin, Staatsbibliothek-Preußischer Kulturbesitz, Ms. lat. 4° 522). It accompanies the critical edition of this section published in the present issue, and concentrates on the textual observations contained in this section of the Scholae .",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-12347373",
+      "title": "In Future Issues (in alphabetical order)",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-12347373",
+      "doi": "10.1163/1568525x-12347373",
+      "published": "2026-07-03",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/741376",
+      "title": "Building Character: Synchronic and Diachronic Ēthos in Aristotle’s Poetics",
+      "authors": [
+        "Loren D. Marsh"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Philology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741376",
+      "doi": "10.1086/741376",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-philology"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/741279",
+      "title": "Cithara carmina divides (Hor. Carm . 1.15.15): Is Horace Translating Lykophron?",
+      "authors": [
+        "Laura Massetti"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Philology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741279",
+      "doi": "10.1086/741279",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-philology"
+      ],
+      "weight": 2,
+      "score": 45
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 28,
+      "items": [
+        {
+          "id": "doi:10.1163/1568525x-bja10375",
+          "title": "The Sociolinguistics of Exile",
+          "authors": [
+            "Sólveig Hilmarsdóttir"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10375",
+          "doi": "10.1163/1568525x-bja10375",
+          "published": "2026-07-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article explores whether we see increased foreign language influence on Ovid’s language in exile. This is done by examining Greek vocabulary use diachronically across Ovid’s entire corpus. Contrary to what we might have expected, Ovid’s residence in the Greek-speaking city of Tomis did not lead to an increased use of Greek loanwords but to a significant decrease. Through a sociolinguistic analysis that compares Ovid’s increasingly Latinate poetry post-exile with the lack of code-switching in Cicero’s letters from exile, it is argued that Ovid’s demoted position on the linguistic marketplace, his loss of elite membership and linguistic insecurity made him stick closer to the language standard ( sermo purus ) and to take fewer linguistic risks.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/1568525x-12347373",
+          "title": "In Future Issues (in alphabetical order)",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-12347373",
+          "doi": "10.1163/1568525x-12347373",
+          "published": "2026-07-03",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0007",
+          "title": "COMMENTO ALLE NOTE A TEBAIDE 5 DELLE SCHOLAE PRIVATAE IN PUBLII PAPINII STATII THEBAIDA DI GRONOVIUS (BERLIN, STAATSBIBLIOTHEK-PREUßISCHER KULTURBESITZ, MS. LAT. 4° 522)",
+          "authors": [
+            "Baruch Martínez Zepeda"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0007",
+          "doi": "10.1515/phil-2025-0007",
+          "published": "2026-07-02",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article offers a commentary on the section devoted to Statius, Thebaid 5 in Johannes Fredericus Gronovius’s Scholae privatae in Publii Papinii Statii Thebaida (Berlin, Staatsbibliothek-Preußischer Kulturbesitz, Ms. lat. 4° 522). It accompanies the critical edition of this section published in the present issue, and concentrates on the textual observations contained in this section of the Scholae .",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1086/741376",
+          "title": "Building Character: Synchronic and Diachronic Ēthos in Aristotle’s Poetics",
+          "authors": [
+            "Loren D. Marsh"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741376",
+          "doi": "10.1086/741376",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741279",
+          "title": "Cithara carmina divides (Hor. Carm . 1.15.15): Is Horace Translating Lykophron?",
+          "authors": [
+            "Laura Massetti"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741279",
+          "doi": "10.1086/741279",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740845",
+          "title": "Collecting Palmyra: The Global Dispersal of Palmyrene Funerary Reliefs",
+          "authors": [
+            "J.A. Baird",
+            "Olympia Bobou",
+            "Zena Kamash",
+            "Rubina Raja"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740845",
+          "doi": "10.1086/740845",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741375",
+          "title": "Cyprus and Ugarit: Connecting Material and Mercantile Worlds",
+          "authors": [
+            "Kevin McGeough"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741375",
+          "doi": "10.1086/741375",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741470",
+          "title": "Decolonization, Romanization, and the Archaeology of Religion: Italian Umbria and the North African Maghreb",
+          "authors": [
+            "K. A. Rask"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741470",
+          "doi": "10.1086/741470",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742857",
+          "title": "Front Cover",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742857",
+          "doi": "10.1086/742857",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742646",
+          "title": "Front Cover",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742646",
+          "doi": "10.1086/742646",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741337",
+          "title": "Iron and the Iron Age: The Introduction of Iron in Europe and Western Asia",
+          "authors": [
+            "Marek Verčík",
+            "Jana Mokrišová"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741337",
+          "doi": "10.1086/741337",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741340",
+          "title": "Logistics in Greek Sanctuaries: Exploring the Human Experience of Visiting the Gods",
+          "authors": [
+            "Rafał Matuszewski"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741340",
+          "doi": "10.1086/741340",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741313",
+          "title": "Lost and (Not) Found: An Enslaved Woman’s Voice in Plutarch’s Life of Crassus",
+          "authors": [
+            "Katharine P. D. Huemoeller"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741313",
+          "doi": "10.1086/741313",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/740847",
+          "title": "Modeling Ritual Communication: Sound and Sight in the Principia of the Roman Legionary Fortress at Novae",
+          "authors": [
+            "Kamil Kopij",
+            "Tomasz Dziurdzik",
+            "Adam Pilch",
+            "Monika Drab",
+            "Szymon Popławski"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740847",
+          "doi": "10.1086/740847",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741468",
+          "title": "Myth and History in Ancient Persia: The Achaemenids in the Iranian Tradition",
+          "authors": [
+            "Ryan Boehm"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741468",
+          "doi": "10.1086/741468",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741449",
+          "title": "On “Natural” (ΦΥΣΙΚΟΝ) in the Nicomachean Ethics",
+          "authors": [
+            "Allison Murphy"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741449",
+          "doi": "10.1086/741449",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741314",
+          "title": "Ovid and Plato: Disturbing Realities",
+          "authors": [
+            "Gareth Williams"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741314",
+          "doi": "10.1086/741314",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742186",
+          "title": "Relief in Greek, Roman, and Late Antique Art",
+          "authors": [
+            "Aeneas Kapouranis"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742186",
+          "doi": "10.1086/742186",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742184",
+          "title": "Roman Architecture",
+          "authors": [
+            "Pier Luigi Tucci"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742184",
+          "doi": "10.1086/742184",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741399",
+          "title": "Socrates ΑΘΕΟΣ: On Aeschines Socraticus Fragment 8 Dittmar (= SSR vi -A 50)",
+          "authors": [
+            "John Henry"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741399",
+          "doi": "10.1086/741399",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741315",
+          "title": "Stasis in Ithaca? A Thucydidean Reading of the Odyssey",
+          "authors": [
+            "Dan Edelstein"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741315",
+          "doi": "10.1086/741315",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741351",
+          "title": "Tenuis oratio , or Terence’s “Limp” Poetics",
+          "authors": [
+            "Tom Lister",
+            "Sebastian Hyams"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741351",
+          "doi": "10.1086/741351",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742006",
+          "title": "The Nubian Pharaohs of Egypt: Their Lives and Afterlives",
+          "authors": [
+            "Geoff Emberling"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742006",
+          "doi": "10.1086/742006",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742141",
+          "title": "The Reopened Bardo National Museum in Tunis, Tunisia",
+          "authors": [
+            "Helen Dixon"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742141",
+          "doi": "10.1086/742141",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741339",
+          "title": "The Shaft Graves and Other Late Helladic I and II Remains",
+          "authors": [
+            "Daniel Frank"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741339",
+          "doi": "10.1086/741339",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/742183",
+          "title": "The World of Homer: Archaeology, Social Memory, and the Emergence of Greek Epic Poetry",
+          "authors": [
+            "Filippo Lepori"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742183",
+          "doi": "10.1086/742183",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741338",
+          "title": "Weapons, Warriors and Battles of Ancient Iberia",
+          "authors": [
+            "Manuel Fernández-Götz"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741338",
+          "doi": "10.1086/741338",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1086/741352",
+          "title": "Xenophon, Thucydides, and Pericles",
+          "authors": [
+            "Matthew R. Christ"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741352",
+          "doi": "10.1086/741352",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "doi:10.1080/00758914.2026.2684173",
+          "title": "Beth-Shemesh between Judah and Philistia: geopolitical and cultural dynamics in the Iron Age IIB–C",
+          "authors": [
+            "Lily Singer-Avitz",
+            "Yehuda Govrin"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2684173",
+          "doi": "10.1080/00758914.2026.2684173",
+          "published": "2026-07-03",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2684195",
+          "title": "Reconstructing the organization and agricultural capacity of the Late Bronze Age kingdom of Ugarit: a statistical and spatial modelling approach",
+          "authors": [
+            "Cristiana Liberati",
+            "Giacomo Bilotti"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2684195",
+          "doi": "10.1080/00758914.2026.2684195",
+          "published": "2026-07-03",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
+        {
+          "id": "doi:10.47245/archimede.0013.ds2.02",
+          "title": "Comprendre les noms babyloniens sans les traduire ? Une introduction aux principes de l’onomastique akkadienne du IIe millénaire av. J.-C.",
+          "authors": [
+            "Nele Ziegler"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Archimède : archéologie et histoire ancienne",
+          "publisher": "",
+          "url": "https://hal.science/hal-05701501v1",
+          "doi": "10.47245/archimede.0013.ds2.02",
+          "published": "2026-06-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Dans le cadre d’une conférence interdisciplinaire sur Les noms propres : intraduits ou intraduisibles, l’article veut introduire les non-spécialistes dans les principes de l’onomastique babylonienne de la première moitié du iie millénaire av. J.-C. Les noms étaient compréhensibles aux contemporains et lorsqu’ils ne l’étaient pas ou plus, notamment des toponymes anciens, des renominations ou des traductions purent être proposées. Les noms furent donnés aux enfants en bas âge, les circonstances précises ou les motivations ne sont que rarement connues. Les noms pouvaient être abrégés, exceptionnellement changés.,As part of an interdisciplinary conference on proper names: Les noms propres : intraduits ou intradui- sibles, this article introduces non-Assyriologists to the principles of Babylonian onomastics in the early second millennium BCE. Names were understandable to contemporaries, and…",
+          "tags": [
+            "hal",
+            "ART"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    }
+  ]
+}

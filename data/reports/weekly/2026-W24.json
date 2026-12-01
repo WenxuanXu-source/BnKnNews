@@ -1,0 +1,368 @@
+{
+  "id": "2026-W24",
+  "type": "weekly",
+  "period": "2026-W24",
+  "range": {
+    "start": "2026-06-08",
+    "end": "2026-06-14"
+  },
+  "generated": "2026-11-30T17:52:18.431Z",
+  "count": 5,
+  "counts": {
+    "byField": {
+      "assyriology": 2,
+      "classics": 2,
+      "early-china": 1
+    },
+    "byLanguage": {
+      "en": 4,
+      "de": 1
+    },
+    "byType": {
+      "news": 1,
+      "thesis": 1,
+      "article": 3
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 5 new items this week: 1 in Early China, 2 in Classics, 2 in Assyriology — 5 sources in 2 languages.",
+    "zh": "本週共收錄 5 條新動態：早期中國研究 1 條、希臘羅馬古典學 2 條、亞述學 2 條，涵蓋 5 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/s0041977x26101219",
+      "title": "Ear-y fish: shells in two Tocharian B medical prescriptions",
+      "authors": [
+        "Florian Wandl",
+        "Alexander Robert Herren"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101219",
+      "doi": "10.1017/s0041977x26101219",
+      "published": "2026-06-10",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Two Tocharian B manuscripts, PK AS 3B and IOL Toch 306, contain an ingredient läksañña klautso , lit. “fish ear”, that, in earlier editions and translations, has been interpreted as “(fish) gill”. However, no concrete evidence has been brought forward to interpret “fish ears” in this context as “gills”, nor is there convincing evidence for the use of “gills” in (traditional) medicine for the dermatological and gastrointestinal conditions described in these manuscripts. By examining the term for “shell” in Nakh-Dagestanian languages (e.g. Avar ччугlигlин /č:uʕiʕin/, lit. “fish ear”) and highlighting metaphorical associations of related words, e.g. German Ohrmuschel “auricle”, we argue that läksañña klautso refers to shells and conches rather than gills. Additionally, we provide instances of the use of conches and shells in Āyurvedic and traditional Chinese medicine to support…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/phil-2025-0002",
+      "title": "Noble Defeats and Autocausative uinci in Sall. Iug . 42,3",
+      "authors": [
+        "Erik Pulz"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2025-0002",
+      "doi": "10.1515/phil-2025-0002",
+      "published": "2026-06-10",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Abstract Iug . 42,3, sed bono uinci satius est quam malo more iniuriam uincere , is perhaps the most widely discussed sentence in Sallust’s work, both in terms of grammar and content. This article re-evaluates the possibility of interpreting bono ἀπὸ κοινοῦ with more rather than as a substantival adjective. The first section (i) analyzes the structural and stylistic features of Iug . 42,3. The second section (ii) offers a detailed interpretation of the sentence’s grammar and precise meaning, followed by an exploration of how this interpretation fits both the immediate and broader context of the passage (iii).",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/janeh-2026-frontmatter1",
+      "title": "Frontmatter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern History",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/janeh-2026-frontmatter1",
+      "doi": "10.1515/janeh-2026-frontmatter1",
+      "published": "2026-06-10",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janeh"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.6082/rqhvb-mxe32",
+      "title": "The Republic of Virtue: The Republican Tradition in Greek Political Philosophy and Roman Historiography",
+      "authors": [
+        "Nathan Katkin"
+      ],
+      "type": "thesis",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "University of Chicago",
+      "publisher": "",
+      "url": "https://doi.org/10.6082/rqhvb-mxe32",
+      "doi": "10.6082/rqhvb-mxe32",
+      "published": "2026-06-11",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Thinkers as diverse as Niccolo Machiavelli, John Adams, and J.G.A. Pocock have written of a “republican tradition” in Greco-Roman political thought. But what is this tradition? What links the philosophy of Plato and Aristotle with the Roman histories of Sallust and Livy? This dissertation argues that from the 5th century to the 1st century BCE, the Roman Republic displaced imaginary utopias like Plato’s kallipolis as the major locus of constitutional theory. This process has far-reaching implications for the method and the content of political philosophy and historiography. Plato and Aristotle’s political philosophy elaborates and rationalizes the anti-egalitarianism of earlier Greek texts like the Old Oligarch’s Constitution of the Athenians. On their account, justice is when those with a superior endowment of rationality employ their intellect in ruling over others. Aristotle calls…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 37
+    },
+    {
+      "id": "url:2ae581c57287282f",
+      "title": "L'intelligence artificielle peut-elle déchiffrer les tablettes cunéiformes?",
+      "authors": [
+        "Cécile Michel"
+      ],
+      "type": "news",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05747854v1",
+      "doi": "",
+      "published": "2026-06-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "hal",
+        "BLOG"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 19
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/s0041977x26101219",
+          "title": "Ear-y fish: shells in two Tocharian B medical prescriptions",
+          "authors": [
+            "Florian Wandl",
+            "Alexander Robert Herren"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bulletin of the School of Oriental and African Studies",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0041977x26101219",
+          "doi": "10.1017/s0041977x26101219",
+          "published": "2026-06-10",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Two Tocharian B manuscripts, PK AS 3B and IOL Toch 306, contain an ingredient läksañña klautso , lit. “fish ear”, that, in earlier editions and translations, has been interpreted as “(fish) gill”. However, no concrete evidence has been brought forward to interpret “fish ears” in this context as “gills”, nor is there convincing evidence for the use of “gills” in (traditional) medicine for the dermatological and gastrointestinal conditions described in these manuscripts. By examining the term for “shell” in Nakh-Dagestanian languages (e.g. Avar ччугlигlин /č:uʕiʕin/, lit. “fish ear”) and highlighting metaphorical associations of related words, e.g. German Ohrmuschel “auricle”, we argue that läksañña klautso refers to shells and conches rather than gills. Additionally, we provide instances of the use of conches and shells in Āyurvedic and traditional Chinese medicine to support…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "bsoas"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.6082/rqhvb-mxe32",
+          "title": "The Republic of Virtue: The Republican Tradition in Greek Political Philosophy and Roman Historiography",
+          "authors": [
+            "Nathan Katkin"
+          ],
+          "type": "thesis",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "University of Chicago",
+          "publisher": "",
+          "url": "https://doi.org/10.6082/rqhvb-mxe32",
+          "doi": "10.6082/rqhvb-mxe32",
+          "published": "2026-06-11",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Thinkers as diverse as Niccolo Machiavelli, John Adams, and J.G.A. Pocock have written of a “republican tradition” in Greco-Roman political thought. But what is this tradition? What links the philosophy of Plato and Aristotle with the Roman histories of Sallust and Livy? This dissertation argues that from the 5th century to the 1st century BCE, the Roman Republic displaced imaginary utopias like Plato’s kallipolis as the major locus of constitutional theory. This process has far-reaching implications for the method and the content of political philosophy and historiography. Plato and Aristotle’s political philosophy elaborates and rationalizes the anti-egalitarianism of earlier Greek texts like the Old Oligarch’s Constitution of the Athenians. On their account, justice is when those with a superior endowment of rationality employ their intellect in ruling over others. Aristotle calls…",
+          "tags": [
+            "openalex",
+            "dissertation"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 37
+        },
+        {
+          "id": "doi:10.1515/phil-2025-0002",
+          "title": "Noble Defeats and Autocausative uinci in Sall. Iug . 42,3",
+          "authors": [
+            "Erik Pulz"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2025-0002",
+          "doi": "10.1515/phil-2025-0002",
+          "published": "2026-06-10",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Abstract Iug . 42,3, sed bono uinci satius est quam malo more iniuriam uincere , is perhaps the most widely discussed sentence in Sallust’s work, both in terms of grammar and content. This article re-evaluates the possibility of interpreting bono ἀπὸ κοινοῦ with more rather than as a substantival adjective. The first section (i) analyzes the structural and stylistic features of Iug . 42,3. The second section (ii) offers a detailed interpretation of the sentence’s grammar and precise meaning, followed by an exploration of how this interpretation fits both the immediate and broader context of the passage (iii).",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "url:2ae581c57287282f",
+          "title": "L'intelligence artificielle peut-elle déchiffrer les tablettes cunéiformes?",
+          "authors": [
+            "Cécile Michel"
+          ],
+          "type": "news",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "HAL — assyriologie",
+          "publisher": "",
+          "url": "https://shs.hal.science/halshs-05747854v1",
+          "doi": "",
+          "published": "2026-06-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "hal",
+            "BLOG"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 19
+        },
+        {
+          "id": "doi:10.1515/janeh-2026-frontmatter1",
+          "title": "Frontmatter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern History",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/janeh-2026-frontmatter1",
+          "doi": "10.1515/janeh-2026-frontmatter1",
+          "published": "2026-06-10",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janeh"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    }
+  ]
+}

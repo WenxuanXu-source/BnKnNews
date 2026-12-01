@@ -1,0 +1,1176 @@
+{
+  "id": "2026-W47",
+  "type": "weekly",
+  "period": "2026-W47",
+  "range": {
+    "start": "2026-11-16",
+    "end": "2026-11-22"
+  },
+  "generated": "2026-11-30T17:41:44.270Z",
+  "count": 32,
+  "counts": {
+    "byField": {
+      "classics": 12,
+      "early-china": 20
+    },
+    "byLanguage": {
+      "en": 26,
+      "zh": 6
+    },
+    "byType": {
+      "review": 11,
+      "news": 5,
+      "chapter": 1,
+      "article": 14,
+      "cfp": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 32 new items this week: 20 in Early China, 12 in Classics — 8 sources in 2 languages.",
+    "zh": "本週共收錄 32 條新動態：早期中國研究 20 條、希臘羅馬古典學 12 條，涵蓋 8 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1017/eac.2026.10044",
+      "title": "The Light of Spirit 神: Ritual Sacrifice and Self-Cultivation in Early China",
+      "authors": [
+        "Christopher Yang"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Early China",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/eac.2026.10044",
+      "doi": "10.1017/eac.2026.10044",
+      "published": "2026-11-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This essay turns to the motif of light in the sacrificial religion and self-cultivation of late Warring States and early imperial China. The spirits, otherwise imperceptible, responded to ritual sacrifice and showed their favor through arresting displays of light. Practitioners of “biospiritual” cultivation—exercises for nourishing qi , essence ( jing 精), and spirit ( shen 神)—also claimed that one’s inner spirit became radiant when properly nourished. This essay examines elements of a biospiritual idiom visible across the early literature, most notably in excavated medical manuscripts from Mawangdui 馬王堆 and the Zhuangzi 莊子 and Huainanzi 淮南子. It demonstrates that biospiritual practices reprised the logic and language of ritual sacrifice, central to which is the motif of light, and articulates the different meanings and roles that motif assumed in the context of self-cultivation.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "early-china"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "url:3f46fa5d4eee6e5a",
+      "title": "The Jews of Ptolemaic Egypt: the history of a diaspora community in light of the papyri",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.22",
+      "doi": "",
+      "published": "2026-11-22",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:97aa73413cdd912d",
+      "title": "Hazard and disaster risk in Ostia: between hypothesis and reality",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.21",
+      "doi": "",
+      "published": "2026-11-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:46b792b656c87220",
+      "title": "Destruction and its impact on ancient societies at the end of the Bronze Age",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.20",
+      "doi": "",
+      "published": "2026-11-20",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:51d47539998a118f",
+      "title": "Corpus vasorum antiquorum. U.S.A., 41. Princeton University Art Museum, 1",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.19",
+      "doi": "",
+      "published": "2026-11-19",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:b8f886055ceb5e09",
+      "title": "Etruscan and Roman Hellenistic anatomical ex voto: reassessing popular religious expressions in central Italy",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.18",
+      "doi": "",
+      "published": "2026-11-18",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 20,
+      "items": [
+        {
+          "id": "url:4067682f7dd8ebe3",
+          "title": "卜旬甲骨綴合六組【李愛輝】",
+          "authors": [
+            "hui"
+          ],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "先秦史研究室",
+          "publisher": "",
+          "url": "https://www.xianqin.org/blog/archives/27801.html",
+          "doi": "",
+          "published": "2026-11-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "卜旬甲骨綴合六組 李愛輝 首都師範大學甲骨文研究中心 第一組：合集16824+合集16869 第二組：合集26...",
+          "tags": [
+            "Uncategorized"
+          ],
+          "sourceIds": [
+            "xianqin"
+          ],
+          "weight": 2,
+          "score": 21
+        },
+        {
+          "id": "url:ba33e79518320cec",
+          "title": "甲骨拼綴第178-179則【姚鎔燁】",
+          "authors": [
+            "鎔燁 姚"
+          ],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "先秦史研究室",
+          "publisher": "",
+          "url": "https://www.xianqin.org/blog/archives/27816.html",
+          "doi": "",
+          "published": "2026-11-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第178則 ...",
+          "tags": [
+            "甲骨学",
+            "甲骨缀合"
+          ],
+          "sourceIds": [
+            "xianqin"
+          ],
+          "weight": 2,
+          "score": 21
+        },
+        {
+          "id": "url:e4c39df9df4fb77b",
+          "title": "甲骨試綴第五十一則【丁澤佳】",
+          "authors": [
+            "dingzejia"
+          ],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "先秦史研究室",
+          "publisher": "",
+          "url": "https://www.xianqin.org/blog/archives/27794.html",
+          "doi": "",
+          "published": "2026-11-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "甲骨試綴第五十一則 丁澤佳 2026級博士 首都師範大學甲骨文研究中心 甲骨試綴第五十一則：河南...",
+          "tags": [
+            "甲骨学",
+            "甲骨缀合"
+          ],
+          "sourceIds": [
+            "xianqin"
+          ],
+          "weight": 2,
+          "score": 21
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10167",
+          "title": "Beyond Sinocentrism: Ethnocultural Others in Early Modern China. By Huili Zheng. Amherst, NY: Cambria Press, 2025. 248 pp. $109.99 (cloth), $24.99–39.99 (*e-Book options).",
+          "authors": [
+            "Sean Cronan"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10167",
+          "doi": "10.1017/jch.2026.10167",
+          "published": "2026-11-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10161",
+          "title": "Images of War: The Cultural Construction of Qing Martial Prowess. By Ya-chen Ma. Translated by Elizabeth Smithrosser. Singapore: National University of Singapore Press, 2025. 272 pp. $72 (paper).",
+          "authors": [
+            "Matthew W. Mosca"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10161",
+          "doi": "10.1017/jch.2026.10161",
+          "published": "2026-11-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10164",
+          "title": "The Manchu Mirrors and the Knowledge of Plants and Animals in High Qing China. By He Bian and Mårten Söderblom Saarela. Harvard University Asia Center, 2025. 428 pp. $62.95 (cloth), *e-Book.",
+          "authors": [
+            "Huiying Chen"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10164",
+          "doi": "10.1017/jch.2026.10164",
+          "published": "2026-11-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1017/eac.2026.10044",
+          "title": "The Light of Spirit 神: Ritual Sacrifice and Self-Cultivation in Early China",
+          "authors": [
+            "Christopher Yang"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Early China",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/eac.2026.10044",
+          "doi": "10.1017/eac.2026.10044",
+          "published": "2026-11-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This essay turns to the motif of light in the sacrificial religion and self-cultivation of late Warring States and early imperial China. The spirits, otherwise imperceptible, responded to ritual sacrifice and showed their favor through arresting displays of light. Practitioners of “biospiritual” cultivation—exercises for nourishing qi , essence ( jing 精), and spirit ( shen 神)—also claimed that one’s inner spirit became radiant when properly nourished. This essay examines elements of a biospiritual idiom visible across the early literature, most notably in excavated medical manuscripts from Mawangdui 馬王堆 and the Zhuangzi 莊子 and Huainanzi 淮南子. It demonstrates that biospiritual practices reprised the logic and language of ritual sacrifice, central to which is the motif of light, and articulates the different meanings and roles that motif assumed in the context of self-cultivation.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "early-china"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/jch.2026.10170",
+          "title": "When Food Became Scarce: How Chinese Peasants Survived the Great Leap Forward Famine. By Yixin Chen. Ithaca: Cornell University Press, 2024. xii+354 pp. $59.95 (cloth); $41.99 (ebook).",
+          "authors": [
+            "Pierre Fuller"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10170",
+          "doi": "10.1017/jch.2026.10170",
+          "published": "2026-11-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
+        {
+          "id": "doi:10.1163/15685322-11205004",
+          "title": "Coal and Naval Warfare in Nineteenth-Century Maritime China",
+          "authors": [
+            "Nan-hsu Chen"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205004",
+          "doi": "10.1163/15685322-11205004",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract A series of wars related to Taiwan profoundly impacted maritime China in the latter half of the nineteenth century, while coal revolutionized production, transportation, and the distribution of power and wealth globally. But how did coal interact with war in maritime China? I argue that coal is a key factor in understanding Qing China’s experience of naval warfare during this period, linking a range of seemingly unrelated factors: coalfields and coaling stations, foreign steamers, Chinese participants in contested trade activities, mechanized mining in Taiwan and elsewhere, domestic power struggles, semi-colonialism, and even the cession of Taiwan. Together, these elements reveal the mutually reinforcing relationship between coal and war, a process shaped by the Qing’s political and socioeconomic conditions during a distinct phase of war in world history.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11205002",
+          "title": "Staging the Unseen: Theatrical Reformulations of the Yankou Ritual in Seventeenth-Century China",
+          "authors": [
+            "Mengxiao Wang"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205002",
+          "doi": "10.1163/15685322-11205002",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article investigates the theatrical reformulations of the ritual of feeding hungry ghosts in seventeenth-century China, set against the backdrop of monastic discourses and regulations that prescribed the ritual’s proper performance. Some late Ming elite clerics criticized ritual specialists for performing the rite in a theatrical fashion, aiming to safeguard the liturgy’s effectiveness. Meanwhile, the monastic playwright Zhida 智達 (active circa 1650) deliberately employed the dramatic medium to reconfigure the ritual in his play Guiyuanjing 歸元鏡 (Mirror of Return to the Origin). By transforming typically invisible elements of the ritual—such as the celebrant’s vision and the ghosts’ crossing a bridge—into staged spectacles, the play illustrates how theatrical performance and spectatorship could enhance, rather than undermine, the salvific efficacy of ritual. This study…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11205009",
+          "title": "The Cultural Imagination of Coal in Medieval China: Fuel Choices and Their Relation to Scarcity, Identity, and Social Status",
+          "authors": [
+            "Clara Luhn"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205009",
+          "doi": "10.1163/15685322-11205009",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Human activity fundamentally depends on energy; to provide that energy, we rely in part on fuel. Situated at the intersection of material history and literary studies, this article examines the various meanings that medieval Chinese societies ascribed to one set of fuels, namely caustobioliths: peat, graphite, lignite, and, most importantly, coal. It emphasizes the cultural imagination of coal, understanding imagination as a productive process that can shape a new reality. I argue that although coal was known and used in core areas of mainland China, surviving written sources of the medieval period often portray it as a marvel. I then demonstrate that coal as a resource, while retaining this original ambiguity, acquired a deeper and more nuanced meaning as authors explored issues such as availability, social status, and identity. The tension between the ordinary and…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11205005",
+          "title": "The Many Faces of Su Shi and the Northern Song Legacy in Jurchen Jin Literati Culture",
+          "authors": [
+            "Lili Xia"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205005",
+          "doi": "10.1163/15685322-11205005",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines Su Shi’s multivalent images in the Jurchen Jin literati culture as part of the Jin’s inheritance and reinterpretation of the Northern Song legacy. Adopting an intermedial approach, it explores Su Shi’s visual representations in Jin literary sources. With “Su learning” as a key feature of the Jin cultural landscape, the first part investigates how his portraits helped construct a commemorative lineage for Jin literati. The second section uses the concept of “iconic events” to discuss a specific category of his imagery as an exiled, “life-nurturing” poet eulogized by northern scholar-officials. The final case traces the evolution of a palimpsestic image of Su Shi across time, space, and media during the Song-Jin-Yuan period. Eventually, Jin literati gave particular shape to the broader reception history of Su Shi, and in turn the Northern Song literati model…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11205003",
+          "title": "The Muddiness of the World: Jiang Dunfu’s 蔣敦復 (1808–1867) Entanglement with the West",
+          "authors": [
+            "Sebastian Eicher"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205003",
+          "doi": "10.1163/15685322-11205003",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Jiang Dunfu 蔣敦復 (1808–1867) is one of the lesser-known Shanghai treaty port intellectuals. Unlike his two close friends, Wang Tao 王韜 (1828–1897) and Li Shanlan 李善蘭 (1810–1882), he is usually considered a conservative thinker. Consequently, he is now more famous for his poetry than for his political ideas. However, he was intimately familiar with the West and attempted to share his insights with policy makers and literati peers. Apart from writing letters with political advice on how to deal with the foreign presence in light of the Taiping crisis, he was also a pioneer in writing Western history in China. Far from being dismissive, he approached the subject with a critical but open mind and attempted to foresee what the Western presence would mean for China. This study analyzes Jiang Dunfu’s entanglement with the West and traces the development of his ideas and opinions.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11205001",
+          "title": "“A Saying Has Something to Say”: Phonorhetorical Personal Names in the Zhuangzi",
+          "authors": [
+            "Chunxiao Liu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205001",
+          "doi": "10.1163/15685322-11205001",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The Zhuangzi presents personal names that may or may not adhere to traditional naming conventions. While scholarship has attempted to anchor these names historically or deciphered anomalous cases, their textual functions, particularly soundplay, remain understudied. This study examines how names engage in narrative and phonological structures through phonosemantic pairings, and investigates their underlying linguistic mechanisms. These phonorhetorical names pattern the storyline, aurally instantiate philosophical concepts, and add playfulness by rendering them vivid. Personal names thus function as effective literary devices within a still predominantly oral culture. I argue that in early Chinese philosophical texts personal names serve not only as shared lore but also as mnemonic, philosophical, and rhetorical tools.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1163/15685322-11205006",
+          "title": "Les Lois et les Nombres : Essai sur les ressorts de la culture politique chinoise, by Romain Graziani",
+          "authors": [
+            "Roel Sterckx"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205006",
+          "doi": "10.1163/15685322-11205006",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685322-11205008",
+          "title": "The Courtesan’s Memory, Voice, and Late Ming Drama, by Peng Xu",
+          "authors": [
+            "Casey Schoenberger"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205008",
+          "doi": "10.1163/15685322-11205008",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1163/15685322-11205007",
+          "title": "The Poetic Way of Xie Lingyun: Literary Expression and the Natural World, by Ping Wang",
+          "authors": [
+            "Lucas Rambo Bender"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "T'oung Pao",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685322-11205007",
+          "doi": "10.1163/15685322-11205007",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "toung-pao"
+          ],
+          "weight": 3,
+          "score": 47
+        },
+        {
+          "id": "url:9a30fb77c4de3a45",
+          "title": "甲骨拼綴第175-177則【姚鎔燁】",
+          "authors": [
+            "鎔燁 姚"
+          ],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "先秦史研究室",
+          "publisher": "",
+          "url": "https://www.xianqin.org/blog/archives/27774.html",
+          "doi": "",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第175則 ...",
+          "tags": [
+            "甲骨学",
+            "甲骨缀合"
+          ],
+          "sourceIds": [
+            "xianqin"
+          ],
+          "weight": 2,
+          "score": 21
+        },
+        {
+          "id": "url:e670ee6c17d9bd2d",
+          "title": "甲骨試綴第106則【秦楓】",
+          "authors": [
+            "muztach"
+          ],
+          "type": "news",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "先秦史研究室",
+          "publisher": "",
+          "url": "https://www.xianqin.org/blog/archives/27784.html",
+          "doi": "",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "甲骨試綴第106則 秦楓 政治大學中文系博士生 A： 冬279(合集04662、南無249) B：上博1764...",
+          "tags": [
+            "甲骨学",
+            "甲骨缀合"
+          ],
+          "sourceIds": [
+            "xianqin"
+          ],
+          "weight": 2,
+          "score": 21
+        },
+        {
+          "id": "url:1351159fc2834a5c",
+          "title": "“中國古典學——甲骨學研究的新進展”學術研討會召開",
+          "authors": [],
+          "type": "cfp",
+          "fields": [
+            "early-china"
+          ],
+          "language": "zh",
+          "languages": [
+            "zh"
+          ],
+          "venue": "復旦出土文獻中心 — 學術會議",
+          "publisher": "",
+          "url": "https://www.fdgwz.org.cn/Web/Show/13466",
+          "doi": "",
+          "published": "2026-11-17",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "fdgwz-conferences"
+          ],
+          "weight": 1,
+          "score": 27
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 12,
+      "items": [
+        {
+          "id": "url:3f46fa5d4eee6e5a",
+          "title": "The Jews of Ptolemaic Egypt: the history of a diaspora community in light of the papyri",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.22",
+          "doi": "",
+          "published": "2026-11-22",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:97aa73413cdd912d",
+          "title": "Hazard and disaster risk in Ostia: between hypothesis and reality",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.21",
+          "doi": "",
+          "published": "2026-11-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:46b792b656c87220",
+          "title": "Destruction and its impact on ancient societies at the end of the Bronze Age",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.20",
+          "doi": "",
+          "published": "2026-11-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "doi:10.4324/9781003543114-4",
+          "title": "Emerging from Lethe: Terminology and Representation of Divers in Ancient Greek Texts",
+          "authors": [
+            "Ειρήνη Καπογιάννη"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Routledge eBooks",
+          "publisher": "Routledge",
+          "url": "https://doi.org/10.4324/9781003543114-4",
+          "doi": "10.4324/9781003543114-4",
+          "published": "2026-11-20",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Human curiosity has long been drawn to the bountiful underwater world, with its roots deep into antiquity, as evidenced by archaeological and historical records. This research delves particularly into diving as depicted in the ancient Greek texts, aiming at shedding new light on this aspect of ancient literature. Ancient sources abound with references to the underwater environment and marine life, the risks and rewards of the sea, the challenges faced by divers, and the methods they employed to overcome them. The ancient writers, rather than plunging into the depths themselves, meticulously documented the experience of those who did. Thus, divers evolved from fishers, underwater workers, and military personnel to observers of an unexplored realm. Within the intricate web of ancient sources, a rich tapestry of terminology surrounds these divers. Thus, the purpose of this chapter is…",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-books"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "url:51d47539998a118f",
+          "title": "Corpus vasorum antiquorum. U.S.A., 41. Princeton University Art Museum, 1",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.19",
+          "doi": "",
+          "published": "2026-11-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "doi:10.1017/s0009840x2610376x",
+          "title": "COURSES AND RECOURSES OF HOMER",
+          "authors": [
+            "Sotera Fornaro"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x2610376x",
+          "doi": "10.1017/s0009840x2610376x",
+          "published": "2026-11-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103722",
+          "title": "ELITE ITALIANS AND POWER IN THE EARLY ROMAN EMPIRE - Bart Danon, Wealth, Office and Rank in Roman Italy. Pp. xvi + 288, figs, ills. Cambridge: Cambridge University Press, 2025. Cased, £90. ISBN: 978-1-009-49696-4.",
+          "authors": [
+            "Giuseppe Lucio Ficocelli"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103722",
+          "doi": "10.1017/s0009840x26103722",
+          "published": "2026-11-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103680",
+          "title": "RELIGIOUS BOUNDARIES IN LATE ANTIQUITY - Francesco Massa / Maureen Attali (edd.), Shared Religious Sites in Late Antiquity. Negotiating Cultural and Ritual Identities in the Eastern Roman Empire. Pp. 266, colour ills. Basel: Schwabe, 2023. Cased, CHF54. ISBN: 978-3-7965-4728-7. - Michael L. Satlow, An Enchanted World. The Shared Religious Landscape of Late Antiquity. Pp. xiv + 329, ills, map. Princeton and Oxford: Princeton University Press, 2026. Cased, £30, US$35. ISBN: 978-0-691-25659-7.",
+          "authors": [
+            "Vladimir Ivanovici"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103680",
+          "doi": "10.1017/s0009840x26103680",
+          "published": "2026-11-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103734",
+          "title": "RETHINKING THE HELLENISTIC AND ROMAN NEAR EAST - Rubina Raja (ed.), The Oxford Handbook of the Hellenistic and Roman Near East. Pp. xliv + 894, ills, maps. New York: Oxford University Press, 2025. Cased, £155. ISBN: 978-0-19-085815-5.",
+          "authors": [
+            "Ilaria Bucci"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103734",
+          "doi": "10.1017/s0009840x26103734",
+          "published": "2026-11-19",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "url:b8f886055ceb5e09",
+          "title": "Etruscan and Roman Hellenistic anatomical ex voto: reassessing popular religious expressions in central Italy",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.18",
+          "doi": "",
+          "published": "2026-11-18",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:116479246a2c5293",
+          "title": "Living in a world of change: new perspectives on cultural exchange and transfer in the Hellenistic Mediterranean",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.17",
+          "doi": "",
+          "published": "2026-11-17",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:482443f431675088",
+          "title": "Divining disaster: signs of catastrophe in ancient Greek culture",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.16",
+          "doi": "",
+          "published": "2026-11-16",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        }
+      ]
+    }
+  ]
+}
