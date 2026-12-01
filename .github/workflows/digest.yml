@@ -3,6 +3,10 @@ name: Digest
 on:
   schedule:
     - cron: '30 21 * * *'
+  push:
+    branches: [main]
+    paths:
+      - data/trigger.json
   workflow_dispatch:
 
 permissions:
@@ -45,6 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f data/trigger.json
           git add data feed.xml
           if git diff --cached --quiet; then
             echo "No digest changes."
