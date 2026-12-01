@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: digest
@@ -15,6 +17,9 @@ concurrency:
 jobs:
   digest:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -47,3 +52,25 @@ jobs:
             git commit -m "chore: update digest $(date -u +%F)"
             git push
           fi
+
+      # Commits pushed with GITHUB_TOKEN do not trigger pages.yml, so deploy here too.
+      - name: Assemble static site
+        run: |
+          mkdir -p _site/data
+          cp -R assets _site/
+          cp -R data/items data/reports _site/data/
+          cp data/manifest.json data/sources.json _site/data/
+          cp index.html weekly.html monthly.html report.html sources.html about.html 404.html _site/
+          cp feed.xml CNAME robots.txt sitemap.xml manifest.webmanifest favicon.ico .nojekyll _site/
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

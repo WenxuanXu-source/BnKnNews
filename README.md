@@ -182,10 +182,10 @@ Sources publishing preprints, generic repository copies or machine-generated con
 
 ## Deployment
 
-1. Push this folder as its own repository (or to a `docs/`-style root used by Pages).
-2. In **Settings → Pages**, deploy from the repository root.
-3. The included `CNAME` points the site at `news.wenxuanxu.uk`; add the usual DNS records for the apex/subdomain.
-4. Enable Actions. `.github/workflows/digest.yml` runs daily at `21:30 UTC`, executes the tests, scans sources, and commits only changed `data/` and `feed.xml` files.
+1. Push this folder as its own repository.
+2. In **Settings → Pages**, set **Source** to *GitHub Actions*. `.github/workflows/pages.yml` publishes the site (pages, assets and `data/`) on every push to `main`; server-side folders such as `scripts/` are not exposed.
+3. The included `CNAME` points the site at `news.wenxuanxu.uk`; the DNS record is a `CNAME` for `news` to `<owner>.github.io`. Enable **Enforce HTTPS** once the certificate is approved.
+4. Enable Actions. `.github/workflows/digest.yml` runs daily at `21:30 UTC`, executes the tests, scans sources, commits only changed `data/` and `feed.xml` files, and redeploys Pages (commits made with `GITHUB_TOKEN` do not trigger other workflows).
 
 Optional repository secrets: `CONTACT_EMAIL`, `OPENALEX_API_KEY`, `OPENAI_API_KEY`, `OPENAI_BASE_URL`, `OPENAI_MODEL`.
 
