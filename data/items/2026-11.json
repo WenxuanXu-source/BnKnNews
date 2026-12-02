@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-01T23:05:49.886Z",
-  "count": 120,
+  "updated": "2026-12-02T23:15:35.215Z",
+  "count": 122,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -328,6 +328,37 @@
       ],
       "sourceIds": [
         "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.46298/societes-plurielles.2026.20333",
+      "title": "L'anthropologie de la parenté",
+      "authors": [
+        "Catherine Capdeville-Zeng"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Sociétés Plurielles",
+      "publisher": "",
+      "url": "https://hal.science/hal-05888374v1",
+      "doi": "10.46298/societes-plurielles.2026.20333",
+      "published": "2026-11-30",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-early-china"
       ],
       "weight": 2,
       "score": 47
@@ -3100,6 +3131,37 @@
       ],
       "weight": 2,
       "score": 55
+    },
+    {
+      "id": "doi:10.31826/9781463250331-004",
+      "title": "Oh, Soul Come Back: Early China in Dialogue with the Angelic Doctor",
+      "authors": [
+        "Anthony E. Clark"
+      ],
+      "type": "chapter",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Gorgias Press eBooks",
+      "publisher": "Gorgias Press",
+      "url": "https://doi.org/10.31826/9781463250331-004",
+      "doi": "10.31826/9781463250331-004",
+      "published": "2026-11-06",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "doi:10.1017/s0009838826101967",

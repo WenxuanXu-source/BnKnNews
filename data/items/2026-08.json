@@ -1,7 +1,7 @@
 {
   "month": "2026-08",
-  "updated": "2026-11-30T17:52:18.431Z",
-  "count": 59,
+  "updated": "2026-12-02T23:15:35.215Z",
+  "count": 60,
   "items": [
     {
       "id": "doi:10.1017/9781009532396.004",
@@ -1755,6 +1755,37 @@
       ],
       "sourceIds": [
         "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1007/978-3-032-23794-1_13",
+      "title": "The Emperor’s Hammock in Ravenscroft’s Titus Andronicus: Indigenous Technology and Roman Historiography in Restoration England",
+      "authors": [
+        "John Kuhn"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Palgrave Shakespeare studies",
+      "publisher": "Springer International Publishing",
+      "url": "https://doi.org/10.1007/978-3-032-23794-1_13",
+      "doi": "10.1007/978-3-032-23794-1_13",
+      "published": "2026-08-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
       ],
       "weight": 2,
       "score": 45

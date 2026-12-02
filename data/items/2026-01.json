@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
-  "updated": "2026-11-30T17:52:18.431Z",
-  "count": 133,
+  "updated": "2026-12-02T23:15:35.215Z",
+  "count": 134,
   "items": [
     {
       "id": "doi:10.1017/9781009273831.005",
@@ -1207,6 +1207,36 @@
       "doi": "10.17104/0017-1417-2026-2-143",
       "published": "2026-01-01",
       "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "gnomon"
+      ],
+      "weight": 3,
+      "score": 57
+    },
+    {
+      "id": "doi:10.17104/0017-1417-2026-4-768",
+      "title": "Joe Whitchurch: Revenge, Punishment and Anger in Ancient Greek Justice.",
+      "authors": [
+        "Werner Riess"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Gnomon",
+      "publisher": "Verlag C.H.Beck GmbH & Co. KG",
+      "url": "https://doi.org/10.17104/0017-1417-2026-4-768",
+      "doi": "10.17104/0017-1417-2026-4-768",
+      "published": "2026-01-01",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
       "summary": "",
       "tags": [
         "journal"

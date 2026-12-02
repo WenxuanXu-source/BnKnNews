@@ -1,8 +1,272 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-01T23:05:49.886Z",
-  "count": 1,
+  "updated": "2026-12-02T23:15:35.215Z",
+  "count": 10,
   "items": [
+    {
+      "id": "url:e9baca289680a20f",
+      "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.04",
+      "doi": "",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:a838054b494ee322",
+      "title": "Carthage: a new history",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.03",
+      "doi": "",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:c126ea80ed73c309",
+      "title": "L’Invention de la médecine de la Grèce à la Chine: regards croisés entre l’Orient et l’Occident",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.02",
+      "doi": "",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103837",
+      "title": "ANCIENT AND MODERN HORROR - Isidro Molina Zorrilla / Nuno Simões Rodrigues / Vasileios Balaskas (edd.), Graeco-Roman Horror and its Modern Reception. Unleashing Classical Dread. Pp. x + 276, ills. London and New York: Routledge, 2026. Cased, £155. ISBN: 978-1-041-13223-3.",
+      "authors": [
+        "Juliette Harrisson"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103837",
+      "doi": "10.1017/s0009840x26103837",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103795",
+      "title": "INHABITING OVIDIAN EXILE - Rebecca Menmuir , Medieval Responses to Ovid’s Exile. Pp. xii + 250. Cambridge: Cambridge University Press, 2025. Cased, £90. ISBN: 978-1-009-55392-6.",
+      "authors": [
+        "Franca Ela Consolino"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103795",
+      "doi": "10.1017/s0009840x26103795",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103771",
+      "title": "ORIGINS: BEHIND AND BEYOND - Nicoletta Bruno (ed.), Archaeologies, Origins, Antiquities. Narrating Early Cultural History in Ancient Greece and Rome. (Beiträge zur Altertumskunde 421.) Pp. viii + 279. Berlin and Boston: De Gruyter, 2025. Cased, £100. ISBN: 978-3-11-914983-9. - Athanassios Vergados / Anke Walter (edd.), Ἀρχή and Origo . The Power of Origins. (Antiquité et sciences humaines 13.) Pp. 415, b/w & colour ills. Turnhout: Brepols, 2026. Paper, €95. ISBN: 978-2-503-59655-6.",
+      "authors": [
+        "Carmine Nastri"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103771",
+      "doi": "10.1017/s0009840x26103771",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103849",
+      "title": "THE TEMPLE OF ARTEMIS AT SARDIS - Fikret Yegül / Diane Favro , The Temple of Artemis at Sardis. Hellenistic Temple Traditions in Asia Minor. Pp. xvi + 324, b/w & colour ills, b/w & colour maps, b/w & colour pls. Cambridge: Cambridge University Press, 2025. Cased, £100. ISBN: 978-1-009-53216-7.",
+      "authors": [
+        "Matthias Grawehr"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103849",
+      "doi": "10.1017/s0009840x26103849",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10056",
+      "title": "TRANSLATION, TRANSCRIPTION, AND IDENTITY: LINGUISTIC AND CULTURAL CHALLENGES IN THE MULTILINGUAL KISH PROJECT",
+      "authors": [
+        "Parsa Daneshmand"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10056",
+      "doi": "10.1017/irq.2026.10056",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "The Kish Project represents a groundbreaking initiative in the online translation of cuneiform texts into Arabic and Persian. Using Nisaba, a cuneiform text editor, I worked in London and Oxford to create an open-access multilingual catalogue and edition of cuneiform tablets from Kish. My focus was on tablets housed in the Ashmolean Museum, which include official and personal letters, administrative documents, literary works, and school exercises dating from the third to the first millennia BC. The project’s aim is to translate these texts into English, Arabic, and Persian. In this paper, I discuss the methods I used and the challenges I faced in the online translation of Akkadian and Sumerian texts into Arabic and Persian. These challenges include: (1) Accurately rendering personal names and technical terms using Arabic and Persian scripts; (2) Developing techniques to represent…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1080/00758914.2026.2743423",
+      "title": "Comparative look at late antique Greek funerary stelae from the Land of Moab and Zoora region ( Palaestina Tertia )",
+      "authors": [
+        "Alexandra de Varax"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Levant",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/00758914.2026.2743423",
+      "doi": "10.1080/00758914.2026.2743423",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "levant"
+      ],
+      "weight": 1.5,
+      "score": 44
+    },
     {
       "id": "url:5ef4d6165cdfb59e",
       "title": "Books received November 2026",

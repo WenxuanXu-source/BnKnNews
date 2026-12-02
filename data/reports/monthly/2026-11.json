@@ -6,31 +6,31 @@
     "start": "2026-11-01",
     "end": "2026-11-30"
   },
-  "generated": "2026-12-01T23:05:49.886Z",
-  "count": 120,
+  "generated": "2026-12-02T23:15:35.215Z",
+  "count": 122,
   "counts": {
     "byField": {
       "classics": 54,
-      "assyriology": 18,
-      "early-china": 48
+      "early-china": 50,
+      "assyriology": 18
     },
     "byLanguage": {
-      "en": 92,
+      "en": 93,
       "de": 17,
-      "fr": 2,
+      "fr": 3,
       "zh": 9
     },
     "byType": {
       "review": 37,
-      "article": 72,
+      "article": 73,
       "news": 8,
-      "chapter": 2,
+      "chapter": 3,
       "cfp": 1
     }
   },
   "lead": {
-    "en": "The scan recorded 120 new items this month: 48 in Early China, 54 in Classics, 18 in Assyriology — 21 sources in 4 languages.",
-    "zh": "本月共收錄 120 條新動態：早期中國研究 48 條、希臘羅馬古典學 54 條、亞述學 18 條，涵蓋 21 個來源、4 種語言。"
+    "en": "The scan recorded 122 new items this month: 50 in Early China, 54 in Classics, 18 in Assyriology — 22 sources in 4 languages.",
+    "zh": "本月共收錄 122 條新動態：早期中國研究 50 條、希臘羅馬古典學 54 條、亞述學 18 條，涵蓋 22 個來源、4 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -218,8 +218,39 @@
         "en": "Early China",
         "zh": "早期中國研究"
       },
-      "count": 48,
+      "count": 50,
       "items": [
+        {
+          "id": "doi:10.46298/societes-plurielles.2026.20333",
+          "title": "L'anthropologie de la parenté",
+          "authors": [
+            "Catherine Capdeville-Zeng"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Sociétés Plurielles",
+          "publisher": "",
+          "url": "https://hal.science/hal-05888374v1",
+          "doi": "10.46298/societes-plurielles.2026.20333",
+          "published": "2026-11-30",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
+          "tags": [
+            "hal",
+            "ART"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 47
+        },
         {
           "id": "url:756b9d61cc6e9881",
           "title": "L'anthropologie de la parenté",
@@ -1541,6 +1572,37 @@
           ],
           "weight": 1,
           "score": 27
+        },
+        {
+          "id": "doi:10.31826/9781463250331-004",
+          "title": "Oh, Soul Come Back: Early China in Dialogue with the Angelic Doctor",
+          "authors": [
+            "Anthony E. Clark"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Gorgias Press eBooks",
+          "publisher": "Gorgias Press",
+          "url": "https://doi.org/10.31826/9781463250331-004",
+          "doi": "10.31826/9781463250331-004",
+          "published": "2026-11-06",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 45
         },
         {
           "id": "url:06b6bb347d3a4075",

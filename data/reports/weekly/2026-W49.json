@@ -6,32 +6,32 @@
     "start": "2026-11-30",
     "end": "2026-12-06"
   },
-  "generated": "2026-12-01T23:05:49.886Z",
-  "count": 17,
+  "generated": "2026-12-02T23:15:35.215Z",
+  "count": 27,
   "counts": {
     "byField": {
-      "classics": 13,
-      "assyriology": 1,
-      "early-china": 3
+      "classics": 20,
+      "early-china": 4,
+      "assyriology": 3
     },
     "byLanguage": {
-      "en": 14,
+      "en": 23,
       "de": 2,
-      "fr": 1
+      "fr": 2
     },
     "byType": {
-      "review": 10,
-      "article": 7
+      "review": 17,
+      "article": 10
     }
   },
   "lead": {
-    "en": "The scan recorded 17 new items this week: 3 in Early China, 13 in Classics, 1 in Assyriology — 7 sources in 3 languages.",
-    "zh": "本週共收錄 17 條新動態：早期中國研究 3 條、希臘羅馬古典學 13 條、亞述學 1 條，涵蓋 7 個來源、3 種語言。"
+    "en": "The scan recorded 27 new items this week: 4 in Early China, 20 in Classics, 3 in Assyriology — 8 sources in 3 languages.",
+    "zh": "本週共收錄 27 條新動態：早期中國研究 4 條、希臘羅馬古典學 20 條、亞述學 3 條，涵蓋 8 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
     {
-      "id": "url:756b9d61cc6e9881",
+      "id": "doi:10.46298/societes-plurielles.2026.20333",
       "title": "L'anthropologie de la parenté",
       "authors": [
         "Catherine Capdeville-Zeng"
@@ -47,9 +47,9 @@
       "venue": "Sociétés Plurielles",
       "publisher": "",
       "url": "https://hal.science/hal-05888374v1",
-      "doi": "",
+      "doi": "10.46298/societes-plurielles.2026.20333",
       "published": "2026-11-30",
-      "firstSeen": "2026-12-01T23:05:49.886Z",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
       "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
       "tags": [
         "hal",
@@ -59,7 +59,121 @@
         "hal-early-china"
       ],
       "weight": 2,
-      "score": 46
+      "score": 47
+    },
+    {
+      "id": "url:e9baca289680a20f",
+      "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.04",
+      "doi": "",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10056",
+      "title": "TRANSLATION, TRANSCRIPTION, AND IDENTITY: LINGUISTIC AND CULTURAL CHALLENGES IN THE MULTILINGUAL KISH PROJECT",
+      "authors": [
+        "Parsa Daneshmand"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10056",
+      "doi": "10.1017/irq.2026.10056",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "The Kish Project represents a groundbreaking initiative in the online translation of cuneiform texts into Arabic and Persian. Using Nisaba, a cuneiform text editor, I worked in London and Oxford to create an open-access multilingual catalogue and edition of cuneiform tablets from Kish. My focus was on tablets housed in the Ashmolean Museum, which include official and personal letters, administrative documents, literary works, and school exercises dating from the third to the first millennia BC. The project’s aim is to translate these texts into English, Arabic, and Persian. In this paper, I discuss the methods I used and the challenges I faced in the online translation of Akkadian and Sumerian texts into Arabic and Persian. These challenges include: (1) Accurately rendering personal names and technical terms using Arabic and Persian scripts; (2) Developing techniques to represent…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "url:a838054b494ee322",
+      "title": "Carthage: a new history",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.03",
+      "doi": "",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:c126ea80ed73c309",
+      "title": "L’Invention de la médecine de la Grèce à la Chine: regards croisés entre l’Orient et l’Occident",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.02",
+      "doi": "",
+      "published": "2026-12-02",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
     },
     {
       "id": "url:5ef4d6165cdfb59e",
@@ -88,125 +202,6 @@
       ],
       "weight": 3,
       "score": 56
-    },
-    {
-      "id": "doi:10.1017/irq.2026.10059",
-      "title": "THE KAREZ (QANAT) LANDSCAPE OF THE ERBIL PLAIN",
-      "authors": [
-        "Mehrnoush Soroush",
-        "Jason Ur"
-      ],
-      "type": "article",
-      "fields": [
-        "assyriology"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Iraq",
-      "publisher": "Cambridge University Press (CUP)",
-      "url": "https://doi.org/10.1017/irq.2026.10059",
-      "doi": "10.1017/irq.2026.10059",
-      "published": "2026-11-30",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "This paper presents a detailed map of the karez ( qanat ) landscape of the Erbil Plain in the Kurdistan Region of Iraq—a historic water management system whose traces have been almost entirely lost to modern development. We approached this study with the idea that the loss of the material remains of the karez systems should not prevent us from trying to understand the physical and social aspects of this heritage. We developed a methodology based on declassified CORONA imagery and archival cadastral maps of Iraq from the 1940s, to reconstruct the physical structure of the karez systems, to examine their spatial distribution, and to offer a historical reconstruction of the two main phases of karez development. This study suggests that the density of the archaeological remains of karez systems is the result of consecutive phases of karez construction and destruction sustained over several…",
-      "tags": [
-        "journal"
-      ],
-      "sourceIds": [
-        "iraq"
-      ],
-      "weight": 2,
-      "score": 47
-    },
-    {
-      "id": "url:d2857ec19175f669",
-      "title": "Time, tense, and genre in ancient Greek literature",
-      "authors": [],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Bryn Mawr Classical Review",
-      "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
-      "doi": "",
-      "published": "2026-11-30",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "web"
-      ],
-      "sourceIds": [
-        "bmcr"
-      ],
-      "weight": 3,
-      "score": 56
-    },
-    {
-      "id": "doi:10.1017/s0009840x26103874",
-      "title": "A GUIDE TO ROMAN TOWNS IN BRITAIN - Richard Hingley , Roman Britain in Twenty Towns. A Visitor’s Guide. Illustrations by Christina Unwin. Pp. xiv + 332, colour ills, colour maps. London and New York: Bloomsbury Academic, 2026. Paper, £19.99. ISBN: 978-1-350-52011-0.",
-      "authors": [
-        "Sadie Watson"
-      ],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "The Classical Review",
-      "publisher": "Cambridge University Press (CUP)",
-      "url": "https://doi.org/10.1017/s0009840x26103874",
-      "doi": "10.1017/s0009840x26103874",
-      "published": "2026-11-30",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "journal"
-      ],
-      "sourceIds": [
-        "classical-review"
-      ],
-      "weight": 2,
-      "score": 55
-    },
-    {
-      "id": "doi:10.1017/s0009840x26103904",
-      "title": "FUN RIDES, FANTASY AND BADASS BABES: THE PLAYFUL SIDE OF CLASSICAL RECEPTION",
-      "authors": [
-        "Sylvie Magerstädt"
-      ],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "The Classical Review",
-      "publisher": "Cambridge University Press (CUP)",
-      "url": "https://doi.org/10.1017/s0009840x26103904",
-      "doi": "10.1017/s0009840x26103904",
-      "published": "2026-11-30",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "journal"
-      ],
-      "sourceIds": [
-        "classical-review"
-      ],
-      "weight": 2,
-      "score": 55
     }
   ],
   "sections": [
@@ -216,8 +211,39 @@
         "en": "Early China",
         "zh": "早期中國研究"
       },
-      "count": 3,
+      "count": 4,
       "items": [
+        {
+          "id": "doi:10.46298/societes-plurielles.2026.20333",
+          "title": "L'anthropologie de la parenté",
+          "authors": [
+            "Catherine Capdeville-Zeng"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Sociétés Plurielles",
+          "publisher": "",
+          "url": "https://hal.science/hal-05888374v1",
+          "doi": "10.46298/societes-plurielles.2026.20333",
+          "published": "2026-11-30",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "Le grand sinologue Marcel Granet (1884-1940) est surtout connu pour ses ouvrages sur la pensée, la religion, l’histoire chinoise. Ses Catégories matrimoniales et relations de proximité dans la Chine ancienne (1939) ont pourtant servi d’inspiration à Claude Lévi-Strauss pour Les structures élémentaires de la parenté (1967 [1949]) qui révolutionna les études de parenté en anthropologie sociale. Cette contribution propose un retour à ce texte fondamental de Granet qui, bien qu’ayant fondé l’anthropologie structurale de la parenté, reste largement ignoré. Par sa méthode, son langage et sa démonstration logique des alliances matrimoniales, l’auteur propose une anthropologie de la parenté conçue comme exacte, malgré ou au-delà de l’inscription des faits chinois dans les systèmes de valeurs propres à la société ancienne qu’il étudie, d’abord « archaïque » puis « féodale ».,The great sinologist…",
+          "tags": [
+            "hal",
+            "ART"
+          ],
+          "sourceIds": [
+            "hal-early-china"
+          ],
+          "weight": 2,
+          "score": 47
+        },
         {
           "id": "url:756b9d61cc6e9881",
           "title": "L'anthropologie de la parenté",
@@ -317,8 +343,212 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 13,
+      "count": 20,
       "items": [
+        {
+          "id": "url:e9baca289680a20f",
+          "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.04",
+          "doi": "",
+          "published": "2026-12-04",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:a838054b494ee322",
+          "title": "Carthage: a new history",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.03",
+          "doi": "",
+          "published": "2026-12-03",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:c126ea80ed73c309",
+          "title": "L’Invention de la médecine de la Grèce à la Chine: regards croisés entre l’Orient et l’Occident",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.02",
+          "doi": "",
+          "published": "2026-12-02",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103837",
+          "title": "ANCIENT AND MODERN HORROR - Isidro Molina Zorrilla / Nuno Simões Rodrigues / Vasileios Balaskas (edd.), Graeco-Roman Horror and its Modern Reception. Unleashing Classical Dread. Pp. x + 276, ills. London and New York: Routledge, 2026. Cased, £155. ISBN: 978-1-041-13223-3.",
+          "authors": [
+            "Juliette Harrisson"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103837",
+          "doi": "10.1017/s0009840x26103837",
+          "published": "2026-12-02",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103795",
+          "title": "INHABITING OVIDIAN EXILE - Rebecca Menmuir , Medieval Responses to Ovid’s Exile. Pp. xii + 250. Cambridge: Cambridge University Press, 2025. Cased, £90. ISBN: 978-1-009-55392-6.",
+          "authors": [
+            "Franca Ela Consolino"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103795",
+          "doi": "10.1017/s0009840x26103795",
+          "published": "2026-12-02",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103771",
+          "title": "ORIGINS: BEHIND AND BEYOND - Nicoletta Bruno (ed.), Archaeologies, Origins, Antiquities. Narrating Early Cultural History in Ancient Greece and Rome. (Beiträge zur Altertumskunde 421.) Pp. viii + 279. Berlin and Boston: De Gruyter, 2025. Cased, £100. ISBN: 978-3-11-914983-9. - Athanassios Vergados / Anke Walter (edd.), Ἀρχή and Origo . The Power of Origins. (Antiquité et sciences humaines 13.) Pp. 415, b/w & colour ills. Turnhout: Brepols, 2026. Paper, €95. ISBN: 978-2-503-59655-6.",
+          "authors": [
+            "Carmine Nastri"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103771",
+          "doi": "10.1017/s0009840x26103771",
+          "published": "2026-12-02",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
+        {
+          "id": "doi:10.1017/s0009840x26103849",
+          "title": "THE TEMPLE OF ARTEMIS AT SARDIS - Fikret Yegül / Diane Favro , The Temple of Artemis at Sardis. Hellenistic Temple Traditions in Asia Minor. Pp. xvi + 324, b/w & colour ills, b/w & colour maps, b/w & colour pls. Cambridge: Cambridge University Press, 2025. Cased, £100. ISBN: 978-1-009-53216-7.",
+          "authors": [
+            "Matthias Grawehr"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Review",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009840x26103849",
+          "doi": "10.1017/s0009840x26103849",
+          "published": "2026-12-02",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-review"
+          ],
+          "weight": 2,
+          "score": 55
+        },
         {
           "id": "url:5ef4d6165cdfb59e",
           "title": "Books received November 2026",
@@ -714,8 +944,68 @@
         "en": "Assyriology",
         "zh": "亞述學"
       },
-      "count": 1,
+      "count": 3,
       "items": [
+        {
+          "id": "doi:10.1017/irq.2026.10056",
+          "title": "TRANSLATION, TRANSCRIPTION, AND IDENTITY: LINGUISTIC AND CULTURAL CHALLENGES IN THE MULTILINGUAL KISH PROJECT",
+          "authors": [
+            "Parsa Daneshmand"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2026.10056",
+          "doi": "10.1017/irq.2026.10056",
+          "published": "2026-12-02",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "The Kish Project represents a groundbreaking initiative in the online translation of cuneiform texts into Arabic and Persian. Using Nisaba, a cuneiform text editor, I worked in London and Oxford to create an open-access multilingual catalogue and edition of cuneiform tablets from Kish. My focus was on tablets housed in the Ashmolean Museum, which include official and personal letters, administrative documents, literary works, and school exercises dating from the third to the first millennia BC. The project’s aim is to translate these texts into English, Arabic, and Persian. In this paper, I discuss the methods I used and the challenges I faced in the online translation of Akkadian and Sumerian texts into Arabic and Persian. These challenges include: (1) Accurately rendering personal names and technical terms using Arabic and Persian scripts; (2) Developing techniques to represent…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1080/00758914.2026.2743423",
+          "title": "Comparative look at late antique Greek funerary stelae from the Land of Moab and Zoora region ( Palaestina Tertia )",
+          "authors": [
+            "Alexandra de Varax"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Levant",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/00758914.2026.2743423",
+          "doi": "10.1080/00758914.2026.2743423",
+          "published": "2026-12-02",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "levant"
+          ],
+          "weight": 1.5,
+          "score": 44
+        },
         {
           "id": "doi:10.1017/irq.2026.10059",
           "title": "THE KAREZ (QANAT) LANDSCAPE OF THE ERBIL PLAIN",

@@ -6,28 +6,29 @@
     "start": "2026-11-02",
     "end": "2026-11-08"
   },
-  "generated": "2026-11-30T17:41:44.270Z",
-  "count": 16,
+  "generated": "2026-12-02T23:15:35.215Z",
+  "count": 17,
   "counts": {
     "byField": {
+      "early-china": 5,
       "classics": 11,
-      "early-china": 4,
       "assyriology": 1
     },
     "byLanguage": {
-      "en": 12,
+      "en": 13,
       "zh": 2,
       "de": 2
     },
     "byType": {
+      "chapter": 1,
       "article": 11,
       "news": 2,
       "review": 3
     }
   },
   "lead": {
-    "en": "The scan recorded 16 new items this week: 4 in Early China, 11 in Classics, 1 in Assyriology — 9 sources in 3 languages.",
-    "zh": "本週共收錄 16 條新動態：早期中國研究 4 條、希臘羅馬古典學 11 條、亞述學 1 條，涵蓋 9 個來源、3 種語言。"
+    "en": "The scan recorded 17 new items this week: 5 in Early China, 11 in Classics, 1 in Assyriology — 10 sources in 3 languages.",
+    "zh": "本週共收錄 17 條新動態：早期中國研究 5 條、希臘羅馬古典學 11 條、亞述學 1 條，涵蓋 10 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -219,8 +220,39 @@
         "en": "Early China",
         "zh": "早期中國研究"
       },
-      "count": 4,
+      "count": 5,
       "items": [
+        {
+          "id": "doi:10.31826/9781463250331-004",
+          "title": "Oh, Soul Come Back: Early China in Dialogue with the Angelic Doctor",
+          "authors": [
+            "Anthony E. Clark"
+          ],
+          "type": "chapter",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Gorgias Press eBooks",
+          "publisher": "Gorgias Press",
+          "url": "https://doi.org/10.31826/9781463250331-004",
+          "doi": "10.31826/9781463250331-004",
+          "published": "2026-11-06",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
+          "summary": "",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-early-china-books"
+          ],
+          "weight": 2,
+          "score": 45
+        },
         {
           "id": "url:06b6bb347d3a4075",
           "title": "甲骨試綴第二則【潘天形】",

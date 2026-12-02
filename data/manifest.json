@@ -1,30 +1,30 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-01T23:05:49.886Z",
+  "updated": "2026-12-02T23:15:35.215Z",
   "lastRun": {
-    "date": "2026-12-01T23:05:49.886Z",
-    "added": 2,
-    "total": 928,
+    "date": "2026-12-02T23:15:35.215Z",
+    "added": 13,
+    "total": 941,
     "sourcesOk": 53,
     "sourcesFailed": 0,
     "errors": []
   },
   "stats": {
-    "total": 928,
-    "thisWeek": 17,
-    "thisMonth": 1,
+    "total": 941,
+    "thisWeek": 27,
+    "thisMonth": 10,
     "byField": {
-      "early-china": 271,
-      "classics": 427,
-      "assyriology": 230
+      "early-china": 273,
+      "classics": 436,
+      "assyriology": 232
     },
     "byLanguage": {
-      "en": 670,
+      "en": 681,
       "ja": 9,
       "it": 4,
-      "de": 150,
-      "fr": 63,
+      "de": 151,
+      "fr": 64,
       "zh": 30,
       "pt": 1,
       "und": 1
@@ -41,14 +41,14 @@
     },
     {
       "month": "2026-12",
-      "count": 1,
-      "updated": "2026-12-01T23:05:49.886Z",
+      "count": 10,
+      "updated": "2026-12-02T23:15:35.215Z",
       "path": "data/items/2026-12.json"
     },
     {
       "month": "2026-11",
-      "count": 120,
-      "updated": "2026-12-01T23:05:49.886Z",
+      "count": 122,
+      "updated": "2026-12-02T23:15:35.215Z",
       "path": "data/items/2026-11.json"
     },
     {
@@ -65,8 +65,8 @@
     },
     {
       "month": "2026-08",
-      "count": 59,
-      "updated": "2026-11-30T17:52:18.431Z",
+      "count": 60,
+      "updated": "2026-12-02T23:15:35.215Z",
       "path": "data/items/2026-08.json"
     },
     {
@@ -107,8 +107,8 @@
     },
     {
       "month": "2026-01",
-      "count": 133,
-      "updated": "2026-11-30T17:52:18.431Z",
+      "count": 134,
+      "updated": "2026-12-02T23:15:35.215Z",
       "path": "data/items/2026-01.json"
     },
     {
@@ -137,17 +137,17 @@
       {
         "id": "2026-W49",
         "type": "weekly",
-        "count": 17,
+        "count": 27,
         "start": "2026-11-30",
         "end": "2026-12-06",
         "counts": {
           "byField": {
-            "classics": 13,
-            "assyriology": 1,
-            "early-china": 3
+            "classics": 20,
+            "early-china": 4,
+            "assyriology": 3
           }
         },
-        "generated": "2026-12-01T23:05:49.886Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/weekly/2026-W49.json"
       },
       {
@@ -199,17 +199,17 @@
       {
         "id": "2026-W45",
         "type": "weekly",
-        "count": 16,
+        "count": 17,
         "start": "2026-11-02",
         "end": "2026-11-08",
         "counts": {
           "byField": {
+            "early-china": 5,
             "classics": 11,
-            "early-china": 4,
             "assyriology": 1
           }
         },
-        "generated": "2026-11-30T17:41:44.270Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/weekly/2026-W45.json"
       },
       {
@@ -418,16 +418,17 @@
       {
         "id": "2026-W31",
         "type": "weekly",
-        "count": 4,
+        "count": 5,
         "start": "2026-07-27",
         "end": "2026-08-02",
         "counts": {
           "byField": {
             "assyriology": 2,
-            "early-china": 2
+            "early-china": 2,
+            "classics": 1
           }
         },
-        "generated": "2026-11-30T17:41:44.270Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/weekly/2026-W31.json"
       },
       {
@@ -867,17 +868,17 @@
       {
         "id": "2026-W01",
         "type": "weekly",
-        "count": 129,
+        "count": 130,
         "start": "2025-12-29",
         "end": "2026-01-04",
         "counts": {
           "byField": {
             "assyriology": 22,
             "early-china": 9,
-            "classics": 98
+            "classics": 99
           }
         },
-        "generated": "2026-11-30T17:52:18.431Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/weekly/2026-W01.json"
       },
       {
@@ -962,31 +963,32 @@
       {
         "id": "2026-12",
         "type": "monthly",
-        "count": 1,
+        "count": 10,
         "start": "2026-12-01",
         "end": "2026-12-31",
         "counts": {
           "byField": {
-            "classics": 1
+            "classics": 8,
+            "assyriology": 2
           }
         },
-        "generated": "2026-12-01T23:05:49.886Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/monthly/2026-12.json"
       },
       {
         "id": "2026-11",
         "type": "monthly",
-        "count": 120,
+        "count": 122,
         "start": "2026-11-01",
         "end": "2026-11-30",
         "counts": {
           "byField": {
             "classics": 54,
-            "assyriology": 18,
-            "early-china": 48
+            "early-china": 50,
+            "assyriology": 18
           }
         },
-        "generated": "2026-12-01T23:05:49.886Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/monthly/2026-11.json"
       },
       {
@@ -1024,17 +1026,17 @@
       {
         "id": "2026-08",
         "type": "monthly",
-        "count": 59,
+        "count": 60,
         "start": "2026-08-01",
         "end": "2026-08-31",
         "counts": {
           "byField": {
             "assyriology": 33,
             "early-china": 18,
-            "classics": 8
+            "classics": 9
           }
         },
-        "generated": "2026-11-30T17:52:18.431Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/monthly/2026-08.json"
       },
       {
@@ -1136,17 +1138,17 @@
       {
         "id": "2026-01",
         "type": "monthly",
-        "count": 133,
+        "count": 134,
         "start": "2026-01-01",
         "end": "2026-01-31",
         "counts": {
           "byField": {
             "early-china": 10,
-            "classics": 99,
+            "classics": 100,
             "assyriology": 24
           }
         },
-        "generated": "2026-11-30T17:52:18.431Z",
+        "generated": "2026-12-02T23:15:35.215Z",
         "path": "data/reports/monthly/2026-01.json"
       },
       {

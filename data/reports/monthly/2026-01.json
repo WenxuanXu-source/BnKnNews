@@ -6,30 +6,30 @@
     "start": "2026-01-01",
     "end": "2026-01-31"
   },
-  "generated": "2026-11-30T17:52:18.431Z",
-  "count": 133,
+  "generated": "2026-12-02T23:15:35.215Z",
+  "count": 134,
   "counts": {
     "byField": {
       "early-china": 10,
-      "classics": 99,
+      "classics": 100,
       "assyriology": 24
     },
     "byLanguage": {
       "en": 21,
-      "de": 86,
+      "de": 87,
       "fr": 26
     },
     "byType": {
       "chapter": 13,
       "article": 75,
       "book": 5,
-      "review": 39,
+      "review": 40,
       "thesis": 1
     }
   },
   "lead": {
-    "en": "The scan recorded 133 new items this month: 10 in Early China, 99 in Classics, 24 in Assyriology — 20 sources in 3 languages.",
-    "zh": "本月共收錄 133 條新動態：早期中國研究 10 條、希臘羅馬古典學 99 條、亞述學 24 條，涵蓋 20 個來源、3 種語言。"
+    "en": "The scan recorded 134 new items this month: 10 in Early China, 100 in Classics, 24 in Assyriology — 20 sources in 3 languages.",
+    "zh": "本月共收錄 134 條新動態：早期中國研究 10 條、希臘羅馬古典學 100 條、亞述學 24 條，涵蓋 20 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -548,7 +548,7 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 99,
+      "count": 100,
       "items": [
         {
           "id": "doi:10.1515/phil-2024-0054",
@@ -1352,6 +1352,36 @@
           "doi": "10.17104/0017-1417-2026-2-143",
           "published": "2026-01-01",
           "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "gnomon"
+          ],
+          "weight": 3,
+          "score": 57
+        },
+        {
+          "id": "doi:10.17104/0017-1417-2026-4-768",
+          "title": "Joe Whitchurch: Revenge, Punishment and Anger in Ancient Greek Justice.",
+          "authors": [
+            "Werner Riess"
+          ],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Gnomon",
+          "publisher": "Verlag C.H.Beck GmbH & Co. KG",
+          "url": "https://doi.org/10.17104/0017-1417-2026-4-768",
+          "doi": "10.17104/0017-1417-2026-4-768",
+          "published": "2026-01-01",
+          "firstSeen": "2026-12-02T23:15:35.215Z",
           "summary": "",
           "tags": [
             "journal"
