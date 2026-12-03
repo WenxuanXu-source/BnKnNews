@@ -6,27 +6,27 @@
     "start": "2026-11-30",
     "end": "2026-12-06"
   },
-  "generated": "2026-12-02T23:15:35.215Z",
-  "count": 27,
+  "generated": "2026-12-03T23:05:25.252Z",
+  "count": 32,
   "counts": {
     "byField": {
-      "classics": 20,
-      "early-china": 4,
+      "classics": 24,
+      "early-china": 5,
       "assyriology": 3
     },
     "byLanguage": {
-      "en": 23,
-      "de": 2,
+      "en": 27,
+      "de": 3,
       "fr": 2
     },
     "byType": {
-      "review": 17,
-      "article": 10
+      "review": 19,
+      "article": 13
     }
   },
   "lead": {
-    "en": "The scan recorded 27 new items this week: 4 in Early China, 20 in Classics, 3 in Assyriology — 8 sources in 3 languages.",
-    "zh": "本週共收錄 27 條新動態：早期中國研究 4 條、希臘羅馬古典學 20 條、亞述學 3 條，涵蓋 8 個來源、3 種語言。"
+    "en": "The scan recorded 32 new items this week: 5 in Early China, 24 in Classics, 3 in Assyriology — 8 sources in 3 languages.",
+    "zh": "本週共收錄 32 條新動態：早期中國研究 5 條、希臘羅馬古典學 24 條、亞述學 3 條，涵蓋 8 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -62,8 +62,8 @@
       "score": 47
     },
     {
-      "id": "url:e9baca289680a20f",
-      "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
+      "id": "url:2b75b5cf47c02b3e",
+      "title": "Apollonius’ Argonautica and the poetics of controversy",
       "authors": [],
       "type": "review",
       "fields": [
@@ -75,10 +75,10 @@
       ],
       "venue": "Bryn Mawr Classical Review",
       "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.12.04",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.06",
       "doi": "",
-      "published": "2026-12-04",
-      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "published": "2026-12-06",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
       "summary": "",
       "tags": [
         "web"
@@ -120,6 +120,62 @@
       "score": 47
     },
     {
+      "id": "url:8395f924396575fb",
+      "title": "Magic, charisma and violence in late antiquity: essays in religion",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.05",
+      "doi": "",
+      "published": "2026-12-05",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:e9baca289680a20f",
+      "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.04",
+      "doi": "",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
       "id": "url:a838054b494ee322",
       "title": "Carthage: a new history",
       "authors": [],
@@ -146,62 +202,6 @@
       ],
       "weight": 3,
       "score": 56
-    },
-    {
-      "id": "url:c126ea80ed73c309",
-      "title": "L’Invention de la médecine de la Grèce à la Chine: regards croisés entre l’Orient et l’Occident",
-      "authors": [],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Bryn Mawr Classical Review",
-      "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.12.02",
-      "doi": "",
-      "published": "2026-12-02",
-      "firstSeen": "2026-12-02T23:15:35.215Z",
-      "summary": "",
-      "tags": [
-        "web"
-      ],
-      "sourceIds": [
-        "bmcr"
-      ],
-      "weight": 3,
-      "score": 56
-    },
-    {
-      "id": "url:5ef4d6165cdfb59e",
-      "title": "Books received November 2026",
-      "authors": [],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Bryn Mawr Classical Review",
-      "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
-      "doi": "",
-      "published": "2026-12-01",
-      "firstSeen": "2026-12-01T23:05:49.886Z",
-      "summary": "",
-      "tags": [
-        "web"
-      ],
-      "sourceIds": [
-        "bmcr"
-      ],
-      "weight": 3,
-      "score": 56
     }
   ],
   "sections": [
@@ -211,8 +211,38 @@
         "en": "Early China",
         "zh": "早期中國研究"
       },
-      "count": 4,
+      "count": 5,
       "items": [
+        {
+          "id": "doi:10.1017/jch.2026.10174",
+          "title": "Ch’ing: A Chinese Book of Love from Early Times to the Modern Age. Edited by John Minford. London: Reaktion Books, 2026. 416 pp. $27.50 (cloth).",
+          "authors": [
+            "Y. Yvon Wang"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10174",
+          "doi": "10.1017/jch.2026.10174",
+          "published": "2026-12-03",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        },
         {
           "id": "doi:10.46298/societes-plurielles.2026.20333",
           "title": "L'anthropologie de la parenté",
@@ -343,8 +373,64 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 20,
+      "count": 24,
       "items": [
+        {
+          "id": "url:2b75b5cf47c02b3e",
+          "title": "Apollonius’ Argonautica and the poetics of controversy",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.06",
+          "doi": "",
+          "published": "2026-12-06",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:8395f924396575fb",
+          "title": "Magic, charisma and violence in late antiquity: essays in religion",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.05",
+          "doi": "",
+          "published": "2026-12-05",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
         {
           "id": "url:e9baca289680a20f",
           "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
@@ -400,6 +486,36 @@
           ],
           "weight": 3,
           "score": 56
+        },
+        {
+          "id": "doi:10.1017/s0009838826102018",
+          "title": "CAKES FOR THE VIRGIN: STESICHORUS FR. 3 FINGLASS",
+          "authors": [
+            "Nathaniel S. Agnew"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826102018",
+          "doi": "10.1017/s0009838826102018",
+          "published": "2026-12-03",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "Abstract This article offers a new interpretation of Stesichorus fr. 3 Finglass, a short fragment which lists a series of foodstuffs normally interpreted as cakes to be consumed at a wedding. It proposes that these cakes should instead be understood as sacrificial pastries offered to a virgin goddess during the funerary rites in honour of Pelias.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
         },
         {
           "id": "url:c126ea80ed73c309",
@@ -576,6 +692,34 @@
           ],
           "weight": 3,
           "score": 56
+        },
+        {
+          "id": "doi:10.1515/phil-2026-frontmatter2",
+          "title": "Frontmatter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2026-frontmatter2",
+          "doi": "10.1515/phil-2026-frontmatter2",
+          "published": "2026-12-01",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 45
         },
         {
           "id": "url:d2857ec19175f669",

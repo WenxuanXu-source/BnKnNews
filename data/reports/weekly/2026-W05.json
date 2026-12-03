@@ -6,26 +6,26 @@
     "start": "2026-01-26",
     "end": "2026-02-01"
   },
-  "generated": "2026-11-30T17:52:18.431Z",
-  "count": 4,
+  "generated": "2026-12-03T23:05:25.252Z",
+  "count": 5,
   "counts": {
     "byField": {
       "early-china": 1,
-      "classics": 1,
+      "classics": 2,
       "assyriology": 2
     },
     "byLanguage": {
-      "en": 3,
+      "en": 4,
       "de": 1
     },
     "byType": {
-      "chapter": 1,
+      "chapter": 2,
       "article": 3
     }
   },
   "lead": {
-    "en": "The scan recorded 4 new items this week: 1 in Early China, 1 in Classics, 2 in Assyriology — 4 sources in 2 languages.",
-    "zh": "本週共收錄 4 條新動態：早期中國研究 1 條、希臘羅馬古典學 1 條、亞述學 2 條，涵蓋 4 個來源、2 種語言。"
+    "en": "The scan recorded 5 new items this week: 1 in Early China, 2 in Classics, 2 in Assyriology — 5 sources in 2 languages.",
+    "zh": "本週共收錄 5 條新動態：早期中國研究 1 條、希臘羅馬古典學 2 條、亞述學 2 條，涵蓋 5 個來源、2 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -122,6 +122,37 @@
       "score": 47
     },
     {
+      "id": "doi:10.1017/9781009623230.003",
+      "title": "Historiography, Antiquarianism, and the Calendar",
+      "authors": [
+        "Daniel J. Gargola"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009623230.003",
+      "doi": "10.1017/9781009623230.003",
+      "published": "2026-01-28",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "This chapter examines the essential links between antiquarianism, the writing of histories, and jurisprudence, for all were concerned in varying degrees with clarifying the essential nature of institutions and with ordering the rules associated with them. Roman writers produced a history of the calendar which they tied to other crucial institutions and to the lunar and solar cycles. Close examination reveals that they knew only of the calendar that governed the republic’s last centuries and that they wrote of its links to celestial phenomena through the lens of Caesar’s reform and the resulting Julian calendar. In this way, core features of the structure of the republican calendar, such as its intercalary and nundinal cycles, remain unaddressed.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1080/00758914.2025.2603021",
       "title": "Empire and Excavation: Critical Perspectives on Archaeology in British-Period Cyprus, 1878–1960",
       "authors": [
@@ -200,7 +231,7 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "id": "doi:10.1515/phil-2024-0054",
@@ -228,6 +259,37 @@
           ],
           "sourceIds": [
             "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/9781009623230.003",
+          "title": "Historiography, Antiquarianism, and the Calendar",
+          "authors": [
+            "Daniel J. Gargola"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009623230.003",
+          "doi": "10.1017/9781009623230.003",
+          "published": "2026-01-28",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "This chapter examines the essential links between antiquarianism, the writing of histories, and jurisprudence, for all were concerned in varying degrees with clarifying the essential nature of institutions and with ordering the rules associated with them. Roman writers produced a history of the calendar which they tied to other crucial institutions and to the lunar and solar cycles. Close examination reveals that they knew only of the calendar that governed the republic’s last centuries and that they wrote of its links to celestial phenomena through the lens of Caesar’s reform and the resulting Julian calendar. In this way, core features of the structure of the republican calendar, such as its intercalary and nundinal cycles, remain unaddressed.",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
           ],
           "weight": 2,
           "score": 47

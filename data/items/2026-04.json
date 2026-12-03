@@ -1,7 +1,7 @@
 {
   "month": "2026-04",
-  "updated": "2026-11-30T17:52:18.431Z",
-  "count": 77,
+  "updated": "2026-12-03T23:05:25.252Z",
+  "count": 78,
   "items": [
     {
       "id": "doi:10.1515/9783111664934-009",
@@ -90,6 +90,37 @@
       ],
       "sourceIds": [
         "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/9781009295116.015",
+      "title": "Historiography of Art",
+      "authors": [
+        "Katherine Harloe"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009295116.015",
+      "doi": "10.1017/9781009295116.015",
+      "published": "2026-04-30",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "Study of the material remains of Greek and Roman antiquity played a key role in the eighteenth- and nineteenth-century emergence of the modern disciplinary formation of Classics as the comprehensive study of the ancient Mediterranean world. Over the same period, it was also central to the development of racial thought in the spheres of aesthetics, ethnology, and historical anthropology. After articulating a conception of race that, following Stuart Hall and Noémie Ndiaye, treats it as a ‘sliding signifier’ drawing upon an archive or repertoire of racial tropes, this chapter discusses how, in studying Greek and Roman monuments under the sign of ‘art’, eighteenth- and nineteenth-century scholarship attended to material antiquity in a manner that was both formed by and formative of constructions of race emerging between the ‘Age of Discovery’ and the European ‘Enlightenment’. It explores…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
       ],
       "weight": 2,
       "score": 47

@@ -6,26 +6,26 @@
     "start": "2026-04-27",
     "end": "2026-05-03"
   },
-  "generated": "2026-11-30T17:52:18.431Z",
-  "count": 16,
+  "generated": "2026-12-03T23:05:25.252Z",
+  "count": 17,
   "counts": {
     "byField": {
       "assyriology": 10,
-      "classics": 6
+      "classics": 7
     },
     "byLanguage": {
-      "en": 15,
+      "en": 16,
       "fr": 1
     },
     "byType": {
-      "chapter": 3,
+      "chapter": 4,
       "article": 12,
       "book": 1
     }
   },
   "lead": {
-    "en": "The scan recorded 16 new items this week: 6 in Classics, 10 in Assyriology — 6 sources in 2 languages.",
-    "zh": "本週共收錄 16 條新動態：希臘羅馬古典學 6 條、亞述學 10 條，涵蓋 6 個來源、2 種語言。"
+    "en": "The scan recorded 17 new items this week: 7 in Classics, 10 in Assyriology — 7 sources in 2 languages.",
+    "zh": "本週共收錄 17 條新動態：希臘羅馬古典學 7 條、亞述學 10 條，涵蓋 7 個來源、2 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -183,39 +183,32 @@
       "score": 47
     },
     {
-      "id": "doi:10.1017/irq.2025.10035",
-      "title": "ARCHAEOLOGICAL MISSION AT ERIDU: THE 2022 CAMPAIGN OF THE UNIVERSITY OF STRASBOURG AT ABU SHAHRAYN. PRELIMINARY REPORT PART 1: OFF-SITE STUDIES AND SITE 1, THE E-ABZU MONUMENTAL COMPLEX RECONSIDERED",
+      "id": "doi:10.1017/9781009295116.015",
+      "title": "Historiography of Art",
       "authors": [
-        "Philippe Quenet",
-        "Franco D’Agostino",
-        "Anne-Caroline Rendu Loisel",
-        "Francis Galluser",
-        "Jaafar Jotheri",
-        "Camille Koerin",
-        "Martin Makinson",
-        "Claire Rambeau",
-        "Ferréol Salomon"
+        "Katherine Harloe"
       ],
-      "type": "article",
+      "type": "chapter",
       "fields": [
-        "assyriology"
+        "classics"
       ],
       "language": "en",
       "languages": [
         "en"
       ],
-      "venue": "Iraq",
-      "publisher": "Cambridge University Press (CUP)",
-      "url": "https://doi.org/10.1017/irq.2025.10035",
-      "doi": "10.1017/irq.2025.10035",
-      "published": "2026-04-29",
-      "firstSeen": "2026-11-30T17:52:18.431Z",
-      "summary": "البعثة الأثارية في أريدو: اعمال جامعة ستراسبورغ في تل أبو شهرين لعام 2022، تقرير أولي فيليب كوينيت، فرانكو داغوستينو، آن كارولين ريندو لوازيل، سارة ديرميك، جولييت فلوكيت، فرانسيس غالوزر، برونو غافازي، كارينا غيرداو رادونيتش، مارغوكس جوبيل، جعفر جوذري، كاميل كورين، مارتن ماكينسون، كلير رامبو، هيوغو رايلر، وفيريول سالومون. اِستأنفَ فريقٌ من جامعة ستراسبورغ العمل الميداني في تل أبو شهرين في موقعِ أريدو القديمة في عام 2018 تحت إشراف البروفيسور فيليب كوينيت. في إطار البعثة الأثرية في أريدو (AMEr) التي يديرها البروفيسور فرانكو داغوستينو، من جامعة روما لا سابينزا ، وواصلَ فريقُ جامعة ستراسبورغ العملَ في الموقع في عامي 2019 و2022. وقد قدَّمتْ المسوحات والتنقيبات التي أجريت في عام 2022 نتائجَ جديدةً حول الاِستِيطان خلال العصر الحجري النحاسي والبرونزي للتلِّ الرئيسي والتِلال المجاورة له. وينقسمُ هذا التقرير إلى قسمين: يُركِّزُ الجزء الأول على الدراسات خارج الموقع ومجمع (1’s E-abzu ) الضخم…",
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009295116.015",
+      "doi": "10.1017/9781009295116.015",
+      "published": "2026-04-30",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "Study of the material remains of Greek and Roman antiquity played a key role in the eighteenth- and nineteenth-century emergence of the modern disciplinary formation of Classics as the comprehensive study of the ancient Mediterranean world. Over the same period, it was also central to the development of racial thought in the spheres of aesthetics, ethnology, and historical anthropology. After articulating a conception of race that, following Stuart Hall and Noémie Ndiaye, treats it as a ‘sliding signifier’ drawing upon an archive or repertoire of racial tropes, this chapter discusses how, in studying Greek and Roman monuments under the sign of ‘art’, eighteenth- and nineteenth-century scholarship attended to material antiquity in a manner that was both formed by and formative of constructions of race emerging between the ‘Age of Discovery’ and the European ‘Enlightenment’. It explores…",
       "tags": [
-        "journal"
+        "openalex",
+        "book-chapter"
       ],
       "sourceIds": [
-        "iraq"
+        "oa-classics-roman"
       ],
       "weight": 2,
       "score": 47
@@ -228,7 +221,7 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 6,
+      "count": 7,
       "items": [
         {
           "id": "doi:10.1051/medsci/2026066",
@@ -317,6 +310,37 @@
           ],
           "sourceIds": [
             "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/9781009295116.015",
+          "title": "Historiography of Art",
+          "authors": [
+            "Katherine Harloe"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009295116.015",
+          "doi": "10.1017/9781009295116.015",
+          "published": "2026-04-30",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "Study of the material remains of Greek and Roman antiquity played a key role in the eighteenth- and nineteenth-century emergence of the modern disciplinary formation of Classics as the comprehensive study of the ancient Mediterranean world. Over the same period, it was also central to the development of racial thought in the spheres of aesthetics, ethnology, and historical anthropology. After articulating a conception of race that, following Stuart Hall and Noémie Ndiaye, treats it as a ‘sliding signifier’ drawing upon an archive or repertoire of racial tropes, this chapter discusses how, in studying Greek and Roman monuments under the sign of ‘art’, eighteenth- and nineteenth-century scholarship attended to material antiquity in a manner that was both formed by and formative of constructions of race emerging between the ‘Age of Discovery’ and the European ‘Enlightenment’. It explores…",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
           ],
           "weight": 2,
           "score": 47

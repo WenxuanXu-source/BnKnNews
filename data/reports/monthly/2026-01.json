@@ -6,21 +6,21 @@
     "start": "2026-01-01",
     "end": "2026-01-31"
   },
-  "generated": "2026-12-02T23:15:35.215Z",
-  "count": 134,
+  "generated": "2026-12-03T23:05:25.252Z",
+  "count": 135,
   "counts": {
     "byField": {
       "early-china": 10,
-      "classics": 100,
+      "classics": 101,
       "assyriology": 24
     },
     "byLanguage": {
-      "en": 21,
+      "en": 22,
       "de": 87,
       "fr": 26
     },
     "byType": {
-      "chapter": 13,
+      "chapter": 14,
       "article": 75,
       "book": 5,
       "review": 40,
@@ -28,8 +28,8 @@
     }
   },
   "lead": {
-    "en": "The scan recorded 134 new items this month: 10 in Early China, 100 in Classics, 24 in Assyriology — 20 sources in 3 languages.",
-    "zh": "本月共收錄 134 條新動態：早期中國研究 10 條、希臘羅馬古典學 100 條、亞述學 24 條，涵蓋 20 個來源、3 種語言。"
+    "en": "The scan recorded 135 new items this month: 10 in Early China, 101 in Classics, 24 in Assyriology — 21 sources in 3 languages.",
+    "zh": "本月共收錄 135 條新動態：早期中國研究 10 條、希臘羅馬古典學 101 條、亞述學 24 條，涵蓋 21 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -548,7 +548,7 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 100,
+      "count": 101,
       "items": [
         {
           "id": "doi:10.1515/phil-2024-0054",
@@ -576,6 +576,37 @@
           ],
           "sourceIds": [
             "philologus"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/9781009623230.003",
+          "title": "Historiography, Antiquarianism, and the Calendar",
+          "authors": [
+            "Daniel J. Gargola"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009623230.003",
+          "doi": "10.1017/9781009623230.003",
+          "published": "2026-01-28",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "This chapter examines the essential links between antiquarianism, the writing of histories, and jurisprudence, for all were concerned in varying degrees with clarifying the essential nature of institutions and with ordering the rules associated with them. Roman writers produced a history of the calendar which they tied to other crucial institutions and to the lunar and solar cycles. Close examination reveals that they knew only of the calendar that governed the republic’s last centuries and that they wrote of its links to celestial phenomena through the lens of Caesar’s reform and the resulting Julian calendar. In this way, core features of the structure of the republican calendar, such as its intercalary and nundinal cycles, remain unaddressed.",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
           ],
           "weight": 2,
           "score": 47

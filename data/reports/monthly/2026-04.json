@@ -6,21 +6,21 @@
     "start": "2026-04-01",
     "end": "2026-04-30"
   },
-  "generated": "2026-11-30T17:52:18.431Z",
-  "count": 77,
+  "generated": "2026-12-03T23:05:25.252Z",
+  "count": 78,
   "counts": {
     "byField": {
       "assyriology": 23,
-      "classics": 34,
+      "classics": 35,
       "early-china": 20
     },
     "byLanguage": {
-      "en": 69,
+      "en": 70,
       "zh": 6,
       "fr": 2
     },
     "byType": {
-      "chapter": 7,
+      "chapter": 8,
       "article": 62,
       "book": 3,
       "news": 3,
@@ -29,8 +29,8 @@
     }
   },
   "lead": {
-    "en": "The scan recorded 77 new items this month: 20 in Early China, 34 in Classics, 23 in Assyriology — 17 sources in 3 languages.",
-    "zh": "本月共收錄 77 條新動態：早期中國研究 20 條、希臘羅馬古典學 34 條、亞述學 23 條，涵蓋 17 個來源、3 種語言。"
+    "en": "The scan recorded 78 new items this month: 20 in Early China, 35 in Classics, 23 in Assyriology — 18 sources in 3 languages.",
+    "zh": "本月共收錄 78 條新動態：早期中國研究 20 條、希臘羅馬古典學 35 條、亞述學 23 條，涵蓋 18 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -827,7 +827,7 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 34,
+      "count": 35,
       "items": [
         {
           "id": "doi:10.1163/1568525x-bja10368",
@@ -885,6 +885,37 @@
           ],
           "sourceIds": [
             "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
+          "id": "doi:10.1017/9781009295116.015",
+          "title": "Historiography of Art",
+          "authors": [
+            "Katherine Harloe"
+          ],
+          "type": "chapter",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Cambridge University Press eBooks",
+          "publisher": "Cambridge University Press",
+          "url": "https://doi.org/10.1017/9781009295116.015",
+          "doi": "10.1017/9781009295116.015",
+          "published": "2026-04-30",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "Study of the material remains of Greek and Roman antiquity played a key role in the eighteenth- and nineteenth-century emergence of the modern disciplinary formation of Classics as the comprehensive study of the ancient Mediterranean world. Over the same period, it was also central to the development of racial thought in the spheres of aesthetics, ethnology, and historical anthropology. After articulating a conception of race that, following Stuart Hall and Noémie Ndiaye, treats it as a ‘sliding signifier’ drawing upon an archive or repertoire of racial tropes, this chapter discusses how, in studying Greek and Roman monuments under the sign of ‘art’, eighteenth- and nineteenth-century scholarship attended to material antiquity in a manner that was both formed by and formative of constructions of race emerging between the ‘Age of Discovery’ and the European ‘Enlightenment’. It explores…",
+          "tags": [
+            "openalex",
+            "book-chapter"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
           ],
           "weight": 2,
           "score": 47

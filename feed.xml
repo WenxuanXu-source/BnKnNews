@@ -6,7 +6,7 @@
     <description>Weekly and monthly digests of new research in Early China, Greek and Roman Classics, and Assyriology.</description>
     <language>en</language>
     <copyright>Wenxuan Xu</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 23:15:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:05:25 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://news.wenxuanxu.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -17,6 +17,33 @@
       <description>Assyriology · article · Mondes et Cultures : comptes rendus trimestriels des séances de l&apos;Académie des sciences d&apos;outre-mer · FR — Christian Lochon — M. Reza Farnoud qui nous avait montré dans son précédent livre Histoire des qanâts dans le monde iranien (2024) l’importance de l’utilisation des « qanâts » dans le domaine de l’agriculture en Iran, en fait ici l’historique de la Préhistoire jusqu’à la fin de l’Empire sassanide préislamique (p.8). Un texte de l’historien grec Polybe, daté de 210 avant J.C., commentant l’invasion de la Perse par les Séleucides, mentionne « des canaux souterrains assez nombreux reliés à travers le désert à des puits » ; il s’agit de ces « qanâts » qui fonctionnent grâce au captage des aquifères souterraines et non à partir des eaux de surface, précisant que la source d’eau de ces canaux se trouve sous la montagne et que leur construction représente un travail pénible et mené sur une longue période (p.29). Le mot qanât provient probablement du mot akkadien qanu, au pluriel qanâ, qui a le sens de « tuyau,…</description>
       <category>assyriology</category>
       <category>fr</category>
+    </item>
+    <item>
+      <title>Seneca: Phoenissae</title>
+      <link>https://bmcr.brynmawr.edu/2026/2026.12.07</link>
+      <guid isPermaLink="false">url:158d7359a068fef1</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
+      <category>classics</category>
+      <category>en</category>
+    </item>
+    <item>
+      <title>Apollonius’ Argonautica and the poetics of controversy</title>
+      <link>https://bmcr.brynmawr.edu/2026/2026.12.06</link>
+      <guid isPermaLink="false">url:2b75b5cf47c02b3e</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
+      <category>classics</category>
+      <category>en</category>
+    </item>
+    <item>
+      <title>Magic, charisma and violence in late antiquity: essays in religion</title>
+      <link>https://bmcr.brynmawr.edu/2026/2026.12.05</link>
+      <guid isPermaLink="false">url:8395f924396575fb</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
+      <category>classics</category>
+      <category>en</category>
     </item>
     <item>
       <title>Αριστοτέλης Αναλυτικά πρότερα I.1-22</title>
@@ -34,6 +61,24 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
       <category>classics</category>
+      <category>en</category>
+    </item>
+    <item>
+      <title>CAKES FOR THE VIRGIN: STESICHORUS FR. 3 FINGLASS</title>
+      <link>https://doi.org/10.1017/s0009838826102018</link>
+      <guid isPermaLink="false">doi:10.1017/s0009838826102018</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · article · The Classical Quarterly · EN — Nathaniel S. Agnew — Abstract This article offers a new interpretation of Stesichorus fr. 3 Finglass, a short fragment which lists a series of foodstuffs normally interpreted as cakes to be consumed at a wedding. It proposes that these cakes should instead be understood as sacrificial pastries offered to a virgin goddess during the funerary rites in honour of Pelias.</description>
+      <category>classics</category>
+      <category>en</category>
+    </item>
+    <item>
+      <title>Ch’ing: A Chinese Book of Love from Early Times to the Modern Age. Edited by John Minford. London: Reaktion Books, 2026. 416 pp. $27.50 (cloth).</title>
+      <link>https://doi.org/10.1017/jch.2026.10174</link>
+      <guid isPermaLink="false">doi:10.1017/jch.2026.10174</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Early China · article · Journal of Chinese History · EN — Y. Yvon Wang</description>
+      <category>early-china</category>
       <category>en</category>
     </item>
     <item>
@@ -107,6 +152,15 @@
       <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
       <category>classics</category>
       <category>en</category>
+    </item>
+    <item>
+      <title>Frontmatter</title>
+      <link>https://doi.org/10.1515/phil-2026-frontmatter2</link>
+      <guid isPermaLink="false">doi:10.1515/phil-2026-frontmatter2</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · article · Philologus · DE</description>
+      <category>classics</category>
+      <category>de</category>
     </item>
     <item>
       <title>Time, tense, and genre in ancient Greek literature</title>
@@ -674,60 +728,6 @@
       <description>Early China · article · Monumenta Serica · EN — Kang Kai 康凱</description>
       <category>early-china</category>
       <category>en</category>
-    </item>
-    <item>
-      <title>“Squatting like Foxes and Sitting like Raccoon-Dogs”</title>
-      <link>https://doi.org/10.1080/02549948.2026.2742060</link>
-      <guid isPermaLink="false">doi:10.1080/02549948.2026.2742060</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Early China · article · Monumenta Serica · EN — Massimiliano Portoghese</description>
-      <category>early-china</category>
-      <category>en</category>
-    </item>
-    <item>
-      <title>The Jews of Ptolemaic Egypt: the history of a diaspora community in light of the papyri</title>
-      <link>https://bmcr.brynmawr.edu/2026/2026.11.22</link>
-      <guid isPermaLink="false">url:3f46fa5d4eee6e5a</guid>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
-      <category>classics</category>
-      <category>en</category>
-    </item>
-    <item>
-      <title>Hazard and disaster risk in Ostia: between hypothesis and reality</title>
-      <link>https://bmcr.brynmawr.edu/2026/2026.11.21</link>
-      <guid isPermaLink="false">url:97aa73413cdd912d</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
-      <category>classics</category>
-      <category>en</category>
-    </item>
-    <item>
-      <title>卜旬甲骨綴合六組【李愛輝】</title>
-      <link>https://www.xianqin.org/blog/archives/27801.html</link>
-      <guid isPermaLink="false">url:4067682f7dd8ebe3</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Early China · news · 先秦史研究室 · ZH — hui — 卜旬甲骨綴合六組 李愛輝 首都師範大學甲骨文研究中心 第一組：合集16824+合集16869 第二組：合集26...</description>
-      <category>early-china</category>
-      <category>zh</category>
-    </item>
-    <item>
-      <title>甲骨拼綴第178-179則【姚鎔燁】</title>
-      <link>https://www.xianqin.org/blog/archives/27816.html</link>
-      <guid isPermaLink="false">url:ba33e79518320cec</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Early China · news · 先秦史研究室 · ZH — 鎔燁 姚 — 姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第178則 ...</description>
-      <category>early-china</category>
-      <category>zh</category>
-    </item>
-    <item>
-      <title>甲骨試綴第五十一則【丁澤佳】</title>
-      <link>https://www.xianqin.org/blog/archives/27794.html</link>
-      <guid isPermaLink="false">url:e4c39df9df4fb77b</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Early China · news · 先秦史研究室 · ZH — dingzejia — 甲骨試綴第五十一則 丁澤佳 2026級博士 首都師範大學甲骨文研究中心 甲骨試綴第五十一則：河南...</description>
-      <category>early-china</category>
-      <category>zh</category>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
-  "updated": "2026-12-02T23:15:35.215Z",
-  "count": 134,
+  "updated": "2026-12-03T23:05:25.252Z",
+  "count": 135,
   "items": [
     {
       "id": "doi:10.1017/9781009273831.005",
@@ -60,6 +60,37 @@
       ],
       "sourceIds": [
         "philologus"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/9781009623230.003",
+      "title": "Historiography, Antiquarianism, and the Calendar",
+      "authors": [
+        "Daniel J. Gargola"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009623230.003",
+      "doi": "10.1017/9781009623230.003",
+      "published": "2026-01-28",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "This chapter examines the essential links between antiquarianism, the writing of histories, and jurisprudence, for all were concerned in varying degrees with clarifying the essential nature of institutions and with ordering the rules associated with them. Roman writers produced a history of the calendar which they tied to other crucial institutions and to the lunar and solar cycles. Close examination reveals that they knew only of the calendar that governed the republic’s last centuries and that they wrote of its links to celestial phenomena through the lens of Caesar’s reform and the resulting Julian calendar. In this way, core features of the structure of the republican calendar, such as its intercalary and nundinal cycles, remain unaddressed.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
       ],
       "weight": 2,
       "score": 47

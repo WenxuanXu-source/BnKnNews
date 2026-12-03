@@ -6,30 +6,62 @@
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
-  "generated": "2026-12-02T23:15:35.215Z",
-  "count": 10,
+  "generated": "2026-12-03T23:05:25.252Z",
+  "count": 16,
   "counts": {
     "byField": {
-      "classics": 8,
+      "classics": 13,
+      "early-china": 1,
       "assyriology": 2
     },
     "byLanguage": {
-      "en": 10
+      "en": 15,
+      "de": 1
     },
     "byType": {
-      "review": 8,
-      "article": 2
+      "review": 11,
+      "article": 5
     }
   },
   "lead": {
-    "en": "The scan recorded 10 new items this month: 8 in Classics, 2 in Assyriology — 4 sources in 1 language.",
-    "zh": "本月共收錄 10 條新動態：希臘羅馬古典學 8 條、亞述學 2 條，涵蓋 4 個來源、1 種語言。"
+    "en": "The scan recorded 16 new items this month: 1 in Early China, 13 in Classics, 2 in Assyriology — 7 sources in 2 languages.",
+    "zh": "本月共收錄 16 條新動態：早期中國研究 1 條、希臘羅馬古典學 13 條、亞述學 2 條，涵蓋 7 個來源、2 種語言。"
   },
   "summary": null,
   "highlights": [
     {
-      "id": "url:e9baca289680a20f",
-      "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
+      "id": "doi:10.1017/jch.2026.10174",
+      "title": "Ch’ing: A Chinese Book of Love from Early Times to the Modern Age. Edited by John Minford. London: Reaktion Books, 2026. 416 pp. $27.50 (cloth).",
+      "authors": [
+        "Y. Yvon Wang"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10174",
+      "doi": "10.1017/jch.2026.10174",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "url:158d7359a068fef1",
+      "title": "Seneca: Phoenissae",
       "authors": [],
       "type": "review",
       "fields": [
@@ -41,10 +73,10 @@
       ],
       "venue": "Bryn Mawr Classical Review",
       "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.12.04",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.07",
       "doi": "",
-      "published": "2026-12-04",
-      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "published": "2026-12-07",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
       "summary": "",
       "tags": [
         "web"
@@ -86,8 +118,8 @@
       "score": 47
     },
     {
-      "id": "url:a838054b494ee322",
-      "title": "Carthage: a new history",
+      "id": "url:2b75b5cf47c02b3e",
+      "title": "Apollonius’ Argonautica and the poetics of controversy",
       "authors": [],
       "type": "review",
       "fields": [
@@ -99,10 +131,10 @@
       ],
       "venue": "Bryn Mawr Classical Review",
       "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.12.03",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.06",
       "doi": "",
-      "published": "2026-12-03",
-      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "published": "2026-12-06",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
       "summary": "",
       "tags": [
         "web"
@@ -114,8 +146,8 @@
       "score": 56
     },
     {
-      "id": "url:c126ea80ed73c309",
-      "title": "L’Invention de la médecine de la Grèce à la Chine: regards croisés entre l’Orient et l’Occident",
+      "id": "url:8395f924396575fb",
+      "title": "Magic, charisma and violence in late antiquity: essays in religion",
       "authors": [],
       "type": "review",
       "fields": [
@@ -127,10 +159,10 @@
       ],
       "venue": "Bryn Mawr Classical Review",
       "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.12.02",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.05",
       "doi": "",
-      "published": "2026-12-02",
-      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "published": "2026-12-05",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
       "summary": "",
       "tags": [
         "web"
@@ -142,8 +174,8 @@
       "score": 56
     },
     {
-      "id": "url:5ef4d6165cdfb59e",
-      "title": "Books received November 2026",
+      "id": "url:e9baca289680a20f",
+      "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
       "authors": [],
       "type": "review",
       "fields": [
@@ -155,10 +187,10 @@
       ],
       "venue": "Bryn Mawr Classical Review",
       "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.04",
       "doi": "",
-      "published": "2026-12-01",
-      "firstSeen": "2026-12-01T23:05:49.886Z",
+      "published": "2026-12-04",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
       "summary": "",
       "tags": [
         "web"
@@ -168,47 +200,141 @@
       ],
       "weight": 3,
       "score": 56
-    },
-    {
-      "id": "doi:10.1017/s0009840x26103837",
-      "title": "ANCIENT AND MODERN HORROR - Isidro Molina Zorrilla / Nuno Simões Rodrigues / Vasileios Balaskas (edd.), Graeco-Roman Horror and its Modern Reception. Unleashing Classical Dread. Pp. x + 276, ills. London and New York: Routledge, 2026. Cased, £155. ISBN: 978-1-041-13223-3.",
-      "authors": [
-        "Juliette Harrisson"
-      ],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "The Classical Review",
-      "publisher": "Cambridge University Press (CUP)",
-      "url": "https://doi.org/10.1017/s0009840x26103837",
-      "doi": "10.1017/s0009840x26103837",
-      "published": "2026-12-02",
-      "firstSeen": "2026-12-02T23:15:35.215Z",
-      "summary": "",
-      "tags": [
-        "journal"
-      ],
-      "sourceIds": [
-        "classical-review"
-      ],
-      "weight": 2,
-      "score": 55
     }
   ],
   "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/jch.2026.10174",
+          "title": "Ch’ing: A Chinese Book of Love from Early Times to the Modern Age. Edited by John Minford. London: Reaktion Books, 2026. 416 pp. $27.50 (cloth).",
+          "authors": [
+            "Y. Yvon Wang"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Chinese History",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/jch.2026.10174",
+          "doi": "10.1017/jch.2026.10174",
+          "published": "2026-12-03",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jch"
+          ],
+          "weight": 2,
+          "score": 45
+        }
+      ]
+    },
     {
       "field": "classics",
       "title": {
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 8,
+      "count": 13,
       "items": [
+        {
+          "id": "url:158d7359a068fef1",
+          "title": "Seneca: Phoenissae",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.07",
+          "doi": "",
+          "published": "2026-12-07",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:2b75b5cf47c02b3e",
+          "title": "Apollonius’ Argonautica and the poetics of controversy",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.06",
+          "doi": "",
+          "published": "2026-12-06",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
+        {
+          "id": "url:8395f924396575fb",
+          "title": "Magic, charisma and violence in late antiquity: essays in religion",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.05",
+          "doi": "",
+          "published": "2026-12-05",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
         {
           "id": "url:e9baca289680a20f",
           "title": "Αριστοτέλης Αναλυτικά πρότερα I.1-22",
@@ -264,6 +390,36 @@
           ],
           "weight": 3,
           "score": 56
+        },
+        {
+          "id": "doi:10.1017/s0009838826102018",
+          "title": "CAKES FOR THE VIRGIN: STESICHORUS FR. 3 FINGLASS",
+          "authors": [
+            "Nathaniel S. Agnew"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826102018",
+          "doi": "10.1017/s0009838826102018",
+          "published": "2026-12-03",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "Abstract This article offers a new interpretation of Stesichorus fr. 3 Finglass, a short fragment which lists a series of foodstuffs normally interpreted as cakes to be consumed at a wedding. It proposes that these cakes should instead be understood as sacrificial pastries offered to a virgin goddess during the funerary rites in honour of Pelias.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
         },
         {
           "id": "url:c126ea80ed73c309",
@@ -440,6 +596,34 @@
           ],
           "weight": 3,
           "score": 56
+        },
+        {
+          "id": "doi:10.1515/phil-2026-frontmatter2",
+          "title": "Frontmatter",
+          "authors": [],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Philologus",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/phil-2026-frontmatter2",
+          "doi": "10.1515/phil-2026-frontmatter2",
+          "published": "2026-12-01",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "philologus"
+          ],
+          "weight": 2,
+          "score": 45
         }
       ]
     },

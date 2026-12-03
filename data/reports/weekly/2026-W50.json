@@ -1,0 +1,97 @@
+{
+  "id": "2026-W50",
+  "type": "weekly",
+  "period": "2026-W50",
+  "range": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "generated": "2026-12-03T23:05:25.252Z",
+  "count": 1,
+  "counts": {
+    "byField": {
+      "classics": 1
+    },
+    "byLanguage": {
+      "en": 1
+    },
+    "byType": {
+      "review": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 1 new item this week: 1 in Classics — 1 sources in 1 language.",
+    "zh": "本週共收錄 1 條新動態：希臘羅馬古典學 1 條，涵蓋 1 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "url:158d7359a068fef1",
+      "title": "Seneca: Phoenissae",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.07",
+      "doi": "",
+      "published": "2026-12-07",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "url:158d7359a068fef1",
+          "title": "Seneca: Phoenissae",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.07",
+          "doi": "",
+          "published": "2026-12-07",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        }
+      ]
+    }
+  ]
+}
