@@ -6,27 +6,27 @@
     "start": "2026-11-30",
     "end": "2026-12-06"
   },
-  "generated": "2026-12-03T23:05:25.252Z",
-  "count": 32,
+  "generated": "2026-12-04T22:17:40.069Z",
+  "count": 34,
   "counts": {
     "byField": {
-      "classics": 24,
+      "classics": 26,
       "early-china": 5,
       "assyriology": 3
     },
     "byLanguage": {
-      "en": 27,
+      "en": 29,
       "de": 3,
       "fr": 2
     },
     "byType": {
       "review": 19,
-      "article": 13
+      "article": 15
     }
   },
   "lead": {
-    "en": "The scan recorded 32 new items this week: 5 in Early China, 24 in Classics, 3 in Assyriology — 8 sources in 3 languages.",
-    "zh": "本週共收錄 32 條新動態：早期中國研究 5 條、希臘羅馬古典學 24 條、亞述學 3 條，涵蓋 8 個來源、3 種語言。"
+    "en": "The scan recorded 34 new items this week: 5 in Early China, 26 in Classics, 3 in Assyriology — 8 sources in 3 languages.",
+    "zh": "本週共收錄 34 條新動態：早期中國研究 5 條、希臘羅馬古典學 26 條、亞述學 3 條，涵蓋 8 個來源、3 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -373,7 +373,7 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 24,
+      "count": 26,
       "items": [
         {
           "id": "url:2b75b5cf47c02b3e",
@@ -508,6 +508,66 @@
           "published": "2026-12-03",
           "firstSeen": "2026-12-03T23:05:25.252Z",
           "summary": "Abstract This article offers a new interpretation of Stesichorus fr. 3 Finglass, a short fragment which lists a series of foodstuffs normally interpreted as cakes to be consumed at a wedding. It proposes that these cakes should instead be understood as sacrificial pastries offered to a virgin goddess during the funerary rites in honour of Pelias.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101852",
+          "title": "MAPPING OUT MYTHICAL TROY: HOMERIC SCHOLARSHIP IN DARES PHRYGIUS’ DE EXCIDIO TROIAE HISTORIA",
+          "authors": [
+            "Alexandra Madeła"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101852",
+          "doi": "10.1017/s0009838826101852",
+          "published": "2026-12-03",
+          "firstSeen": "2026-12-04T22:17:40.069Z",
+          "summary": "Abstract This article argues that the late antique Latin saga De excidio Troiae historia , which tells the story of the Trojan War and Troy’s fall, shows clear signs of being influenced by ancient literary scholarship on Homer. The long tradition of ancient Homeric criticism not only investigated textual problems, but also attempted to resolve ambiguities in the Iliad and the Odyssey . De excidio , while a work of fiction, is in a unique position to provide answers to these Homeric problems posed by ancient literary scholars, since it purports to have been written by an eyewitness to the war described by Homer’s Iliad , Dares the Phrygian. Although ‘Dares’ ostensibly wrote his history before Homer was even born, De excidio comments on a variety of issues debated by ancient Homeric issues, broadly relating to geography: the place where Helen and Paris had their first encounter, the home…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49
+        },
+        {
+          "id": "doi:10.1017/s0009838826101943",
+          "title": "THIODAMAS’ INAUGURAL INCONSISTENCY",
+          "authors": [
+            "Melissande Tomcik"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101943",
+          "doi": "10.1017/s0009838826101943",
+          "published": "2026-12-03",
+          "firstSeen": "2026-12-04T22:17:40.069Z",
+          "summary": "Abstract Following J.J. O’Hara’s interpretation of epic inconsistencies, this article argues that the discrepancies in Thiodamas’ credentials in Book 8 of Statius’ Thebaid can be explained as a reflection of the Argives’ flawed perception and marks the beginning of his imposture as Apollonian seer.",
           "tags": [
             "journal"
           ],

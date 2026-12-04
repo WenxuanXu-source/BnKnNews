@@ -6,7 +6,7 @@
     <description>Weekly and monthly digests of new research in Early China, Greek and Roman Classics, and Assyriology.</description>
     <language>en</language>
     <copyright>Wenxuan Xu</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 23:05:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:17:40 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://news.wenxuanxu.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -69,6 +69,24 @@
       <guid isPermaLink="false">doi:10.1017/s0009838826102018</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>Greek &amp; Roman Classics · article · The Classical Quarterly · EN — Nathaniel S. Agnew — Abstract This article offers a new interpretation of Stesichorus fr. 3 Finglass, a short fragment which lists a series of foodstuffs normally interpreted as cakes to be consumed at a wedding. It proposes that these cakes should instead be understood as sacrificial pastries offered to a virgin goddess during the funerary rites in honour of Pelias.</description>
+      <category>classics</category>
+      <category>en</category>
+    </item>
+    <item>
+      <title>MAPPING OUT MYTHICAL TROY: HOMERIC SCHOLARSHIP IN DARES PHRYGIUS’ DE EXCIDIO TROIAE HISTORIA</title>
+      <link>https://doi.org/10.1017/s0009838826101852</link>
+      <guid isPermaLink="false">doi:10.1017/s0009838826101852</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · article · The Classical Quarterly · EN — Alexandra Madeła — Abstract This article argues that the late antique Latin saga De excidio Troiae historia , which tells the story of the Trojan War and Troy’s fall, shows clear signs of being influenced by ancient literary scholarship on Homer. The long tradition of ancient Homeric criticism not only investigated textual problems, but also attempted to resolve ambiguities in the Iliad and the Odyssey . De excidio , while a work of fiction, is in a unique position to provide answers to these Homeric problems posed by ancient literary scholars, since it purports to have been written by an eyewitness to the war described by Homer’s Iliad , Dares the Phrygian. Although ‘Dares’ ostensibly wrote his history before Homer was even born, De excidio comments on a variety of issues debated by ancient Homeric issues, broadly relating to geography: the place where Helen and Paris had their first encounter, the home…</description>
+      <category>classics</category>
+      <category>en</category>
+    </item>
+    <item>
+      <title>THIODAMAS’ INAUGURAL INCONSISTENCY</title>
+      <link>https://doi.org/10.1017/s0009838826101943</link>
+      <guid isPermaLink="false">doi:10.1017/s0009838826101943</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · article · The Classical Quarterly · EN — Melissande Tomcik — Abstract Following J.J. O’Hara’s interpretation of epic inconsistencies, this article argues that the discrepancies in Thiodamas’ credentials in Book 8 of Statius’ Thebaid can be explained as a reflection of the Argives’ flawed perception and marks the beginning of his imposture as Apollonian seer.</description>
       <category>classics</category>
       <category>en</category>
     </item>
@@ -708,24 +726,6 @@
       <guid isPermaLink="false">doi:10.1080/02549948.2026.2742063</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>Early China · article · Monumenta Serica · EN — Ruth W. Dunnell</description>
-      <category>early-china</category>
-      <category>en</category>
-    </item>
-    <item>
-      <title>Thomas Thilo (1935–2022) Zum Gedenken</title>
-      <link>https://doi.org/10.1080/02549948.2026.2742076</link>
-      <guid isPermaLink="false">doi:10.1080/02549948.2026.2742076</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Early China · article · Monumenta Serica · EN — Hartmut Walravens</description>
-      <category>early-china</category>
-      <category>en</category>
-    </item>
-    <item>
-      <title>Tomasz Szpot Dunin’s Historiae Sinarum Imperii and the Original Text of Xu Guangqi’s Latin Epitaph</title>
-      <link>https://doi.org/10.1080/02549948.2026.2742073</link>
-      <guid isPermaLink="false">doi:10.1080/02549948.2026.2742073</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Early China · article · Monumenta Serica · EN — Kang Kai 康凱</description>
       <category>early-china</category>
       <category>en</category>
     </item>

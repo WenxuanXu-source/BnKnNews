@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-02T23:15:35.215Z",
-  "count": 122,
+  "updated": "2026-12-04T22:17:40.069Z",
+  "count": 123,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -2813,6 +2813,37 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "url:bced9ff22804e7d1",
+      "title": "Penser avec l’anachronisme : « science » et frontières des savoirs en Chine ancienne",
+      "authors": [
+        "Daniel Patrick Morgan"
+      ],
+      "type": "conference",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "HAL — Chine ancienne",
+      "publisher": "",
+      "url": "https://hal.science/hal-05894522v1",
+      "doi": "",
+      "published": "2026-11-17",
+      "firstSeen": "2026-12-04T22:17:40.069Z",
+      "summary": "Souvent, lorsque l’on pose la question « doit-on parler de “science” dans le monde antique ? », on reçoit une réponse aussi automatique que catégorique : « non, c’est anachronique ». L’objection est fondée : les méthodes, les institutions, les professions et les dispositifs associés à la science moderne ont une histoire récente, géographiquement située et étroitement liée à celle d’autres catégories tout aussi complexes, comme la « magie », la « superstition » et la « religion ». Ces catégories, prises isolément ou comme système, ne peuvent être simplement projetées sur les sociétés anciennes. Mais le reconnaître ne signifie pas que les acteurs de ces sociétés ne faisaient pas leurs propres distinctions. À partir du cas de la Chine ancienne, je discuterai des distinctions internes et externes faites entre mathématiques, astronomie et divination. D'abord, je m’appuierai sur des passages…",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-early-china"
+      ],
+      "weight": 2,
+      "score": 36
     },
     {
       "id": "url:1351159fc2834a5c",
