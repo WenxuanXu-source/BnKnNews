@@ -6,7 +6,7 @@
     "start": "2025-12-29",
     "end": "2026-01-04"
   },
-  "generated": "2026-12-02T23:15:35.215Z",
+  "generated": "2026-12-05T22:12:29.299Z",
   "count": 130,
   "counts": {
     "byField": {
@@ -30,8 +30,8 @@
     }
   },
   "lead": {
-    "en": "The scan recorded 130 new items this week: 9 in Early China, 99 in Classics, 22 in Assyriology — 15 sources in 5 languages.",
-    "zh": "本週共收錄 130 條新動態：早期中國研究 9 條、希臘羅馬古典學 99 條、亞述學 22 條，涵蓋 15 個來源、5 種語言。"
+    "en": "The scan recorded 130 new items this week: 9 in Early China, 99 in Classics, 22 in Assyriology — 16 sources in 5 languages.",
+    "zh": "本週共收錄 130 條新動態：早期中國研究 9 條、希臘羅馬古典學 99 條、亞述學 22 條，涵蓋 16 個來源、5 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -1902,6 +1902,40 @@
           "score": 47
         },
         {
+          "id": "doi:10.1553/wst139s225",
+          "title": "PIAE MEMORIAE",
+          "authors": [
+            "Sonja Schreiner",
+            "Sonja M. Schreiner"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "de",
+          "languages": [
+            "de"
+          ],
+          "venue": "Wiener Studien",
+          "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+          "url": "https://doi.org/10.1553/wst139s225",
+          "doi": "10.1553/wst139s225",
+          "published": "2026-01-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "Die „Wiener Studien“, gegründet 1879, sind eine internationale wissenschaftliche Zeitschrift für Klassische Philologie, Patristik und lateinische Tradition. Sie erscheinen jährlich, unterliegen einem Peer-Review-Verfahren und werden vom Institut für Klassische Philologie, Mittel- und Neulatein der Universität Wien, vom Fachbereich Altertumswissenschaften, CSEL, der Universität Salzburg und vom Institut für Kulturgeschichte der Antike der ÖAW in Kooperation herausgegeben. Der vorliegende 139. Band versammelt Aufsätze zu Pausanias und Apollonios Rhodios, Textvorschläge zu [Xenophon], Ephesiaka und zum Redaktionszusammenhang des Gnomologium Vaticanum, aber auch Beiträge zu Augustinus bzw. einem donatistischen Sermo De pace, eine Studie zu einer Invectiva des Heinrich von Langenstein, sowie Edition, Übersetzung und Kommentar eines Panegyricus des Vincentius Longinus bzw. der Pallas von José…",
+          "tags": [
+            "journal",
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "wiener-studien",
+            "oa-de-classics"
+          ],
+          "weight": 2,
+          "score": 47
+        },
+        {
           "id": "url:31b03bc7093ee145",
           "title": "De la voix du peuple à la voix de la vérité. Rumeur et témoignage, entre rhétorique et historiographie",
           "authors": [
@@ -2776,36 +2810,6 @@
           ],
           "sourceIds": [
             "hermes"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1553/wst139s225",
-          "title": "PIAE MEMORIAE",
-          "authors": [
-            "Sonja Schreiner"
-          ],
-          "type": "article",
-          "fields": [
-            "classics"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Wiener Studien",
-          "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
-          "url": "https://doi.org/10.1553/wst139s225",
-          "doi": "10.1553/wst139s225",
-          "published": "2026-01-01",
-          "firstSeen": "2026-11-30T17:52:18.431Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "wiener-studien"
           ],
           "weight": 2,
           "score": 45

@@ -1,10 +1,10 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-04T22:17:40.069Z",
+  "updated": "2026-12-05T22:12:29.299Z",
   "lastRun": {
-    "date": "2026-12-04T22:17:40.069Z",
-    "added": 3,
+    "date": "2026-12-05T22:12:29.299Z",
+    "added": 0,
     "total": 952,
     "sourcesOk": 53,
     "sourcesFailed": 0,
@@ -892,7 +892,7 @@
             "classics": 99
           }
         },
-        "generated": "2026-12-02T23:15:35.215Z",
+        "generated": "2026-12-05T22:12:29.299Z",
         "path": "data/reports/weekly/2026-W01.json"
       },
       {
@@ -1163,7 +1163,7 @@
             "assyriology": 24
           }
         },
-        "generated": "2026-12-03T23:05:25.252Z",
+        "generated": "2026-12-05T22:12:29.299Z",
         "path": "data/reports/monthly/2026-01.json"
       },
       {

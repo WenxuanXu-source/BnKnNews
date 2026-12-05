@@ -2033,6 +2033,40 @@
       "score": 47
     },
     {
+      "id": "doi:10.1553/wst139s225",
+      "title": "PIAE MEMORIAE",
+      "authors": [
+        "Sonja Schreiner",
+        "Sonja M. Schreiner"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Wiener Studien",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/wst139s225",
+      "doi": "10.1553/wst139s225",
+      "published": "2026-01-01",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "Die „Wiener Studien“, gegründet 1879, sind eine internationale wissenschaftliche Zeitschrift für Klassische Philologie, Patristik und lateinische Tradition. Sie erscheinen jährlich, unterliegen einem Peer-Review-Verfahren und werden vom Institut für Klassische Philologie, Mittel- und Neulatein der Universität Wien, vom Fachbereich Altertumswissenschaften, CSEL, der Universität Salzburg und vom Institut für Kulturgeschichte der Antike der ÖAW in Kooperation herausgegeben. Der vorliegende 139. Band versammelt Aufsätze zu Pausanias und Apollonios Rhodios, Textvorschläge zu [Xenophon], Ephesiaka und zum Redaktionszusammenhang des Gnomologium Vaticanum, aber auch Beiträge zu Augustinus bzw. einem donatistischen Sermo De pace, eine Studie zu einer Invectiva des Heinrich von Langenstein, sowie Edition, Übersetzung und Kommentar eines Panegyricus des Vincentius Longinus bzw. der Pallas von José…",
+      "tags": [
+        "journal",
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "wiener-studien",
+        "oa-de-classics"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.17875/gup2026-3191",
       "title": "Prof. Dr. Paul Koschaker",
       "authors": [
@@ -3328,36 +3362,6 @@
       ],
       "sourceIds": [
         "hermes"
-      ],
-      "weight": 2,
-      "score": 45
-    },
-    {
-      "id": "doi:10.1553/wst139s225",
-      "title": "PIAE MEMORIAE",
-      "authors": [
-        "Sonja Schreiner"
-      ],
-      "type": "article",
-      "fields": [
-        "classics"
-      ],
-      "language": "de",
-      "languages": [
-        "de"
-      ],
-      "venue": "Wiener Studien",
-      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
-      "url": "https://doi.org/10.1553/wst139s225",
-      "doi": "10.1553/wst139s225",
-      "published": "2026-01-01",
-      "firstSeen": "2026-11-30T17:52:18.431Z",
-      "summary": "",
-      "tags": [
-        "journal"
-      ],
-      "sourceIds": [
-        "wiener-studien"
       ],
       "weight": 2,
       "score": 45
