@@ -1,26 +1,26 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-05T22:12:29.299Z",
+  "updated": "2026-12-06T22:14:50.177Z",
   "lastRun": {
-    "date": "2026-12-05T22:12:29.299Z",
-    "added": 0,
-    "total": 952,
+    "date": "2026-12-06T22:14:50.177Z",
+    "added": 1,
+    "total": 953,
     "sourcesOk": 53,
     "sourcesFailed": 0,
     "errors": []
   },
   "stats": {
-    "total": 952,
+    "total": 953,
     "thisWeek": 34,
-    "thisMonth": 18,
+    "thisMonth": 19,
     "byField": {
       "early-china": 275,
-      "classics": 445,
+      "classics": 446,
       "assyriology": 232
     },
     "byLanguage": {
-      "en": 690,
+      "en": 691,
       "ja": 9,
       "it": 4,
       "de": 152,
@@ -41,8 +41,8 @@
     },
     {
       "month": "2026-12",
-      "count": 18,
-      "updated": "2026-12-04T22:17:40.069Z",
+      "count": 19,
+      "updated": "2026-12-06T22:14:50.177Z",
       "path": "data/items/2026-12.json"
     },
     {
@@ -137,15 +137,15 @@
       {
         "id": "2026-W50",
         "type": "weekly",
-        "count": 1,
+        "count": 2,
         "start": "2026-12-07",
         "end": "2026-12-13",
         "counts": {
           "byField": {
-            "classics": 1
+            "classics": 2
           }
         },
-        "generated": "2026-12-03T23:05:25.252Z",
+        "generated": "2026-12-06T22:14:50.177Z",
         "path": "data/reports/weekly/2026-W50.json"
       },
       {
@@ -585,7 +585,7 @@
             "early-china": 3
           }
         },
-        "generated": "2026-11-30T17:52:18.431Z",
+        "generated": "2026-12-06T22:14:50.177Z",
         "path": "data/reports/weekly/2026-W22.json"
       },
       {
@@ -977,17 +977,17 @@
       {
         "id": "2026-12",
         "type": "monthly",
-        "count": 18,
+        "count": 19,
         "start": "2026-12-01",
         "end": "2026-12-31",
         "counts": {
           "byField": {
-            "classics": 15,
+            "classics": 16,
             "early-china": 1,
             "assyriology": 2
           }
         },
-        "generated": "2026-12-04T22:17:40.069Z",
+        "generated": "2026-12-06T22:14:50.177Z",
         "path": "data/reports/monthly/2026-12.json"
       },
       {
@@ -1099,7 +1099,7 @@
             "early-china": 10
           }
         },
-        "generated": "2026-11-30T17:52:18.431Z",
+        "generated": "2026-12-06T22:14:50.177Z",
         "path": "data/reports/monthly/2026-05.json"
       },
       {

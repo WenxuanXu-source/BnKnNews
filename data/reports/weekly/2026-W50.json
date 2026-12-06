@@ -6,25 +6,53 @@
     "start": "2026-12-07",
     "end": "2026-12-13"
   },
-  "generated": "2026-12-03T23:05:25.252Z",
-  "count": 1,
+  "generated": "2026-12-06T22:14:50.177Z",
+  "count": 2,
   "counts": {
     "byField": {
-      "classics": 1
+      "classics": 2
     },
     "byLanguage": {
-      "en": 1
+      "en": 2
     },
     "byType": {
-      "review": 1
+      "review": 2
     }
   },
   "lead": {
-    "en": "The scan recorded 1 new item this week: 1 in Classics — 1 sources in 1 language.",
-    "zh": "本週共收錄 1 條新動態：希臘羅馬古典學 1 條，涵蓋 1 個來源、1 種語言。"
+    "en": "The scan recorded 2 new items this week: 2 in Classics — 1 sources in 1 language.",
+    "zh": "本週共收錄 2 條新動態：希臘羅馬古典學 2 條，涵蓋 1 個來源、1 種語言。"
   },
   "summary": null,
   "highlights": [
+    {
+      "id": "url:3d0abc0f807e3c97",
+      "title": "Entre le plomb et les pierres: rites et magiciens dans l’Antiquité grecque et romaine",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.08",
+      "doi": "",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-06T22:14:50.177Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:158d7359a068fef1",
       "title": "Seneca: Phoenissae",
@@ -61,8 +89,36 @@
         "en": "Greek & Roman Classics",
         "zh": "希臘羅馬古典學"
       },
-      "count": 1,
+      "count": 2,
       "items": [
+        {
+          "id": "url:3d0abc0f807e3c97",
+          "title": "Entre le plomb et les pierres: rites et magiciens dans l’Antiquité grecque et romaine",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.08",
+          "doi": "",
+          "published": "2026-12-08",
+          "firstSeen": "2026-12-06T22:14:50.177Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56
+        },
         {
           "id": "url:158d7359a068fef1",
           "title": "Seneca: Phoenissae",

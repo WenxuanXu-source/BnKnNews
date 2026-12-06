@@ -6,7 +6,7 @@
     <description>Weekly and monthly digests of new research in Early China, Greek and Roman Classics, and Assyriology.</description>
     <language>en</language>
     <copyright>Wenxuan Xu</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 22:17:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:14:50 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://news.wenxuanxu.uk/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -17,6 +17,15 @@
       <description>Assyriology · article · Mondes et Cultures : comptes rendus trimestriels des séances de l&apos;Académie des sciences d&apos;outre-mer · FR — Christian Lochon — M. Reza Farnoud qui nous avait montré dans son précédent livre Histoire des qanâts dans le monde iranien (2024) l’importance de l’utilisation des « qanâts » dans le domaine de l’agriculture en Iran, en fait ici l’historique de la Préhistoire jusqu’à la fin de l’Empire sassanide préislamique (p.8). Un texte de l’historien grec Polybe, daté de 210 avant J.C., commentant l’invasion de la Perse par les Séleucides, mentionne « des canaux souterrains assez nombreux reliés à travers le désert à des puits » ; il s’agit de ces « qanâts » qui fonctionnent grâce au captage des aquifères souterraines et non à partir des eaux de surface, précisant que la source d’eau de ces canaux se trouve sous la montagne et que leur construction représente un travail pénible et mené sur une longue période (p.29). Le mot qanât provient probablement du mot akkadien qanu, au pluriel qanâ, qui a le sens de « tuyau,…</description>
       <category>assyriology</category>
       <category>fr</category>
+    </item>
+    <item>
+      <title>Entre le plomb et les pierres: rites et magiciens dans l’Antiquité grecque et romaine</title>
+      <link>https://bmcr.brynmawr.edu/2026/2026.12.08</link>
+      <guid isPermaLink="false">url:3d0abc0f807e3c97</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Greek &amp; Roman Classics · review · Bryn Mawr Classical Review · EN</description>
+      <category>classics</category>
+      <category>en</category>
     </item>
     <item>
       <title>Seneca: Phoenissae</title>
@@ -717,15 +726,6 @@
       <guid isPermaLink="false">doi:10.1080/02549948.2026.2742091</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <description>Early China · article · Monumenta Serica · EN — Victoria Almonte</description>
-      <category>early-china</category>
-      <category>en</category>
-    </item>
-    <item>
-      <title>Sengge Ragi, Widow Princess</title>
-      <link>https://doi.org/10.1080/02549948.2026.2742063</link>
-      <guid isPermaLink="false">doi:10.1080/02549948.2026.2742063</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Early China · article · Monumenta Serica · EN — Ruth W. Dunnell</description>
       <category>early-china</category>
       <category>en</category>
     </item>
