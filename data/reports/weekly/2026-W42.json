@@ -1,0 +1,372 @@
+{
+  "id": "2026-W42",
+  "type": "weekly",
+  "period": "2026-W42",
+  "range": {
+    "start": "2026-10-12",
+    "end": "2026-10-18"
+  },
+  "generated": "2026-12-07T22:28:29.275Z",
+  "count": 5,
+  "counts": {
+    "byField": {
+      "classics": 4,
+      "early-china": 1
+    },
+    "byLanguage": {
+      "en": 5
+    },
+    "byType": {
+      "article": 5
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 5 new items this week: 1 in Early China, 4 in Classics — 2 sources in 1 language.",
+    "zh": "本週共收錄 5 條新動態：早期中國研究 1 條、希臘羅馬古典學 4 條，涵蓋 2 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1163/15685209-12341681",
+      "title": "Unifying (and Dividing) the Believers: The Sectarian Governance of Muslims in the People’s Republic of China",
+      "authors": [
+        "Mohammed Turki A. Alsudairi"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341681",
+      "doi": "10.1163/15685209-12341681",
+      "published": "2026-10-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract The article explores how and why the Chinese Party-state manages its Muslim subjects/citizens through sectarian governance—a type of statecraft aimed at safeguarding the inherited sectarian configuration of Muslim communities through various classificatory and sectarianized discourses and practices. It argues that this governance originates from the Party-state’s encounter with the Northwest’s culture of sectarianism, itself born from the ambitious yet violent and traumatic project of the Muslim warlords in the 1920s–1940s to impose confessional unity across the Islamic landscape. The article looks at the Party-state’s discordant efforts to subjugate and manage this culture across the Maoist and post-Maoist eras, and traces how these attempts yielded eventually to a theoretical framework and set of bureaucratic and interventionist practices that, in amalgamation, came to…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-07T14:33:06.334Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101906",
+      "title": "SAPPHO’S EPITHALAMIA AND THE LESBIAN ADONIA",
+      "authors": [
+        "Fernando Gorab Leme"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101906",
+      "doi": "10.1017/s0009838826101906",
+      "published": "2026-10-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article concerns the paradoxical state of Sappho’s wedding poems: while her epithalamia are exceptional when set alongside the remainder of her work and her transgressive persona, several songs became identified with the genre. This article distinguishes between wedding songs, songs sung at weddings, and songs about weddings, to explore how public performance is easily mistaken for wedding performance. By discussing the tenuous grounds behind the theory that epithalamia closed her metrical books, I read frr. 27 and 30 as being connected to the Lesbian Adonia. These poems were concerned with the divine wedding of Aphrodite and Adonis, rather than with wedding rites.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-07T14:30:16.588Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101979",
+      "title": "TEXTUAL MISPLACEMENT IN ARISTOTLE’S METAPHYSICS 12",
+      "authors": [
+        "Mohammad Habibollahi"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101979",
+      "doi": "10.1017/s0009838826101979",
+      "published": "2026-10-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Aristotle discusses intellect in Metaph. 12.9. This chapter, however, seems incomplete, because a question posed in it (1074b36–8) remains unaddressed. Another passage (1072b14–30) in Metaph. 12.7 seems to address a similar topic, yet appears extraneous to its present chapter. This article argues that the placing of the aforementioned passage within Metaph. 12.7 is incorrect, and that its original position is actually at the end of Metaph. 12.9. This alternative reading offers a better understanding of 1072b14–30, and has the potential to finalize the unfinished discussion in Metaph. 12.9.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-07T14:26:15.700Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101864",
+      "title": "THE RHETOR’S WINK, OR: TOO CLEVER FOR SALLUST ( INV. CIC. 5, AD CAES. SEN. 2.9.2, SALL. CAT. 14.2)",
+      "authors": [
+        "Christopher B. Krebs"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101864",
+      "doi": "10.1017/s0009838826101864",
+      "published": "2026-10-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract The denigration of Cicero at Inu. Cic . 5 is not just indebted to Rutilius Lupus’ translation of a fragment of Lycurgus ( Rhet. Lat. Min . page 11 Halm); it also modifies a second model, Sall. Cat . 14.2, in a way that cleverly puns on that modification. This is an additional argument for a date of composition after Bellum Catilinae (and thus against its authenticity), while offering further evidence of its polysemous play; and the comparison with the second epistula further suggests the latter’s dependence upon the invective, while missing its subtler point.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-07T14:22:56.599Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101955",
+      "title": "TROJAN CICERO: A NOTE ON PHILIPPICS 2.55",
+      "authors": [
+        "João Paulo Simões Valério"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101955",
+      "doi": "10.1017/s0009838826101955",
+      "published": "2026-10-14",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This note highlights the presence of a previously unnoticed hypodochmiac clausula in Cic. Phil. 2.55, which introduces a tragic element towards the end of the sentence. This feature complements the established reading of the passage in light of ancient tragedy. It will be argued that Cicero employed this tragic dimension to emphasize Antony’s moral degeneracy and foreshadow the Civil War he would provoke in 44 b.c .",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-07T14:38:16.806Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1163/15685209-12341681",
+          "title": "Unifying (and Dividing) the Believers: The Sectarian Governance of Muslims in the People’s Republic of China",
+          "authors": [
+            "Mohammed Turki A. Alsudairi"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/15685209-12341681",
+          "doi": "10.1163/15685209-12341681",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The article explores how and why the Chinese Party-state manages its Muslim subjects/citizens through sectarian governance—a type of statecraft aimed at safeguarding the inherited sectarian configuration of Muslim communities through various classificatory and sectarianized discourses and practices. It argues that this governance originates from the Party-state’s encounter with the Northwest’s culture of sectarianism, itself born from the ambitious yet violent and traumatic project of the Muslim warlords in the 1920s–1940s to impose confessional unity across the Islamic landscape. The article looks at the Party-state’s discordant efforts to subjugate and manage this culture across the Maoist and post-Maoist eras, and traces how these attempts yielded eventually to a theoretical framework and set of bureaucratic and interventionist practices that, in amalgamation, came to…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jesho"
+          ],
+          "weight": 2,
+          "score": 47,
+          "visible": true,
+          "reviewedAt": "2026-12-07T14:33:06.334Z"
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 4,
+      "items": [
+        {
+          "id": "doi:10.1017/s0009838826101906",
+          "title": "SAPPHO’S EPITHALAMIA AND THE LESBIAN ADONIA",
+          "authors": [
+            "Fernando Gorab Leme"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101906",
+          "doi": "10.1017/s0009838826101906",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article concerns the paradoxical state of Sappho’s wedding poems: while her epithalamia are exceptional when set alongside the remainder of her work and her transgressive persona, several songs became identified with the genre. This article distinguishes between wedding songs, songs sung at weddings, and songs about weddings, to explore how public performance is easily mistaken for wedding performance. By discussing the tenuous grounds behind the theory that epithalamia closed her metrical books, I read frr. 27 and 30 as being connected to the Lesbian Adonia. These poems were concerned with the divine wedding of Aphrodite and Adonis, rather than with wedding rites.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-07T14:30:16.588Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101979",
+          "title": "TEXTUAL MISPLACEMENT IN ARISTOTLE’S METAPHYSICS 12",
+          "authors": [
+            "Mohammad Habibollahi"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101979",
+          "doi": "10.1017/s0009838826101979",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Aristotle discusses intellect in Metaph. 12.9. This chapter, however, seems incomplete, because a question posed in it (1074b36–8) remains unaddressed. Another passage (1072b14–30) in Metaph. 12.7 seems to address a similar topic, yet appears extraneous to its present chapter. This article argues that the placing of the aforementioned passage within Metaph. 12.7 is incorrect, and that its original position is actually at the end of Metaph. 12.9. This alternative reading offers a better understanding of 1072b14–30, and has the potential to finalize the unfinished discussion in Metaph. 12.9.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-07T14:26:15.700Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101864",
+          "title": "THE RHETOR’S WINK, OR: TOO CLEVER FOR SALLUST ( INV. CIC. 5, AD CAES. SEN. 2.9.2, SALL. CAT. 14.2)",
+          "authors": [
+            "Christopher B. Krebs"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101864",
+          "doi": "10.1017/s0009838826101864",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The denigration of Cicero at Inu. Cic . 5 is not just indebted to Rutilius Lupus’ translation of a fragment of Lycurgus ( Rhet. Lat. Min . page 11 Halm); it also modifies a second model, Sall. Cat . 14.2, in a way that cleverly puns on that modification. This is an additional argument for a date of composition after Bellum Catilinae (and thus against its authenticity), while offering further evidence of its polysemous play; and the comparison with the second epistula further suggests the latter’s dependence upon the invective, while missing its subtler point.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-07T14:22:56.599Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101955",
+          "title": "TROJAN CICERO: A NOTE ON PHILIPPICS 2.55",
+          "authors": [
+            "João Paulo Simões Valério"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101955",
+          "doi": "10.1017/s0009838826101955",
+          "published": "2026-10-14",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This note highlights the presence of a previously unnoticed hypodochmiac clausula in Cic. Phil. 2.55, which introduces a tragic element towards the end of the sentence. This feature complements the established reading of the passage in light of ancient tragedy. It will be argued that Cicero employed this tragic dimension to emphasize Antony’s moral degeneracy and foreshadow the Civil War he would provoke in 44 b.c .",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-07T14:38:16.806Z"
+        }
+      ]
+    }
+  ]
+}

@@ -6,18 +6,156 @@
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
-  "generated": "2026-12-07T05:23:24.654Z",
-  "count": 0,
+  "generated": "2026-12-07T22:28:29.275Z",
+  "count": 2,
   "counts": {
-    "byField": {},
-    "byLanguage": {},
-    "byType": {}
+    "byField": {
+      "classics": 2
+    },
+    "byLanguage": {
+      "en": 2
+    },
+    "byType": {
+      "review": 2
+    }
   },
   "lead": {
-    "en": "No new items were recorded this month. The scan runs every day and will fill the next digest automatically.",
-    "zh": "本月暫無新動態。系統每日自動掃描，下一期將自動補齊。"
+    "en": "The scan recorded 2 new items this month: 2 in Classics — 1 sources in 1 language.",
+    "zh": "本月共收錄 2 條新動態：希臘羅馬古典學 2 條，涵蓋 1 個來源、1 種語言。"
   },
   "summary": null,
-  "highlights": [],
-  "sections": []
+  "highlights": [
+    {
+      "id": "url:2b75b5cf47c02b3e",
+      "title": "Apollonius’ Argonautica and the poetics of controversy",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.06",
+      "doi": "",
+      "published": "2026-12-06",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56,
+      "visible": true,
+      "reviewedAt": "2026-12-07T06:08:58.948Z"
+    },
+    {
+      "id": "url:8395f924396575fb",
+      "title": "Magic, charisma and violence in late antiquity: essays in religion",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.05",
+      "doi": "",
+      "published": "2026-12-05",
+      "firstSeen": "2026-12-03T23:05:25.252Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56,
+      "visible": true,
+      "reviewedAt": "2026-12-07T06:09:04.693Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "url:2b75b5cf47c02b3e",
+          "title": "Apollonius’ Argonautica and the poetics of controversy",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.06",
+          "doi": "",
+          "published": "2026-12-06",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56,
+          "visible": true,
+          "reviewedAt": "2026-12-07T06:08:58.948Z"
+        },
+        {
+          "id": "url:8395f924396575fb",
+          "title": "Magic, charisma and violence in late antiquity: essays in religion",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.12.05",
+          "doi": "",
+          "published": "2026-12-05",
+          "firstSeen": "2026-12-03T23:05:25.252Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56,
+          "visible": true,
+          "reviewedAt": "2026-12-07T06:09:04.693Z"
+        }
+      ]
+    }
+  ]
 }

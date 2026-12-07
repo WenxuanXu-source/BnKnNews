@@ -6,22 +6,24 @@
     "start": "2026-11-01",
     "end": "2026-11-30"
   },
-  "generated": "2026-12-07T05:23:24.654Z",
-  "count": 2,
+  "generated": "2026-12-07T22:28:29.275Z",
+  "count": 3,
   "counts": {
     "byField": {
+      "classics": 1,
       "early-china": 2
     },
     "byLanguage": {
-      "en": 2
+      "en": 3
     },
     "byType": {
+      "review": 1,
       "article": 2
     }
   },
   "lead": {
-    "en": "The scan recorded 2 new items this month: 2 in Early China — 1 sources in 1 language.",
-    "zh": "本月共收錄 2 條新動態：早期中國研究 2 條，涵蓋 1 個來源、1 種語言。"
+    "en": "The scan recorded 3 new items this month: 2 in Early China, 1 in Classics — 2 sources in 1 language.",
+    "zh": "本月共收錄 3 條新動態：早期中國研究 2 條、希臘羅馬古典學 1 條，涵蓋 2 個來源、1 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -58,6 +60,36 @@
       "weight": 3,
       "score": 49,
       "visible": true
+    },
+    {
+      "id": "url:d2857ec19175f669",
+      "title": "Time, tense, and genre in ancient Greek literature",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
+      "doi": "",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56,
+      "visible": true,
+      "reviewedAt": "2026-12-07T08:57:53.306Z"
     },
     {
       "id": "doi:10.15184/aqy.2026.10478",
@@ -180,6 +212,46 @@
           "weight": 3,
           "score": 49,
           "visible": true
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "url:d2857ec19175f669",
+          "title": "Time, tense, and genre in ancient Greek literature",
+          "authors": [],
+          "type": "review",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Bryn Mawr Classical Review",
+          "publisher": "",
+          "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
+          "doi": "",
+          "published": "2026-11-30",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "web"
+          ],
+          "sourceIds": [
+            "bmcr"
+          ],
+          "weight": 3,
+          "score": 56,
+          "visible": true,
+          "reviewedAt": "2026-12-07T08:57:53.306Z"
         }
       ]
     }

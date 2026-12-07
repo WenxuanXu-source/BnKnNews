@@ -1,7 +1,7 @@
 {
   "month": "2026-07",
-  "updated": "2026-11-30T17:52:18.431Z",
-  "count": 63,
+  "updated": "2026-12-07T22:28:29.275Z",
+  "count": 64,
   "items": [
     {
       "id": "doi:10.1007/s00407-026-00376-w",
@@ -247,6 +247,37 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:32503ea8babe5728",
+      "title": "New insights from geosciences methodological approaches in archaeology",
+      "authors": [
+        "Mathias Bellat"
+      ],
+      "type": "thesis",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://hal.science/tel-05888866v1",
+      "doi": "",
+      "published": "2026-07-23",
+      "firstSeen": "2026-12-07T22:28:29.275Z",
+      "summary": "Die Archäologie befindet sich an der Schnittstelle zwischen sozial-, anthropologisch- und naturwissenschaftlichen Ansätzen. Interdisziplinäre Methoden und Forschung haben in den letzten drei Jahrzehnten an Dynamik gewonnen. Obwohl dies kein neues Phänomen ist, fehlt es der Anwendung moderner quantitativer Methoden aus den Umwelt- und Geowissenschaften in der Archäologie oft an einer angemessenen theoretischen Grundlage, und sie werden in erster Linie als ergänzendes Analyseinstrument eingesetzt. Falsche Anwendung und nicht angepasste Methoden können zu unzuverlässigen Ergebnissen führen, während komplexe anthropogene Prozesse ohne spezielle Ansätze verborgen bleiben können. Diese Dissertation verfolgt daher zwei Hauptziele: einen kritischen Überblick über neue Methoden in der Archäologie zu geben und die Relevanz methodischer Ansätze aus anderen Disziplinen für die Bearbeitung…",
+      "tags": [
+        "hal",
+        "THESE"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 36
     },
     {
       "id": "doi:10.1017/s0075435826101786",
