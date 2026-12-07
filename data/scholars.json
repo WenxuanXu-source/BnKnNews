@@ -581,6 +581,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-79442b733639",
+      "name": "João Paulo Simões Valério",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "dg-1053883da85e015c",
+          "title": "TROJAN CICERO: A NOTE ON PHILIPPICS 2.55",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
