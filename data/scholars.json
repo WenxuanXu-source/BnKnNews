@@ -561,6 +561,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-f62e0de638ce",
+      "name": "Mohammed Turki A. Alsudairi",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "dg-2bd20d52f41b4be3",
+          "title": "Unifying (and Dividing) the Believers: The Sectarian Governance of Muslims in the People’s Republic of China",
+          "year": "2026",
+          "type": "article",
+          "venue": "Journal of the Economic and Social History of the Orient",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
