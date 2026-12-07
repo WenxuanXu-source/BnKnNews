@@ -1,0 +1,35 @@
+{
+  "month": "2025-07",
+  "updated": "2026-12-07T05:13:58.378Z",
+  "count": 1,
+  "items": [
+    {
+      "id": "url:0f09b803f2a822e1",
+      "title": "The Shuowen jiezi Lexicon: Between Character Books and Rhyme Books",
+      "authors": [
+        "Qiran Jin"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Asia Major",
+      "publisher": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/950",
+      "doi": "",
+      "published": "2025-07-01",
+      "firstSeen": "2026-12-07T05:13:58.378Z",
+      "summary": "This paper examines the phenomenon of genre transformation in the history of Chinese lexicography, with a particular focus on the early lexicon Shuowen jiezi 說文解字 (100 ad) and the later Shuowen jiezi wuyin yunpu 說文解字五音韻譜 (1178–1181 ad). The latter may be explained as an attempt based on medieval phonology to reorganize the information system of the former in order to facilitate its use. By comparing the two lexica, together with other rhyme books, this paper reconfirms that Shuowen jiezi wuyin yunpu adopts the fanqie 反切 notations and the phonological system of Xu Xuan’s 徐鉉 (917–992) Shuowen jiezi and rearranges its entries accordingly, yielding an order sometimes similar to that of Xu Kai’s 徐鍇 (920–974) Shuowen jiezi zhuan yunpu 說文解字篆韻譜, but distinct from two other works — Jiyun 集韻 (1037–1039) and Leipian 類篇 (1039–1066). Building on this comparison, this article develops a theoretical…",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 48
+    }
+  ]
+}
