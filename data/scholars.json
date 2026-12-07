@@ -521,6 +521,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-f48412cf89b5",
+      "name": "Mohammad Habibollahi",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "dg-fba4e54f2b4b9c0c",
+          "title": "TEXTUAL MISPLACEMENT IN ARISTOTLE’S METAPHYSICS 12",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
