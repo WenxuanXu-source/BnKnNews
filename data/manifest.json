@@ -1,7 +1,7 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-07T05:11:00.481Z",
+  "updated": "2026-12-07T05:13:13.799Z",
   "lastRun": {
     "date": "2026-12-06T22:14:50.177Z",
     "added": 1,
@@ -35,8 +35,8 @@
   "months": [
     {
       "month": "2025-01",
-      "count": 1,
-      "updated": "2026-12-07T05:11:00.481Z",
+      "count": 2,
+      "updated": "2026-12-07T05:13:13.799Z",
       "path": "data/items/2025-01.json"
     },
     {
