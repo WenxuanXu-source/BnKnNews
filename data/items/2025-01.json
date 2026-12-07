@@ -1,0 +1,35 @@
+{
+  "month": "2025-01",
+  "updated": "2026-12-07T05:10:59.132Z",
+  "count": 1,
+  "items": [
+    {
+      "id": "url:bbbab79a4d47f3e9",
+      "title": "Western Zhou Sage–Ruler Discourse in Late Scriptures (shu): From Ritual Continuity to Textual Continuity",
+      "authors": [
+        "Yegor Grebnev"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Asia Major",
+      "publisher": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/943",
+      "doi": "",
+      "published": "2025-01-01",
+      "firstSeen": "2026-12-07T05:10:59.132Z",
+      "summary": "This paper explains the relationship between chronologically early and late texts related to the early-Western Zhou rulers in the corpus of early Chinese scriptures ( shu 書) assembled in Yi Zhou shu 逸周書 ( Neglected Zhou Scriptures ) and Shang shu 尚書 ( Venerated Scriptures ). Taking inspiration from Hindy Najman’s study of the Mosaic discourse in Second Temple Judaism, it focuses on chronologically late scriptures, regarding them as a normative discourse that took shape in the wake of a transition from “ritual to textual continuity” (Jan Assmann’s notion) and developed over multiple generations. This development transformed the operation of cultural memory in early China: it changed the vision of its foundational past into one in which the authority of rulers was balanced by that of wise advisers.",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 48
+    }
+  ]
+}
