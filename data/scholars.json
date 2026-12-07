@@ -421,6 +421,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-1f0e90260891",
+      "name": "Yegor Grebnev",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-bbbab79a4d47f3e9afe2",
+          "title": "Western Zhou Sage–Ruler Discourse in Late Scriptures (shu): From Ritual Continuity to Textual Continuity",
+          "year": "2025",
+          "type": "article",
+          "venue": "Asia Major",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
