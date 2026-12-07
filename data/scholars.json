@@ -41,6 +41,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-993d1ae0a903",
+      "name": "Roel Sterckx",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-8f29f4302fe1953d3136",
+          "title": "Les Lois et les Nombres : Essai sur les ressorts de la culture politique chinoise, by Romain Graziani",
+          "year": "2026",
+          "type": "article",
+          "venue": "T'oung Pao",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
