@@ -1,8 +1,36 @@
 {
   "month": "2025-07",
-  "updated": "2026-12-07T05:13:58.378Z",
-  "count": 1,
+  "updated": "2026-12-07T05:15:15.828Z",
+  "count": 2,
   "items": [
+    {
+      "id": "url:e05014e39b5b6384",
+      "title": "Chancellors of State and the Concept “State” in Excavated Inscriptions of the Warring States Period",
+      "authors": [
+        "Maria Khayutina"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Asia Major",
+      "publisher": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/951",
+      "doi": "",
+      "published": "2025-07-01",
+      "firstSeen": "2026-12-07T05:15:15.828Z",
+      "summary": "This article reexamines the history of the title xiangbang 相邦 (“Chancellor of State”) and the meaning of bang 邦 (“state”) in Warring States bronze inscriptions. By comparing transmitted historiography with excavated inscriptions on weapons, measuring devices, vessels, and other objects, it demonstrates that xiangbang, rather than xiangguo 相國 or simply xiang 相, was the contemporaneous designation of the highest nonhereditary administrative office. Inscriptions mentioning Chancellors of State and such institutions as the State Arsenal ( bang ku 邦庫) and the state supervisor of robbers ( bang sikou 邦司寇) point to the growing importance of the state as an actor in that epoch’s political economy. Further inscriptions reflect ongoing institutionalization, territorialization, and even personification of the state ( bang ). Excavated inscriptions and manuscripts demonstrate that before the Han…",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 48
+    },
     {
       "id": "url:0f09b803f2a822e1",
       "title": "The Shuowen jiezi Lexicon: Between Character Books and Rhyme Books",
