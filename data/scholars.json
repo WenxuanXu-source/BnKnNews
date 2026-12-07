@@ -501,6 +501,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-3822dcdcd3c3",
+      "name": "Meihui Liu",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-ae4d28e42188b1a38c98",
+          "title": "From Aggregation to Architecture: A Digital Analysis of Zhouli 周禮 as Framed by Mid-to-Late-Western Han Writings",
+          "year": "2025",
+          "type": "article",
+          "venue": "Asia Major",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
