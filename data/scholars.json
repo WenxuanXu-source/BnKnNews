@@ -461,6 +461,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-79a1510baf72",
+      "name": "Qiran Jin",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-0f09b803f2a822e1d887",
+          "title": "The Shuowen jiezi Lexicon: Between Character Books and Rhyme Books",
+          "year": "2025",
+          "type": "article",
+          "venue": "Asia Major",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
