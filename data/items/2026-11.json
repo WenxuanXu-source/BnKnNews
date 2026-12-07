@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-04T22:17:40.069Z",
-  "count": 123,
+  "updated": "2026-12-07T05:08:32.746Z",
+  "count": 124,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -748,6 +748,39 @@
       ],
       "sourceIds": [
         "za"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.15184/aqy.2026.10481",
+      "title": "An early proto-porcelain kiln complex in south-eastern China: new evidence from Kuzhaikeng, Fujian",
+      "authors": [
+        "Zhitao Chen",
+        "Ge Yu",
+        "Pengbo Song",
+        "Yiyi He",
+        "Peng Lu",
+        "Zelin Yang"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Antiquity",
+      "publisher": "Antiquity Publications",
+      "url": "https://doi.org/10.15184/aqy.2026.10481",
+      "doi": "10.15184/aqy.2026.10481",
+      "published": "2026-11-26",
+      "firstSeen": "2026-12-07T05:08:32.746Z",
+      "summary": "The origins of high-temperature glazed ceramics remain central to debates on technological change in early China. At Kuzhaikeng, south-eastern China, a stratified and radiocarbon-dated late Xia–middle Shang ( c . 1700–1300 BC) kiln sequence documents phased intensification of proto-porcelain production beyond the Zhejiang core area.",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
       ],
       "weight": 3,
       "score": 49
