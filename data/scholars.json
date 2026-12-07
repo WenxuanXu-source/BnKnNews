@@ -61,6 +61,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-c2871aeeca98",
+      "name": "Lucas Rambo Bender",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-533b2dd58d36201b58f7",
+          "title": "The Poetic Way of Xie Lingyun: Literary Expression and the Natural World, by Ping Wang",
+          "year": "2026",
+          "type": "article",
+          "venue": "T'oung Pao",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
