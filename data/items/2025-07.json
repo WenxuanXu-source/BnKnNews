@@ -1,7 +1,7 @@
 {
   "month": "2025-07",
-  "updated": "2026-12-07T05:15:15.828Z",
-  "count": 2,
+  "updated": "2026-12-07T05:15:39.022Z",
+  "count": 3,
   "items": [
     {
       "id": "url:e05014e39b5b6384",
@@ -24,6 +24,34 @@
       "published": "2025-07-01",
       "firstSeen": "2026-12-07T05:15:15.828Z",
       "summary": "This article reexamines the history of the title xiangbang 相邦 (“Chancellor of State”) and the meaning of bang 邦 (“state”) in Warring States bronze inscriptions. By comparing transmitted historiography with excavated inscriptions on weapons, measuring devices, vessels, and other objects, it demonstrates that xiangbang, rather than xiangguo 相國 or simply xiang 相, was the contemporaneous designation of the highest nonhereditary administrative office. Inscriptions mentioning Chancellors of State and such institutions as the State Arsenal ( bang ku 邦庫) and the state supervisor of robbers ( bang sikou 邦司寇) point to the growing importance of the state as an actor in that epoch’s political economy. Further inscriptions reflect ongoing institutionalization, territorialization, and even personification of the state ( bang ). Excavated inscriptions and manuscripts demonstrate that before the Han…",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:ae4d28e42188b1a3",
+      "title": "From Aggregation to Architecture: A Digital Analysis of Zhouli 周禮 as Framed by Mid-to-Late-Western Han Writings",
+      "authors": [
+        "Meihui Liu"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Asia Major",
+      "publisher": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/949",
+      "doi": "",
+      "published": "2025-07-01",
+      "firstSeen": "2026-12-07T05:15:39.022Z",
+      "summary": "The Zhouli text has remained one of the most enigmatic yet important Chinese written works since its late-Western Han emergence. This study, instead of devoting attention to dating its individual components, basically analyzes it as a meticulously structured whole with remarkable internal coherence. Utilizing digital tools, I reveal its intricate combination of dichotomous and trichotomous frameworks, cross-referencing mechanisms, and use of repetition to create a tightly interwoven textual network. Zhouli presents an unprecedented degree of architectural design, making it probably one of the first Chinese works that can be called a \"book.\" I argue that this sophistication points to compilation in the mid-to-late-Western Han, when written culture had matured enough to support such an ambitious textual design. Further-more, I contextualize it within the intellectual and political milieu…",
       "tags": [],
       "sourceIds": [
         "review-queue"
