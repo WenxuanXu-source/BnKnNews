@@ -36,6 +36,24 @@ sources.json ──► adapters ──► normalise ──► merge/dedupe ─�
 
 Writes are content-stable: items have no mutable `updated` timestamp, month files use the newest `firstSeen`, and reports are only rewritten when their stable content changes. This avoids daily empty commits.
 
+## Review queue for seven journals
+
+Seven journals are **not** auto-published by the daily scan: *Early China*, *Harvard Journal of Asiatic Studies*, *Asia Major*, *Antiquity*, *JAOS*, *Artibus Asiae*, *T'oung Pao*. They are scanned hourly by the BnKnChronicle worker, pushed to Telegram as multiple-choice items (刊發／不刊發, 存目／忽略), and only approved items land here:
+
+- **刊發** writes a normalised item into `data/items/YYYY-MM.json` (and touches `data/manifest.json`) through the GitHub Contents API. Because that push uses a PAT, `pages.yml` deploys the change immediately.
+- **存目** writes a full citation into `BnKnLibrary` under the `inbox` category (新到 · 待整理).
+- Choosing both records the authors in `data/scholars.json`; every scan also checks those scholars for new work via OpenAlex.
+
+The three journals previously listed as `crossref` sources (Early China, T'oung Pao, JAOS) are set to `enabled: false` in `data/sources.json` so the daily digest never bypasses the queue. The worker needs a `NEWS_GH_TOKEN` secret (fine-grained PAT, this repository, Contents read/write); without it the queue still works in Telegram but cannot publish.
+
+```json
+// data/scholars.json
+{ "version": 1, "updated": "2026-12-07",
+  "scholars": [{ "id": "sch-…", "name": "…", "aliases": [], "fields": ["early-china"],
+    "firstSeen": "2026-12-07", "lastSeen": "2026-12-07",
+    "items": [{ "id": "nw-…", "title": "…", "year": "2026", "type": "article", "venue": "…", "addedAt": "2026-12-07" }] }] }
+```
+
 ## Repository layout
 
 ```
@@ -53,6 +71,7 @@ data/items/YYYY-MM.json    item buckets by month
 data/reports/weekly/       YYYY-Www.json snapshots
 data/reports/monthly/      YYYY-MM.json snapshots
 data/manifest.json         counts, month index, report index
+data/scholars.json         review-queue scholar registry (written by the bot)
 feed.xml                   RSS 2.0, latest 80 items
 scripts/                   ingestion, reporting, local server
 tests/                     unit tests (node:test)

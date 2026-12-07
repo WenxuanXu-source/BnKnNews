@@ -36,8 +36,8 @@
       "homepage": "https://www.cambridge.org/core/journals/early-china",
       "defaultType": "article",
       "weight": 3,
-      "enabled": true,
-      "note": "Cambridge University Press"
+      "enabled": false,
+      "note": "Cambridge University Press；已移交 TG 審查（BnKnChronicle /news），審後刊發"
     },
     {
       "id": "toung-pao",
@@ -49,8 +49,8 @@
       "homepage": "https://brill.com/view/journals/tpao/tpao-overview.xml",
       "defaultType": "article",
       "weight": 3,
-      "enabled": true,
-      "note": "Brill"
+      "enabled": false,
+      "note": "Brill；已移交 TG 審查（BnKnChronicle /news），審後刊發"
     },
     {
       "id": "jch",
@@ -88,8 +88,8 @@
       "homepage": "https://www.jaos.org/",
       "defaultType": "article",
       "weight": 2,
-      "enabled": true,
-      "note": "American Oriental Society"
+      "enabled": false,
+      "note": "American Oriental Society；已移交 TG 審查（BnKnChronicle /news），審後刊發"
     },
     {
       "id": "jesho",
