@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-07T05:08:32.746Z",
-  "count": 124,
+  "updated": "2026-12-07T05:09:46.085Z",
+  "count": 125,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -778,6 +778,44 @@
       "published": "2026-11-26",
       "firstSeen": "2026-12-07T05:08:32.746Z",
       "summary": "The origins of high-temperature glazed ceramics remain central to debates on technological change in early China. At Kuzhaikeng, south-eastern China, a stratified and radiocarbon-dated late Xia–middle Shang ( c . 1700–1300 BC) kiln sequence documents phased intensification of proto-porcelain production beyond the Zhejiang core area.",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.15184/aqy.2026.10478",
+      "title": "Iron scale armour from the mausoleum of China’s First Emperor and its wider context",
+      "authors": [
+        "Michael Charlton",
+        "Wenbin Shao",
+        "Andrew Bevan",
+        "Gang Li",
+        "Wenxiao Jiang",
+        "Weisha Du",
+        "Kai Feng",
+        "Yin Xia",
+        "Ying Yang",
+        "Xiuzhen Li",
+        "Weifeng Wang"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Antiquity",
+      "publisher": "Antiquity Publications",
+      "url": "https://doi.org/10.15184/aqy.2026.10478",
+      "doi": "10.15184/aqy.2026.10478",
+      "published": "2026-11-26",
+      "firstSeen": "2026-12-07T05:09:46.085Z",
+      "summary": "Despite evidence for iron production in Qin society during the late Warring States period (475–221 BCE), relatively few iron weapons have been recovered from the extensive mausoleum complex of Qin Shihuang, China’s First Emperor. Examined here with micro x-ray fluorescence and scanning electron microscopy with energy-dispersive spectrometry, a rare example of iron scale armour recently excavated from tomb M1 provides an opportunity to interrogate material choices and production capabilities. By contextualising the find with wider Chinese and Eurasian comparanda, the authors examine the development, production and likely value of this resource- and labour-intensive means of personal defence.",
       "tags": [],
       "sourceIds": [
         "review-queue"
