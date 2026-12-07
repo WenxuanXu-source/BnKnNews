@@ -21,6 +21,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-176d567cc239",
+      "name": "Chunxiao Liu",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-2dc46be9a1e678428ba4",
+          "title": "“A Saying Has Something to Say”: Phonorhetorical Personal Names in the Zhuangzi",
+          "year": "2026",
+          "type": "article",
+          "venue": "T'oung Pao",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
