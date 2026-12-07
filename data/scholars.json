@@ -1,5 +1,26 @@
 {
   "version": 1,
   "updated": "2026-12-07",
-  "scholars": []
+  "scholars": [
+    {
+      "id": "sch-539e1353b6a7",
+      "name": "Christopher Yang",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-251c0cdf2525df6d21ca",
+          "title": "The Light of Spirit 神: Ritual Sacrifice and Self-Cultivation in Early China",
+          "year": "2026",
+          "type": "article",
+          "venue": "Early China",
+          "addedAt": "2026-12-07"
+        }
+      ]
+    }
+  ]
 }
