@@ -441,6 +441,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-fb964ef45f17",
+      "name": "Zhuming Yao",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-b71453ab769c47c8ef95",
+          "title": "The Early Chinese Lyric “I”: Between Poetics and Hermeneutics",
+          "year": "2025",
+          "type": "article",
+          "venue": "Asia Major",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
