@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-06T22:14:50.177Z",
+  "updated": "2026-12-07T06:08:58.948Z",
   "count": 19,
   "items": [
     {
@@ -85,7 +85,9 @@
         "bmcr"
       ],
       "weight": 3,
-      "score": 56
+      "score": 56,
+      "visible": true,
+      "reviewedAt": "2026-12-07T06:08:58.948Z"
     },
     {
       "id": "url:8395f924396575fb",
