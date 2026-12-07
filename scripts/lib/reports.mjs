@@ -72,7 +72,8 @@ export function buildReportData(items, sources, type, id, nowISO) {
   const range = type === 'weekly' ? isoWeekRange(id) : monthRange(id);
   if (!range) return null;
 
-  const periodItems = items.filter((item) => item.published >= range.start && item.published <= range.end);
+  const visibleItems = items.filter((item) => item.visible === true);
+  const periodItems = visibleItems.filter((item) => item.published >= range.start && item.published <= range.end);
   const fields = sources.fields || [];
   const sections = fields
     .map((field) => {
@@ -150,10 +151,11 @@ export async function writeReports(items, sources, now = new Date()) {
   const today = todayISO(now);
   const currentWeek = isoWeekKey(today);
   const currentMonth = monthKey(today);
+  const visibleItems = items.filter((item) => item.visible === true);
 
-  const weeklyIds = new Set(items.map((item) => isoWeekKey(item.published)).filter(Boolean));
+  const weeklyIds = new Set(visibleItems.map((item) => isoWeekKey(item.published)).filter(Boolean));
   weeklyIds.add(currentWeek);
-  const monthlyIds = new Set(items.map((item) => monthKey(item.published)).filter(Boolean));
+  const monthlyIds = new Set(visibleItems.map((item) => monthKey(item.published)).filter(Boolean));
   monthlyIds.add(currentMonth);
 
   const entries = { weekly: [], monthly: [] };

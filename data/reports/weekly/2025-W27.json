@@ -1,0 +1,215 @@
+{
+  "id": "2025-W27",
+  "type": "weekly",
+  "period": "2025-W27",
+  "range": {
+    "start": "2025-06-30",
+    "end": "2025-07-06"
+  },
+  "generated": "2026-12-07T05:23:24.654Z",
+  "count": 3,
+  "counts": {
+    "byField": {
+      "early-china": 3
+    },
+    "byLanguage": {
+      "en": 3
+    },
+    "byType": {
+      "article": 3
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 3 new items this week: 3 in Early China — 1 sources in 1 language.",
+    "zh": "本週共收錄 3 條新動態：早期中國研究 3 條，涵蓋 1 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "url:e05014e39b5b6384",
+      "title": "Chancellors of State and the Concept “State” in Excavated Inscriptions of the Warring States Period",
+      "authors": [
+        "Maria Khayutina"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Asia Major",
+      "publisher": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/951",
+      "doi": "",
+      "published": "2025-07-01",
+      "firstSeen": "2026-12-07T05:15:15.828Z",
+      "summary": "This article reexamines the history of the title xiangbang 相邦 (“Chancellor of State”) and the meaning of bang 邦 (“state”) in Warring States bronze inscriptions. By comparing transmitted historiography with excavated inscriptions on weapons, measuring devices, vessels, and other objects, it demonstrates that xiangbang, rather than xiangguo 相國 or simply xiang 相, was the contemporaneous designation of the highest nonhereditary administrative office. Inscriptions mentioning Chancellors of State and such institutions as the State Arsenal ( bang ku 邦庫) and the state supervisor of robbers ( bang sikou 邦司寇) point to the growing importance of the state as an actor in that epoch’s political economy. Further inscriptions reflect ongoing institutionalization, territorialization, and even personification of the state ( bang ). Excavated inscriptions and manuscripts demonstrate that before the Han…",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 48,
+      "visible": true
+    },
+    {
+      "id": "url:ae4d28e42188b1a3",
+      "title": "From Aggregation to Architecture: A Digital Analysis of Zhouli 周禮 as Framed by Mid-to-Late-Western Han Writings",
+      "authors": [
+        "Meihui Liu"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Asia Major",
+      "publisher": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/949",
+      "doi": "",
+      "published": "2025-07-01",
+      "firstSeen": "2026-12-07T05:15:39.022Z",
+      "summary": "The Zhouli text has remained one of the most enigmatic yet important Chinese written works since its late-Western Han emergence. This study, instead of devoting attention to dating its individual components, basically analyzes it as a meticulously structured whole with remarkable internal coherence. Utilizing digital tools, I reveal its intricate combination of dichotomous and trichotomous frameworks, cross-referencing mechanisms, and use of repetition to create a tightly interwoven textual network. Zhouli presents an unprecedented degree of architectural design, making it probably one of the first Chinese works that can be called a \"book.\" I argue that this sophistication points to compilation in the mid-to-late-Western Han, when written culture had matured enough to support such an ambitious textual design. Further-more, I contextualize it within the intellectual and political milieu…",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 48,
+      "visible": true
+    },
+    {
+      "id": "url:0f09b803f2a822e1",
+      "title": "The Shuowen jiezi Lexicon: Between Character Books and Rhyme Books",
+      "authors": [
+        "Qiran Jin"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Asia Major",
+      "publisher": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/950",
+      "doi": "",
+      "published": "2025-07-01",
+      "firstSeen": "2026-12-07T05:13:58.378Z",
+      "summary": "This paper examines the phenomenon of genre transformation in the history of Chinese lexicography, with a particular focus on the early lexicon Shuowen jiezi 說文解字 (100 ad) and the later Shuowen jiezi wuyin yunpu 說文解字五音韻譜 (1178–1181 ad). The latter may be explained as an attempt based on medieval phonology to reorganize the information system of the former in order to facilitate its use. By comparing the two lexica, together with other rhyme books, this paper reconfirms that Shuowen jiezi wuyin yunpu adopts the fanqie 反切 notations and the phonological system of Xu Xuan’s 徐鉉 (917–992) Shuowen jiezi and rearranges its entries accordingly, yielding an order sometimes similar to that of Xu Kai’s 徐鍇 (920–974) Shuowen jiezi zhuan yunpu 說文解字篆韻譜, but distinct from two other works — Jiyun 集韻 (1037–1039) and Leipian 類篇 (1039–1066). Building on this comparison, this article develops a theoretical…",
+      "tags": [],
+      "sourceIds": [
+        "review-queue"
+      ],
+      "weight": 3,
+      "score": 48,
+      "visible": true
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": "url:e05014e39b5b6384",
+          "title": "Chancellors of State and the Concept “State” in Excavated Inscriptions of the Warring States Period",
+          "authors": [
+            "Maria Khayutina"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Asia Major",
+          "publisher": "",
+          "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/951",
+          "doi": "",
+          "published": "2025-07-01",
+          "firstSeen": "2026-12-07T05:15:15.828Z",
+          "summary": "This article reexamines the history of the title xiangbang 相邦 (“Chancellor of State”) and the meaning of bang 邦 (“state”) in Warring States bronze inscriptions. By comparing transmitted historiography with excavated inscriptions on weapons, measuring devices, vessels, and other objects, it demonstrates that xiangbang, rather than xiangguo 相國 or simply xiang 相, was the contemporaneous designation of the highest nonhereditary administrative office. Inscriptions mentioning Chancellors of State and such institutions as the State Arsenal ( bang ku 邦庫) and the state supervisor of robbers ( bang sikou 邦司寇) point to the growing importance of the state as an actor in that epoch’s political economy. Further inscriptions reflect ongoing institutionalization, territorialization, and even personification of the state ( bang ). Excavated inscriptions and manuscripts demonstrate that before the Han…",
+          "tags": [],
+          "sourceIds": [
+            "review-queue"
+          ],
+          "weight": 3,
+          "score": 48,
+          "visible": true
+        },
+        {
+          "id": "url:ae4d28e42188b1a3",
+          "title": "From Aggregation to Architecture: A Digital Analysis of Zhouli 周禮 as Framed by Mid-to-Late-Western Han Writings",
+          "authors": [
+            "Meihui Liu"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Asia Major",
+          "publisher": "",
+          "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/949",
+          "doi": "",
+          "published": "2025-07-01",
+          "firstSeen": "2026-12-07T05:15:39.022Z",
+          "summary": "The Zhouli text has remained one of the most enigmatic yet important Chinese written works since its late-Western Han emergence. This study, instead of devoting attention to dating its individual components, basically analyzes it as a meticulously structured whole with remarkable internal coherence. Utilizing digital tools, I reveal its intricate combination of dichotomous and trichotomous frameworks, cross-referencing mechanisms, and use of repetition to create a tightly interwoven textual network. Zhouli presents an unprecedented degree of architectural design, making it probably one of the first Chinese works that can be called a \"book.\" I argue that this sophistication points to compilation in the mid-to-late-Western Han, when written culture had matured enough to support such an ambitious textual design. Further-more, I contextualize it within the intellectual and political milieu…",
+          "tags": [],
+          "sourceIds": [
+            "review-queue"
+          ],
+          "weight": 3,
+          "score": 48,
+          "visible": true
+        },
+        {
+          "id": "url:0f09b803f2a822e1",
+          "title": "The Shuowen jiezi Lexicon: Between Character Books and Rhyme Books",
+          "authors": [
+            "Qiran Jin"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Asia Major",
+          "publisher": "",
+          "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/950",
+          "doi": "",
+          "published": "2025-07-01",
+          "firstSeen": "2026-12-07T05:13:58.378Z",
+          "summary": "This paper examines the phenomenon of genre transformation in the history of Chinese lexicography, with a particular focus on the early lexicon Shuowen jiezi 說文解字 (100 ad) and the later Shuowen jiezi wuyin yunpu 說文解字五音韻譜 (1178–1181 ad). The latter may be explained as an attempt based on medieval phonology to reorganize the information system of the former in order to facilitate its use. By comparing the two lexica, together with other rhyme books, this paper reconfirms that Shuowen jiezi wuyin yunpu adopts the fanqie 反切 notations and the phonological system of Xu Xuan’s 徐鉉 (917–992) Shuowen jiezi and rearranges its entries accordingly, yielding an order sometimes similar to that of Xu Kai’s 徐鍇 (920–974) Shuowen jiezi zhuan yunpu 說文解字篆韻譜, but distinct from two other works — Jiyun 集韻 (1037–1039) and Leipian 類篇 (1039–1066). Building on this comparison, this article develops a theoretical…",
+          "tags": [],
+          "sourceIds": [
+            "review-queue"
+          ],
+          "weight": 3,
+          "score": 48,
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

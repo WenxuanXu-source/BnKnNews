@@ -46,6 +46,14 @@ Seven journals are **not** auto-published by the daily scan: *Early China*, *Har
 
 The three journals previously listed as `crossref` sources (Early China, T'oung Pao, JAOS) are set to `enabled: false` in `data/sources.json` so the daily digest never bypasses the queue. The worker needs a `NEWS_GH_TOKEN` secret (fine-grained PAT, this repository, Contents read/write); without it the queue still works in Telegram but cannot publish.
 
+### Approval-only display
+
+Everything on the public site is gated by a per-item `visible: true` flag:
+
+- The daily digest still crawls and commits, but new items arrive **without** `visible`, so they stay invisible on the site, in weekly/monthly reports, in the RSS feed and in the home stats.
+- The BnKnChronicle worker pushes a daily batch of hidden items (50 max, 08:05/08:35 Beijing time) with 顯現／略過 buttons. 顯現 writes `visible: true` into the month file; 略過 leaves it hidden and stops re-pushing it. Unreviewed items carry over and the next day's batch tops the pending pool back up to 50.
+- Reports, feed and manifest stats are rebuilt from visible items only (`scripts/lib/reports.mjs`, `feed.mjs`, `store.mjs`). Nothing is deleted—hidden items remain in `data/items/`.
+
 ```json
 // data/scholars.json
 { "version": 1, "updated": "2026-12-07",

@@ -3,7 +3,8 @@ import { escapeXml } from './util.mjs';
 import { FEED_PATH } from './store.mjs';
 
 export async function writeFeed(items, sources, now = new Date()) {
-  const sorted = [...items].sort((a, b) => {
+  const visible = items.filter((item) => item.visible === true);
+  const sorted = [...visible].sort((a, b) => {
     if (a.published !== b.published) return a.published < b.published ? 1 : -1;
     if ((b.score || 0) !== (a.score || 0)) return (b.score || 0) - (a.score || 0);
     return 0;

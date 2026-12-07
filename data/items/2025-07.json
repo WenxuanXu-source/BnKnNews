@@ -29,7 +29,8 @@
         "review-queue"
       ],
       "weight": 3,
-      "score": 48
+      "score": 48,
+      "visible": true
     },
     {
       "id": "url:ae4d28e42188b1a3",
@@ -57,7 +58,8 @@
         "review-queue"
       ],
       "weight": 3,
-      "score": 48
+      "score": 48,
+      "visible": true
     },
     {
       "id": "url:0f09b803f2a822e1",
@@ -85,7 +87,8 @@
         "review-queue"
       ],
       "weight": 3,
-      "score": 48
+      "score": 48,
+      "visible": true
     }
   ]
 }

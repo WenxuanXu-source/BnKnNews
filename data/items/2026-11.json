@@ -783,7 +783,8 @@
         "review-queue"
       ],
       "weight": 3,
-      "score": 49
+      "score": 49,
+      "visible": true
     },
     {
       "id": "doi:10.15184/aqy.2026.10478",
@@ -821,7 +822,8 @@
         "review-queue"
       ],
       "weight": 3,
-      "score": 49
+      "score": 49,
+      "visible": true
     },
     {
       "id": "doi:10.1515/za-2026-0018",

@@ -168,11 +168,12 @@ export function computeStats(items, sources, now = new Date()) {
 }
 
 export async function writeManifest({ items, sources, reports, runLog, nowISO }) {
+  const visibleItems = items.filter((item) => item.visible === true);
   const months = [...groupByMonth(items).entries()].map(([month, list]) => {
     const updated = list.map((item) => item.firstSeen).filter(Boolean).sort().at(-1) || nowISO;
     return {
       month,
-      count: list.length,
+      count: list.filter((item) => item.visible === true).length,
       updated,
       path: `data/items/${month}.json`,
     };
@@ -183,7 +184,7 @@ export async function writeManifest({ items, sources, reports, runLog, nowISO })
     domain: 'news.wenxuanxu.uk',
     updated: nowISO,
     lastRun: runLog,
-    stats: computeStats(items, sources),
+    stats: computeStats(visibleItems, sources),
     months,
     reports,
   };

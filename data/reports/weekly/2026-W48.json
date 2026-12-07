@@ -6,36 +6,35 @@
     "start": "2026-11-23",
     "end": "2026-11-29"
   },
-  "generated": "2026-11-30T17:41:44.270Z",
-  "count": 47,
+  "generated": "2026-12-07T05:23:24.654Z",
+  "count": 2,
   "counts": {
     "byField": {
-      "classics": 11,
-      "early-china": 21,
-      "assyriology": 15
+      "early-china": 2
     },
     "byLanguage": {
-      "en": 33,
-      "zh": 1,
-      "de": 13
+      "en": 2
     },
     "byType": {
-      "review": 8,
-      "news": 1,
-      "article": 38
+      "article": 2
     }
   },
   "lead": {
-    "en": "The scan recorded 47 new items this week: 21 in Early China, 11 in Classics, 15 in Assyriology — 7 sources in 3 languages.",
-    "zh": "本週共收錄 47 條新動態：早期中國研究 21 條、希臘羅馬古典學 11 條、亞述學 15 條，涵蓋 7 個來源、3 種語言。"
+    "en": "The scan recorded 2 new items this week: 2 in Early China — 1 sources in 1 language.",
+    "zh": "本週共收錄 2 條新動態：早期中國研究 2 條，涵蓋 1 個來源、1 種語言。"
   },
   "summary": null,
   "highlights": [
     {
-      "id": "doi:10.1080/02549948.2026.2742064",
-      "title": "Casting a Legend",
+      "id": "doi:10.15184/aqy.2026.10481",
+      "title": "An early proto-porcelain kiln complex in south-eastern China: new evidence from Kuzhaikeng, Fujian",
       "authors": [
-        "Hao Ji 郝稷"
+        "Zhitao Chen",
+        "Ge Yu",
+        "Pengbo Song",
+        "Yiyi He",
+        "Peng Lu",
+        "Zelin Yang"
       ],
       "type": "article",
       "fields": [
@@ -45,167 +44,59 @@
       "languages": [
         "en"
       ],
-      "venue": "Monumenta Serica",
-      "publisher": "Informa UK Limited",
-      "url": "https://doi.org/10.1080/02549948.2026.2742064",
-      "doi": "10.1080/02549948.2026.2742064",
-      "published": "2026-11-23",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "journal"
-      ],
+      "venue": "Antiquity",
+      "publisher": "Antiquity Publications",
+      "url": "https://doi.org/10.15184/aqy.2026.10481",
+      "doi": "10.15184/aqy.2026.10481",
+      "published": "2026-11-26",
+      "firstSeen": "2026-12-07T05:08:32.746Z",
+      "summary": "The origins of high-temperature glazed ceramics remain central to debates on technological change in early China. At Kuzhaikeng, south-eastern China, a stratified and radiocarbon-dated late Xia–middle Shang ( c . 1700–1300 BC) kiln sequence documents phased intensification of proto-porcelain production beyond the Zhejiang core area.",
+      "tags": [],
       "sourceIds": [
-        "monumenta-serica"
-      ],
-      "weight": 2,
-      "score": 45
-    },
-    {
-      "id": "url:c91896105d54f365",
-      "title": "Carthaginians and Sicily: empire by inertia",
-      "authors": [],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Bryn Mawr Classical Review",
-      "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.11.29",
-      "doi": "",
-      "published": "2026-11-29",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "web"
-      ],
-      "sourceIds": [
-        "bmcr"
+        "review-queue"
       ],
       "weight": 3,
-      "score": 56
+      "score": 49,
+      "visible": true
     },
     {
-      "id": "doi:10.1515/za-2026-0020",
-      "title": "An Inscribed Arrowhead from Mar Telesm Cave, Kermanshah, Western Iran: New Evidence on Babylonian Inscribed Weaponry from the Zagros Mountains",
+      "id": "doi:10.15184/aqy.2026.10478",
+      "title": "Iron scale armour from the mausoleum of China’s First Emperor and its wider context",
       "authors": [
-        "Sajjad Alibaigi",
-        "John MacGinnis",
-        "Faramarz Azizi",
-        "Afshar Sepehri",
-        "Saman H. Guran"
+        "Michael Charlton",
+        "Wenbin Shao",
+        "Andrew Bevan",
+        "Gang Li",
+        "Wenxiao Jiang",
+        "Weisha Du",
+        "Kai Feng",
+        "Yin Xia",
+        "Ying Yang",
+        "Xiuzhen Li",
+        "Weifeng Wang"
       ],
       "type": "article",
       "fields": [
-        "assyriology"
+        "early-china"
       ],
-      "language": "de",
+      "language": "en",
       "languages": [
-        "de"
+        "en"
       ],
-      "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-      "publisher": "Walter de Gruyter GmbH",
-      "url": "https://doi.org/10.1515/za-2026-0020",
-      "doi": "10.1515/za-2026-0020",
+      "venue": "Antiquity",
+      "publisher": "Antiquity Publications",
+      "url": "https://doi.org/10.15184/aqy.2026.10478",
+      "doi": "10.15184/aqy.2026.10478",
       "published": "2026-11-26",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "Abstract This article examines a recently discovered inscribed bronze arrowhead from an archaeological survey at Mar Telesm Cave in the northwestern highlands of Kermanshah, western Iran. Based on its inscription, the arrowhead dates to the reign of the Babylonian king Mār-bīti-apla-uṣur (984–979 BC), the only ruler of the so-called Elamite dynasty. The authors propose that the Mar Telesm arrowhead is pivotal for resolving the long-standing mystery surrounding the provenance and archaeological context of inscribed weapons from the central Zagros, which have previously been attributed to cemeteries in the Luristan region. This arrowhead, along with other inscribed examples, constitutes part of a corpus now chiefly dispersed among the National Museum of Iran, the Louvre, the British Museum and the Kermanshah Museum.",
-      "tags": [
-        "journal"
-      ],
+      "firstSeen": "2026-12-07T05:09:46.085Z",
+      "summary": "Despite evidence for iron production in Qin society during the late Warring States period (475–221 BCE), relatively few iron weapons have been recovered from the extensive mausoleum complex of Qin Shihuang, China’s First Emperor. Examined here with micro x-ray fluorescence and scanning electron microscopy with energy-dispersive spectrometry, a rare example of iron scale armour recently excavated from tomb M1 provides an opportunity to interrogate material choices and production capabilities. By contextualising the find with wider Chinese and Eurasian comparanda, the authors examine the development, production and likely value of this resource- and labour-intensive means of personal defence.",
+      "tags": [],
       "sourceIds": [
-        "za"
+        "review-queue"
       ],
       "weight": 3,
-      "score": 49
-    },
-    {
-      "id": "url:8498c2eea882ab6c",
-      "title": "Voci e silenzi di Briseide: da Omero a Pat Barker",
-      "authors": [],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Bryn Mawr Classical Review",
-      "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.11.28",
-      "doi": "",
-      "published": "2026-11-28",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "web"
-      ],
-      "sourceIds": [
-        "bmcr"
-      ],
-      "weight": 3,
-      "score": 56
-    },
-    {
-      "id": "url:6679277bf1b980fa",
-      "title": "Aelius Aristide et Xénophon; Aelius Aristides and the poetics of lyric in imperial Greek culture",
-      "authors": [],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Bryn Mawr Classical Review",
-      "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.11.27",
-      "doi": "",
-      "published": "2026-11-27",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "web"
-      ],
-      "sourceIds": [
-        "bmcr"
-      ],
-      "weight": 3,
-      "score": 56
-    },
-    {
-      "id": "url:582b4f34c43dfc97",
-      "title": "Opere di regimentazione delle acque in età arcaica: Roma, Grecia e Magna Grecia, Etruria e mondo italico",
-      "authors": [],
-      "type": "review",
-      "fields": [
-        "classics"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Bryn Mawr Classical Review",
-      "publisher": "",
-      "url": "https://bmcr.brynmawr.edu/2026/2026.11.26",
-      "doi": "",
-      "published": "2026-11-26",
-      "firstSeen": "2026-11-30T17:41:44.270Z",
-      "summary": "",
-      "tags": [
-        "web"
-      ],
-      "sourceIds": [
-        "bmcr"
-      ],
-      "weight": 3,
-      "score": 56
+      "score": 49,
+      "visible": true
     }
   ],
   "sections": [
@@ -215,44 +106,18 @@
         "en": "Early China",
         "zh": "早期中國研究"
       },
-      "count": 21,
+      "count": 2,
       "items": [
         {
-          "id": "url:e0fb2b36fc5a9294",
-          "title": "甲骨試綴第107-108則【秦楓】",
+          "id": "doi:10.15184/aqy.2026.10481",
+          "title": "An early proto-porcelain kiln complex in south-eastern China: new evidence from Kuzhaikeng, Fujian",
           "authors": [
-            "muztach"
-          ],
-          "type": "news",
-          "fields": [
-            "early-china"
-          ],
-          "language": "zh",
-          "languages": [
-            "zh"
-          ],
-          "venue": "先秦史研究室",
-          "publisher": "",
-          "url": "https://www.xianqin.org/blog/archives/27836.html",
-          "doi": "",
-          "published": "2026-11-29",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "甲骨試綴第107-108則 秦楓 政治大學中文系博士生 第107則 A： 冬320 B：上博17...",
-          "tags": [
-            "甲骨学",
-            "甲骨缀合"
-          ],
-          "sourceIds": [
-            "xianqin"
-          ],
-          "weight": 2,
-          "score": 21
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742064",
-          "title": "Casting a Legend",
-          "authors": [
-            "Hao Ji 郝稷"
+            "Zhitao Chen",
+            "Ge Yu",
+            "Pengbo Song",
+            "Yiyi He",
+            "Peng Lu",
+            "Zelin Yang"
           ],
           "type": "article",
           "fields": [
@@ -262,1386 +127,59 @@
           "languages": [
             "en"
           ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742064",
-          "doi": "10.1080/02549948.2026.2742064",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742092",
-          "title": "Diego Sola, The Chronicler of China: Juan González de Mendoza, between Mission, Empire and History (Sixteenth to Seventeenth Centuries). Translated from Spanish into English by David J. Govantes-Edwards. Hakluyt Society Studies in the History of Travel, 3. London – New York: Routledge, 2024. 296 pp. Illustrations, Appendix, Bibliography, Index. € 54.99 (PB). ISBN 978-1-032-44192-4",
-          "authors": [
-            "Roderich Ptak"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742092",
-          "doi": "10.1080/02549948.2026.2742092",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742065",
-          "title": "Feng Mengzhen’s (1548–1606) Everyday Transcendence",
-          "authors": [
-            "Wang Erxin 王尔馨"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742065",
-          "doi": "10.1080/02549948.2026.2742065",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742093",
-          "title": "Florin-Stefan Morar, Connected Cartographies: World Geography and the Sino-Western Translation of Knowledge, 1580–1842. Cambridge: Cambridge University Press, 2025. xx, 256 pp. Illustrations, Bibliography, Index. £ 90 (HB). ISBN 978-1-009-63603-2",
-          "authors": [
-            "Roderich Ptak"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742093",
-          "doi": "10.1080/02549948.2026.2742093",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742077",
-          "title": "Frank Joseph Shulman (1943–2026)",
-          "authors": [
-            "Hartmut Walravens"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742077",
-          "doi": "10.1080/02549948.2026.2742077",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742088",
-          "title": "Frank Muyard and Liu Yi-chang (eds.), Maritime Exchange and Localization across the South China Sea 500 BC – AD 500. Études Thématiques, 36. Paris: École française d’Extrême-Orient (EFEO), 2025. 479 pp. Bibliography, List of Maps, Figures, Tables, Index, Abstracts, List of Authors. € 40 (PB). ISBN 978-2-85539-274-5",
-          "authors": [
-            "Andrew Chittick"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742088",
-          "doi": "10.1080/02549948.2026.2742088",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742074",
-          "title": "Georg Maria Stenz (1869–1928) und seine China-Rezeption in der Zeitschrift Leuchtturm",
-          "authors": [
-            "Lu Mingjun 盧銘君"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742074",
-          "doi": "10.1080/02549948.2026.2742074",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742094",
-          "title": "Hartmut Walravens, Skizze der deutschsprachigen Mandschuristik vom 17. bis Ende des 20. Jahrhunderts: Mit Briefen von Erich Haenisch (1880–1966) und Gottfried Rösel (1900–1992) an Walter Fuchs (1902–1979). Wiesbaden: Harrassowitz, 2025. 186 pp. Bibliography, Appendix, Registers of Book Titles and Names. € 48 (PB). ISBN 978-3-447-12425-6",
-          "authors": [
-            "Oliver Corff"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742094",
-          "doi": "10.1080/02549948.2026.2742094",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742059",
-          "title": "Historical Figures in Early China",
-          "authors": [
-            "Cui Shangtong 崔尚同"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742059",
-          "doi": "10.1080/02549948.2026.2742059",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742090",
-          "title": "Katherine Ngo and Kelly Ngo (trans. and eds.), Traditional Chinese Children’s Primers: A Sourcebook. Re-editions: Literary and Cultural Texts Recovered for the Classroom. Ann Arbor: Lever Press, 2025. xi, 338 pp. Illustrations, Bibliography. £ 21.95 (PB). ISBN 978-1-64315-091-8",
-          "authors": [
-            "Clara Wing-Chung Ho"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742090",
-          "doi": "10.1080/02549948.2026.2742090",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742066",
-          "title": "Kinship Bonds, Examination Hell and the Learning of Heaven",
-          "authors": [
-            "Ong Chang Woei 王昌偉"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742066",
-          "doi": "10.1080/02549948.2026.2742066",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742081",
-          "title": "Li Wai-yee (ed. and trans.), The Confucius Chronicles: A Guide to the Texts That Made the Legend. New York: Columbia University Press, 2026, xiii, 348 pp. Bibliography, Index. US$ 140 (HB). ISBN 978-0-231-21482-7",
-          "authors": [
-            "Hans van Ess"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742081",
-          "doi": "10.1080/02549948.2026.2742081",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742086",
-          "title": "Paul R. Goldin, The Worlds of Classical Chinese Aesthetics. New York: Routledge, 2024. xiv, 183 pp. Illustrations, Bibliography, Index. € 46.99 (PB). ISBN 978-1-032-72297-9",
-          "authors": [
-            "Paul K. Hosle"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742086",
-          "doi": "10.1080/02549948.2026.2742086",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742096",
-          "title": "Publications Received",
-          "authors": [],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742096",
-          "doi": "10.1080/02549948.2026.2742096",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742067",
-          "title": "Reflexivity and Experiments with Subjectivity in Li Yu’s (1611–1680) Fiction",
-          "authors": [
-            "Kim Jinsu 김진수"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742067",
-          "doi": "10.1080/02549948.2026.2742067",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742091",
-          "title": "Roderich Ptak, Coastal Northwest Africa and the Macaronesian Islands in Chinese Texts and Maps (Late Twelfth to Early Seventeenth Centuries). Lisboa: Accademia De Marinha, 2025. Illustrations, Bibliography, Index. 99 pp. [Price not given.] ISBN 978-972-781-191-5",
-          "authors": [
-            "Victoria Almonte"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742091",
-          "doi": "10.1080/02549948.2026.2742091",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742063",
-          "title": "Sengge Ragi, Widow Princess",
-          "authors": [
-            "Ruth W. Dunnell"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742063",
-          "doi": "10.1080/02549948.2026.2742063",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742076",
-          "title": "Thomas Thilo (1935–2022) Zum Gedenken",
-          "authors": [
-            "Hartmut Walravens"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742076",
-          "doi": "10.1080/02549948.2026.2742076",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742073",
-          "title": "Tomasz Szpot Dunin’s Historiae Sinarum Imperii and the Original Text of Xu Guangqi’s Latin Epitaph",
-          "authors": [
-            "Kang Kai 康凱"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742073",
-          "doi": "10.1080/02549948.2026.2742073",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        },
-        {
-          "id": "doi:10.1080/02549948.2026.2742060",
-          "title": "“Squatting like Foxes and Sitting like Raccoon-Dogs”",
-          "authors": [
-            "Massimiliano Portoghese"
-          ],
-          "type": "article",
-          "fields": [
-            "early-china"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Monumenta Serica",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/02549948.2026.2742060",
-          "doi": "10.1080/02549948.2026.2742060",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "monumenta-serica"
-          ],
-          "weight": 2,
-          "score": 45
-        }
-      ]
-    },
-    {
-      "field": "classics",
-      "title": {
-        "en": "Greek & Roman Classics",
-        "zh": "希臘羅馬古典學"
-      },
-      "count": 11,
-      "items": [
-        {
-          "id": "url:c91896105d54f365",
-          "title": "Carthaginians and Sicily: empire by inertia",
-          "authors": [],
-          "type": "review",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Bryn Mawr Classical Review",
-          "publisher": "",
-          "url": "https://bmcr.brynmawr.edu/2026/2026.11.29",
-          "doi": "",
-          "published": "2026-11-29",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "web"
-          ],
-          "sourceIds": [
-            "bmcr"
-          ],
-          "weight": 3,
-          "score": 56
-        },
-        {
-          "id": "url:8498c2eea882ab6c",
-          "title": "Voci e silenzi di Briseide: da Omero a Pat Barker",
-          "authors": [],
-          "type": "review",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Bryn Mawr Classical Review",
-          "publisher": "",
-          "url": "https://bmcr.brynmawr.edu/2026/2026.11.28",
-          "doi": "",
-          "published": "2026-11-28",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "web"
-          ],
-          "sourceIds": [
-            "bmcr"
-          ],
-          "weight": 3,
-          "score": 56
-        },
-        {
-          "id": "url:6679277bf1b980fa",
-          "title": "Aelius Aristide et Xénophon; Aelius Aristides and the poetics of lyric in imperial Greek culture",
-          "authors": [],
-          "type": "review",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Bryn Mawr Classical Review",
-          "publisher": "",
-          "url": "https://bmcr.brynmawr.edu/2026/2026.11.27",
-          "doi": "",
-          "published": "2026-11-27",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "web"
-          ],
-          "sourceIds": [
-            "bmcr"
-          ],
-          "weight": 3,
-          "score": 56
-        },
-        {
-          "id": "doi:10.1017/s0009838826101980",
-          "title": "THE IBERIAN ALLIANCES OF CARTHAGE: DIPLOMACY AND POLITICAL INTERACTION AT THE DAWN OF THE SECOND PUNIC WAR (237–212 b.c. )",
-          "authors": [
-            "Jorge García Cardiel"
-          ],
-          "type": "article",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "The Classical Quarterly",
-          "publisher": "Cambridge University Press (CUP)",
-          "url": "https://doi.org/10.1017/s0009838826101980",
-          "doi": "10.1017/s0009838826101980",
-          "published": "2026-11-27",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract This article examines Carthage’s diplomatic strategies in Iberia from 237 to 212 b.c. , arguing that Carthaginian generals wove a network of alliances with Iberian elites that helped establish Carthage’s hegemonic position on the peninsula. The analysis focusses on the reciprocal, often asymmetrical, relationships fostered between Carthaginian leaders and local Iberian aristocrats, emphasizing the role of persuasion, economic incentives and the charismatic influence of the Barcid generals. Carthage leveraged these alliances not only to consolidate its influence but also to weaken potential anti-Carthaginian coalitions among Iberian communities. In parallel, this paper explores the cultural dynamics that underpinned these alliances, highlighting the ideological alignment between Carthaginian and Iberian elites. Additionally, it assesses the impact of Carthaginian practices, such…",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "classical-quarterly"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "url:582b4f34c43dfc97",
-          "title": "Opere di regimentazione delle acque in età arcaica: Roma, Grecia e Magna Grecia, Etruria e mondo italico",
-          "authors": [],
-          "type": "review",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Bryn Mawr Classical Review",
-          "publisher": "",
-          "url": "https://bmcr.brynmawr.edu/2026/2026.11.26",
-          "doi": "",
+          "venue": "Antiquity",
+          "publisher": "Antiquity Publications",
+          "url": "https://doi.org/10.15184/aqy.2026.10481",
+          "doi": "10.15184/aqy.2026.10481",
           "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "web"
-          ],
+          "firstSeen": "2026-12-07T05:08:32.746Z",
+          "summary": "The origins of high-temperature glazed ceramics remain central to debates on technological change in early China. At Kuzhaikeng, south-eastern China, a stratified and radiocarbon-dated late Xia–middle Shang ( c . 1700–1300 BC) kiln sequence documents phased intensification of proto-porcelain production beyond the Zhejiang core area.",
+          "tags": [],
           "sourceIds": [
-            "bmcr"
+            "review-queue"
           ],
           "weight": 3,
-          "score": 56
+          "score": 49,
+          "visible": true
         },
         {
-          "id": "doi:10.1017/s0009840x26103564",
-          "title": "LANGUAGES AND COMMUNITIES OF PRE-ROMAN ITALY - Emmanuel Dupraz / Antoine Viredaz (edd.), Langues et institutions en Italie méridionale. Les aires osques et messapiennes entre Grande-Grèce et Rome. Avec la collaboration de Michel Aberson et Luis Silva Reneses. Pp. 457, b/w & colour ills, b/w & colour maps. Basel: Schwabe, 2025. Cased, CHF82. ISBN: 978-3-7965-5183-3 (978-3-7965-5186-4 open access).",
+          "id": "doi:10.15184/aqy.2026.10478",
+          "title": "Iron scale armour from the mausoleum of China’s First Emperor and its wider context",
           "authors": [
-            "James Clackson"
+            "Michael Charlton",
+            "Wenbin Shao",
+            "Andrew Bevan",
+            "Gang Li",
+            "Wenxiao Jiang",
+            "Weisha Du",
+            "Kai Feng",
+            "Yin Xia",
+            "Ying Yang",
+            "Xiuzhen Li",
+            "Weifeng Wang"
           ],
-          "type": "review",
+          "type": "article",
           "fields": [
-            "classics"
+            "early-china"
           ],
           "language": "en",
           "languages": [
             "en"
           ],
-          "venue": "The Classical Review",
-          "publisher": "Cambridge University Press (CUP)",
-          "url": "https://doi.org/10.1017/s0009840x26103564",
-          "doi": "10.1017/s0009840x26103564",
+          "venue": "Antiquity",
+          "publisher": "Antiquity Publications",
+          "url": "https://doi.org/10.15184/aqy.2026.10478",
+          "doi": "10.15184/aqy.2026.10478",
           "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
+          "firstSeen": "2026-12-07T05:09:46.085Z",
+          "summary": "Despite evidence for iron production in Qin society during the late Warring States period (475–221 BCE), relatively few iron weapons have been recovered from the extensive mausoleum complex of Qin Shihuang, China’s First Emperor. Examined here with micro x-ray fluorescence and scanning electron microscopy with energy-dispersive spectrometry, a rare example of iron scale armour recently excavated from tomb M1 provides an opportunity to interrogate material choices and production capabilities. By contextualising the find with wider Chinese and Eurasian comparanda, the authors examine the development, production and likely value of this resource- and labour-intensive means of personal defence.",
+          "tags": [],
           "sourceIds": [
-            "classical-review"
-          ],
-          "weight": 2,
-          "score": 55
-        },
-        {
-          "id": "doi:10.1017/s0009838826101840",
-          "title": "THE PERSIAN BASIS FOR HERODOTUS’ CONSTITUTIONAL DEBATE",
-          "authors": [
-            "Reza shaghaghi Zarghamee"
-          ],
-          "type": "article",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "The Classical Quarterly",
-          "publisher": "Cambridge University Press (CUP)",
-          "url": "https://doi.org/10.1017/s0009838826101840",
-          "doi": "10.1017/s0009838826101840",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract This article discerns the Persian basis for Herodotus’ account of the Constitutional Debate by considering primarily Iranian evidence regarding the Sasanid period. This approach expands upon Shayegan’s identification of thematic similarities between Herodotus’ account and the Paikuli Inscription of the Sasanid king Narseh. Here, the focus is on the Shahnameh account of aristocratic speeches surrounding the accession of the fifth-century c.e. Persian king Bahram V. The use of this late source is justified by comparative evidence, which suggests that the entire tale of Bahram’s accession was modelled on the same story-structure apparent in Herodotus’ account of events spanning the death of Cambyses II to the horse contest leading to Darius’ selection as king, as well as by triangulation with Achaemenid royal texts. The postulated Persian tradition underlying Herodotus’ account…",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "classical-quarterly"
+            "review-queue"
           ],
           "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "url:c4f2a0065a7d3b1a",
-          "title": "Suites d’Homère de l’Antiquité à la Renaissance",
-          "authors": [],
-          "type": "review",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Bryn Mawr Classical Review",
-          "publisher": "",
-          "url": "https://bmcr.brynmawr.edu/2026/2026.11.25",
-          "doi": "",
-          "published": "2026-11-25",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "web"
-          ],
-          "sourceIds": [
-            "bmcr"
-          ],
-          "weight": 3,
-          "score": 56
-        },
-        {
-          "id": "doi:10.1017/s000983882610202x",
-          "title": "RATIONE NATVRALI INTER OMNES HOMINES : A CASE STUDY OF LOCAL LAW IN ROMAN PROVINCES",
-          "authors": [
-            "Elyashiv Cherlow"
-          ],
-          "type": "article",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "The Classical Quarterly",
-          "publisher": "Cambridge University Press (CUP)",
-          "url": "https://doi.org/10.1017/s000983882610202x",
-          "doi": "10.1017/s000983882610202x",
-          "published": "2026-11-25",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract This paper examines the development of Jewish law under Roman rule through a comparative analysis of early rabbinic legal literature and Roman legal texts. Focussing on property law, it draws attention to striking parallels between the Tosefta and the work of the Roman jurist Gaius. Building on Cohen’s foundational identification of these similarities, the article highlights not only the shared legal content but also parallel trajectories of textual development in both corpora. This case study suggests new ways of understanding the relationship between Roman law and Jewish law, particularly with regard to the channels of knowledge transmission and the nature of interaction between legal systems. More broadly, it contributes to ongoing debates about legal culture in the Roman provinces.",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "classical-quarterly"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "url:eb972ececbfe1bf9",
-          "title": "Roman Republican sieges: operations in Gaul and Hispania",
-          "authors": [],
-          "type": "review",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Bryn Mawr Classical Review",
-          "publisher": "",
-          "url": "https://bmcr.brynmawr.edu/2026/2026.11.24",
-          "doi": "",
-          "published": "2026-11-24",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "web"
-          ],
-          "sourceIds": [
-            "bmcr"
-          ],
-          "weight": 3,
-          "score": 56
-        },
-        {
-          "id": "url:2284103946664737",
-          "title": "Lesbium servate pedem: il metro saffico tra Orazio, Prudenzio e l’innodia medievale",
-          "authors": [],
-          "type": "review",
-          "fields": [
-            "classics"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Bryn Mawr Classical Review",
-          "publisher": "",
-          "url": "https://bmcr.brynmawr.edu/2026/2026.11.23",
-          "doi": "",
-          "published": "2026-11-23",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "web"
-          ],
-          "sourceIds": [
-            "bmcr"
-          ],
-          "weight": 3,
-          "score": 56
-        }
-      ]
-    },
-    {
-      "field": "assyriology",
-      "title": {
-        "en": "Assyriology",
-        "zh": "亞述學"
-      },
-      "count": 15,
-      "items": [
-        {
-          "id": "doi:10.1515/za-2026-0020",
-          "title": "An Inscribed Arrowhead from Mar Telesm Cave, Kermanshah, Western Iran: New Evidence on Babylonian Inscribed Weaponry from the Zagros Mountains",
-          "authors": [
-            "Sajjad Alibaigi",
-            "John MacGinnis",
-            "Faramarz Azizi",
-            "Afshar Sepehri",
-            "Saman H. Guran"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0020",
-          "doi": "10.1515/za-2026-0020",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract This article examines a recently discovered inscribed bronze arrowhead from an archaeological survey at Mar Telesm Cave in the northwestern highlands of Kermanshah, western Iran. Based on its inscription, the arrowhead dates to the reign of the Babylonian king Mār-bīti-apla-uṣur (984–979 BC), the only ruler of the so-called Elamite dynasty. The authors propose that the Mar Telesm arrowhead is pivotal for resolving the long-standing mystery surrounding the provenance and archaeological context of inscribed weapons from the central Zagros, which have previously been attributed to cemeteries in the Luristan region. This arrowhead, along with other inscribed examples, constitutes part of a corpus now chiefly dispersed among the National Museum of Iran, the Louvre, the British Museum and the Kermanshah Museum.",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "doi:10.1515/za-2026-0018",
-          "title": "Le déclin économique d’une famille à Nuzi",
-          "authors": [
-            "Philippe Abrahami",
-            "Josué J. Justel",
-            "Brigitte Lion",
-            "Véronique Pataï",
-            "Albert Planelles"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0018",
-          "doi": "10.1515/za-2026-0018",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract This article examines a set of four tablets from the archives of Nuzi (14 th century BCE). Taken together, these texts illustrate the process of impoverishment of a specific family, and reveal a well-known mechanism for surviving economic difficulties. Initially, a couple decides to sell their slaves; but as the situation worsens, the husband ends by selling his wife and her child as slaves. The four tablets were probably kept by the buyers. One of these four documents, the unpublished fragment SMN 2839, is edited here (Fig. 1–2). Several comments on the use of seal impressions on all those tablets are included (Table 1).",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "doi:10.1515/za-2026-0024",
-          "title": "New Tablets from the Excavations at Tell Jokha (Umma), 2017 and 2019",
-          "authors": [
-            "Catherine Mittermayer",
-            "Fabienne Huber Vuillet"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0024",
-          "doi": "10.1515/za-2026-0024",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract This article presents the edition and analysis of eleven cuneiform tablets found during the 2017 and 2019 Slovak-Iraqi archaeological campaigns at Tell Jokha (ancient Umma). Dating from the Presargonic to the Ur III/Early Old Babylonian period, the corpus comprises administrative records, school tablets, and letters. Beyond expanding the textual documentation of Umma, the finds provide an important contribution to our knowledge of Umma before the Ur III period.",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "doi:10.1515/za-2026-0025",
-          "title": "Seals from Bēlī-ilī’s Dossier in Post-Ur III Irisaĝrig",
-          "authors": [
-            "Khana Mohammed",
-            "Walther Sallaberger"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0025",
-          "doi": "10.1515/za-2026-0025",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract Only three seals were used to make all the impressions on the bullae of Bēlī-ilī’s dossier from post-Ur III Irisaĝrig, as represented by forty previously published texts and one hundred bullae in the Slemani Museum. Besides the most frequent and well-known scribe Mat-ilī, the other two officials, Lubalasaga and Sîn-tillassu, are identified as servants of Nūr-Eštar, the first king after Ur III’s rule and founder of a new dynasty, the future kings of Malgûm.",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "doi:10.1515/za-2026-0017",
-          "title": "The Decoration of the Funeral Chariot for Dusigu, the Mother of Išˀar-damu, King of Ebla",
-          "authors": [
-            "Alfonso Archi"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0017",
-          "doi": "10.1515/za-2026-0017",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract The two miniature statues made of precious materials found in a room of the Northern Quarter of the Royal Palace (one standing in an attitude of pain, the other seated and holding a minuscule cup in her right hand) have been respectively interpreted by Paolo Matthiae, on the basis of textual data, as the grieving queen Tabur-damu in front of the deceased king’s mother Dusigu. He further suggested that a large ring with a partition inside, found together with these statues, was used to fix these figures on a high pole. The seals of this period represent chariots on whose front is a large ring with a partition through which the reins pass. The annual documents of expenditures of metals register that both Dusigu’s and minister Ibrium’s bodies were transferred to a grave on rich decorated chariots.",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "doi:10.1515/za-2026-0002",
-          "title": "The Textile Plaiters of Puzriš-Dagān: A First Approach",
-          "authors": [
-            "Wafaa Hadi Zwaid",
-            "Lluís Feliu"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0002",
-          "doi": "10.1515/za-2026-0002",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract This article presents the publication of 20 administrative texts from the Third Dynasty of Ur (2112–2004 BCE) currently preserved in the Iraq Museum, Baghdad. The texts are part of an archive that collects receipts from the plaiters of Puzriš-Dagān. The edition is accompanied by an extensive study of 105 additional texts from the same archive. They document the weighing of various types of cords, ropes, and dog collars, implements for chariots, bed bases, felt, and other products made by textile plaiters. The article includes a study of these objects produced by the plaiters, the raw materials used by the craftsmen, and the final destination of the finished products.",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "doi:10.1515/za-2026-0022",
-          "title": "“He broadened the lands and made them borders of the sea”",
-          "authors": [
-            "James M. Burgin"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0022",
-          "doi": "10.1515/za-2026-0022",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "Abstract The discovery of a new fragment of the Akkadian version of the ‘Telipinu Proclamation’ has resolved a long-running uncertainty in the translation of the opening passage of the text. Comparison of the corresponding lines of the Akkadian and Hittite versions, coupled with philological investigation elsewhere in the Hittite corpus to resolve a potential ambiguity, shows that Hitt. arḫa tarranu- is equivalent to Akk. ruppušu ‘to broaden, enlarge’, not ‘to disempower’ as previously thought. The resulting new interpretation of the passage brings the Hittite text closer to contemporary royal rhetoric in Mesopotamia and leads to a number of further lexical and grammatical discoveries. I thank Petra Goedegebuure, Theo van den Hout, Craig Melchert, Mark Weeden, and Tim Leonard as well as the reviewers for their comments on this paper, which improved the precision of argument and…",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 49
-        },
-        {
-          "id": "doi:10.1515/za-2026-0027",
-          "title": "Annette Zgoll : Rituale. Schlüssel zur Welt hinter der Keilschrift. (Göttinger Beiträge zum Alten Orient 6). Göttingen: Universitätsverlag, 2025. 809 S. 17 × 24 cm. ISBN: 978-3-86395-671-4. Preis: € 68,00.",
-          "authors": [
-            "Christopher Metcalf"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0027",
-          "doi": "10.1515/za-2026-0027",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 47
-        },
-        {
-          "id": "doi:10.1515/za-2026-0026",
-          "title": "Buchbesprechungen",
-          "authors": [
-            "Fiammetta Gori"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0026",
-          "doi": "10.1515/za-2026-0026",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 47
-        },
-        {
-          "id": "doi:10.1515/za-2026-0023",
-          "title": "On Eridu and Some Other Early Dynastic Southern Mesopotamian “Palaces”",
-          "authors": [
-            "Dorota Ławecka"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0023",
-          "doi": "10.1515/za-2026-0023",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 47
-        },
-        {
-          "id": "doi:10.1515/za-2026-0028",
-          "title": "Sébastien Rey : The Temple of Ningirsu. The Culture of the Sacred in Mesopotamia. Eisenbrauns, University Park, PA, and the British Museum, London, 2024. 2 Bde., 774 S. mit 276 Abb. 23 × 28 cm. ISBN 9781646022649. Preis: £ 56.22 $ 149.95",
-          "authors": [
-            "Eva Andrea Braun-Holzinger"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0028",
-          "doi": "10.1515/za-2026-0028",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 47
-        },
-        {
-          "id": "doi:10.1515/za-2026-frontmatter2",
-          "title": "Titelseiten",
-          "authors": [],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-frontmatter2",
-          "doi": "10.1515/za-2026-frontmatter2",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 47
-        },
-        {
-          "id": "doi:10.1515/za-2026-0016",
-          "title": "„Ein Beleg ist kein Beleg“",
-          "authors": [
-            "Jacob L. Dahl",
-            "Rachel Wood",
-            "Mark A. Stevenson"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "de",
-          "languages": [
-            "de"
-          ],
-          "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
-          "publisher": "Walter de Gruyter GmbH",
-          "url": "https://doi.org/10.1515/za-2026-0016",
-          "doi": "10.1515/za-2026-0016",
-          "published": "2026-11-26",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "za"
-          ],
-          "weight": 3,
-          "score": 47
-        },
-        {
-          "id": "doi:10.1080/00758914.2026.2748254",
-          "title": "Revealing the town walls of Crusader Karak",
-          "authors": [
-            "Micaela Sinibaldi"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Levant",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/00758914.2026.2748254",
-          "doi": "10.1080/00758914.2026.2748254",
-          "published": "2026-11-25",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "levant"
-          ],
-          "weight": 1.5,
-          "score": 44
-        },
-        {
-          "id": "doi:10.1080/00758914.2026.2748234",
-          "title": "Transdisciplinary approach to Late Mamluk and Early Ottoman toponymic traditions",
-          "authors": [
-            "Hamed Salem"
-          ],
-          "type": "article",
-          "fields": [
-            "assyriology"
-          ],
-          "language": "en",
-          "languages": [
-            "en"
-          ],
-          "venue": "Levant",
-          "publisher": "Informa UK Limited",
-          "url": "https://doi.org/10.1080/00758914.2026.2748234",
-          "doi": "10.1080/00758914.2026.2748234",
-          "published": "2026-11-24",
-          "firstSeen": "2026-11-30T17:41:44.270Z",
-          "summary": "",
-          "tags": [
-            "journal"
-          ],
-          "sourceIds": [
-            "levant"
-          ],
-          "weight": 1.5,
-          "score": 44
+          "score": 49,
+          "visible": true
         }
       ]
     }

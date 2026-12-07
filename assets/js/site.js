@@ -150,6 +150,7 @@ async function loadHomeItems(manifest) {
   const seen = new Map();
   for (const payload of payloads) {
     for (const item of payload?.items || []) {
+      if (item.visible !== true) continue;
       if (!seen.has(item.id)) seen.set(item.id, item);
     }
   }
