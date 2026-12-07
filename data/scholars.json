@@ -481,6 +481,26 @@
           "addedAt": "2026-12-07"
         }
       ]
+    },
+    {
+      "id": "sch-6f25bd7859c1",
+      "name": "Maria Khayutina",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "items": [
+        {
+          "id": "nw-e05014e39b5b6384d7ae",
+          "title": "Chancellors of State and the Concept “State” in Excavated Inscriptions of the Warring States Period",
+          "year": "2025",
+          "type": "article",
+          "venue": "Asia Major",
+          "addedAt": "2026-12-07"
+        }
+      ]
     }
   ]
 }
