@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "updated": "2026-12-07T14:26:15.700Z",
+  "updated": "2026-12-07T14:30:16.588Z",
   "count": 129,
   "items": [
     {
@@ -1058,7 +1058,9 @@
         "classical-quarterly"
       ],
       "weight": 3,
-      "score": 49
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-07T14:30:16.588Z"
     },
     {
       "id": "doi:10.1017/s0009838826101979",
