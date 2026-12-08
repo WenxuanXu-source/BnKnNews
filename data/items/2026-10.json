@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "updated": "2026-11-30T17:41:44.270Z",
+  "updated": "2026-12-08T03:52:29.124Z",
   "count": 129,
   "items": [
     {
@@ -2182,7 +2182,9 @@
         "classical-antiquity"
       ],
       "weight": 2,
-      "score": 47
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-08T03:52:29.124Z"
     },
     {
       "id": "doi:10.1017/irq.2026.10055",
