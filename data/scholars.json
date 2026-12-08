@@ -661,6 +661,26 @@
           "addedAt": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "sch-b71c216aeeb1",
+      "name": "Jenifer Neils",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "items": [
+        {
+          "id": "dg-ac95d81b7698a9d4",
+          "title": "Experiencing Childhood in Ancient Athens: Material Culture, Iconography, Burials, and Social Identity in the 9th to 4th Centuries BCE",
+          "year": "2026",
+          "type": "article",
+          "venue": "American Journal of Archaeology",
+          "addedAt": "2026-12-08"
+        }
+      ]
     }
   ]
 }
