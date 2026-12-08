@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "scholars": [
     {
       "id": "sch-539e1353b6a7",
@@ -599,6 +599,26 @@
           "type": "article",
           "venue": "The Classical Quarterly",
           "addedAt": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "sch-d9baf2aad6ed",
+      "name": "Francesca Martelli",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "items": [
+        {
+          "id": "dg-d08dba67c8bb7c67",
+          "title": "Metamorphic Rock: Ovid’s Lithosphere and the Speeds of Geohuman Time in the Metamorphoses",
+          "year": "2026",
+          "type": "article",
+          "venue": "Classical Antiquity",
+          "addedAt": "2026-12-08"
         }
       ]
     }
