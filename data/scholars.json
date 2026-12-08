@@ -621,6 +621,26 @@
           "addedAt": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "sch-70686935b8d7",
+      "name": "Brian Lush",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "items": [
+        {
+          "id": "dg-b6e4f5c32aef5155",
+          "title": "Lucius’ Line of Flight: Molecularity, Becoming-Animal, and Interminability in Apuleius’ Metamorphoses",
+          "year": "2026",
+          "type": "article",
+          "venue": "Classical Antiquity",
+          "addedAt": "2026-12-08"
+        }
+      ]
     }
   ]
 }
