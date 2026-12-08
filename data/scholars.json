@@ -681,6 +681,26 @@
           "addedAt": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "sch-65855b5a65ba",
+      "name": "Ryan M. Seidemann",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "items": [
+        {
+          "id": "dg-414dae22a19ec4f5",
+          "title": "Death and Burial Within the Ancient Levant (4500–550 BCE): Challenging the Normative",
+          "year": "2026",
+          "type": "article",
+          "venue": "American Journal of Archaeology",
+          "addedAt": "2026-12-08"
+        }
+      ]
     }
   ]
 }
