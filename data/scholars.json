@@ -721,6 +721,26 @@
           "addedAt": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "sch-0e07fcae67b6",
+      "name": "Emily Zeran",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "items": [
+        {
+          "id": "dg-c92c941836c57784",
+          "title": "City of Culture 2600 bc: Early Mesopotamian History and Archaeology at Abu Salabikh",
+          "year": "2026",
+          "type": "article",
+          "venue": "Journal of Near Eastern Studies",
+          "addedAt": "2026-12-08"
+        }
+      ]
     }
   ]
 }
