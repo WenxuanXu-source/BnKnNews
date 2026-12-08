@@ -641,6 +641,26 @@
           "addedAt": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "sch-d8b4097aa701",
+      "name": "Joseph Cross",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "items": [
+        {
+          "id": "dg-5c78c8c96d8168df",
+          "title": "Finding God in Nineveh: Mapping a Motif in Judean and Egyptian Literature",
+          "year": "2026",
+          "type": "article",
+          "venue": "Journal of Near Eastern Studies",
+          "addedAt": "2026-12-08"
+        }
+      ]
     }
   ]
 }
