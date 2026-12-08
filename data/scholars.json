@@ -701,6 +701,26 @@
           "addedAt": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "sch-dc87a10ad2fd",
+      "name": "Thierry Lucas",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "items": [
+        {
+          "id": "dg-435d5e7bb2561854",
+          "title": "Contribution à l’épigraphie et à l’histoire de la Béotie hellénistique: De la destruction de Thèbes à la bataille de Pydna",
+          "year": "2026",
+          "type": "article",
+          "venue": "American Journal of Archaeology",
+          "addedAt": "2026-12-08"
+        }
+      ]
     }
   ]
 }
