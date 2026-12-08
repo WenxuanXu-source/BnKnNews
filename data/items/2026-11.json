@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-07T05:09:46.085Z",
-  "count": 125,
+  "updated": "2026-12-08T22:23:19.693Z",
+  "count": 126,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -3749,6 +3749,39 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:a08951ed05a852d3",
+      "title": "AlUla Old Town through time: first results of the MuDUD project at the bottom of Umm Naṣìr hill",
+      "authors": [
+        "Nordine Ouraghi",
+        "Thomas Soubira",
+        "AlJohara AlMudarra"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Atlal. Journal of Saudi Arabian Archaeology",
+      "publisher": "",
+      "url": "https://hal.science/hal-05899341v1",
+      "doi": "",
+      "published": "2026-11-01",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 44
     }
   ]
 }

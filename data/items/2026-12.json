@@ -1,8 +1,64 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-06T22:14:50.177Z",
-  "count": 19,
+  "updated": "2026-12-08T22:23:19.693Z",
+  "count": 26,
   "items": [
+    {
+      "id": "url:3a5fce2a09a0910a",
+      "title": "Aristotle’s biosphere: substance, design, politics, and culture",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.10",
+      "doi": "",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:4e5b3728c3cc041b",
+      "title": "A Danubio ad Gothiam. La christianisation du nord-ouest de la mer Noire dans l’Antiquité tardive",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.09",
+      "doi": "",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:3d0abc0f807e3c97",
       "title": "Entre le plomb et les pierres: rites et magiciens dans l’Antiquité grecque et romaine",
@@ -30,6 +86,126 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1086/744995",
+      "title": "Books Available for Review",
+      "authors": [
+        "Jane M. Tully"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/744995",
+      "doi": "10.1086/744995",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/744994",
+      "title": "Minoan Wall Painting of Pseira, Crete: A Goddess Worshipped in the Shrine",
+      "authors": [
+        "Jerolyn E. Morrison"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/744994",
+      "doi": "10.1086/744994",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/744992",
+      "title": "PORPHYRA: The Materiality of Purple Dye Production and Use in Cyprus and the Aegean from Prehistory to the Late Roman Period",
+      "authors": [
+        "Alice Clinch"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/744992",
+      "doi": "10.1086/744992",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/744993",
+      "title": "Why Ancient Objects Matter: Greek and Roman Art and Materiality from Antiquity to the Present",
+      "authors": [
+        "Aeneas Kapouranis"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/744993",
+      "doi": "10.1086/744993",
+      "published": "2026-12-08",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "url:158d7359a068fef1",
@@ -294,6 +470,37 @@
       ],
       "weight": 2,
       "score": 45
+    },
+    {
+      "id": "url:e4d3ab55b1577e77",
+      "title": "Glyptic Material from Iraqi Kurdistan : A Preliminary Chronological and Thematic Synthesis",
+      "authors": [
+        "Nordine Ouraghi"
+      ],
+      "type": "conference",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://hal.science/hal-05899690v1",
+      "doi": "",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-08T22:23:19.693Z",
+      "summary": "This presentation provides the closing chronological and thematic synthesis of the international online workshop “Glyptic Material from Iraqi Kurdistan: State of the Art (2010–2026)”, organized by Archaïos on 3 December 2026 under the scientific direction of Nordine Ouraghi. Drawing on the ten workshop papers alongside a review of archaeological literature published since 2009, this overview establishes a first preliminary regional baseline across 24 sites in the four governorates of Iraqi Kurdistan (Sulaymaniyah, Erbil, Duhok, and Halabja), complemented by Tapeh Tyalineh in the Iranian Zagros as a comparative anchor. Out of at least 536 reported glyptic items in Iraqi Kurdistan (matrices, clay sealings, sealed tablets, and stamped pottery), 136 individually published objects are examined through a contextual reading grid distinguishing the findspot, archaeological context, and…",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 36
     },
     {
       "id": "url:c126ea80ed73c309",
