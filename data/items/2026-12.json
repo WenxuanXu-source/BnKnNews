@@ -1,8 +1,64 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-08T22:23:19.693Z",
-  "count": 26,
+  "updated": "2026-12-09T22:34:19.217Z",
+  "count": 31,
   "items": [
+    {
+      "id": "url:8cd072edeea3674a",
+      "title": "Griechische Athleten. Eine Sozialgeschichte",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.12",
+      "doi": "",
+      "published": "2026-12-12",
+      "firstSeen": "2026-12-09T22:34:19.217Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:8e78d2f2d8df8af9",
+      "title": "Das doppelte Spiel des “servus callidus.” Eine poetologische und gesellschaftliche Reflexionsfigur auf den europäischen Bühnen der Frühen Neuzeit",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.11",
+      "doi": "",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-09T22:34:19.217Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:3a5fce2a09a0910a",
       "title": "Aristotle’s biosphere: substance, design, politics, and culture",
@@ -32,6 +88,66 @@
       "score": 56
     },
     {
+      "id": "doi:10.1515/za-2026-0021",
+      "title": "Carians in Babylonia: Texts from the City of the Carians",
+      "authors": [
+        "Peter Zilberg"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/za-2026-0021",
+      "doi": "10.1515/za-2026-0021",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-09T22:34:19.217Z",
+      "summary": "Abstract The city of the Carians ( ālu ša lú Bannēšāya ), a small settlement in the vicinity of Nippur, is attested in Babylonian sources for a short period, from the third regnal year of Cambyses to the accession year of Darius I. The main textual group that documents the city is referred to by scholars as the ‘Carian Archive from Nippur’, and centres on the business affairs of Araltu son of Hamtû. During the second half of the fifth century BCE, the city reappears again in scattered textual references from the Murašû archive.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "za"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/za-2026-0019",
+      "title": "Visiting the Esaĝil in a Dream (with an Edition of K.254+//)",
+      "authors": [
+        "Aino Hätinen"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Zeitschrift für Assyriologie und vorderasiatische Archäologie",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/za-2026-0019",
+      "doi": "10.1515/za-2026-0019",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-09T22:34:19.217Z",
+      "summary": "Abstract In this article, I present a new edition of the Akkadian penitential prayer K.254+//, the content and style of which closely resemble ‘Ludlul bēl nēmeqi’. The prayer aims to placate the petitioner’s personal deities, who act as intermediaries between the petitioner and the divine king Marduk. A comparison with Babylonian and Hittite sources about communication with the personal deities through dreams, together with references to temple visits in dream omens, suggests that in the context of K.254+//, the dream about visiting the Esaĝil temple, facilitated by the personal deities, is to be understood as a sign of the petitioner’s redemption.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "za"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
       "id": "url:4e5b3728c3cc041b",
       "title": "A Danubio ad Gothiam. La christianisation du nord-ouest de la mer Noire dans l’Antiquité tardive",
       "authors": [],
@@ -58,6 +174,39 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "url:e7896dc75ed0f7e5",
+      "title": "左勇：关于殷金文中所见日名十天干的数量统计",
+      "authors": [
+        "qiuzhang"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/27843.html",
+      "doi": "",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09T22:34:19.217Z",
+      "summary": "关于殷金文中所见日名十天干的数量统计 （安徽大学 左勇） 关于商代日名的研究，一项非常重要的工作是金文所见日名...",
+      "tags": [
+        "殷商史",
+        "安徽大学 左勇",
+        "日名十天干",
+        "殷金文"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
     },
     {
       "id": "url:3d0abc0f807e3c97",
