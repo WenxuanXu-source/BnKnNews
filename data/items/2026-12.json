@@ -1,8 +1,36 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-09T22:34:19.217Z",
-  "count": 31,
+  "updated": "2026-12-10T22:43:11.828Z",
+  "count": 44,
   "items": [
+    {
+      "id": "url:1fdf11f510e4f882",
+      "title": "Marcus Aurelius. How to be stoic: an ancient guide to keeping calm",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.13",
+      "doi": "",
+      "published": "2026-12-13",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:8cd072edeea3674a",
       "title": "Griechische Athleten. Eine Sozialgeschichte",
@@ -148,6 +176,36 @@
       "score": 49
     },
     {
+      "id": "doi:10.1515/janeh-2026-0007",
+      "title": "Bīt-Sangibūti/u and the Map of Western Kermanshah in the Neo-Assyrian Period",
+      "authors": [
+        "Iraj Rezaei"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern History",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/janeh-2026-0007",
+      "doi": "10.1515/janeh-2026-0007",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract The Central Zagros region – particularly the area corresponding to the present-day province of Kermanshah – lay at the center of Assyrian military and strategic interest during their eastward campaigns between the ninth and seventh centuries BCE, during the Neo-Assyrian period. Among the numerous ancient toponyms of this region mentioned in Assyrian inscriptions, the precise location of many remains uncertain. The 2021 excavations at the site of Quwakh Tapeh in the Kuzaran Plain, which yielded significant new evidence of an Assyrian presence in western Iran – including fragments of a stele of Sargon II – have provided an opportunity for a more precise localization of regional toponyms. This study reassesses the identity and location of southern Bīt-Sangibūti/u as attested in the inscriptions of the eighth-century BCE Assyrian kings Tiglath-Pileser III and Sargon II. To this…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janeh"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "url:4e5b3728c3cc041b",
       "title": "A Danubio ad Gothiam. La christianisation du nord-ouest de la mer Noire dans l’Antiquité tardive",
       "authors": [],
@@ -174,6 +232,37 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.26686/whnv-0rpc",
+      "title": "Speaking for the Enemy: Exhortation and Anti-imperialist Rhetoric in the Battle Speeches of Greco-Roman Historiography",
+      "authors": [
+        "Aidan Economu"
+      ],
+      "type": "thesis",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Open Access Victoria University of Wellington | Te Herenga Waka (Figshare)",
+      "publisher": "Figshare (United Kingdom)",
+      "url": "https://doi.org/10.26686/whnv-0rpc",
+      "doi": "10.26686/whnv-0rpc",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "There is a perplexing convention in Roman historiography whereby foreign enemy leaders are made to deliver speeches that forcefully condemn Rome and its empire. Two such speeches are those attributed respectively to the Gallic elder Critognatus in Iulius Caesar’s De Bello Gallico and the Caledonian chieftain Calgacus in Cornelius Tacitus’ Agricola. The present thesis aims to situate these speeches within the wider Greco-Roman literary tradition of historiographical speechwriting and to analyse them in terms of the aforementioned convention. The thesis first argues that both speeches draw on a longstanding tradition of exhortative argumentation that began with Homer’s Iliad and was developed further in the historical texts authored by Herodotus and Thucydides. The thesis then contends that while Caesar and Tacitus were undeniably invested in the Roman imperial project, they were…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "url:e7896dc75ed0f7e5",
@@ -591,6 +680,278 @@
       "score": 49
     },
     {
+      "id": "doi:10.1515/aofo-2026-3011",
+      "title": "Angry and Happy Livers: A Quantitative Approach to kabattu in a Neo-Assyrian Corpus",
+      "authors": [
+        "Ellie Bennett"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3011",
+      "doi": "10.1515/aofo-2026-3011",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract Recent years have seen a growing interest in the embodiment of emotions in ancient Near Eastern material. This article explores the emotions associated with the kabattu (‘liver’) in the Neo-Assyrian period through word co-occurrences, word co-occurrence networks, distributions of words according to text genre and time the text was written, as well as close reading of Akkadian texts. The results identify three emotions kabattu was used to express: royal anger in the face of betrayal; royal happiness at the defeat of rebels; and the happiness of those who benefitted from the restoration of temples or palaces. In addition, I highlight that the usage of kabattu to express emotions was most seen in the royal inscriptions, and there was a shift in the emotions kabattu was used to express over time.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3017",
+      "title": "Bird Extispicy and Everyday Life: New Evidence from Bakr Awa",
+      "authors": [
+        "Wiebke Meinhold"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3017",
+      "doi": "10.1515/aofo-2026-3017",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract Bird extispicy has been treated in several contributions in recent years. There are two reasons to turn to this topic again: new texts from Bakr Awa in Northern Iraq and the question whether birds were used as cheap alternative to sheep to predict the future in everyday life. This question is examined using the apodoses of bird extispicy omens. The new texts add omen fragments concerning the external body parts and inner organs of a bird as well as hitherto unknown šumma iṣṣūru omens which are similar to the omen collection šumma immeru . Moreover, one of the clay tablets from Bakr Awa contains new sacrificial prayers for bird extispicy.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3010",
+      "title": "Countering Omens of Daily Life: The Apotropaic Rituals of the Terrestrial Omen Series Šumma ālu",
+      "authors": [
+        "Kaira Boddy"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3010",
+      "doi": "10.1515/aofo-2026-3010",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract Certain chapters of the terrestrial omen series Šumma ālu include rituals to counter the negative outcomes of the omens listed (so-called Namburbi rituals), usually in the form of a generally applicable ritual at the end of the manuscript. A few recently edited chapters instead contain individual apotropaic rituals, written directly after the relevant omens. I propose a subdivision of this latter group of rituals: While some appear to require the participation of a specialist practitioner (the āšipu ), other rituals, because of their simple nature, might have been known and performed by ordinary people themselves.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3018",
+      "title": "Divination in Daily Life in Ancient Mesopotamia",
+      "authors": [
+        "Mary Frazer",
+        "Aino Hätinen",
+        "Saki Kikuchi"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3018",
+      "doi": "10.1515/aofo-2026-3018",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract This article introduces the topic of divination in daily life in ancient Mesopotamia, contextualizing the focused studies that follow. After briefly tracing the origins and uses of the concept of “daily life” in modern European social history, we problematize the tendency in Ancient Near Eastern Studies to associate the concept solely with the lived experience of non-elites. Elites, too, had daily lives, and studying divination as an “everyday” practice at royal courts can help connect learned divination treatises with lived experience. We then turn to the more conventional application of the term, sketching the arguments for positing divinatory practices among non-elite strata of Mesopotamian society, the challenges involved in identifying such practices, and the approaches to these challenges offered in the five subsequent contributions.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3014",
+      "title": "Fortune-Telling Revisited",
+      "authors": [
+        "Aino Hätinen"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3014",
+      "doi": "10.1515/aofo-2026-3014",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract This article revisits the so-called ‘fortune-telling’ text (STT 73//) which is a collection of techniques for obtaining oracles, mainly about commonplace anxieties concerning health and success, by inducing dreams, shooting stars, and movements of an ox. The manuscripts of the text, its content, and its connections to oneiromancy, astrology and terrestrial omens are briefly discussed. Four new fragments from the Babylon Collection of the British Museum are published, showing that the techniques described in STT 73//, which plausibly reflect divinatory practices in daily life, are more widely represented in the cuneiform textual record than previously thought.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3015",
+      "title": "In Heaven at Evening II: Who Will Tell His Mother? (VS 2, 37)",
+      "authors": [
+        "Niek Veldhuis"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3015",
+      "doi": "10.1515/aofo-2026-3015",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract This article presents an edition of the Old Babylonian Emesal song to Inana VAT 1434 = VS 2, 37, with parallels. The tablet comes from Sippar, is written in syllabic Sumerian and has not been edited in recent scholarship. The parallel PRAK D 61 (from Kish) elucidates some of its unorthographic writings. The text has a small area of overlap with the song “In Heaven at Evening,” recently edited by Paul Delnero and Uri Gabbay.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3013",
+      "title": "Secrets of the Liver and Secrets of Men: Extispicy for Sîn-muballiṭ of Maškan-šāpir",
+      "authors": [
+        "Zsombor J. Földi"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3013",
+      "doi": "10.1515/aofo-2026-3013",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract The following communication presents an edition of BM 29968, an unaddressed Old Babylonian letter with an embedded report on a threefold extispicy query concerning repairs to the entrance of Maškan-šāpir, and situates the tablet in its historical context. The text sheds new light on extispicy and decision-making by the royal administration in the Kingdom of Larsa; on Sîn-muballiṭ, the viceroy of Maškan-šāpir and alleged brother of Rīm-Sîn I, whose kinship with the king is here reconsidered on the basis of his seal inscription; and on his contacts with the so-called Central Redistributive Household in Nippur, through which the diviner Awāt-Šamaš can be identified as an Overseer of Diviners. On prosopographic grounds, the tablet is dated to the second half of Rīm-Sîn I’s reign, a period overshadowed by the rival powers of Babylon and Elam.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3016",
+      "title": "What Does Lamaštu Make Her Victims Drink?",
+      "authors": [
+        "Eli Tadmor"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3016",
+      "doi": "10.1515/aofo-2026-3016",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract In the incantation series Lamaštu , Lamaštu makes her victims drink two kinds of water. In the series’ Old Babylonian and Old Assyrian forerunners, she makes them drink mê pišri , lit. “water of dissolution.” In a forerunner from Ugarit and the Standard Babylonian version, she makes them drink mê pušqi , lit. “water of constraint.” This paper investigates what these phrases may have meant. By drawing on a constellation of Akkadian phrases likewise utilizing mû and the root pšr , as well as semantically equivalent Hebrew and Aramaic expressions in Talmudic literature, it argues that mê pišri referred to standing water grown dangerously contaminated. By drawing on the Akkadian attestations of mê pušqi as well as a semantically identical Biblical Hebrew term, it proposes three interpretations of what the phrase conveyed: that it referred to distress-causing water; that it denoted…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3012",
+      "title": "When You Wish Upon a (Shooting) Star: A Neo-Babylonian Tablet of Astrological Oracle Rituals at Yale",
+      "authors": [
+        "Jon Beltz"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3012",
+      "doi": "10.1515/aofo-2026-3012",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract The so-called fortune-telling texts (STT 73 and its parallels) are an understudied part of the ancient Mesopotamian cuneiform ritual text tradition. In particular, YBC 9863, first published by Hallo and Zbikowska in 1999, is not well-understood. This article gives an updated edition of YBC 9863, including a fragment joined to it after Hallo and Zbikowska’s edition. It also discusses the “simplified Sumerian” of the tablet’s incantations. It concludes with several comparisons to other cuneiform texts that seem to serve a similar social function as the fortune-telling texts and possible comparisons further afield with the Greek Magical Papyri.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1017/jch.2026.10174",
       "title": "Ch’ing: A Chinese Book of Love from Early Times to the Modern Age. Edited by John Minford. London: Reaktion Books, 2026. 416 pp. $27.50 (cloth).",
       "authors": [
@@ -616,6 +977,34 @@
       ],
       "sourceIds": [
         "jch"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-frontmatter2",
+      "title": "Frontmatter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-frontmatter2",
+      "doi": "10.1515/aofo-2026-frontmatter2",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
       ],
       "weight": 2,
       "score": 45

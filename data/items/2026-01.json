@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
-  "updated": "2026-12-03T23:05:25.252Z",
-  "count": 135,
+  "updated": "2026-12-10T22:43:11.828Z",
+  "count": 136,
   "items": [
     {
       "id": "doi:10.1017/9781009273831.005",
@@ -1996,6 +1996,37 @@
       ],
       "sourceIds": [
         "hal-classics"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.3406/etchi.2026.1775",
+      "title": "Les refrains enfantins dans les textes historiques de la Chine ancienne et médiévale",
+      "authors": [
+        "Béatrice L’Haridon"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études chinoises",
+      "publisher": "Association française d'études chinoises",
+      "url": "https://doi.org/10.3406/etchi.2026.1775",
+      "doi": "10.3406/etchi.2026.1775",
+      "published": "2026-01-01",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Chinese historiography is notorious for giving significant prominence to the words spoken not only by major historical figures, but also by more unexpected characters, such as children. These children are supposed to hum songs—referred to here as ditties to distinguish them from more formal musical practices—which are then recorded, in certain significant cases, primarily for their predictive value, but also for their political criticism. After analyzing the specificity of children’s ditties as a discourse woven into the fabric of history, this article seeks to demonstrate the extent to which the rise of the Five Agents theory may have led to a growing interest in this type of poetic expression as a portent—both an omen and a symptom of political troubles. Such a politico-cosmological approach has not, however, stifled the narrative value of these ditties, which continue to appear…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-fr-early-china"
       ],
       "weight": 2,
       "score": 47
