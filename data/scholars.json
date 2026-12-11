@@ -861,6 +861,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-ca0845296ed7",
+      "name": "Erynn Kim",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-ebbcf443fe051fa9",
+          "title": "RESTORING A HOMERIC QUOTATION TO THE POETICS VIA THE ARABIC ARISTOTLE",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
