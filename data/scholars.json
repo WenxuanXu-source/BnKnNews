@@ -1001,6 +1001,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-a831fcc6ef0f",
+      "name": "Jon Beltz",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-4125204fe8633a17",
+          "title": "When You Wish Upon a (Shooting) Star: A Neo-Babylonian Tablet of Astrological Oracle Rituals at Yale",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
