@@ -841,6 +841,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-634b6777d6be",
+      "name": "Matteo Moretti",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-9e9ef1afea050617",
+          "title": "SHORT CONSIDERATIONS ON LENGTHENED NAMES: ARISTOTLE, POETICS 21, 1458A3–4",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
