@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "updated": "2026-12-10T22:43:11.828Z",
+  "updated": "2026-12-11T01:30:19.367Z",
   "count": 65,
   "items": [
     {
@@ -277,7 +277,9 @@
         "hal-assyriology"
       ],
       "weight": 2,
-      "score": 37
+      "score": 37,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:30:19.367Z"
     },
     {
       "id": "url:32503ea8babe5728",
