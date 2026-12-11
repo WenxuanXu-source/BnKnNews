@@ -1229,6 +1229,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-e0e208951c90",
+      "name": "Jaume Llop-Raduà",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-4806fbb9e7a2b385",
+          "title": "Displaced People During the Middle Assyrian Period (ca. 1500–1000 BC)",
+          "year": "2026",
+          "type": "article",
+          "venue": "Journal of Ancient Near Eastern History",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
