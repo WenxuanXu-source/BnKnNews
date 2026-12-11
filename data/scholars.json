@@ -881,6 +881,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-3851d2ec4284",
+      "name": "Tobias Hirsch",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-4da1f46b7c51431b",
+          "title": "PUTTING THE PLATONIC LETTERS IN ORDER: A PEN PAL BREAK-UP AND THE LEGACY OF DION",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
