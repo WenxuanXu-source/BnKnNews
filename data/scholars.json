@@ -921,6 +921,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-d819d3114d71",
+      "name": "Ethan Coulson-Haggins",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-a65ee2f1bcc7ce6b",
+          "title": "HERODOTUS ON THE GREEKS IN DATIS’ ARMY AT MARATHON",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
