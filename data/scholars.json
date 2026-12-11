@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "scholars": [
     {
       "id": "sch-539e1353b6a7",
@@ -739,6 +739,86 @@
           "type": "article",
           "venue": "Journal of Near Eastern Studies",
           "addedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "sch-45d8dcb5e7de",
+      "name": "Louise Rayne",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-3b06ed5b2431293e",
+          "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+          "year": "2026",
+          "type": "article",
+          "venue": "Iraq",
+          "addedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "sch-8c021f2d19c9",
+      "name": "Michelle de Gruchy",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-3b06ed5b2431293e",
+          "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+          "year": "2026",
+          "type": "article",
+          "venue": "Iraq",
+          "addedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "sch-09552d9b39d2",
+      "name": "Jaafar Jotheri",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-3b06ed5b2431293e",
+          "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+          "year": "2026",
+          "type": "article",
+          "venue": "Iraq",
+          "addedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "sch-27fa4af88370",
+      "name": "Raheem Abdan",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-3b06ed5b2431293e",
+          "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+          "year": "2026",
+          "type": "article",
+          "venue": "Iraq",
+          "addedAt": "2026-12-11"
         }
       ]
     }
