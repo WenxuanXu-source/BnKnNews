@@ -1209,6 +1209,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-38562213cf05",
+      "name": "Françoise Lauwaert",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-3517cc9761fea6a2",
+          "title": "L’imposteur ou comment s’en débarrasser ?",
+          "year": "2026",
+          "type": "article",
+          "venue": "Le présent de la psychanalyse",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
