@@ -1061,6 +1061,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-8a18d5ae4ee8",
+      "name": "Niek Veldhuis",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-2436c49f8371c4c7",
+          "title": "In Heaven at Evening II: Who Will Tell His Mother? (VS 2, 37)",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
