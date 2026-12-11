@@ -901,6 +901,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-4bc96c8fbc74",
+      "name": "Leo A. Boonstra",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-1eebbbe083771fe6",
+          "title": "MATERIALITY AND HYLÊ IN LONGUS’ DAPHNIS AND CHLOE",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
