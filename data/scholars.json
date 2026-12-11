@@ -1149,6 +1149,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-5eddf8fc2c07",
+      "name": "Wiebke Meinhold",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-cbe7509e89e70408",
+          "title": "Bird Extispicy and Everyday Life: New Evidence from Bakr Awa",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
