@@ -1081,6 +1081,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-cc76887ef675",
+      "name": "Aino Hätinen",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-98e68748b328b832",
+          "title": "Fortune-Telling Revisited",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
