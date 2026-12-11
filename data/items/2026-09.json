@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "updated": "2026-12-11T01:38:11.295Z",
+  "updated": "2026-12-11T11:16:19.594Z",
   "count": 112,
   "items": [
     {
@@ -2614,7 +2614,9 @@
         "janeh"
       ],
       "weight": 2,
-      "score": 47
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-11T11:16:19.594Z"
     },
     {
       "id": "doi:10.1515/phil-2025-0044",
