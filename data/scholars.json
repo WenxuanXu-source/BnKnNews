@@ -961,6 +961,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-8c5d144cd96d",
+      "name": "Thomas J. Nelson",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-b6dfd7eb952c4e6c",
+          "title": "CORINNA AND THE SHIELD OF ATHENA",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
