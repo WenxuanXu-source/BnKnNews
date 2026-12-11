@@ -1169,6 +1169,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-44cbd4a7a0a7",
+      "name": "Ellie Bennett",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-374559c84e11176e",
+          "title": "Angry and Happy Livers: A Quantitative Approach to kabattu in a Neo-Assyrian Corpus",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
