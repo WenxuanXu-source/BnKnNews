@@ -981,6 +981,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-7f255ff54ef2",
+      "name": "Mathias Bellat",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-0700b15b466e72ac",
+          "title": "New insights from geosciences methodological approaches in archaeology",
+          "year": "2026",
+          "type": "thesis",
+          "venue": "HAL — assyriologie",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
