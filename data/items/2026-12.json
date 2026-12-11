@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-11T01:33:59.710Z",
+  "updated": "2026-12-11T01:35:52.551Z",
   "count": 44,
   "items": [
     {
@@ -737,7 +737,9 @@
         "aof"
       ],
       "weight": 2,
-      "score": 47
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:35:52.551Z"
     },
     {
       "id": "doi:10.1515/aofo-2026-3010",
