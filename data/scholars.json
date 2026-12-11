@@ -821,6 +821,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-1a696c1dfefd",
+      "name": "Arthur Harris",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-c5dcae2d5c933cab",
+          "title": "THE SPECTRUM OF HEALTH IN ANCIENT GREEK MEDICINE AND PHILOSOPHY",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
