@@ -1099,6 +1099,54 @@
           "type": "article",
           "venue": "Altorientalische Forschungen",
           "addedAt": "2026-12-11"
+        },
+        {
+          "id": "dg-e79e109c21a573f8",
+          "title": "Divination in Daily Life in Ancient Mesopotamia",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "sch-86ebe8463154",
+      "name": "Mary Frazer",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-e79e109c21a573f8",
+          "title": "Divination in Daily Life in Ancient Mesopotamia",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "sch-b602c1e3466b",
+      "name": "Saki Kikuchi",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-e79e109c21a573f8",
+          "title": "Divination in Daily Life in Ancient Mesopotamia",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
         }
       ]
     }
