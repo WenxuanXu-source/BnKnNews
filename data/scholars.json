@@ -941,6 +941,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-41762ade1510",
+      "name": "Joshua David McDermott",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-79868336bb98defd",
+          "title": "DISTURBING THE HEARTH: ARISTARCHUS’ HELIOCENTRIC UNIVERSE AS COURT PARRHÊSIA",
+          "year": "2026",
+          "type": "article",
+          "venue": "The Classical Quarterly",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
