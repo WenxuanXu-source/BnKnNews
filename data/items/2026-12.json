@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-11T01:36:05.795Z",
+  "updated": "2026-12-11T01:36:49.964Z",
   "count": 44,
   "items": [
     {
@@ -262,7 +262,9 @@
         "oa-classics-roman"
       ],
       "weight": 2,
-      "score": 37
+      "score": 37,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:36:49.964Z"
     },
     {
       "id": "url:e7896dc75ed0f7e5",
