@@ -1021,6 +1021,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-04d462e7cbe4",
+      "name": "Eli Tadmor",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-047c85b3132ce72a",
+          "title": "What Does Lamaštu Make Her Victims Drink?",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
