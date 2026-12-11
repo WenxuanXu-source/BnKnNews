@@ -1041,6 +1041,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-92c22f334d3a",
+      "name": "Zsombor J. Földi",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-e3a36146a67edba0",
+          "title": "Secrets of the Liver and Secrets of Men: Extispicy for Sîn-muballiṭ of Maškan-šāpir",
+          "year": "2026",
+          "type": "article",
+          "venue": "Altorientalische Forschungen",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
