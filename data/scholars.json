@@ -1189,6 +1189,26 @@
           "addedAt": "2026-12-11"
         }
       ]
+    },
+    {
+      "id": "sch-4f142c8d7566",
+      "name": "Aidan Economu",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "items": [
+        {
+          "id": "dg-89165db014cfe58e",
+          "title": "Speaking for the Enemy: Exhortation and Anti-imperialist Rhetoric in the Battle Speeches of Greco-Roman Historiography",
+          "year": "2026",
+          "type": "thesis",
+          "venue": "Open Access Victoria University of Wellington | Te Herenga Waka (Figshare)",
+          "addedAt": "2026-12-11"
+        }
+      ]
     }
   ]
 }
