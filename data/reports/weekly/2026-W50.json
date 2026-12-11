@@ -6,18 +6,102 @@
     "start": "2026-12-07",
     "end": "2026-12-13"
   },
-  "generated": "2026-12-07T05:23:24.654Z",
-  "count": 0,
+  "generated": "2026-12-11T22:34:33.199Z",
+  "count": 1,
   "counts": {
-    "byField": {},
-    "byLanguage": {},
-    "byType": {}
+    "byField": {
+      "classics": 1
+    },
+    "byLanguage": {
+      "en": 1
+    },
+    "byType": {
+      "thesis": 1
+    }
   },
   "lead": {
-    "en": "No new items were recorded this week. The scan runs every day and will fill the next digest automatically.",
-    "zh": "本週暫無新動態。系統每日自動掃描，下一期將自動補齊。"
+    "en": "The scan recorded 1 new item this week: 1 in Classics — 1 sources in 1 language.",
+    "zh": "本週共收錄 1 條新動態：希臘羅馬古典學 1 條，涵蓋 1 個來源、1 種語言。"
   },
   "summary": null,
-  "highlights": [],
-  "sections": []
+  "highlights": [
+    {
+      "id": "doi:10.26686/whnv-0rpc",
+      "title": "Speaking for the Enemy: Exhortation and Anti-imperialist Rhetoric in the Battle Speeches of Greco-Roman Historiography",
+      "authors": [
+        "Aidan Economu"
+      ],
+      "type": "thesis",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Open Access Victoria University of Wellington | Te Herenga Waka (Figshare)",
+      "publisher": "Figshare (United Kingdom)",
+      "url": "https://doi.org/10.26686/whnv-0rpc",
+      "doi": "10.26686/whnv-0rpc",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "There is a perplexing convention in Roman historiography whereby foreign enemy leaders are made to deliver speeches that forcefully condemn Rome and its empire. Two such speeches are those attributed respectively to the Gallic elder Critognatus in Iulius Caesar’s De Bello Gallico and the Caledonian chieftain Calgacus in Cornelius Tacitus’ Agricola. The present thesis aims to situate these speeches within the wider Greco-Roman literary tradition of historiographical speechwriting and to analyse them in terms of the aforementioned convention. The thesis first argues that both speeches draw on a longstanding tradition of exhortative argumentation that began with Homer’s Iliad and was developed further in the historical texts authored by Herodotus and Thucydides. The thesis then contends that while Caesar and Tacitus were undeniably invested in the Roman imperial project, they were…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-classics-roman"
+      ],
+      "weight": 2,
+      "score": 37,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:36:49.964Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.26686/whnv-0rpc",
+          "title": "Speaking for the Enemy: Exhortation and Anti-imperialist Rhetoric in the Battle Speeches of Greco-Roman Historiography",
+          "authors": [
+            "Aidan Economu"
+          ],
+          "type": "thesis",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Open Access Victoria University of Wellington | Te Herenga Waka (Figshare)",
+          "publisher": "Figshare (United Kingdom)",
+          "url": "https://doi.org/10.26686/whnv-0rpc",
+          "doi": "10.26686/whnv-0rpc",
+          "published": "2026-12-09",
+          "firstSeen": "2026-12-10T22:43:11.828Z",
+          "summary": "There is a perplexing convention in Roman historiography whereby foreign enemy leaders are made to deliver speeches that forcefully condemn Rome and its empire. Two such speeches are those attributed respectively to the Gallic elder Critognatus in Iulius Caesar’s De Bello Gallico and the Caledonian chieftain Calgacus in Cornelius Tacitus’ Agricola. The present thesis aims to situate these speeches within the wider Greco-Roman literary tradition of historiographical speechwriting and to analyse them in terms of the aforementioned convention. The thesis first argues that both speeches draw on a longstanding tradition of exhortative argumentation that began with Homer’s Iliad and was developed further in the historical texts authored by Herodotus and Thucydides. The thesis then contends that while Caesar and Tacitus were undeniably invested in the Roman imperial project, they were…",
+          "tags": [
+            "openalex",
+            "dissertation"
+          ],
+          "sourceIds": [
+            "oa-classics-roman"
+          ],
+          "weight": 2,
+          "score": 37,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:36:49.964Z"
+        }
+      ]
+    }
+  ]
 }

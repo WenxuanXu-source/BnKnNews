@@ -1,8 +1,92 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-11T01:36:49.964Z",
-  "count": 44,
+  "updated": "2026-12-11T22:34:33.199Z",
+  "count": 48,
   "items": [
+    {
+      "id": "url:33475de48c4a8250",
+      "title": "The pseudo-Clementine tradition: the hermeneutics of late-ancient Sophistic Christianity",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.16",
+      "doi": "",
+      "published": "2026-12-16",
+      "firstSeen": "2026-12-11T22:34:33.199Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:a3d90bc3d197a10c",
+      "title": "Spott und Lachen bei Homer und im Iambos: Studien zu ihren sozialen und literarischen Funktionen",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.15",
+      "doi": "",
+      "published": "2026-12-15",
+      "firstSeen": "2026-12-11T22:34:33.199Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:3f75582098a57cce",
+      "title": "Officium a rationibus: the office and officials responsible for the imperial treasury",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.14",
+      "doi": "",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-11T22:34:33.199Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:1fdf11f510e4f882",
       "title": "Marcus Aurelius. How to be stoic: an ancient guide to keeping calm",
@@ -86,6 +170,36 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1515/janeh-2026-0006",
+      "title": "Prices “On that Day” ( u 4 -ba )",
+      "authors": [
+        "Felix Michael Rauchhaus"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern History",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/janeh-2026-0006",
+      "doi": "10.1515/janeh-2026-0006",
+      "published": "2026-12-11",
+      "firstSeen": "2026-12-11T22:34:33.199Z",
+      "summary": "Abstract This study examines the contexts of a specific set of barley-to-silver value equations, which it understands as prices. (Pre-)Sargonic scribes from various cities who wrote private notes and legal documents specified that these values were fixed at a specific moment ( u 4 -ba ). Three points derived from this set of prices indicate that market forces – supply and demand – set prices and significantly influenced the economy in the latter half of the third millennium BCE. First, value fluctuations between the two most central commodity monies – silver and barley – existed. Second, expectations of such fluctuations, which are key market forces, are also attested. Third, corresponding payments were predominantly made in the cheaper money, suggesting its greater availability. The arguments from a redistributive economy standpoint that prices were tariffs and that market forces…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janeh"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "url:3a5fce2a09a0910a",

@@ -1,0 +1,107 @@
+{
+  "id": "2026-07",
+  "type": "monthly",
+  "period": "2026-07",
+  "range": {
+    "start": "2026-07-01",
+    "end": "2026-07-31"
+  },
+  "generated": "2026-12-11T22:34:33.199Z",
+  "count": 1,
+  "counts": {
+    "byField": {
+      "assyriology": 1
+    },
+    "byLanguage": {
+      "en": 1
+    },
+    "byType": {
+      "thesis": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 1 new item this month: 1 in Assyriology — 1 sources in 1 language.",
+    "zh": "本月共收錄 1 條新動態：亞述學 1 條，涵蓋 1 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.15496/publikation-125916",
+      "title": "New insights from geosciences methodological approaches in archaeology",
+      "authors": [
+        "Mathias Bellat"
+      ],
+      "type": "thesis",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://hal.science/tel-05888866v1",
+      "doi": "10.15496/publikation-125916",
+      "published": "2026-07-23",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Archaeology is at the crossroads of social, anthropological, and natural sciences approaches. Interdisciplinary methods and research have gained momentum for the past three decades. Although not recent, the application of modern quantitative large scale methods derived from environmental and geosciences in archaeology, often lacks adequate theoretical grounding and is primarily used as a supplementary analytical tool. Misuses and unadapted methods may produce unreliable results, while complex anthropogenic processes can stay hidden without dedicated approaches. This dissertation, therefore, seeks two main objectives: to provide a critical overview of new methods in archaeology and to assess the relevance of methodological approaches from other disciplines for addressing archaeological questions. Particular attention is given to environment-human interactions, with a focus on soil…",
+      "tags": [
+        "hal",
+        "THESE"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 37,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:30:19.367Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.15496/publikation-125916",
+          "title": "New insights from geosciences methodological approaches in archaeology",
+          "authors": [
+            "Mathias Bellat"
+          ],
+          "type": "thesis",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "HAL — assyriologie",
+          "publisher": "",
+          "url": "https://hal.science/tel-05888866v1",
+          "doi": "10.15496/publikation-125916",
+          "published": "2026-07-23",
+          "firstSeen": "2026-12-10T22:43:11.828Z",
+          "summary": "Archaeology is at the crossroads of social, anthropological, and natural sciences approaches. Interdisciplinary methods and research have gained momentum for the past three decades. Although not recent, the application of modern quantitative large scale methods derived from environmental and geosciences in archaeology, often lacks adequate theoretical grounding and is primarily used as a supplementary analytical tool. Misuses and unadapted methods may produce unreliable results, while complex anthropogenic processes can stay hidden without dedicated approaches. This dissertation, therefore, seeks two main objectives: to provide a critical overview of new methods in archaeology and to assess the relevance of methodological approaches from other disciplines for addressing archaeological questions. Particular attention is given to environment-human interactions, with a focus on soil…",
+          "tags": [
+            "hal",
+            "THESE"
+          ],
+          "sourceIds": [
+            "hal-assyriology"
+          ],
+          "weight": 2,
+          "score": 37,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:30:19.367Z"
+        }
+      ]
+    }
+  ]
+}

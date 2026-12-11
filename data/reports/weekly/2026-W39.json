@@ -1,0 +1,584 @@
+{
+  "id": "2026-W39",
+  "type": "weekly",
+  "period": "2026-W39",
+  "range": {
+    "start": "2026-09-21",
+    "end": "2026-09-27"
+  },
+  "generated": "2026-12-11T22:34:33.199Z",
+  "count": 10,
+  "counts": {
+    "byField": {
+      "early-china": 1,
+      "classics": 8,
+      "assyriology": 1
+    },
+    "byLanguage": {
+      "fr": 1,
+      "en": 9
+    },
+    "byType": {
+      "article": 10
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 10 new items this week: 1 in Early China, 8 in Classics, 1 in Assyriology — 3 sources in 2 languages.",
+    "zh": "本週共收錄 10 條新動態：早期中國研究 1 條、希臘羅馬古典學 8 條、亞述學 1 條，涵蓋 3 個來源、2 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.3917/lpp.262.0075",
+      "title": "L’imposteur ou comment s’en débarrasser ?",
+      "authors": [
+        "Françoise Lauwaert"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Le présent de la psychanalyse",
+      "publisher": "",
+      "url": "https://doi.org/10.3917/lpp.262.0075",
+      "doi": "10.3917/lpp.262.0075",
+      "published": "2026-09-22",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "La question de l’imposture du souverain a reçu des traitements différents en Russie impériale, attachée à la transmission héréditaire du pouvoir, et en Chine ancienne où, par la fiction du Mandat céleste et la réglementation de l’adoption, était introduit du jeu dans la transmission de l’héritage des pères « céleste » et humain. Cette thèse est illustrée par le récit des troubles liés au règne du tsar Boris Godounov et par des exemples tirés de la littérature rituelle chinoise.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-fr-early-china"
+      ],
+      "weight": 2,
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:38:11.295Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101591",
+      "title": "CORINNA AND THE SHIELD OF ATHENA",
+      "authors": [
+        "Thomas J. Nelson"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101591",
+      "doi": "10.1017/s0009838826101591",
+      "published": "2026-09-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article analyses an underappreciated testimonium for Corinna’s literary corpus to reconsider how female poetic production fits within the wider poetic tradition of archaic and classical Greece: namely, Antipater of Thessalonica’s report that Corinna ‘sang of the impetuous shield of Athena’ ( Anth. Pal . 9.26.5–6 = 667 PMG ). After locating Corinna in a fourth-century context, the article proceeds in three stages: first, it focusses on Antipater’s epigram and argues that Antipater is responding to the distinctive poetry of the different female authors he lists (including Sappho’s hair-centric poetics); this strengthens the likelihood that the ‘shield of Athena’ was indeed the subject of one of Corinna’s poems. Second, it considers the possible nature of a poem that treated ‘Athena’s shield’, exploring how Corinna’s poem might have foregrounded Athena and Medusa as…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:29:03.843Z"
+    },
+    {
+      "id": "doi:10.1017/irq.2025.10037",
+      "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+      "authors": [
+        "Louise Rayne",
+        "Michelle de Gruchy",
+        "Jaafar Jotheri",
+        "Raheem Abdan"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2025.10037",
+      "doi": "10.1017/irq.2025.10037",
+      "published": "2026-09-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "This paper presents the results of an interdisciplinary study of water management around the site of Eridu in southern Iraq, using remote sensing, field survey and scientific dating to investigate the chronology of irrigation technologies. Our area of interest (AOI) encompasses several crevasse splays and canals fanning out from the relict Euphrates close to Eridu. On satellite imagery, some channels appear to overlay others, representing a sequence of irrigation over time. These were mapped using high resolution satellite imagery including VISION-1 and imagery available via Google Earth. Fieldwork was then conducted in 2020, and samples were recovered from canals and the relict course of the Euphrates for AMS (Accelerator Mass Spectrometry) dating. The results span from the fifth to the second millennium B.C., and therefore are consistent with the occupation of Eridu, showing that the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:19:12.698Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101566",
+      "title": "DISTURBING THE HEARTH: ARISTARCHUS’ HELIOCENTRIC UNIVERSE AS COURT PARRHÊSIA",
+      "authors": [
+        "Joshua David McDermott"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101566",
+      "doi": "10.1017/s0009838826101566",
+      "published": "2026-09-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract Aristarchus of Samos’ heliocentric model of the universe has usually been treated by modern scholars as an astronomical controversy somehow removed from the ideological concerns of the Ptolemaic court in which it was produced. This traditional approach has not fully accounted for the contemporary reception of the astronomer’s work, which included accusations of disruption, and even impiety, by scholarly rivals. Consideration of Aristarchus’ astronomy as an expression of scientific parrhêsia (frank speech) for his royal patron may help account for the hostile response. This article identifies spatializing techniques of displacement and diminution within Aristarchus’ astronomy. It proposes that such ideologically disruptive effects function as powerful expressions of parrhêsia intended to place sobering limits on potentially excessive claims to universal kingship promoted in more…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:27:03.638Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101785",
+      "title": "HERODOTUS ON THE GREEKS IN DATIS’ ARMY AT MARATHON",
+      "authors": [
+        "Ethan Coulson-Haggins"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101785",
+      "doi": "10.1017/s0009838826101785",
+      "published": "2026-09-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This note reconsiders Herodotus’ account of the Battle of Marathon to explore the possibility of Greek involvement in the Persian army. It challenges the long-held scholarly view that attributes Greek victory to a supposed technical superiority in hoplite arms and armour.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:25:55.293Z"
+    },
+    {
+      "id": "doi:10.1017/s0009838826101633",
+      "title": "MATERIALITY AND HYLÊ IN LONGUS’ DAPHNIS AND CHLOE",
+      "authors": [
+        "Leo A. Boonstra"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101633",
+      "doi": "10.1017/s0009838826101633",
+      "published": "2026-09-21",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article reads the word ὕλη (‘woods’, ‘forest’) in the Greek novel Daphnis and Chloe as reflecting a philosophical tradition in which the word means ‘matter’. From Aristotle onwards, ὕλη gains the meaning of transformable matter, which admits fundamental changes of form. Through Aristotle, the concept also becomes gendered, and associated with the feminine. In the novel, the word shows up in significant moments which relate to transformations—either of the two protagonists, or of their mythical stand-ins in the inset tales of metamorphosis. The argument of this article is that the philosophical resonances of the forest as matter can be heard in these moments of redefinition and reshaping. The transformations associated with ὕλη primarily concern girls, and thus the social transition from girl to woman under the normative pressures of masculine society can be figured on the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:23:53.082Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.3917/lpp.262.0075",
+          "title": "L’imposteur ou comment s’en débarrasser ?",
+          "authors": [
+            "Françoise Lauwaert"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "fr",
+          "languages": [
+            "fr"
+          ],
+          "venue": "Le présent de la psychanalyse",
+          "publisher": "",
+          "url": "https://doi.org/10.3917/lpp.262.0075",
+          "doi": "10.3917/lpp.262.0075",
+          "published": "2026-09-22",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "La question de l’imposture du souverain a reçu des traitements différents en Russie impériale, attachée à la transmission héréditaire du pouvoir, et en Chine ancienne où, par la fiction du Mandat céleste et la réglementation de l’adoption, était introduit du jeu dans la transmission de l’héritage des pères « céleste » et humain. Cette thèse est illustrée par le récit des troubles liés au règne du tsar Boris Godounov et par des exemples tirés de la littérature rituelle chinoise.",
+          "tags": [
+            "openalex",
+            "article"
+          ],
+          "sourceIds": [
+            "oa-fr-early-china"
+          ],
+          "weight": 2,
+          "score": 47,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:38:11.295Z"
+        }
+      ]
+    },
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 8,
+      "items": [
+        {
+          "id": "doi:10.1017/s0009838826101591",
+          "title": "CORINNA AND THE SHIELD OF ATHENA",
+          "authors": [
+            "Thomas J. Nelson"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101591",
+          "doi": "10.1017/s0009838826101591",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article analyses an underappreciated testimonium for Corinna’s literary corpus to reconsider how female poetic production fits within the wider poetic tradition of archaic and classical Greece: namely, Antipater of Thessalonica’s report that Corinna ‘sang of the impetuous shield of Athena’ ( Anth. Pal . 9.26.5–6 = 667 PMG ). After locating Corinna in a fourth-century context, the article proceeds in three stages: first, it focusses on Antipater’s epigram and argues that Antipater is responding to the distinctive poetry of the different female authors he lists (including Sappho’s hair-centric poetics); this strengthens the likelihood that the ‘shield of Athena’ was indeed the subject of one of Corinna’s poems. Second, it considers the possible nature of a poem that treated ‘Athena’s shield’, exploring how Corinna’s poem might have foregrounded Athena and Medusa as…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:29:03.843Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101566",
+          "title": "DISTURBING THE HEARTH: ARISTARCHUS’ HELIOCENTRIC UNIVERSE AS COURT PARRHÊSIA",
+          "authors": [
+            "Joshua David McDermott"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101566",
+          "doi": "10.1017/s0009838826101566",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract Aristarchus of Samos’ heliocentric model of the universe has usually been treated by modern scholars as an astronomical controversy somehow removed from the ideological concerns of the Ptolemaic court in which it was produced. This traditional approach has not fully accounted for the contemporary reception of the astronomer’s work, which included accusations of disruption, and even impiety, by scholarly rivals. Consideration of Aristarchus’ astronomy as an expression of scientific parrhêsia (frank speech) for his royal patron may help account for the hostile response. This article identifies spatializing techniques of displacement and diminution within Aristarchus’ astronomy. It proposes that such ideologically disruptive effects function as powerful expressions of parrhêsia intended to place sobering limits on potentially excessive claims to universal kingship promoted in more…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:27:03.638Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101785",
+          "title": "HERODOTUS ON THE GREEKS IN DATIS’ ARMY AT MARATHON",
+          "authors": [
+            "Ethan Coulson-Haggins"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101785",
+          "doi": "10.1017/s0009838826101785",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This note reconsiders Herodotus’ account of the Battle of Marathon to explore the possibility of Greek involvement in the Persian army. It challenges the long-held scholarly view that attributes Greek victory to a supposed technical superiority in hoplite arms and armour.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:25:55.293Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101633",
+          "title": "MATERIALITY AND HYLÊ IN LONGUS’ DAPHNIS AND CHLOE",
+          "authors": [
+            "Leo A. Boonstra"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101633",
+          "doi": "10.1017/s0009838826101633",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article reads the word ὕλη (‘woods’, ‘forest’) in the Greek novel Daphnis and Chloe as reflecting a philosophical tradition in which the word means ‘matter’. From Aristotle onwards, ὕλη gains the meaning of transformable matter, which admits fundamental changes of form. Through Aristotle, the concept also becomes gendered, and associated with the feminine. In the novel, the word shows up in significant moments which relate to transformations—either of the two protagonists, or of their mythical stand-ins in the inset tales of metamorphosis. The argument of this article is that the philosophical resonances of the forest as matter can be heard in these moments of redefinition and reshaping. The transformations associated with ὕλη primarily concern girls, and thus the social transition from girl to woman under the normative pressures of masculine society can be figured on the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:23:53.082Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101608",
+          "title": "PUTTING THE PLATONIC LETTERS IN ORDER: A PEN PAL BREAK-UP AND THE LEGACY OF DION",
+          "authors": [
+            "Tobias Hirsch"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101608",
+          "doi": "10.1017/s0009838826101608",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract The article re-evaluates the order of the thirteen Platonic Letters. It argues that the earliest sequence is not that of the Byzantine manuscripts but the addressee-based order proposed by Thrasyllus in the first century a.d. and transmitted by Diogenes Laertius. Interpreting the letters according to the Thrasyllan order resolves several interpretative difficulties encountered in recent scholarship. This arrangement adds narrative plausibility to the story of a deteriorating pen friendship between Plato and Dionysius. At the same time, it reveals a ring composition in which Dion emerges as the central figure, linking the first and last letters. Through this design, the collection’s overarching ethical message is reinforced—an exhortation to apply Dion’s philosophical model to both private and political life—while the reader is given a clear point of identification. In sum, the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:22:47.089Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101773",
+          "title": "RESTORING A HOMERIC QUOTATION TO THE POETICS VIA THE ARABIC ARISTOTLE",
+          "authors": [
+            "Erynn Kim"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101773",
+          "doi": "10.1017/s0009838826101773",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article aims to elucidate the oblique insight that the Arabic translation can offer on Aristotle. In the case of Poetics 1461a29–30, the Arabic evidence supports a variant rightly disregarded as corrupt by modern editors. The Arabic rendering of the erroneous variant, however, simultaneously misquotes the Homeric verse and syntactically acknowledges its status as a direct quotation, a status neglected by modern critical editions of the Poetics. Surveying the Aristotelian evidence in light of the Arabic translation reveals the need for an analytical approach to Aristotle that fully takes into account the testimonies of the witnesses even when—or rather, especially when—they disagree.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:22:20.078Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101694",
+          "title": "SHORT CONSIDERATIONS ON LENGTHENED NAMES: ARISTOTLE, POETICS 21, 1458A3–4",
+          "authors": [
+            "Matteo Moretti"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101694",
+          "doi": "10.1017/s0009838826101694",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines the two examples of ‘lengthened name’ ( ἐπεκτεταμένον ὄνομα ) given by Aristotle in chapter 21 of the Poetics. It argues that the generally printed text is unsatisfactory because it does not serve the purpose of Aristotle’s examples well. In the case of the first example, the article suggests that a branch of the manuscript tradition other than the one privileged by most editors should be followed, while in the case of the second, a conjecture is offered. An appendix is devoted to highlighting a detail of William of Moerbeke’s translation of the first example.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:21:48.907Z"
+        },
+        {
+          "id": "doi:10.1017/s0009838826101463",
+          "title": "THE SPECTRUM OF HEALTH IN ANCIENT GREEK MEDICINE AND PHILOSOPHY",
+          "authors": [
+            "Arthur Harris"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "The Classical Quarterly",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/s0009838826101463",
+          "doi": "10.1017/s0009838826101463",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article examines a fundamental problem in ancient Greek medical thought, namely, how to conceptualize the variety of human health conditions. Beginning in the Classical period, the notion that health gradually shades into illness stood in tension both with the assumption that these categories are dichotomous and with the definition of health as an exact proportion. After examining how these matters were framed by Aristotle, this article explores two later attempts at solving the tensions. It is shown that Galen of Pergamon used the resources of Peripatetic philosophy to reconcile two of these conflicting intuitions while following certain Herophileans in rejecting the idea that health and illness are dichotomous. This article also offers an interpretation of the largely overlooked position of Asclepiades of Bithynia, that health does not admit of degrees. It is argued that…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-quarterly"
+          ],
+          "weight": 3,
+          "score": 49,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:19:51.070Z"
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1017/irq.2025.10037",
+          "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+          "authors": [
+            "Louise Rayne",
+            "Michelle de Gruchy",
+            "Jaafar Jotheri",
+            "Raheem Abdan"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Iraq",
+          "publisher": "Cambridge University Press (CUP)",
+          "url": "https://doi.org/10.1017/irq.2025.10037",
+          "doi": "10.1017/irq.2025.10037",
+          "published": "2026-09-21",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "This paper presents the results of an interdisciplinary study of water management around the site of Eridu in southern Iraq, using remote sensing, field survey and scientific dating to investigate the chronology of irrigation technologies. Our area of interest (AOI) encompasses several crevasse splays and canals fanning out from the relict Euphrates close to Eridu. On satellite imagery, some channels appear to overlay others, representing a sequence of irrigation over time. These were mapped using high resolution satellite imagery including VISION-1 and imagery available via Google Earth. Fieldwork was then conducted in 2020, and samples were recovered from canals and the relict course of the Euphrates for AMS (Accelerator Mass Spectrometry) dating. The results span from the fifth to the second millennium B.C., and therefore are consistent with the occupation of Eridu, showing that the…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "iraq"
+          ],
+          "weight": 2,
+          "score": 47,
+          "visible": true,
+          "reviewedAt": "2026-12-11T01:19:12.698Z"
+        }
+      ]
+    }
+  ]
+}
