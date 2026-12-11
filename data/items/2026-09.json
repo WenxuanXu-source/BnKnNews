@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "updated": "2026-12-11T01:29:03.843Z",
+  "updated": "2026-12-11T01:38:11.295Z",
   "count": 112,
   "items": [
     {
@@ -1209,7 +1209,9 @@
         "oa-fr-early-china"
       ],
       "weight": 2,
-      "score": 47
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:38:11.295Z"
     },
     {
       "id": "doi:10.1017/s0009840x26103394",
