@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-11T22:34:33.199Z",
-  "count": 48,
+  "updated": "2026-12-12T22:34:24.584Z",
+  "count": 50,
   "items": [
     {
       "id": "url:33475de48c4a8250",
@@ -142,6 +142,68 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "url:9a8a6dff5e111d07",
+      "title": "甲骨拼綴第180-183則【姚鎔燁】",
+      "authors": [
+        "鎔燁 姚"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30454.html",
+      "doi": "",
+      "published": "2026-12-12",
+      "firstSeen": "2026-12-12T22:34:24.584Z",
+      "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第180則 ...",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
+    },
+    {
+      "id": "url:6c45d77745f8f7e3",
+      "title": "甲骨試綴第109則【秦楓】",
+      "authors": [
+        "muztach"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30471.html",
+      "doi": "",
+      "published": "2026-12-12",
+      "firstSeen": "2026-12-12T22:34:24.584Z",
+      "summary": "甲骨試綴第109則 秦楓 政治大學中文系博士生 第109則 A： 上博17647.345(合集03821部分、...",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
     },
     {
       "id": "url:8e78d2f2d8df8af9",
