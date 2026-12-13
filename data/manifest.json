@@ -1,14 +1,27 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-12T22:34:24.584Z",
+  "updated": "2026-12-13T22:32:14.689Z",
   "lastRun": {
-    "date": "2026-12-12T22:34:24.584Z",
-    "added": 2,
-    "total": 995,
-    "sourcesOk": 50,
-    "sourcesFailed": 0,
-    "errors": []
+    "date": "2026-12-13T22:32:14.689Z",
+    "added": 4,
+    "total": 999,
+    "sourcesOk": 47,
+    "sourcesFailed": 3,
+    "errors": [
+      {
+        "source": "hal-early-china",
+        "message": "fetch failed"
+      },
+      {
+        "source": "hal-classics",
+        "message": "fetch failed"
+      },
+      {
+        "source": "hal-assyriology",
+        "message": "fetch failed"
+      }
+    ]
   },
   "stats": {
     "total": 43,
@@ -37,7 +50,7 @@
     {
       "month": "2026-12",
       "count": 11,
-      "updated": "2026-12-12T22:34:24.584Z",
+      "updated": "2026-12-13T22:32:14.689Z",
       "path": "data/items/2026-12.json"
     },
     {

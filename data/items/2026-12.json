@@ -1,8 +1,92 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-12T22:34:24.584Z",
-  "count": 50,
+  "updated": "2026-12-13T22:32:14.689Z",
+  "count": 54,
   "items": [
+    {
+      "id": "url:e2b9ebfd207b36b1",
+      "title": "Die religiöse Verwandlung der Welt: die Anfänge “moderner” Religion in der Spätantike",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.19",
+      "doi": "",
+      "published": "2026-12-19",
+      "firstSeen": "2026-12-13T22:32:14.689Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:b6baf9cbe576bbf8",
+      "title": "Proyectando la diversidad familiar desde la Antigüedad. Entre la vulnerabilidad y el empoderamiento",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.18",
+      "doi": "",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-13T22:32:14.689Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:1a68e95971799984",
+      "title": "Epic of the earth: Reading Homer’s Iliad in the fight for a dying world",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.17",
+      "doi": "",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-13T22:32:14.689Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:33475de48c4a8250",
       "title": "The pseudo-Clementine tradition: the hermeneutics of late-ancient Sophistic Christianity",
@@ -114,6 +198,34 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "url:a74793dfb46c2ccd",
+      "title": "“方寸萬象——第二届中國古代璽印研究國際學術研討會”召開",
+      "authors": [],
+      "type": "cfp",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "復旦出土文獻中心 — 學術會議",
+      "publisher": "",
+      "url": "https://www.fdgwz.org.cn/Web/Show/15481",
+      "doi": "",
+      "published": "2026-12-13",
+      "firstSeen": "2026-12-13T22:32:14.689Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "fdgwz-conferences"
+      ],
+      "weight": 1,
+      "score": 27
     },
     {
       "id": "url:8cd072edeea3674a",
