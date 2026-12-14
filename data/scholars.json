@@ -1289,6 +1289,26 @@
           "addedAt": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "sch-3709b4516164",
+      "name": "Aeneas Kapouranis",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-4f51e6dbf78275cf",
+          "title": "Relief in Greek, Roman, and Late Antique Art",
+          "year": "2026",
+          "type": "article",
+          "venue": "American Journal of Archaeology",
+          "addedAt": "2026-12-14"
+        }
+      ]
     }
   ]
 }
