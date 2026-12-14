@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "updated": "2026-12-14T07:23:53.006Z",
+  "updated": "2026-12-14T07:25:04.569Z",
   "count": 65,
   "items": [
     {
@@ -1371,7 +1371,9 @@
         "classical-philology"
       ],
       "weight": 2,
-      "score": 45
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:25:04.569Z"
     },
     {
       "id": "doi:10.1086/742857",
