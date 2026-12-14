@@ -1269,6 +1269,26 @@
           "addedAt": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "sch-6ff8f974c815",
+      "name": "John Henry",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-6cbbd08260d9eb84",
+          "title": "Socrates ΑΘΕΟΣ: On Aeschines Socraticus Fragment 8 Dittmar (= SSR vi -A 50)",
+          "year": "2026",
+          "type": "article",
+          "venue": "Classical Philology",
+          "addedAt": "2026-12-14"
+        }
+      ]
     }
   ]
 }
