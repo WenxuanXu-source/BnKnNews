@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "scholars": [
     {
       "id": "sch-539e1353b6a7",
@@ -1247,6 +1247,26 @@
           "type": "article",
           "venue": "Journal of Ancient Near Eastern History",
           "addedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "sch-80d0b2d3151a",
+      "name": "Florent Girandier",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-38e16c42357a0320",
+          "title": "La philosophie est-elle coupable de publicité mensongère ? Sénèque et les paradoxes stoïciens",
+          "year": "2026",
+          "type": "article",
+          "venue": "Mnemosyne",
+          "addedAt": "2026-12-14"
         }
       ]
     }
