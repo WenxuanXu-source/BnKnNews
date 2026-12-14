@@ -1329,6 +1329,26 @@
           "addedAt": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "sch-b96894ff87a0",
+      "name": "Ryan Boehm",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-a9f85cad4ac342d4",
+          "title": "Myth and History in Ancient Persia: The Achaemenids in the Iranian Tradition",
+          "year": "2026",
+          "type": "article",
+          "venue": "Classical Philology",
+          "addedAt": "2026-12-14"
+        }
+      ]
     }
   ]
 }
