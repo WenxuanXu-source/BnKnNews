@@ -1489,6 +1489,26 @@
           "addedAt": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "sch-b116ac5f7f64",
+      "name": "K. A. Rask",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-93e1f14198269be9",
+          "title": "Decolonization, Romanization, and the Archaeology of Religion: Italian Umbria and the North African Maghreb",
+          "year": "2026",
+          "type": "article",
+          "venue": "Classical Philology",
+          "addedAt": "2026-12-14"
+        }
+      ]
     }
   ]
 }
