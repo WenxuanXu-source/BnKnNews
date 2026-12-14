@@ -6,25 +6,59 @@
     "start": "2026-07-01",
     "end": "2026-07-31"
   },
-  "generated": "2026-12-11T22:34:33.199Z",
-  "count": 1,
+  "generated": "2026-12-14T22:41:51.216Z",
+  "count": 9,
   "counts": {
     "byField": {
-      "assyriology": 1
+      "assyriology": 1,
+      "classics": 8
     },
     "byLanguage": {
-      "en": 1
+      "en": 9
     },
     "byType": {
-      "thesis": 1
+      "thesis": 1,
+      "article": 8
     }
   },
   "lead": {
-    "en": "The scan recorded 1 new item this month: 1 in Assyriology — 1 sources in 1 language.",
-    "zh": "本月共收錄 1 條新動態：亞述學 1 條，涵蓋 1 個來源、1 種語言。"
+    "en": "The scan recorded 9 new items this month: 8 in Classics, 1 in Assyriology — 4 sources in 1 language.",
+    "zh": "本月共收錄 9 條新動態：希臘羅馬古典學 8 條、亞述學 1 條，涵蓋 4 個來源、1 種語言。"
   },
   "summary": null,
   "highlights": [
+    {
+      "id": "doi:10.1163/1568525x-bja10384",
+      "title": "La philosophie est-elle coupable de publicité mensongère ? Sénèque et les paradoxes stoïciens",
+      "authors": [
+        "Florent Girandier"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10384",
+      "doi": "10.1163/1568525x-bja10384",
+      "published": "2026-07-08",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article studies the theme of false advertising in Seneca’s philosophy. It first explores how and why Seneca used this theme in polemics against the Epicureans. The article then argues that he redirected against his opponents a criticism frequently leveled at the Stoics themselves, particularly regarding their use of paradoxes about the ideal sage, but that Seneca’s employment of Stoic paradoxes risked replicating the very issues he exposed in Epicurean discourse. Finally, the article investigates how Seneca addressed the accusation of false advertising, contending that he develops a distinctive approach to his use of the Stoic paradoxes, which he considers both non-deceptive and valuable for moral progress.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:17:09.827Z"
+    },
     {
       "id": "doi:10.15496/publikation-125916",
       "title": "New insights from geosciences methodological approaches in archaeology",
@@ -57,9 +91,413 @@
       "score": 37,
       "visible": true,
       "reviewedAt": "2026-12-11T01:30:19.367Z"
+    },
+    {
+      "id": "doi:10.1086/741470",
+      "title": "Decolonization, Romanization, and the Archaeology of Religion: Italian Umbria and the North African Maghreb",
+      "authors": [
+        "K. A. Rask"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Philology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741470",
+      "doi": "10.1086/741470",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-philology"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:25:04.569Z"
+    },
+    {
+      "id": "doi:10.1086/741337",
+      "title": "Iron and the Iron Age: The Introduction of Iron in Europe and Western Asia",
+      "authors": [
+        "Marek Verčík",
+        "Jana Mokrišová"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741337",
+      "doi": "10.1086/741337",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:23:53.006Z"
+    },
+    {
+      "id": "doi:10.1086/740847",
+      "title": "Modeling Ritual Communication: Sound and Sight in the Principia of the Roman Legionary Fortress at Novae",
+      "authors": [
+        "Kamil Kopij",
+        "Tomasz Dziurdzik",
+        "Adam Pilch",
+        "Monika Drab",
+        "Szymon Popławski"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/740847",
+      "doi": "10.1086/740847",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:22:07.975Z"
+    },
+    {
+      "id": "doi:10.1086/741468",
+      "title": "Myth and History in Ancient Persia: The Achaemenids in the Iranian Tradition",
+      "authors": [
+        "Ryan Boehm"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Philology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741468",
+      "doi": "10.1086/741468",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-philology"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:20:01.459Z"
     }
   ],
   "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 8,
+      "items": [
+        {
+          "id": "doi:10.1163/1568525x-bja10384",
+          "title": "La philosophie est-elle coupable de publicité mensongère ? Sénèque et les paradoxes stoïciens",
+          "authors": [
+            "Florent Girandier"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10384",
+          "doi": "10.1163/1568525x-bja10384",
+          "published": "2026-07-08",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article studies the theme of false advertising in Seneca’s philosophy. It first explores how and why Seneca used this theme in polemics against the Epicureans. The article then argues that he redirected against his opponents a criticism frequently leveled at the Stoics themselves, particularly regarding their use of paradoxes about the ideal sage, but that Seneca’s employment of Stoic paradoxes risked replicating the very issues he exposed in Epicurean discourse. Finally, the article investigates how Seneca addressed the accusation of false advertising, contending that he develops a distinctive approach to his use of the Stoic paradoxes, which he considers both non-deceptive and valuable for moral progress.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:17:09.827Z"
+        },
+        {
+          "id": "doi:10.1086/741470",
+          "title": "Decolonization, Romanization, and the Archaeology of Religion: Italian Umbria and the North African Maghreb",
+          "authors": [
+            "K. A. Rask"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741470",
+          "doi": "10.1086/741470",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:25:04.569Z"
+        },
+        {
+          "id": "doi:10.1086/741337",
+          "title": "Iron and the Iron Age: The Introduction of Iron in Europe and Western Asia",
+          "authors": [
+            "Marek Verčík",
+            "Jana Mokrišová"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741337",
+          "doi": "10.1086/741337",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:23:53.006Z"
+        },
+        {
+          "id": "doi:10.1086/740847",
+          "title": "Modeling Ritual Communication: Sound and Sight in the Principia of the Roman Legionary Fortress at Novae",
+          "authors": [
+            "Kamil Kopij",
+            "Tomasz Dziurdzik",
+            "Adam Pilch",
+            "Monika Drab",
+            "Szymon Popławski"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740847",
+          "doi": "10.1086/740847",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:22:07.975Z"
+        },
+        {
+          "id": "doi:10.1086/741468",
+          "title": "Myth and History in Ancient Persia: The Achaemenids in the Iranian Tradition",
+          "authors": [
+            "Ryan Boehm"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741468",
+          "doi": "10.1086/741468",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:20:01.459Z"
+        },
+        {
+          "id": "doi:10.1086/741449",
+          "title": "On “Natural” (ΦΥΣΙΚΟΝ) in the Nicomachean Ethics",
+          "authors": [
+            "Allison Murphy"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741449",
+          "doi": "10.1086/741449",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:19:49.854Z"
+        },
+        {
+          "id": "doi:10.1086/742186",
+          "title": "Relief in Greek, Roman, and Late Antique Art",
+          "authors": [
+            "Aeneas Kapouranis"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742186",
+          "doi": "10.1086/742186",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:19:08.762Z"
+        },
+        {
+          "id": "doi:10.1086/741399",
+          "title": "Socrates ΑΘΕΟΣ: On Aeschines Socraticus Fragment 8 Dittmar (= SSR vi -A 50)",
+          "authors": [
+            "John Henry"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741399",
+          "doi": "10.1086/741399",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:18:48.316Z"
+        }
+      ]
+    },
     {
       "field": "assyriology",
       "title": {

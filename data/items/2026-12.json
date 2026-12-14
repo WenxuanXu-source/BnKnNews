@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-13T22:32:14.689Z",
-  "count": 54,
+  "updated": "2026-12-14T22:41:51.216Z",
+  "count": 57,
   "items": [
     {
       "id": "url:e2b9ebfd207b36b1",
@@ -170,6 +170,98 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103783",
+      "title": "TWO NEW PERSPECTIVES ON ECONOMICS AND LAW IN ANTIQUITY - Peter Candy, Ancient Maritime Loan Contracts. Pp. xviii + 238. Ann Arbor: University of Michigan Press, 2025. Cased, US$75. ISBN: 978-0-472-13355-0. - Merav Haklai, Money in Imperial Rome. Legal Diversity and Systemic Complexity. Pp. xiv + 376. Oxford: Oxford University Press, 2025. Cased, £119. ISBN: 978-0-19-891200-2.",
+      "authors": [
+        "Thomas A.J. McGinn"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103783",
+      "doi": "10.1017/s0009840x26103783",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14T22:41:51.216Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s000983882610189x",
+      "title": "MAPPING THE END OF THE WEST ROMAN EMPIRE: CHALLENGES, POTENTIALS AND FUTURE DIRECTIONS",
+      "authors": [
+        "Mads Ortving Lindholmer",
+        "Adrastos Omissi"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s000983882610189x",
+      "doi": "10.1017/s000983882610189x",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14T22:41:51.216Z",
+      "summary": "Abstract This article explores the problems and potential of using maps in classical scholarship. The article surveys the use of maps of the Roman Empire, mainly the later Empire, and shows that scholars generally do not comment explicitly on the maps included within their books and articles, neither on their design nor on their content. Rather, they are implicitly presented as straightforward reflections of an ancient reality. This is problematic since scholarship in cartography in recent decades has underlined the fundamentally subjective nature of map-making. Against this background, the article explores the fundamentally subjective nature of mapping the Roman Empire and how the various cartographic elements often tie into the wider interpretations of the author. Overall, the aim is for this article to constitute a call to action for our discipline for a more sophisticated and…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/s0009838826101992",
+      "title": "METRODORUS OF CHIUS IN CICERO, LVCVLLVS 73: AN EXERCISE IN TEXTUAL SCEPTICISM",
+      "authors": [
+        "Fabio Guidetti",
+        "Adalberto Magnavacca"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826101992",
+      "doi": "10.1017/s0009838826101992",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-14T22:41:51.216Z",
+      "summary": "Abstract This article examines the passage mentioning the philosopher Metrodorus of Chius in Cic. Luc. 73 from a philological and philosophical point of view. Based on grammatical considerations and the comparison with parallel passages, a new emendation is proposed, providing for the first time a coherent and translatable text. The implications of this new text are then analysed in relation to other doxographical passages, re-evaluating the role of Cicero’s testimony in the tradition of Metrodorus.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
     },
     {
       "id": "url:1fdf11f510e4f882",

@@ -1,0 +1,23 @@
+{
+  "id": "2026-W51",
+  "type": "weekly",
+  "period": "2026-W51",
+  "range": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "generated": "2026-12-14T22:41:51.216Z",
+  "count": 0,
+  "counts": {
+    "byField": {},
+    "byLanguage": {},
+    "byType": {}
+  },
+  "lead": {
+    "en": "No new items were recorded this week. The scan runs every day and will fill the next digest automatically.",
+    "zh": "本週暫無新動態。系統每日自動掃描，下一期將自動補齊。"
+  },
+  "summary": null,
+  "highlights": [],
+  "sections": []
+}

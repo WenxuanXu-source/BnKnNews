@@ -1,0 +1,105 @@
+{
+  "id": "2026-W28",
+  "type": "weekly",
+  "period": "2026-W28",
+  "range": {
+    "start": "2026-07-06",
+    "end": "2026-07-12"
+  },
+  "generated": "2026-12-14T22:41:51.216Z",
+  "count": 1,
+  "counts": {
+    "byField": {
+      "classics": 1
+    },
+    "byLanguage": {
+      "en": 1
+    },
+    "byType": {
+      "article": 1
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 1 new item this week: 1 in Classics — 1 sources in 1 language.",
+    "zh": "本週共收錄 1 條新動態：希臘羅馬古典學 1 條，涵蓋 1 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1163/1568525x-bja10384",
+      "title": "La philosophie est-elle coupable de publicité mensongère ? Sénèque et les paradoxes stoïciens",
+      "authors": [
+        "Florent Girandier"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10384",
+      "doi": "10.1163/1568525x-bja10384",
+      "published": "2026-07-08",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "Abstract This article studies the theme of false advertising in Seneca’s philosophy. It first explores how and why Seneca used this theme in polemics against the Epicureans. The article then argues that he redirected against his opponents a criticism frequently leveled at the Stoics themselves, particularly regarding their use of paradoxes about the ideal sage, but that Seneca’s employment of Stoic paradoxes risked replicating the very issues he exposed in Epicurean discourse. Finally, the article investigates how Seneca addressed the accusation of false advertising, contending that he develops a distinctive approach to his use of the Stoic paradoxes, which he considers both non-deceptive and valuable for moral progress.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:17:09.827Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1163/1568525x-bja10384",
+          "title": "La philosophie est-elle coupable de publicité mensongère ? Sénèque et les paradoxes stoïciens",
+          "authors": [
+            "Florent Girandier"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Mnemosyne",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1163/1568525x-bja10384",
+          "doi": "10.1163/1568525x-bja10384",
+          "published": "2026-07-08",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "Abstract This article studies the theme of false advertising in Seneca’s philosophy. It first explores how and why Seneca used this theme in polemics against the Epicureans. The article then argues that he redirected against his opponents a criticism frequently leveled at the Stoics themselves, particularly regarding their use of paradoxes about the ideal sage, but that Seneca’s employment of Stoic paradoxes risked replicating the very issues he exposed in Epicurean discourse. Finally, the article investigates how Seneca addressed the accusation of false advertising, contending that he develops a distinctive approach to his use of the Stoic paradoxes, which he considers both non-deceptive and valuable for moral progress.",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "mnemosyne"
+          ],
+          "weight": 2,
+          "score": 47,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:17:09.827Z"
+        }
+      ]
+    }
+  ]
+}

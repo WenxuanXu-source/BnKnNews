@@ -1,0 +1,467 @@
+{
+  "id": "2026-W27",
+  "type": "weekly",
+  "period": "2026-W27",
+  "range": {
+    "start": "2026-06-29",
+    "end": "2026-07-05"
+  },
+  "generated": "2026-12-14T22:41:51.216Z",
+  "count": 7,
+  "counts": {
+    "byField": {
+      "classics": 7
+    },
+    "byLanguage": {
+      "en": 7
+    },
+    "byType": {
+      "article": 7
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 7 new items this week: 7 in Classics — 2 sources in 1 language.",
+    "zh": "本週共收錄 7 條新動態：希臘羅馬古典學 7 條，涵蓋 2 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1086/741470",
+      "title": "Decolonization, Romanization, and the Archaeology of Religion: Italian Umbria and the North African Maghreb",
+      "authors": [
+        "K. A. Rask"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Philology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741470",
+      "doi": "10.1086/741470",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-philology"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:25:04.569Z"
+    },
+    {
+      "id": "doi:10.1086/741337",
+      "title": "Iron and the Iron Age: The Introduction of Iron in Europe and Western Asia",
+      "authors": [
+        "Marek Verčík",
+        "Jana Mokrišová"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741337",
+      "doi": "10.1086/741337",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:23:53.006Z"
+    },
+    {
+      "id": "doi:10.1086/740847",
+      "title": "Modeling Ritual Communication: Sound and Sight in the Principia of the Roman Legionary Fortress at Novae",
+      "authors": [
+        "Kamil Kopij",
+        "Tomasz Dziurdzik",
+        "Adam Pilch",
+        "Monika Drab",
+        "Szymon Popławski"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/740847",
+      "doi": "10.1086/740847",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:22:07.975Z"
+    },
+    {
+      "id": "doi:10.1086/741468",
+      "title": "Myth and History in Ancient Persia: The Achaemenids in the Iranian Tradition",
+      "authors": [
+        "Ryan Boehm"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Philology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741468",
+      "doi": "10.1086/741468",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-philology"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:20:01.459Z"
+    },
+    {
+      "id": "doi:10.1086/741449",
+      "title": "On “Natural” (ΦΥΣΙΚΟΝ) in the Nicomachean Ethics",
+      "authors": [
+        "Allison Murphy"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Classical Philology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741449",
+      "doi": "10.1086/741449",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-philology"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:19:49.854Z"
+    },
+    {
+      "id": "doi:10.1086/742186",
+      "title": "Relief in Greek, Roman, and Late Antique Art",
+      "authors": [
+        "Aeneas Kapouranis"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/742186",
+      "doi": "10.1086/742186",
+      "published": "2026-07-01",
+      "firstSeen": "2026-11-30T17:41:44.270Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-14T07:19:08.762Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "classics",
+      "title": {
+        "en": "Greek & Roman Classics",
+        "zh": "希臘羅馬古典學"
+      },
+      "count": 7,
+      "items": [
+        {
+          "id": "doi:10.1086/741470",
+          "title": "Decolonization, Romanization, and the Archaeology of Religion: Italian Umbria and the North African Maghreb",
+          "authors": [
+            "K. A. Rask"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741470",
+          "doi": "10.1086/741470",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:25:04.569Z"
+        },
+        {
+          "id": "doi:10.1086/741337",
+          "title": "Iron and the Iron Age: The Introduction of Iron in Europe and Western Asia",
+          "authors": [
+            "Marek Verčík",
+            "Jana Mokrišová"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741337",
+          "doi": "10.1086/741337",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:23:53.006Z"
+        },
+        {
+          "id": "doi:10.1086/740847",
+          "title": "Modeling Ritual Communication: Sound and Sight in the Principia of the Roman Legionary Fortress at Novae",
+          "authors": [
+            "Kamil Kopij",
+            "Tomasz Dziurdzik",
+            "Adam Pilch",
+            "Monika Drab",
+            "Szymon Popławski"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/740847",
+          "doi": "10.1086/740847",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:22:07.975Z"
+        },
+        {
+          "id": "doi:10.1086/741468",
+          "title": "Myth and History in Ancient Persia: The Achaemenids in the Iranian Tradition",
+          "authors": [
+            "Ryan Boehm"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741468",
+          "doi": "10.1086/741468",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:20:01.459Z"
+        },
+        {
+          "id": "doi:10.1086/741449",
+          "title": "On “Natural” (ΦΥΣΙΚΟΝ) in the Nicomachean Ethics",
+          "authors": [
+            "Allison Murphy"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741449",
+          "doi": "10.1086/741449",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:19:49.854Z"
+        },
+        {
+          "id": "doi:10.1086/742186",
+          "title": "Relief in Greek, Roman, and Late Antique Art",
+          "authors": [
+            "Aeneas Kapouranis"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "American Journal of Archaeology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/742186",
+          "doi": "10.1086/742186",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "aja"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:19:08.762Z"
+        },
+        {
+          "id": "doi:10.1086/741399",
+          "title": "Socrates ΑΘΕΟΣ: On Aeschines Socraticus Fragment 8 Dittmar (= SSR vi -A 50)",
+          "authors": [
+            "John Henry"
+          ],
+          "type": "article",
+          "fields": [
+            "classics"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Classical Philology",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741399",
+          "doi": "10.1086/741399",
+          "published": "2026-07-01",
+          "firstSeen": "2026-11-30T17:41:44.270Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "classical-philology"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-14T07:18:48.316Z"
+        }
+      ]
+    }
+  ]
+}
