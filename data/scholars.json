@@ -1309,6 +1309,26 @@
           "addedAt": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "sch-7392959f5fd3",
+      "name": "Allison Murphy",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-b6ed2055d5f97464",
+          "title": "On “Natural” (ΦΥΣΙΚΟΝ) in the Nicomachean Ethics",
+          "year": "2026",
+          "type": "article",
+          "venue": "Classical Philology",
+          "addedAt": "2026-12-14"
+        }
+      ]
     }
   ]
 }
