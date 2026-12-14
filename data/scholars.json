@@ -1449,6 +1449,46 @@
           "addedAt": "2026-12-14"
         }
       ]
+    },
+    {
+      "id": "sch-a4e661089b09",
+      "name": "Marek Verčík",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-dd8266310082700c",
+          "title": "Iron and the Iron Age: The Introduction of Iron in Europe and Western Asia",
+          "year": "2026",
+          "type": "article",
+          "venue": "American Journal of Archaeology",
+          "addedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "sch-97775cc552c4",
+      "name": "Jana Mokrišová",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "items": [
+        {
+          "id": "dg-dd8266310082700c",
+          "title": "Iron and the Iron Age: The Introduction of Iron in Europe and Western Asia",
+          "year": "2026",
+          "type": "article",
+          "venue": "American Journal of Archaeology",
+          "addedAt": "2026-12-14"
+        }
+      ]
     }
   ]
 }
