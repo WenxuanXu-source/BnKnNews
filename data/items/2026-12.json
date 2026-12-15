@@ -1,8 +1,148 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-14T22:41:51.216Z",
-  "count": 57,
+  "updated": "2026-12-15T22:43:11.507Z",
+  "count": 64,
   "items": [
+    {
+      "id": "url:2b7cc8146ad6d29d",
+      "title": "Enquête sur un dialogue du corpus de Platon: Minos ou Sur la loi",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.24",
+      "doi": "",
+      "published": "2026-12-24",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:ef984d8d705cec96",
+      "title": "Stealing from the gods: temple robbery in the Roman imagination",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.23",
+      "doi": "",
+      "published": "2026-12-23",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:f954338a947c15f0",
+      "title": "Approaches to teaching Homer’s Odyssey",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.22",
+      "doi": "",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:c086f76be62e36be",
+      "title": "Writing herstory through ancient Greek letters: representations of women in fictional epistolography",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.21",
+      "doi": "",
+      "published": "2026-12-21",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:5bd0564b8adfc1e1",
+      "title": "Pergamon and Rome: culture, identity, and influence",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.20",
+      "doi": "",
+      "published": "2026-12-20",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:e2b9ebfd207b36b1",
       "title": "Die religiöse Verwandlung der Welt: die Anfänge “moderner” Religion in der Spätantike",
@@ -116,6 +256,38 @@
       "score": 56
     },
     {
+      "id": "doi:10.1515/janeh-2026-0004",
+      "title": "Collaboration and Co-Writing in Ancient Near Eastern and Biblical Studies",
+      "authors": [
+        "Ellie Bennett",
+        "Rick Bonnie",
+        "Joanna Töyräänvuori"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern History",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/janeh-2026-0004",
+      "doi": "10.1515/janeh-2026-0004",
+      "published": "2026-12-16",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "Abstract This article explores patterns of research collaboration and co-writing in ancient Near Eastern and biblical studies. We explore current trends regarding co-writing in three academic journals ( Journal of Near Eastern Studies , Journal of Biblical Literature , and Bulletin of the American Society of Overseas Research ), finding that in general co-writing is increasing. However, it is clear patterns are field-dependent, with patterns looking very different for biblical scholars than archaeologists. We supplement these findings with a survey of ancient Near Eastern scholars, where we asked for their thoughts regarding co-writing and research collaboration. We found most engaged in collaboration and co-writing, but there were mixed positive and negative views of the process. We end by presenting recommendations based on recent best practices tailored to the ancient Near Eastern…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janeh"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "url:a3d90bc3d197a10c",
       "title": "Spott und Lachen bei Homer und im Iambos: Studien zu ihren sozialen und literarischen Funktionen",
       "authors": [],
@@ -142,6 +314,36 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/irq.2026.10051",
+      "title": "Dr Muayyad Said Damerji",
+      "authors": [
+        "John Edward Curtis"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Iraq",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/irq.2026.10051",
+      "doi": "10.1017/irq.2026.10051",
+      "published": "2026-12-15",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "iraq"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "url:3f75582098a57cce",

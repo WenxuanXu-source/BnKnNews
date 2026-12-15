@@ -1,7 +1,7 @@
 {
   "month": "2027-01",
-  "updated": "2026-12-01T02:09:10.376Z",
-  "count": 1,
+  "updated": "2026-12-15T22:43:11.507Z",
+  "count": 9,
   "items": [
     {
       "id": "url:3a37f83a6beb6980",
@@ -33,6 +33,252 @@
       ],
       "weight": 2,
       "score": 46
+    },
+    {
+      "id": "doi:10.1086/744754",
+      "title": "A Letter from the Editors-in-Chief",
+      "authors": [
+        "Alexandra Pappas",
+        "Holly M. Sypniewski"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/744754",
+      "doi": "10.1086/744754",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/743596",
+      "title": "An Unknown Episode from Caesar’s Civil War: Pompey’s Successors at Pocico Huertas (Águilas, Spain)",
+      "authors": [
+        "Joel Bellviure",
+        "Alejandro Quevedo",
+        "Jesús García Sánchez",
+        "Domingo Puerto",
+        "Ricardo Muñoz Yesares",
+        "Juan de Dios Hernández García"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/743596",
+      "doi": "10.1086/743596",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/743489",
+      "title": "Continuity of Late Neolithic Memory in the Early Chalcolithic: Pottery Evidence from Kendale Hecala, Upper Tigris Region",
+      "authors": [
+        "Şakir Can"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/743489",
+      "doi": "10.1086/743489",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/744755",
+      "title": "Demystifying the Etruscans at the Legion of Honor in San Francisco",
+      "authors": [
+        "Aaron D. Brown"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/744755",
+      "doi": "10.1086/744755",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/745333",
+      "title": "Front Cover",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/745333",
+      "doi": "10.1086/745333",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/743653",
+      "title": "Pause and Resurgence: Interpreting the Banesh-Kaftari Hiatus in Southwestern Iran",
+      "authors": [
+        "Poorya Khadish"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/743653",
+      "doi": "10.1086/743653",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/743483",
+      "title": "Quantifying Volcanic Pozzolans in the Roman Temple of Nora (Sardinia): A Novel Approach to Volume Estimation and Inferences for Transport Logistics",
+      "authors": [
+        "Simone Dilaria",
+        "Arturo Zara",
+        "Jacopo Bonetto"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/743483",
+      "doi": "10.1086/743483",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1086/743589",
+      "title": "Textile Production and Exchange at Archaic Morgantina: New Evidence from Old Excavations",
+      "authors": [
+        "Kevin Ennis"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "American Journal of Archaeology",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/743589",
+      "doi": "10.1086/743589",
+      "published": "2027-01-01",
+      "firstSeen": "2026-12-15T22:43:11.507Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aja"
+      ],
+      "weight": 2,
+      "score": 45
     }
   ]
 }
