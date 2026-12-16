@@ -1549,6 +1549,46 @@
           "addedAt": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": "sch-9577ea864410",
+      "name": "Alexander Johannes Edmonds",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "items": [
+        {
+          "id": "dg-df7655fe32dcaf4e",
+          "title": "Three New Kings of Assyria",
+          "year": "2026",
+          "type": "article",
+          "venue": "Journal of Cuneiform Studies",
+          "addedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "sch-0c26ae059af7",
+      "name": "Eckart Frahm",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "items": [
+        {
+          "id": "dg-df7655fe32dcaf4e",
+          "title": "Three New Kings of Assyria",
+          "year": "2026",
+          "type": "article",
+          "venue": "Journal of Cuneiform Studies",
+          "addedAt": "2026-12-16"
+        }
+      ]
     }
   ]
 }
