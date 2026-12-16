@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "scholars": [
     {
       "id": "sch-539e1353b6a7",
@@ -1507,6 +1507,26 @@
           "type": "article",
           "venue": "Classical Philology",
           "addedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "sch-cdcbdd3b308b",
+      "name": "Raphaël Van Daele",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "items": [
+        {
+          "id": "dg-f0ec9e4fc00c5deb",
+          "title": "Dao , Taiji , and Shen in Han Kangbo’s Commentaries to the Book of Changes",
+          "year": "2026",
+          "type": "article",
+          "venue": "Monumenta Serica",
+          "addedAt": "2026-12-16"
         }
       ]
     }
