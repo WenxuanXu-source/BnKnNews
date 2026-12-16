@@ -1529,6 +1529,26 @@
           "addedAt": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": "sch-5f3762c599b7",
+      "name": "Thomas Zimmer",
+      "aliases": [],
+      "fields": [
+        "early-china"
+      ],
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "items": [
+        {
+          "id": "dg-01eaa3b2c5fa97ee",
+          "title": "Chinesische Ästhetik im 20. Jahrhundert: Das Schöne und die Frage nach der Identität",
+          "year": "2026",
+          "type": "article",
+          "venue": "Monumenta Serica",
+          "addedAt": "2026-12-16"
+        }
+      ]
     }
   ]
 }
