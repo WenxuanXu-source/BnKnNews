@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-08T22:23:19.693Z",
-  "count": 126,
+  "updated": "2026-12-16T22:02:08.671Z",
+  "count": 127,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -3147,6 +3147,36 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10436",
+      "title": "Apocolocyntosis and Hercules Furens",
+      "authors": [
+        "Iwona Słomak"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10436",
+      "doi": "10.1163/1568525x-bja10436",
+      "published": "2026-11-10",
+      "firstSeen": "2026-12-16T22:02:08.671Z",
+      "summary": "Abstract The aim of the article is to present the hypothesis that behind the creation of Seneca’s Apocolocyntosis and Hercules Furens lay a similar authorial motivation and the same external circumstances. Noting and examining the thematic similarities in both works—the subject of particular attention in this paper—makes it possible to argue that what we are dealing with here is the use of traditional plot elements and other means of expression which allow the author to avoid openly criticizing the emperor, while at the same time attempting to discredit a particular component of imperial ideology: the concept of deification, which is a reward for the princeps as benefactor and founder of a new Saturnian era.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.1086/744604",

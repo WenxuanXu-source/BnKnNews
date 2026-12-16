@@ -1,0 +1,246 @@
+{
+  "id": "2026-W23",
+  "type": "weekly",
+  "period": "2026-W23",
+  "range": {
+    "start": "2026-06-01",
+    "end": "2026-06-07"
+  },
+  "generated": "2026-12-16T22:02:08.671Z",
+  "count": 3,
+  "counts": {
+    "byField": {
+      "assyriology": 1,
+      "early-china": 2
+    },
+    "byLanguage": {
+      "en": 3
+    },
+    "byType": {
+      "article": 3
+    }
+  },
+  "lead": {
+    "en": "The scan recorded 3 new items this week: 2 in Early China, 1 in Assyriology — 2 sources in 1 language.",
+    "zh": "本週共收錄 3 條新動態：早期中國研究 2 條、亞述學 1 條，涵蓋 2 個來源、1 種語言。"
+  },
+  "summary": null,
+  "highlights": [
+    {
+      "id": "doi:10.1080/02549948.2026.2652804",
+      "title": "Chinesische Ästhetik im 20. Jahrhundert: Das Schöne und die Frage nach der Identität",
+      "authors": [
+        "Thomas Zimmer"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Monumenta Serica",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/02549948.2026.2652804",
+      "doi": "10.1080/02549948.2026.2652804",
+      "published": "2026-06-01",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "monumenta-serica"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-16T00:18:16.817Z"
+    },
+    {
+      "id": "doi:10.1086/741239",
+      "title": "Three New Kings of Assyria",
+      "authors": [
+        "Alexander Johannes Edmonds",
+        "Eckart Frahm"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Cuneiform Studies",
+      "publisher": "University of Chicago Press",
+      "url": "https://doi.org/10.1086/741239",
+      "doi": "10.1086/741239",
+      "published": "2026-06-01",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jcs"
+      ],
+      "weight": 3,
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-16T00:33:10.743Z"
+    },
+    {
+      "id": "doi:10.1080/02549948.2026.2652772",
+      "title": "Dao , Taiji , and Shen in Han Kangbo’s Commentaries to the Book of Changes",
+      "authors": [
+        "Raphaël Van Daele"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Monumenta Serica",
+      "publisher": "Informa UK Limited",
+      "url": "https://doi.org/10.1080/02549948.2026.2652772",
+      "doi": "10.1080/02549948.2026.2652772",
+      "published": "2026-06-01",
+      "firstSeen": "2026-11-30T17:52:18.431Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "monumenta-serica"
+      ],
+      "weight": 2,
+      "score": 45,
+      "visible": true,
+      "reviewedAt": "2026-12-16T00:18:05.596Z"
+    }
+  ],
+  "sections": [
+    {
+      "field": "early-china",
+      "title": {
+        "en": "Early China",
+        "zh": "早期中國研究"
+      },
+      "count": 2,
+      "items": [
+        {
+          "id": "doi:10.1080/02549948.2026.2652804",
+          "title": "Chinesische Ästhetik im 20. Jahrhundert: Das Schöne und die Frage nach der Identität",
+          "authors": [
+            "Thomas Zimmer"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Monumenta Serica",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/02549948.2026.2652804",
+          "doi": "10.1080/02549948.2026.2652804",
+          "published": "2026-06-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "monumenta-serica"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-16T00:18:16.817Z"
+        },
+        {
+          "id": "doi:10.1080/02549948.2026.2652772",
+          "title": "Dao , Taiji , and Shen in Han Kangbo’s Commentaries to the Book of Changes",
+          "authors": [
+            "Raphaël Van Daele"
+          ],
+          "type": "article",
+          "fields": [
+            "early-china"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Monumenta Serica",
+          "publisher": "Informa UK Limited",
+          "url": "https://doi.org/10.1080/02549948.2026.2652772",
+          "doi": "10.1080/02549948.2026.2652772",
+          "published": "2026-06-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "monumenta-serica"
+          ],
+          "weight": 2,
+          "score": 45,
+          "visible": true,
+          "reviewedAt": "2026-12-16T00:18:05.596Z"
+        }
+      ]
+    },
+    {
+      "field": "assyriology",
+      "title": {
+        "en": "Assyriology",
+        "zh": "亞述學"
+      },
+      "count": 1,
+      "items": [
+        {
+          "id": "doi:10.1086/741239",
+          "title": "Three New Kings of Assyria",
+          "authors": [
+            "Alexander Johannes Edmonds",
+            "Eckart Frahm"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Cuneiform Studies",
+          "publisher": "University of Chicago Press",
+          "url": "https://doi.org/10.1086/741239",
+          "doi": "10.1086/741239",
+          "published": "2026-06-01",
+          "firstSeen": "2026-11-30T17:52:18.431Z",
+          "summary": "",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "jcs"
+          ],
+          "weight": 3,
+          "score": 47,
+          "visible": true,
+          "reviewedAt": "2026-12-16T00:33:10.743Z"
+        }
+      ]
+    }
+  ]
+}

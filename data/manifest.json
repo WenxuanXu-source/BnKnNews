@@ -1,26 +1,26 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-15T22:43:11.507Z",
+  "updated": "2026-12-16T22:02:08.671Z",
   "lastRun": {
-    "date": "2026-12-15T22:43:11.507Z",
-    "added": 15,
-    "total": 1018,
+    "date": "2026-12-16T22:02:08.671Z",
+    "added": 4,
+    "total": 1022,
     "sourcesOk": 50,
     "sourcesFailed": 0,
     "errors": []
   },
   "stats": {
-    "total": 51,
+    "total": 54,
     "thisWeek": 0,
     "thisMonth": 11,
     "byField": {
-      "early-china": 9,
+      "early-china": 11,
       "classics": 29,
-      "assyriology": 13
+      "assyriology": 14
     },
     "byLanguage": {
-      "en": 42,
+      "en": 45,
       "fr": 1,
       "de": 8
     },
@@ -37,13 +37,13 @@
     {
       "month": "2026-12",
       "count": 11,
-      "updated": "2026-12-15T22:43:11.507Z",
+      "updated": "2026-12-16T22:02:08.671Z",
       "path": "data/items/2026-12.json"
     },
     {
       "month": "2026-11",
       "count": 3,
-      "updated": "2026-12-08T22:23:19.693Z",
+      "updated": "2026-12-16T22:02:08.671Z",
       "path": "data/items/2026-11.json"
     },
     {
@@ -72,7 +72,7 @@
     },
     {
       "month": "2026-06",
-      "count": 0,
+      "count": 3,
       "updated": "2026-11-30T17:52:18.431Z",
       "path": "data/items/2026-06.json"
     },
@@ -103,7 +103,7 @@
     {
       "month": "2026-01",
       "count": 0,
-      "updated": "2026-12-14T22:41:51.216Z",
+      "updated": "2026-12-16T22:02:08.671Z",
       "path": "data/items/2026-01.json"
     },
     {
@@ -285,6 +285,21 @@
         "path": "data/reports/weekly/2026-W27.json"
       },
       {
+        "id": "2026-W23",
+        "type": "weekly",
+        "count": 3,
+        "start": "2026-06-01",
+        "end": "2026-06-07",
+        "counts": {
+          "byField": {
+            "assyriology": 1,
+            "early-china": 2
+          }
+        },
+        "generated": "2026-12-16T22:02:08.671Z",
+        "path": "data/reports/weekly/2026-W23.json"
+      },
+      {
         "id": "2025-W27",
         "type": "weekly",
         "count": 3,
@@ -390,6 +405,21 @@
         },
         "generated": "2026-12-14T22:41:51.216Z",
         "path": "data/reports/monthly/2026-07.json"
+      },
+      {
+        "id": "2026-06",
+        "type": "monthly",
+        "count": 3,
+        "start": "2026-06-01",
+        "end": "2026-06-30",
+        "counts": {
+          "byField": {
+            "assyriology": 1,
+            "early-china": 2
+          }
+        },
+        "generated": "2026-12-16T22:02:08.671Z",
+        "path": "data/reports/monthly/2026-06.json"
       },
       {
         "id": "2025-07",

@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
-  "updated": "2026-12-14T22:41:51.216Z",
-  "count": 137,
+  "updated": "2026-12-16T22:02:08.671Z",
+  "count": 138,
   "items": [
     {
       "id": "doi:10.1017/9781009273831.005",
@@ -3664,6 +3664,34 @@
       ],
       "sourceIds": [
         "hermes"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1553/wst139_rezs31",
+      "title": "Rezensionen (Teil 2)",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Wiener Studien",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/wst139_rezs31",
+      "doi": "10.1553/wst139_rezs31",
+      "published": "2026-01-01",
+      "firstSeen": "2026-12-16T22:02:08.671Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "wiener-studien"
       ],
       "weight": 2,
       "score": 45

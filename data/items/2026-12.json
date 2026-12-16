@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-15T22:43:11.507Z",
-  "count": 64,
+  "updated": "2026-12-16T22:02:08.671Z",
+  "count": 66,
   "items": [
     {
       "id": "url:2b7cc8146ad6d29d",
@@ -228,6 +228,36 @@
       "score": 56
     },
     {
+      "id": "doi:10.1515/janeh-2025-0015",
+      "title": "The Personal Name Baytˀil-šarru-uṣur in Cuneiform Sources from 1st Millennium Babylonia: A Reassessment Based on New Evidence",
+      "authors": [
+        "Giorgio Paolo Campi"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Ancient Near Eastern History",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/janeh-2025-0015",
+      "doi": "10.1515/janeh-2025-0015",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-16T22:02:08.671Z",
+      "summary": "Abstract The significant number of personal names featuring the divine name Baytˀil as a theophoric element – brought to light by the publication of the Yāḫūdu texts over the past decade – and the frequent association of individuals bearing these names with Judeans, have brought into sharper focus the question of this West Semitic deity’s role and identity in Babylonia. This inquiry pertains not only to West Semitic ethnic minorities or displaced individuals, but also to their interactions with Judean exiles or the descendants of deportees in 6th-5th c. Babylonia. This article focuses on the cuneiform attestations of a specific personal name: Baytˀil-šarru-uṣur, with three main objectives. First, it offers an updated and comprehensive survey of the attestations of the personal name (PN) Baytˀil-šarru-uṣur in published cuneiform sources. Second, it investigates linguistic and…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "janeh"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "url:33475de48c4a8250",
       "title": "The pseudo-Clementine tradition: the hermeneutics of late-ancient Sophistic Christianity",
       "authors": [],
@@ -286,6 +316,37 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:8b0e09401ff48f58",
+      "title": "甲骨試綴第110則【秦楓】",
+      "authors": [
+        "muztach"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30479.html",
+      "doi": "",
+      "published": "2026-12-16",
+      "firstSeen": "2026-12-16T22:02:08.671Z",
+      "summary": "甲骨試綴第110則 秦楓 政治大學中文系博士生 第110則 A： 上博17645.678 B：上博17645....",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
     },
     {
       "id": "url:a3d90bc3d197a10c",
