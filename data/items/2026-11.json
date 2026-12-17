@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-16T22:02:08.671Z",
+  "updated": "2026-12-17T03:46:25.553Z",
   "count": 127,
   "items": [
     {
@@ -3176,7 +3176,9 @@
         "mnemosyne"
       ],
       "weight": 2,
-      "score": 47
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-17T03:46:25.553Z"
     },
     {
       "id": "doi:10.1086/744604",
