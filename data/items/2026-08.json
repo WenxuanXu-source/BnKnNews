@@ -1,7 +1,7 @@
 {
   "month": "2026-08",
-  "updated": "2026-12-02T23:15:35.215Z",
-  "count": 60,
+  "updated": "2026-12-17T21:58:20.960Z",
+  "count": 61,
   "items": [
     {
       "id": "doi:10.1017/9781009532396.004",
@@ -193,6 +193,37 @@
       ],
       "weight": 1.5,
       "score": 44
+    },
+    {
+      "id": "doi:10.17630/sta/1712",
+      "title": "Dispute resolution in early China (221 BCE – 220 CE)",
+      "authors": [
+        "Chao Xiao"
+      ],
+      "type": "thesis",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Early China — new books & chapters",
+      "publisher": "",
+      "url": "https://doi.org/10.17630/sta/1712",
+      "doi": "10.17630/sta/1712",
+      "published": "2026-08-24",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "This thesis examines dispute resolution in early China, focusing on the Qin and Han empires as a continuous early imperial period from 221 BCE to 220 CE. Drawing methodological inspiration from recent work on dispute resolution in Roman legal history, it asks what forms of dispute resolution can be seen in the surviving Qin–Han materials, and how they operated in practice. This question is explored through three Han case studies. The Liu Wu case concerns a succession dispute at the highest level of the Western Han court, which later escalated into the assassination of high-ranking officials. Its transmitted narratives show how a major political and legal dispute was presented as moving through judicial investigation, ministerial persuasion, kinship pressure, and imperial decision-making, while later accounts gave greater prominence to Chunqiu principles and figures with a Confucian…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "doi:10.5282/edoc.37553",

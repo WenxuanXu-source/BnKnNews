@@ -1,8 +1,92 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-17T03:46:59.425Z",
-  "count": 66,
+  "updated": "2026-12-17T21:58:20.960Z",
+  "count": 82,
   "items": [
+    {
+      "id": "url:020e3f692081244a",
+      "title": "Early Greek epic fragments IV. Choirilos: Persika",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.27",
+      "doi": "",
+      "published": "2026-12-27",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:cf84fe408d0c49b1",
+      "title": "Mosaics in Britannia",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.26",
+      "doi": "",
+      "published": "2026-12-26",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:df93702f517bc4f6",
+      "title": "Diodoros of Sicily: Bibliotheke Historike. Volume 2: books 16-17: the rise of Macedon under Philip II and the conquests of Alexander III (the Great)",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.25",
+      "doi": "",
+      "published": "2026-12-25",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:2b7cc8146ad6d29d",
       "title": "Enquête sur un dialogue du corpus de Platon: Minos ou Sur la loi",
@@ -258,6 +342,151 @@
       "score": 47,
       "visible": true,
       "reviewedAt": "2026-12-17T03:46:59.425Z"
+    },
+    {
+      "id": "doi:10.1515/phil-2025-0051",
+      "title": "Il sangue versato per vendetta: sui (possibili) modelli greci di Enn. trag. fr. 52 Man.",
+      "authors": [
+        "Francesco Mori"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Philologus",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/phil-2025-0051",
+      "doi": "10.1515/phil-2025-0051",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "philologus"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/jch.2026.10175",
+      "title": "JCH volume 11 issue 1 Cover and Back matter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10175",
+      "doi": "10.1017/jch.2026.10175",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/jch.2026.10162",
+      "title": "JCH volume 11 issue 1 Cover and Front matter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10162",
+      "doi": "10.1017/jch.2026.10162",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "url:8d2b48ded4441920",
+      "title": "第三届“出土文獻與古文字研究優秀成果獎”頒獎典禮在復旦大學舉行",
+      "authors": [],
+      "type": "cfp",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "復旦出土文獻中心 — 學術會議",
+      "publisher": "",
+      "url": "https://www.fdgwz.org.cn/Web/Show/15485",
+      "doi": "",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "fdgwz-conferences"
+      ],
+      "weight": 1,
+      "score": 27
+    },
+    {
+      "id": "url:f04c72dcf581d1e2",
+      "title": "甲骨試綴第十四～十五則【沈駿杰】",
+      "authors": [
+        "muztach"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30482.html",
+      "doi": "",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "甲骨試綴第十四～十五則 沈駿杰 政大中文系碩士 第十四則 一、著錄號 A：《上博》17645.8...",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
     },
     {
       "id": "url:33475de48c4a8250",
@@ -527,6 +756,217 @@
       ],
       "weight": 3,
       "score": 49
+    },
+    {
+      "id": "doi:10.1163/15685209-12341691",
+      "title": "A Line Down the River Tao: Reading Sectarianism Within a Chinese Sufi Path",
+      "authors": [
+        "Hannah Theaker"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341691",
+      "doi": "10.1163/15685209-12341691",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Abstract This article presents a micro-history of a Khufiyya Sufi path known as the Mufti, and their struggle to retain access to their key shrine sites, the East and West Gongbei, over the 19th and 20th centuries. I argue that the public representations of the Mufti past can only be understood set within their wider political and religious context of that time period, which was marked by the evolution of a modern sectarianism. Inspired by Makdisi’s work on Lebanon, this paper seeks to historicise discourses on sectarianism within China, and explore the impact that the emergence of Sufi history as a site of political contestation has shaped what can be said and what about the Mufti and their past. Throughout the paper, I use the question of the relationship that the Mufti’s founder, Ma Shouzhen, had to Afaq Khoja, as a way in to exploring these tensions, examining how the idea of a…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341684",
+      "title": "A Tithe in a Petition from the Ḥaram al-sharīf in Jerusalem",
+      "authors": [
+        "Omar Gamal Mohamed Ali",
+        "Takao Ito"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341684",
+      "doi": "10.1163/15685209-12341684",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Abstract This article examines an unpublished petition from the Ḥaram al-sharīf corpus in Jerusalem and provides an edition and English translation of the text. The petition was submitted by an iqṭāʿ holder seeking assistance from an amir to obtain his annual entitlement derived from ʿushr al-ʿirq/ʿaraq (tithe on ʿirq / ʿaraq ). Through analysis of its format, formulae, and terminology, the study reassesses the document’s classification, suggesting it may be an ikhwāniyya letter. The document sheds light on fiscal practices and administrative mediation within the Mamluk iqṭāʿ system, illustrating how iqṭāʿ holders relied on higher authorities when difficulties arose in collecting assigned revenues.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341685",
+      "title": "Koryŏ’s Warhorses for Yuan China: the Korean Horse Economy on T’amna Island",
+      "authors": [
+        "Meret L. Bittmann"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341685",
+      "doi": "10.1163/15685209-12341685",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Abstract This article focuses on the horse trade between Yuan China (1271–1368 CE ) and late Koryŏ Korea (918–1392 CE ). It seeks to illustrate the challenges of sustaining an empire through the lens of environmental history by showing how horse breeding and the natural factors it required were crucial in overcoming the economic and ecological constraints the Mongols faced. Koryŏ’s incorporation into the Mongol Empire as a vassal state with a functioning horse economy on T’amna (today Jeju Island) furthermore reveals the considerable costs and constraints that shaped the Yuan’s attempted conquest of Japan in 1274 and 1281.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341689",
+      "title": "The Istanbul Crowd in the Ottoman Rebellion of 1703",
+      "authors": [
+        "James Swarbrick"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341689",
+      "doi": "10.1163/15685209-12341689",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Abstract This article addresses the participation of the urban crowd in the Ottoman rebellion of 1703. The image of the crowd constructed by the elite chronicles is that of a “mob” without coherent political notions. The eighteenth-century anonymous history that this article takes as its principal source (the Edirne Vakası Chronicle ), however, is distinguished by its allegiance to the rebel cause. Examining this rebel history as an historical intervention in its own right, I suggest, prompts new questions on the composition of the rebel coalition. I also argue that this rebel chronicle is concerned with constructing a favourable image of the rebellious crowd, and that this endeavour constitutes a direct response to the stigmatising portrayals of the insurgents we find in the elite historiography. Close attention to rebel-authored sources offers a rare insight into how ordinary Ottoman…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341687",
+      "title": "The Limitations of Royal Authority in the Crimean khanate",
+      "authors": [
+        "Natalia Królikowska-Jedlińska"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341687",
+      "doi": "10.1163/15685209-12341687",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Abstract This study examines the limitations of royal authority in the Crimean khanate by analysing the institutional and legal mechanisms through which the Crimean Tatar nobility constrained the power of the Giray khans. Although the Girays, as descendants of Chinggis Khan, enjoyed unrivalled dynastic legitimacy, their authority was balanced to a certain degree by the political rights of the karaçı beg s, the leaders of the most powerful aristocratic families. Drawing on a variety of sources from the sixteenth to the eighteenth centuries, the study investigates the role of the khan’s council ( divan ), the nobles’ assembly ( kurultay ), and the khan’s deputies in shaping the distribution of power within the khanate. A detailed case study of the rebellion against Khan Saadet III Giray in 1724, based in part on the recently published chronicle of Rabbi David Lekhno, reveals various…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341688",
+      "title": "Translating Magic in Seventeenth-Century Orissa: Muḥammad Bāqir Najm-i S̱āni’s Translation of an Arabic Grimoire into Persian",
+      "authors": [
+        "Lillian McCabe"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341688",
+      "doi": "10.1163/15685209-12341688",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Abstract This article studies a Persian translation of Fakhr al-Dīn al-Rāzī’s (d. 1210) Arabic grimoire, the Book of the Hidden Secret , produced in Orissa for Muḥammad Bāqir Najm-i Sāni (d. 1637). It reads this translation alongside a contemporary travelogue, Maḥmūd ibn Amīr Valī Balkhī’s Baḥr al-asrār , to argue that the translation was shaped by concerns about harmful magic associated with liver-eaters—that is, women with the power to harm and even kill people at a distance. This episode demonstrates how translation into a new language is accompanied by translation into a new social context, refracted through local and contingent concerns, concepts, and fears.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/15685209-12341686",
+      "title": "“The Most Graceful Vessel that Ever Rippled the Blue Waters of the Sea”: Ottoman Rowing Boats and Imperial Caiques (17th Century)",
+      "authors": [
+        "Olivier Bouquet"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of the Economic and Social History of the Orient",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/15685209-12341686",
+      "doi": "10.1163/15685209-12341686",
+      "published": "2026-12-14",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Abstract In this article, we move upstream from the modern period favoured by specialists of Ottoman history, by focusing on 17th-century rowing boats. We try to approach the “culture of caiques” not from an aesthetic perspective (as is generally the case), but by examining the intersection, as is rarely done, between history of technologies and the history of work. After addressing special characteristics of imperial caiques and their construction, as well as the way sultans used them, we look at the work in the shipyards, the craftsmen who were employed there and manufacturing on the construction sites. We move on to the raw materials used in craftsmanship, focusing on the most commonly-used resource: timber. We then address the main elements and pieces included in the building of caiques, trying to list and describe the tools used by shipwrights and caulkers among other craftsmen.…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jesho"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "url:1fdf11f510e4f882",
@@ -1938,6 +2378,37 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1484/m.cuwana-eb.5.154808",
+      "title": "Nineveh, the Metropolis of the Assyrian Empire",
+      "authors": [
+        "Jamie R. Novotny"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Brepols Publishers eBooks",
+      "publisher": "Brepols",
+      "url": "https://doi.org/10.1484/m.cuwana-eb.5.154808",
+      "doi": "10.1484/m.cuwana-eb.5.154808",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Following the death of his father Sargon II in 705 bc, Sennacherib made Nineveh, a city that had been firmly part of the kingdom of Assyria since the Middle Assyrian Period, the new administrative capital of the Assyrian Empire and transformed it into a first-class imperial megacity, one that would be remembered long after his death in 681 bc and its capture and (partial) destruction by the Babylonians and Medes in 612 bc. This chapter reviews the building activities sponsored at Nineveh by Sennacherib and his successors Esarhaddon, Ashurbanipal, and Sîn-šarra-iškun. Special attention is given to what these kings record in their carefully-crafted royal inscriptions, all of which are written in the Akkadian language and in the cuneiform script.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-assyriology-cuneiform"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.1515/phil-2026-frontmatter2",

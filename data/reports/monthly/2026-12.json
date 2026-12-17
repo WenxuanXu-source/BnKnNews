@@ -6,26 +6,26 @@
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
-  "generated": "2026-12-11T22:34:33.199Z",
-  "count": 11,
+  "generated": "2026-12-17T21:58:20.960Z",
+  "count": 12,
   "counts": {
     "byField": {
-      "classics": 3,
-      "assyriology": 8
+      "assyriology": 9,
+      "classics": 3
     },
     "byLanguage": {
-      "en": 3,
+      "en": 4,
       "de": 8
     },
     "byType": {
+      "article": 9,
       "thesis": 1,
-      "review": 2,
-      "article": 8
+      "review": 2
     }
   },
   "lead": {
-    "en": "The scan recorded 11 new items this month: 3 in Classics, 8 in Assyriology — 3 sources in 2 languages.",
-    "zh": "本月共收錄 11 條新動態：希臘羅馬古典學 3 條、亞述學 8 條，涵蓋 3 個來源、2 種語言。"
+    "en": "The scan recorded 12 new items this month: 3 in Classics, 9 in Assyriology — 4 sources in 2 languages.",
+    "zh": "本月共收錄 12 條新動態：希臘羅馬古典學 3 條、亞述學 9 條，涵蓋 4 個來源、2 種語言。"
   },
   "summary": null,
   "highlights": [
@@ -60,36 +60,36 @@
       "reviewedAt": "2026-12-07T06:08:58.948Z"
     },
     {
-      "id": "doi:10.1515/aofo-2026-3011",
-      "title": "Angry and Happy Livers: A Quantitative Approach to kabattu in a Neo-Assyrian Corpus",
+      "id": "doi:10.1515/janeh-2025-0015",
+      "title": "The Personal Name Baytˀil-šarru-uṣur in Cuneiform Sources from 1st Millennium Babylonia: A Reassessment Based on New Evidence",
       "authors": [
-        "Ellie Bennett"
+        "Giorgio Paolo Campi"
       ],
       "type": "article",
       "fields": [
         "assyriology"
       ],
-      "language": "de",
+      "language": "en",
       "languages": [
-        "de"
+        "en"
       ],
-      "venue": "Altorientalische Forschungen",
+      "venue": "Journal of Ancient Near Eastern History",
       "publisher": "Walter de Gruyter GmbH",
-      "url": "https://doi.org/10.1515/aofo-2026-3011",
-      "doi": "10.1515/aofo-2026-3011",
-      "published": "2026-12-03",
-      "firstSeen": "2026-12-10T22:43:11.828Z",
-      "summary": "Abstract Recent years have seen a growing interest in the embodiment of emotions in ancient Near Eastern material. This article explores the emotions associated with the kabattu (‘liver’) in the Neo-Assyrian period through word co-occurrences, word co-occurrence networks, distributions of words according to text genre and time the text was written, as well as close reading of Akkadian texts. The results identify three emotions kabattu was used to express: royal anger in the face of betrayal; royal happiness at the defeat of rebels; and the happiness of those who benefitted from the restoration of temples or palaces. In addition, I highlight that the usage of kabattu to express emotions was most seen in the royal inscriptions, and there was a shift in the emotions kabattu was used to express over time.",
+      "url": "https://doi.org/10.1515/janeh-2025-0015",
+      "doi": "10.1515/janeh-2025-0015",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-16T22:02:08.671Z",
+      "summary": "Abstract The significant number of personal names featuring the divine name Baytˀil as a theophoric element – brought to light by the publication of the Yāḫūdu texts over the past decade – and the frequent association of individuals bearing these names with Judeans, have brought into sharper focus the question of this West Semitic deity’s role and identity in Babylonia. This inquiry pertains not only to West Semitic ethnic minorities or displaced individuals, but also to their interactions with Judean exiles or the descendants of deportees in 6th-5th c. Babylonia. This article focuses on the cuneiform attestations of a specific personal name: Baytˀil-šarru-uṣur, with three main objectives. First, it offers an updated and comprehensive survey of the attestations of the personal name (PN) Baytˀil-šarru-uṣur in published cuneiform sources. Second, it investigates linguistic and…",
       "tags": [
         "journal"
       ],
       "sourceIds": [
-        "aof"
+        "janeh"
       ],
       "weight": 2,
       "score": 47,
       "visible": true,
-      "reviewedAt": "2026-12-11T01:36:05.795Z"
+      "reviewedAt": "2026-12-17T03:46:59.425Z"
     },
     {
       "id": "url:8395f924396575fb",
@@ -120,6 +120,38 @@
       "score": 56,
       "visible": true,
       "reviewedAt": "2026-12-07T06:09:04.693Z"
+    },
+    {
+      "id": "doi:10.1515/aofo-2026-3011",
+      "title": "Angry and Happy Livers: A Quantitative Approach to kabattu in a Neo-Assyrian Corpus",
+      "authors": [
+        "Ellie Bennett"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Altorientalische Forschungen",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/aofo-2026-3011",
+      "doi": "10.1515/aofo-2026-3011",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-10T22:43:11.828Z",
+      "summary": "Abstract Recent years have seen a growing interest in the embodiment of emotions in ancient Near Eastern material. This article explores the emotions associated with the kabattu (‘liver’) in the Neo-Assyrian period through word co-occurrences, word co-occurrence networks, distributions of words according to text genre and time the text was written, as well as close reading of Akkadian texts. The results identify three emotions kabattu was used to express: royal anger in the face of betrayal; royal happiness at the defeat of rebels; and the happiness of those who benefitted from the restoration of temples or palaces. In addition, I highlight that the usage of kabattu to express emotions was most seen in the royal inscriptions, and there was a shift in the emotions kabattu was used to express over time.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "aof"
+      ],
+      "weight": 2,
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-11T01:36:05.795Z"
     },
     {
       "id": "doi:10.1515/aofo-2026-3017",
@@ -186,38 +218,6 @@
       "score": 47,
       "visible": true,
       "reviewedAt": "2026-12-11T01:33:59.710Z"
-    },
-    {
-      "id": "doi:10.1515/aofo-2026-3014",
-      "title": "Fortune-Telling Revisited",
-      "authors": [
-        "Aino Hätinen"
-      ],
-      "type": "article",
-      "fields": [
-        "assyriology"
-      ],
-      "language": "de",
-      "languages": [
-        "de"
-      ],
-      "venue": "Altorientalische Forschungen",
-      "publisher": "Walter de Gruyter GmbH",
-      "url": "https://doi.org/10.1515/aofo-2026-3014",
-      "doi": "10.1515/aofo-2026-3014",
-      "published": "2026-12-03",
-      "firstSeen": "2026-12-10T22:43:11.828Z",
-      "summary": "Abstract This article revisits the so-called ‘fortune-telling’ text (STT 73//) which is a collection of techniques for obtaining oracles, mainly about commonplace anxieties concerning health and success, by inducing dreams, shooting stars, and movements of an ox. The manuscripts of the text, its content, and its connections to oneiromancy, astrology and terrestrial omens are briefly discussed. Four new fragments from the Babylon Collection of the British Museum are published, showing that the techniques described in STT 73//, which plausibly reflect divinatory practices in daily life, are more widely represented in the cuneiform textual record than previously thought.",
-      "tags": [
-        "journal"
-      ],
-      "sourceIds": [
-        "aof"
-      ],
-      "weight": 2,
-      "score": 47,
-      "visible": true,
-      "reviewedAt": "2026-12-11T01:33:35.034Z"
     }
   ],
   "sections": [
@@ -330,8 +330,40 @@
         "en": "Assyriology",
         "zh": "亞述學"
       },
-      "count": 8,
+      "count": 9,
       "items": [
+        {
+          "id": "doi:10.1515/janeh-2025-0015",
+          "title": "The Personal Name Baytˀil-šarru-uṣur in Cuneiform Sources from 1st Millennium Babylonia: A Reassessment Based on New Evidence",
+          "authors": [
+            "Giorgio Paolo Campi"
+          ],
+          "type": "article",
+          "fields": [
+            "assyriology"
+          ],
+          "language": "en",
+          "languages": [
+            "en"
+          ],
+          "venue": "Journal of Ancient Near Eastern History",
+          "publisher": "Walter de Gruyter GmbH",
+          "url": "https://doi.org/10.1515/janeh-2025-0015",
+          "doi": "10.1515/janeh-2025-0015",
+          "published": "2026-12-17",
+          "firstSeen": "2026-12-16T22:02:08.671Z",
+          "summary": "Abstract The significant number of personal names featuring the divine name Baytˀil as a theophoric element – brought to light by the publication of the Yāḫūdu texts over the past decade – and the frequent association of individuals bearing these names with Judeans, have brought into sharper focus the question of this West Semitic deity’s role and identity in Babylonia. This inquiry pertains not only to West Semitic ethnic minorities or displaced individuals, but also to their interactions with Judean exiles or the descendants of deportees in 6th-5th c. Babylonia. This article focuses on the cuneiform attestations of a specific personal name: Baytˀil-šarru-uṣur, with three main objectives. First, it offers an updated and comprehensive survey of the attestations of the personal name (PN) Baytˀil-šarru-uṣur in published cuneiform sources. Second, it investigates linguistic and…",
+          "tags": [
+            "journal"
+          ],
+          "sourceIds": [
+            "janeh"
+          ],
+          "weight": 2,
+          "score": 47,
+          "visible": true,
+          "reviewedAt": "2026-12-17T03:46:59.425Z"
+        },
         {
           "id": "doi:10.1515/aofo-2026-3011",
           "title": "Angry and Happy Livers: A Quantitative Approach to kabattu in a Neo-Assyrian Corpus",

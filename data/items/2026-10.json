@@ -1,7 +1,7 @@
 {
   "month": "2026-10",
-  "updated": "2026-11-30T17:41:44.270Z",
-  "count": 129,
+  "updated": "2026-12-17T21:58:20.960Z",
+  "count": 130,
   "items": [
     {
       "id": "url:a2fc0ac58651c108",
@@ -1341,6 +1341,37 @@
       "score": 47,
       "visible": true,
       "reviewedAt": "2026-12-07T14:33:06.334Z"
+    },
+    {
+      "id": "doi:10.1515/9780295755199",
+      "title": "The Tin Centuries: Technology and Statecraft in Qing China",
+      "authors": [
+        "Yijun Wang"
+      ],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "University of Washington Press eBooks",
+      "publisher": "",
+      "url": "https://doi.org/10.1515/9780295755199",
+      "doi": "10.1515/9780295755199",
+      "published": "2026-10-13",
+      "firstSeen": "2026-12-17T21:58:20.960Z",
+      "summary": "Tin was everywhere in early modern China—lining tea chests, shaping religious vessels, alloyed into coins. Yet beneath this ordinary metal lies a story of migration, technology, and governance that paved the way for China’s entry into global capitalism. The Tin Centuries uncovers how tin connected miners in Yunnan and Southeast Asia, entrepreneurs and traders across oceans, and Qing officials confronting unprecedented demands on natural resources. Yijun Wang traces how Chinese migrant miners established large-scale operations in mining frontiers like Gejiu, in the mountains of Southwest China, and on Bangka, an island off the coast of Sumatra, carrying with them not just techniques but what she calls a “social technology”: organizations of labor, capital, and fraternity culture that allowed them to dominate extraction in new environments. These enterprises fueled both European colonial…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-early-china-manuscripts"
+      ],
+      "weight": 2,
+      "score": 67
     },
     {
       "id": "doi:10.1017/s0009840x26103588",
