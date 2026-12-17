@@ -1609,6 +1609,26 @@
           "addedAt": "2026-12-17"
         }
       ]
+    },
+    {
+      "id": "sch-aafee7798f7c",
+      "name": "Giorgio Paolo Campi",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "items": [
+        {
+          "id": "dg-e744263ff453a152",
+          "title": "The Personal Name Baytˀil-šarru-uṣur in Cuneiform Sources from 1st Millennium Babylonia: A Reassessment Based on New Evidence",
+          "year": "2026",
+          "type": "article",
+          "venue": "Journal of Ancient Near Eastern History",
+          "addedAt": "2026-12-17"
+        }
+      ]
     }
   ]
 }
