@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "scholars": [
     {
       "id": "sch-539e1353b6a7",
@@ -1587,6 +1587,26 @@
           "type": "article",
           "venue": "Journal of Cuneiform Studies",
           "addedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "sch-201645d0a2ec",
+      "name": "Iwona Słomak",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "items": [
+        {
+          "id": "dg-300135d17c87f67b",
+          "title": "Apocolocyntosis and Hercules Furens",
+          "year": "2026",
+          "type": "article",
+          "venue": "Mnemosyne",
+          "addedAt": "2026-12-17"
         }
       ]
     }
