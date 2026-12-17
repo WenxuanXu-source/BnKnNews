@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-16T22:02:08.671Z",
+  "updated": "2026-12-17T03:46:59.425Z",
   "count": 66,
   "items": [
     {
@@ -255,7 +255,9 @@
         "janeh"
       ],
       "weight": 2,
-      "score": 47
+      "score": 47,
+      "visible": true,
+      "reviewedAt": "2026-12-17T03:46:59.425Z"
     },
     {
       "id": "url:33475de48c4a8250",
