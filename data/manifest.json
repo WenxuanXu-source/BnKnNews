@@ -1,14 +1,59 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-17T21:58:20.960Z",
+  "updated": "2026-12-18T21:57:02.728Z",
   "lastRun": {
-    "date": "2026-12-17T21:58:20.960Z",
-    "added": 18,
-    "total": 1040,
-    "sourcesOk": 50,
-    "sourcesFailed": 0,
-    "errors": []
+    "date": "2026-12-18T21:57:02.728Z",
+    "added": 7,
+    "total": 1047,
+    "sourcesOk": 39,
+    "sourcesFailed": 11,
+    "errors": [
+      {
+        "source": "oa-early-china-books",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-early-china-manuscripts",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-classics-books",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-classics-roman",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-assyriology-books",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-assyriology-cuneiform",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-ja-early-china",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-de-assyriology",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-de-classics",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-fr-early-china",
+        "message": "HTTP 429"
+      },
+      {
+        "source": "oa-it-classics",
+        "message": "HTTP 429"
+      }
+    ]
   },
   "stats": {
     "total": 56,
@@ -37,7 +82,7 @@
     {
       "month": "2026-12",
       "count": 12,
-      "updated": "2026-12-17T21:58:20.960Z",
+      "updated": "2026-12-18T21:57:02.728Z",
       "path": "data/items/2026-12.json"
     },
     {

@@ -1,8 +1,92 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-17T21:58:20.960Z",
-  "count": 82,
+  "updated": "2026-12-18T21:57:02.728Z",
+  "count": 89,
   "items": [
+    {
+      "id": "url:2190cd227614dacc",
+      "title": "Euripides and the myth of Perseus: two lost Greek tragedies illuminated by a new papyrus",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.30",
+      "doi": "",
+      "published": "2026-12-30",
+      "firstSeen": "2026-12-18T21:57:02.728Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:5d9e77f8d4f2fe9b",
+      "title": "Martha Graham’s Greek myth-based dances and her collaboration with Isamu Noguchi",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.29",
+      "doi": "",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-18T21:57:02.728Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:e3f3f001548b06f0",
+      "title": "An empire of elites: the self-representation of the senatorial aristocracy in the later Roman state in the fourth century AD",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.28",
+      "doi": "",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-18T21:57:02.728Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:020e3f692081244a",
       "title": "Early Greek epic fragments IV. Choirilos: Persika",
@@ -282,6 +366,66 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/s0009838826102043",
+      "title": "ANIMAL SEMANTICS ONSTAGE: PLAUTUS’ SNAKE ALLUSIONS FROM DECEIT TO RIDICULE",
+      "authors": [
+        "Giuseppe Eugenio Rallo"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Quarterly",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009838826102043",
+      "doi": "10.1017/s0009838826102043",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18T21:57:02.728Z",
+      "summary": "Abstract This article provides the first-ever exploration of the role of snake imagery in Plautine comedy. These allusions oscillate between malice and absurdity, enhancing character portrayal, while reinforcing themes of deception and shifting identities. Beyond their comedic appeal, they serve as tools for social commentary, reflecting broader cultural attitudes toward manipulation and transgression. Rooted in Greek theatrical traditions yet distinctly Roman, Plautus’ adaptations transform inherited motifs, positioning him both as a transmitter of tradition and as an innovator. This study thus aims to offer fresh perspectives on Plautus’ narrative strategies regarding snake imagery onstage and the broader symbolic dimensions of Roman humour.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/jch.2026.10166",
+      "title": "The Presence of Peach Spring: Daoism, Ritual, and Locality. By Mark R. E. Meulenbeld. Cambridge, MA: Harvard University Asia Center, 2026. 480 pp. $75 (cloth, *e-Book).",
+      "authors": [
+        "Livia Kohn"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10166",
+      "doi": "10.1017/jch.2026.10166",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18T21:57:02.728Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "url:1a68e95971799984",
@@ -2409,6 +2553,69 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:72dab4290b1a370d",
+      "title": "Lending Women. Textiles, Trust and Non-Return in Aristophanes, Iamblichus and Beyond",
+      "authors": [
+        "Elisa Daga"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Revue des études anciennes",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05915567v1",
+      "doi": "",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-18T21:57:02.728Z",
+      "summary": "This paper examines an under-documented aspect of women’s social practices in ancient Greece: informal textile lending. It analyzes a textual parallel between Aristophanes’ Assemblywomen and Iamblichus’ On the Pythagorean Way of Life, which employ remarkably similar formulations depicting clothing exchanges among women. Moving beyond idealized literary representations, it draws upon literary and epigraphic evidence to examine actual social practices. This research demonstrates the centrality of trust (pistis) in women’s textile transactions, documenting both successful exchanges and problematic outcomes, including the non-return of entrusted items. By reassessing literary portrayals alongside epigraphic evidence, the study illuminates networks of philia extending beyond the oikos, thereby advancing our understanding of women’s forms of action.,Cet article examine un aspect peu documenté…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-classics"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
+      "id": "url:16701118f1287b11",
+      "title": "« Cauchemar » aux Thermopyles : une histoire culturelle et politique du nom Éphialte",
+      "authors": [
+        "Anne Gangloff",
+        "Gilles Gorre"
+      ],
+      "type": "article",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Revue des études anciennes",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05915346v1",
+      "doi": "",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-18T21:57:02.728Z",
+      "summary": "Cet article porte sur l’histoire du nom Éphialte, que l’on traduit d’habitude par « cauchemar » et qui est porté par deux Géants : comment expliquer l’usage de ce nom pour des personnages historiques ? Il faut partir de l’étymologie qui signifie « l’initiateur », celui qui se lance dans des entreprises éventuellement hostiles, pour comprendre que cet anthroponyme pouvait être valorisant dans un contexte aristocratique. Hérodote a exploité le pouvoir signifiant de ce nom, dans son sens négatif, pour construire un récit archétypal, mythique, de la bataille des Thermopyles. Ce faisant, il a créé une figure de traître qui a pu servir de modèle pour d’autres reconstructions historiographiques postérieures, relatives à des personnages politiques controversés.,This article focuses on the history of the name Ephialtes, commonly translated as “nightmare”, which was borne by two Giants: how can…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 46
     },
     {
       "id": "doi:10.1515/phil-2026-frontmatter2",
