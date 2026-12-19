@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-18T21:57:02.728Z",
-  "count": 89,
+  "updated": "2026-12-19T21:53:20.586Z",
+  "count": 99,
   "items": [
     {
       "id": "url:2190cd227614dacc",
@@ -340,6 +340,69 @@
       "score": 56
     },
     {
+      "id": "url:5eb8eb2cf2eb5d2f",
+      "title": "甲骨試綴第十六～二十則【沈駿杰】",
+      "authors": [
+        "muztach"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30488.html",
+      "doi": "",
+      "published": "2026-12-19",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "甲骨試綴第十六～二十則 沈駿杰 政大中文系碩士 第十六則 一、著錄號 A：《上博》2426.300（《合》10...",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
+    },
+    {
+      "id": "doi:10.1017/9781009714563",
+      "title": "The High God in Early Chinese Thought",
+      "authors": [
+        "Kelly James Clark",
+        "Leonard Sidharta"
+      ],
+      "type": "book",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009714563",
+      "doi": "10.1017/9781009714563",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "After discussing the historical context, this Element reconstructs representations of the High Deity – variously named Di, Shangdi, Tian – in early Chinese thought. The textual analysis begins with the Oracle Bones of the Shang Dynasty as background to the Zhou Dynasty. It then turns to the Classics, focusing on the Documents, the Songs, and the Ritual. The two claims– that the Chinese had no notion of a transcendent High God at all, and that the Chinese High God devolved in the Zhou period into a mere natural force (Nature) – are rejected. The Element then discusses the so-called Confucians, with a careful examination of the Analects and the Mencius. It concludes with 'the Daoists,' Laozi and Zhuangzi, arguing that they held a version of ultimism – of the Dao as a godlike but impersonal source of reality and its power. This Element is also available as Open Access on Cambridge Core.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
       "id": "url:b6baf9cbe576bbf8",
       "title": "Proyectando la diversidad familiar desde la Antigüedad. Entre la vulnerabilidad y el empoderamiento",
       "authors": [],
@@ -396,6 +459,96 @@
       ],
       "weight": 3,
       "score": 49
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10402",
+      "title": "Authorial Intention in the Exegetical Scholia to the Iliad",
+      "authors": [
+        "Charles Baker"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10402",
+      "doi": "10.1163/1568525x-bja10402",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "Abstract This article examines the concept of authorial intention as found in the exegetical scholia to the Iliad , in particular how the Greek verbs βούλομαι and (ἐ)θέλω are used by these scholia to discuss the poet’s intentions. Through consideration of their claims about what the poet intends, in his language and construction of narrative, the article ultimately concludes that the scholia project their own fascinations onto the poet. They therefore seek to add the authority of “Homer” to their own particular approaches to the poem, including a frequent philhellene perspective, a focus on narrative plausibility, and a belief in the utility of the Iliad for moral and rhetorical education.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10362",
+      "title": "Die Götterversammlung in Δ 1-72",
+      "authors": [
+        "Stamatis Avlonitis"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10362",
+      "doi": "10.1163/1568525x-bja10362",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "Abstract This essay discusses the episode of the divine assembly in Δ and its significance for understanding the depiction of the Trojan War in connection with Zeus’ plan in the Iliad . Initially, the episode is interpreted as a clever tactical maneuver by Zeus, allowing him to achieve the highest possible consideration for the destruction of Troy – which was his intention anyway: the destruction of three leading Achaean centers of power. Given the visible ruins of these places at the time of the Iliad , this reference is understood as an aition ; a prospect of a devastating extension of the Trojan War’s consequences in both time and space, beyond a simple division into victors and vanquished. This prospect is further interpreted as an indirect reference to a final balance of destruction between Trojans and Achaeans, suggesting Zeus’ theodicy to the listener: the Trojan War and Zeus’…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10411",
+      "title": "The Name and Ancestry of Stobaeus",
+      "authors": [
+        "George Woudhuysen"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10411",
+      "doi": "10.1163/1568525x-bja10411",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "doi:10.1017/jch.2026.10166",
@@ -456,6 +609,97 @@
       "score": 56
     },
     {
+      "id": "doi:10.1163/1568525x-bja10360",
+      "title": "Early Imperial Conspiracy Narratives about M. Brutus",
+      "authors": [
+        "Juan Dopico"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10360",
+      "doi": "10.1163/1568525x-bja10360",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "Abstract Despite literary imaginations of Brutus as a noble conspirator in the assassination of Julius Caesar, and the recognition of the chronological gap between the Ides of March and ancient accounts, the origin and development of Brutus the conspirator in ancient historical narratives have been understudied. In surveying the imperial narratives of Brutus’ conspiracy, from Nicolaus of Damascus to Josephus, one finds that these narratives share many topoi with other conspiracy narratives, such as the conspiracy of Catiline. Furthermore, Josephus models his account of Caligula’s assassination on that of Brutus’ conspiracy, creating an exemplary interplay between tyrannicide and conspiracy. In forging Brutus as a conspirator, imperial authors betray anxieties about the aristocratic elite and their relationship to Roman emperors. Because Brutus’ conspiracy disrupted the social fabric of…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.12797/cc.29.2026.29.03",
+      "title": "Macrobio si domanda: Perché leggere gli scrittori antichi, perché ascoltare i vecchi?",
+      "authors": [
+        "Tomasz Sapota"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "it",
+      "languages": [
+        "it"
+      ],
+      "venue": "Classica Cracoviensia",
+      "publisher": "Księgarna Akademicka",
+      "url": "https://doi.org/10.12797/cc.29.2026.29.03",
+      "doi": "10.12797/cc.29.2026.29.03",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "Il presente saggio nasce da un intervento tenuto in occasione del CXI Congresso della Società Polacca di Filologia Classica, svoltosi a Cracovia. Esso propone alcune riflessioni sulla continua disattualizzazione e sulla tenace persistenza della filologia classica, intesa dall’autore come lettura personale dei testi greci e romani.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-it-classics"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-12347372",
+      "title": "Medicine, Myth, and Magic",
+      "authors": [
+        "Floris Overduin"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-12347372",
+      "doi": "10.1163/1568525x-12347372",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "Abstract This paper aims to assess the nature of the extant fragments (adding up to 216 lines) of the anonymous Carmen de viribus herbarum , a poem in Greek hexameters written in the third(?) century CE . The poem ( GDRK 64 in the edition of Heitsch) is of a particularly hybrid nature, posing as a didactic epic poem on the use of herbs (in the vein of Nicander’s Theriaca ), a Homeric poem (borrowing many lines and combinations from the Iliad and the Odyssey ), and a practical text concerned with magic and the countering of demons.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1515/janeh-2025-0015",
       "title": "The Personal Name Baytˀil-šarru-uṣur in Cuneiform Sources from 1st Millennium Babylonia: A Reassessment Based on New Evidence",
       "authors": [
@@ -488,6 +732,36 @@
       "reviewedAt": "2026-12-17T03:46:59.425Z"
     },
     {
+      "id": "doi:10.1163/1568525x-bja10415",
+      "title": "Κτάρος φανείς … Φαιδρός: on Hermes in Lykophron, Alexandra 678-680",
+      "authors": [
+        "Laura Massetti"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10415",
+      "doi": "10.1163/1568525x-bja10415",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "Abstract I identify Homeric models underlying Lykophron, Alexandra 678-680. I propose that the combination Κτάρος φανείς (Hermes in Lycoph. Alex. 679) is based on the Homeric formula διάκτορος Ἀργειφόντης . In addition, φαιδρός (Hermes in Lycoph. Alex. 680) may also reprise ἀργει -, the first compound member of the Homeric epithet Ἀργειφόντης .",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1515/phil-2025-0051",
       "title": "Il sangue versato per vendetta: sui (possibili) modelli greci di Enn. trag. fr. 52 Man.",
       "authors": [
@@ -513,6 +787,34 @@
       ],
       "sourceIds": [
         "philologus"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1163/1568525x-12347380",
+      "title": "In Future Issues (in alphabetical order)",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-12347380",
+      "doi": "10.1163/1568525x-12347380",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
       ],
       "weight": 2,
       "score": 45

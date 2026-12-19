@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-16T22:02:08.671Z",
-  "count": 127,
+  "updated": "2026-12-19T21:53:20.586Z",
+  "count": 128,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -2470,6 +2470,37 @@
       ],
       "weight": 3,
       "score": 49
+    },
+    {
+      "id": "doi:10.85867/zbkg.v3i2/3.219986",
+      "title": "Stählin, Otto: Das Seminar für klassische Philologie an der Universität Erlangen",
+      "authors": [
+        "Karl Schornbaum"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Klassische Philologie（德文）",
+      "publisher": "",
+      "url": "https://doi.org/10.85867/zbkg.v3i2/3.219986",
+      "doi": "10.85867/zbkg.v3i2/3.219986",
+      "published": "2026-11-19",
+      "firstSeen": "2026-12-19T21:53:20.586Z",
+      "summary": "1886968489",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-de-classics"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.1017/jch.2026.10170",

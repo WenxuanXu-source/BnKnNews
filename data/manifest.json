@@ -1,59 +1,14 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-18T21:57:02.728Z",
+  "updated": "2026-12-19T21:53:20.586Z",
   "lastRun": {
-    "date": "2026-12-18T21:57:02.728Z",
-    "added": 7,
-    "total": 1047,
-    "sourcesOk": 39,
-    "sourcesFailed": 11,
-    "errors": [
-      {
-        "source": "oa-early-china-books",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-early-china-manuscripts",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-classics-books",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-classics-roman",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-assyriology-books",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-assyriology-cuneiform",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-ja-early-china",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-de-assyriology",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-de-classics",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-fr-early-china",
-        "message": "HTTP 429"
-      },
-      {
-        "source": "oa-it-classics",
-        "message": "HTTP 429"
-      }
-    ]
+    "date": "2026-12-19T21:53:20.586Z",
+    "added": 12,
+    "total": 1059,
+    "sourcesOk": 50,
+    "sourcesFailed": 0,
+    "errors": []
   },
   "stats": {
     "total": 56,
@@ -82,13 +37,13 @@
     {
       "month": "2026-12",
       "count": 12,
-      "updated": "2026-12-18T21:57:02.728Z",
+      "updated": "2026-12-19T21:53:20.586Z",
       "path": "data/items/2026-12.json"
     },
     {
       "month": "2026-11",
       "count": 4,
-      "updated": "2026-12-16T22:02:08.671Z",
+      "updated": "2026-12-19T21:53:20.586Z",
       "path": "data/items/2026-11.json"
     },
     {
@@ -100,7 +55,7 @@
     {
       "month": "2026-09",
       "count": 11,
-      "updated": "2026-11-30T17:52:18.431Z",
+      "updated": "2026-12-19T21:53:20.586Z",
       "path": "data/items/2026-09.json"
     },
     {
