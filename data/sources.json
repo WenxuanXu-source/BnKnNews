@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-21",
   "contact": "bunkenjo@gmail.com",
   "fields": [
     {
@@ -23,6 +23,13 @@
       "zh": "亞述學",
       "shortEn": "Assyriology",
       "shortZh": "亞述學"
+    },
+    {
+      "id": "byzantine",
+      "en": "Byzantine Studies",
+      "zh": "拜占庭學",
+      "shortEn": "Byzantine",
+      "shortZh": "拜占庭學"
     }
   ],
   "sources": [
@@ -463,7 +470,11 @@
       "type": "openalex",
       "query": "early China",
       "searchMode": "full",
-      "types": ["book", "book-chapter", "dissertation"],
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
       "sort": "relevance",
       "perPage": 12,
       "defaultType": "book",
@@ -480,7 +491,11 @@
       "type": "openalex",
       "query": "excavated manuscripts China",
       "searchMode": "full",
-      "types": ["book", "book-chapter", "dissertation"],
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
       "sort": "relevance",
       "perPage": 8,
       "defaultType": "book",
@@ -497,7 +512,11 @@
       "type": "openalex",
       "query": "ancient Greek literature",
       "searchMode": "full",
-      "types": ["book", "book-chapter", "dissertation"],
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
       "sort": "relevance",
       "perPage": 8,
       "defaultType": "book",
@@ -514,7 +533,11 @@
       "type": "openalex",
       "query": "Roman historiography",
       "searchMode": "full",
-      "types": ["book", "book-chapter", "dissertation"],
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
       "sort": "relevance",
       "perPage": 6,
       "defaultType": "book",
@@ -531,7 +554,11 @@
       "type": "openalex",
       "query": "Assyriology",
       "searchMode": "full",
-      "types": ["book", "book-chapter", "dissertation"],
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
       "sort": "relevance",
       "perPage": 12,
       "defaultType": "book",
@@ -548,7 +575,11 @@
       "type": "openalex",
       "query": "cuneiform Akkadian",
       "searchMode": "full",
-      "types": ["book", "book-chapter", "dissertation"],
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
       "sort": "relevance",
       "perPage": 8,
       "defaultType": "book",
@@ -565,7 +596,11 @@
       "type": "openalex",
       "query": "殷周",
       "searchMode": "title_abstract",
-      "types": ["article", "review", "book-chapter"],
+      "types": [
+        "article",
+        "review",
+        "book-chapter"
+      ],
       "sort": "relevance",
       "perPage": 6,
       "defaultType": "article",
@@ -582,7 +617,11 @@
       "type": "openalex",
       "query": "Keilschrift",
       "searchMode": "title_abstract",
-      "types": ["article", "review", "book-chapter"],
+      "types": [
+        "article",
+        "review",
+        "book-chapter"
+      ],
       "sort": "relevance",
       "perPage": 6,
       "defaultType": "article",
@@ -599,7 +638,11 @@
       "type": "openalex",
       "query": "klassische Philologie",
       "searchMode": "title_abstract",
-      "types": ["article", "review", "book-chapter"],
+      "types": [
+        "article",
+        "review",
+        "book-chapter"
+      ],
       "sort": "relevance",
       "perPage": 4,
       "defaultType": "article",
@@ -616,7 +659,11 @@
       "type": "openalex",
       "query": "Chine ancienne",
       "searchMode": "title_abstract",
-      "types": ["article", "review", "book-chapter"],
+      "types": [
+        "article",
+        "review",
+        "book-chapter"
+      ],
       "sort": "relevance",
       "perPage": 4,
       "defaultType": "article",
@@ -633,7 +680,11 @@
       "type": "openalex",
       "query": "filologia classica",
       "searchMode": "title_abstract",
-      "types": ["article", "review", "book-chapter"],
+      "types": [
+        "article",
+        "review",
+        "book-chapter"
+      ],
       "sort": "relevance",
       "perPage": 4,
       "defaultType": "article",
@@ -801,6 +852,276 @@
       "weight": 2,
       "enabled": false,
       "note": "News index has no publication dates; disabled to keep the digest date-accurate"
+    },
+    {
+      "id": "byz-modern-greek-studies",
+      "name": "Byzantine and Modern Greek Studies",
+      "field": "byzantine",
+      "language": "en",
+      "type": "crossref",
+      "issn": "0307-0131",
+      "homepage": "https://www.cambridge.org/core/journals/byzantine-and-modern-greek-studies",
+      "defaultType": "article",
+      "lookbackDays": 365,
+      "weight": 3,
+      "enabled": true,
+      "note": "Cambridge University Press",
+      "rows": 12,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "byzantinische-zeitschrift",
+      "name": "Byzantinische Zeitschrift",
+      "field": "byzantine",
+      "language": "de",
+      "type": "crossref",
+      "issn": "0007-7704",
+      "homepage": "https://www.degruyterbrill.com/journal/key/bz/html",
+      "defaultType": "article",
+      "lookbackDays": 365,
+      "weight": 3,
+      "enabled": true,
+      "note": "De Gruyter",
+      "rows": 12,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "joeb",
+      "name": "Jahrbuch der Österreichischen Byzantinistik",
+      "field": "byzantine",
+      "language": "de",
+      "type": "crossref",
+      "issn": "0378-8660",
+      "homepage": "https://www.oeaw.ac.at/ikga/publikationen/jahrbuch-der-oesterreichischen-byzantinistik",
+      "defaultType": "article",
+      "lookbackDays": 400,
+      "weight": 3,
+      "enabled": true,
+      "note": "Austrian Academy of Sciences Press",
+      "rows": 8,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "zrvi",
+      "name": "Zbornik Radova Vizantološkog Instituta",
+      "field": "byzantine",
+      "language": "sr",
+      "type": "crossref",
+      "issn": "0584-9888",
+      "homepage": "https://www.doiserbia.nb.rs/journal/0584-9888",
+      "defaultType": "article",
+      "lookbackDays": 365,
+      "weight": 2,
+      "enabled": true,
+      "note": "Serbian Academy of Sciences",
+      "rows": 8,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "byzantinoslavica",
+      "name": "Byzantinoslavica",
+      "field": "byzantine",
+      "language": "en",
+      "type": "crossref",
+      "issn": "0007-7712",
+      "homepage": "https://kav.cas.cz/",
+      "defaultType": "article",
+      "lookbackDays": 365,
+      "weight": 2,
+      "enabled": true,
+      "note": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "rows": 8,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "etudes-byzantines",
+      "name": "Études byzantines et post-byzantines",
+      "field": "byzantine",
+      "language": "fr",
+      "type": "crossref",
+      "issn": "0259-0913",
+      "homepage": "https://www.ebpb.ro/",
+      "defaultType": "article",
+      "lookbackDays": 400,
+      "weight": 2,
+      "enabled": true,
+      "note": "Institutul de Studii Sud-Est Europene",
+      "rows": 8,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "sjbmes",
+      "name": "Scandinavian Journal of Byzantine and Modern Greek Studies",
+      "field": "byzantine",
+      "language": "en",
+      "type": "crossref",
+      "issn": "2002-0007",
+      "homepage": "https://sjbmgs.org/",
+      "defaultType": "article",
+      "lookbackDays": 365,
+      "weight": 2,
+      "enabled": true,
+      "note": "Open access",
+      "rows": 8,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "jlabs",
+      "name": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "field": "byzantine",
+      "language": "en",
+      "type": "crossref",
+      "issn": "2634-2367",
+      "homepage": "https://www.euppublishing.com/loi/jlaibs",
+      "defaultType": "article",
+      "lookbackDays": 365,
+      "weight": 3,
+      "enabled": true,
+      "note": "Edinburgh University Press",
+      "rows": 12,
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "oa-grbs",
+      "name": "Greek, Roman, and Byzantine Studies",
+      "field": "byzantine",
+      "language": "en",
+      "type": "openalex",
+      "issn": "0017-3916",
+      "types": [
+        "article",
+        "review"
+      ],
+      "sort": "recent",
+      "perPage": 12,
+      "defaultType": "article",
+      "lookbackDays": 545,
+      "weight": 3,
+      "enabled": true,
+      "note": "Duke University；Crossref 未收錄，經 OpenAlex 按 ISSN 掃描",
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "oa-reb",
+      "name": "Revue des études byzantines",
+      "field": "byzantine",
+      "language": "fr",
+      "type": "openalex",
+      "issn": "0766-5598",
+      "types": [
+        "article",
+        "review"
+      ],
+      "sort": "recent",
+      "perPage": 12,
+      "defaultType": "article",
+      "lookbackDays": 545,
+      "weight": 3,
+      "enabled": true,
+      "note": "Peeters；Crossref 未收錄，經 OpenAlex 按 ISSN 掃描",
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "oa-byzantine-books",
+      "name": "Byzantine studies — new books & chapters",
+      "field": "byzantine",
+      "language": "en",
+      "type": "openalex",
+      "query": "Byzantine studies",
+      "searchMode": "full",
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
+      "sort": "relevance",
+      "perPage": 8,
+      "defaultType": "book",
+      "lookbackDays": 365,
+      "weight": 3,
+      "enabled": true,
+      "note": "OpenAlex book index",
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "oa-byzantine-empire",
+      "name": "Byzantine Empire — new books & chapters",
+      "field": "byzantine",
+      "language": "en",
+      "type": "openalex",
+      "query": "Byzantine Empire history",
+      "searchMode": "full",
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
+      "sort": "relevance",
+      "perPage": 8,
+      "defaultType": "book",
+      "lookbackDays": 365,
+      "weight": 2,
+      "enabled": true,
+      "note": "OpenAlex book index",
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "oa-de-byzantine",
+      "name": "Byzantinistik（德文）",
+      "field": "byzantine",
+      "language": "de",
+      "type": "openalex",
+      "query": "Byzantinistik",
+      "searchMode": "full",
+      "types": [
+        "book",
+        "book-chapter"
+      ],
+      "sort": "relevance",
+      "perPage": 6,
+      "defaultType": "book",
+      "lookbackDays": 365,
+      "weight": 2,
+      "enabled": true,
+      "note": "OpenAlex book index",
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "oa-fr-byzantine",
+      "name": "Études byzantines（法文）",
+      "field": "byzantine",
+      "language": "fr",
+      "type": "openalex",
+      "query": "études byzantines",
+      "searchMode": "full",
+      "types": [
+        "book",
+        "book-chapter",
+        "dissertation"
+      ],
+      "sort": "relevance",
+      "perPage": 6,
+      "defaultType": "book",
+      "lookbackDays": 365,
+      "weight": 2,
+      "enabled": true,
+      "note": "OpenAlex book index",
+      "firstSeenFromPublished": true
+    },
+    {
+      "id": "hal-byzantine",
+      "name": "HAL — Byzance & monde byzantin",
+      "field": "byzantine",
+      "language": "fr",
+      "type": "hal",
+      "query": "\"Byzance\" OR \"byzantin\" OR \"byzantine\" OR \"empire byzantin\" OR \"études byzantines\"",
+      "rows": 15,
+      "defaultType": "article",
+      "lookbackDays": 365,
+      "weight": 2,
+      "enabled": true,
+      "note": "HAL open archive",
+      "firstSeenFromPublished": true
     }
   ]
 }

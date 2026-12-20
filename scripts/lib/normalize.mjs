@@ -137,7 +137,7 @@ export function normalizeItem(raw, source, context) {
     url: url || (doi ? `https://doi.org/${doi}` : ''),
     doi,
     published,
-    firstSeen: context.nowISO,
+    firstSeen: raw.firstSeen || (source.firstSeenFromPublished && published ? published : context.nowISO),
     summary: clampText(raw.summary || '', 900),
     tags: unique([...(raw.tags || []), ...(raw.categories || [])].map((tag) => normalizeSpace(tag)).filter(Boolean)).slice(0, 8),
     sourceIds: unique([...(raw.sourceIds || []), source.id]),

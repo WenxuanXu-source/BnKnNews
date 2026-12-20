@@ -1,6 +1,6 @@
 # Wenxuan Xu's Academic News
 
-A static, dependency-free digest of new work in **Early China studies**, **Greek and Roman Classics**, and **Assyriology**.
+A static, dependency-free digest of new work in **Early China studies**, **Greek and Roman Classics**, **Assyriology**, and **Byzantine Studies**.
 
 - Site: <https://news.wenxuanxu.uk>
 - Main site: <https://www.wenxuanxu.uk>

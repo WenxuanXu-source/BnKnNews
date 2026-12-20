@@ -59,7 +59,7 @@ async function fetchCrossref(source, ctx) {
     `issn:${source.issn}`,
     `from-pub-date:${lookbackStart(source, ctx)}`,
   ].join(','));
-  url.searchParams.set('rows', '40');
+  url.searchParams.set('rows', String(Math.min(Math.max(1, Number(source.rows || 40)), 100)));
   url.searchParams.set('sort', 'published');
   url.searchParams.set('order', 'desc');
   url.searchParams.set('select', [
@@ -122,18 +122,21 @@ async function fetchOpenAlex(source, ctx) {
   const filters = [
     `from_publication_date:${lookbackStart(source, ctx)}`,
     `type:${types.join('|')}`,
-    'has_doi:true',
     'is_retracted:false',
   ];
+  if (!source.issn) filters.push('has_doi:true');
 
   if (source.language) filters.push(`language:${source.language}`);
   if (types.every((type) => type === 'article' || type === 'review')) {
     filters.push('primary_location.source.type:journal');
   }
-  if (source.searchMode === 'title_abstract') {
-    filters.push(`title_and_abstract.search:${source.query}`);
-  } else {
-    url.searchParams.set('search', source.query);
+  if (source.issn) filters.push(`primary_location.source.issn:${source.issn}`);
+  if (source.query) {
+    if (source.searchMode === 'title_abstract') {
+      filters.push(`title_and_abstract.search:${source.query}`);
+    } else {
+      url.searchParams.set('search', source.query);
+    }
   }
 
   url.searchParams.set('filter', filters.join(','));
@@ -155,7 +158,7 @@ async function fetchOpenAlex(source, ctx) {
       if (!title || isNoiseTitle(title) || TITLE_BLOCKLIST.test(title)) return null;
 
       const doi = normalizeDoi(entry.doi);
-      if (!doi || DOI_BLOCKLIST.test(`${doi}/`)) return null;
+      if ((!doi && !source.issn) || (doi && DOI_BLOCKLIST.test(`${doi}/`))) return null;
 
       const sourceName = entry.primary_location?.source?.display_name || '';
       if (sourceName && SOURCE_BLOCKLIST.test(sourceName)) return null;
@@ -175,7 +178,7 @@ async function fetchOpenAlex(source, ctx) {
         language,
         venue: sourceName || source.name,
         publisher: entry.primary_location?.source?.host_organization_name || '',
-        url: `https://doi.org/${doi}`,
+        url: doi ? `https://doi.org/${doi}` : entry.primary_location?.landing_page_url || entry.id || '',
         doi,
         summary: clampText(abstractFromInvertedIndex(entry.abstract_inverted_index), 1200),
         tags: ['openalex', entry.type],

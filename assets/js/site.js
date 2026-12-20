@@ -17,7 +17,7 @@ import {
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
-const FIELDS = ['early-china', 'classics', 'assyriology'];
+const FIELDS = ['early-china', 'classics', 'assyriology', 'byzantine'];
 const PAGE_SIZE = 30;
 
 const store = {
