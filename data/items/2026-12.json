@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-19T21:53:20.586Z",
-  "count": 99,
+  "updated": "2026-12-20T17:30:46.807Z",
+  "count": 121,
   "items": [
     {
       "id": "url:2190cd227614dacc",
@@ -312,6 +312,38 @@
       "score": 56
     },
     {
+      "id": "url:e938fcb15939eada",
+      "title": "甲骨試綴第五十二、五十三則【丁澤佳】",
+      "authors": [
+        "dingzejia"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30518.html",
+      "doi": "",
+      "published": "2026-12-20",
+      "firstSeen": "2026-12-20T17:30:46.807Z",
+      "summary": "甲骨試綴第五十二、五十三則 丁澤佳 26級博士研究生 首都師範大學甲骨文研究中心 ...",
+      "tags": [
+        "甲骨图像",
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
+    },
+    {
       "id": "url:e2b9ebfd207b36b1",
       "title": "Die religiöse Verwandlung der Welt: die Anfänge “moderner” Religion in der Spätantike",
       "authors": [],
@@ -461,6 +493,99 @@
       "score": 49
     },
     {
+      "id": "url:ca0afe9659194f67",
+      "title": "A Booklist From Memphis",
+      "authors": [
+        "Kent J. Rigsby"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17281",
+      "doi": "",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "summary": "A third-century CE papyrus from Memphis listing philosophical works can be shown to list not the writer’s own books but those of others in Memphis, an aide-mémoire for a scholar’s borrowing needs.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:e956efdba78054e2",
+      "title": "Approaching the Truth: The Prologue as a Non-Aporetic Way Out (Pl. Tht. 142a1– 143c7)",
+      "authors": [
+        "Benny Kozian"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17274",
+      "doi": "",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "summary": "I propose a non-aporetic reading that carves out Plato’s critique of propositional definitions, starting from a positive re-evaluation of Eucleides and Terpsion. Plato makes them dramatically illustrate his dialogical approach to the knowledge quest, surpassing the mere search for definitions. Eucleides approximates knowledge in two ways: in the performed practice of transcribing Socrates’ report, and through the received arguments themselves, relying on anamnetic engagement and dialogical double-checking with Socrates. Eucleides only records, conserves, and transmits the discussion, yet in a way that encourages every recipient to engage in this dialogue. By restricting the prologue characters’ function to the preservation of the main dialogue, Plato holds us recipients responsible to further a dialogical approximation to knowledge. However, through this configuration he imparts an…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:a7cdf1cafbe3d2e3",
+      "title": "The Stoic Alexander: Arrian’s Anabasis & Epictetus’ Discourses",
+      "authors": [
+        "Maeve Penkin"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17227",
+      "doi": "",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "summary": "This article explores the influence of Stoic ideology on Arrian’s depiction of Alexander. During the 2nd century CE, the succession of two philhellenic emperors allowed for a limited discourse wherein Alexander was depicted as a philosophical figure; Arrian’s work, however, has not been considered in the context of this discourse. Through a comparison between the narrative of the Anabasis and the ideas presented in the Discourses and the Enchiridion, this article argues that, while Arrian may have been primarily interested in Alexander the war-hero, the Anabasis is steeped in philosophical ideas, and Alexander is a dynamic representation of Epictetus’ ideals in action.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
       "id": "doi:10.1163/1568525x-bja10402",
       "title": "Authorial Intention in the Exegetical Scholia to the Iliad",
       "authors": [
@@ -607,6 +732,66 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/byz.2026.10084",
+      "title": "Public diplomacy and the Cyprus issue: the case of Greece’s third recourse to the United Nations, 1956–7",
+      "authors": [
+        "Antonis Klapsis"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10084",
+      "doi": "10.1017/byz.2026.10084",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "summary": "This article examines Greece’s public diplomacy strategy (1956–7) during its third recourse to the United Nations on the Cyprus issue. In response to Archbishop Makarios III’s exile, Athens expanded its diplomatic efforts beyond traditional channels, seeking support outside the Western bloc. Greece leveraged media campaigns, personal networks, and publications highlighting British human rights violations to rally global and American public opinion. Despite limited resources, these efforts temporarily boosted Greece’s visibility and international backing. However, they failed to shift the diplomatic balance, as Britain retained a dominant position in United Nations discussions.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1017/byz.2026.10089",
+      "title": "Two approaches to political blinding in Byzantium",
+      "authors": [
+        "Jake Ransohoff"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10089",
+      "doi": "10.1017/byz.2026.10089",
+      "published": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "summary": "This article examines the blinding of political enemies in Byzantium between the eighth and mid-ninth centuries. It identifies two distinct approaches to penal blinding during this period. In the first, emperors publicized blindings through spectacles staged in the Hippodrome of Constantinople. In the second, blindings were carried out in secret and publicly denied, or the practice was abandoned entirely. The article relates the transition from the first to the second approach around c. 800 to the contested reception of blinding as a punitive act and to broader shifts in the relationship between the emperor and an emerging military aristocracy.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 49
     },
     {
       "id": "doi:10.1163/1568525x-bja10360",
@@ -993,6 +1178,38 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "doi:10.4230/lipics.fsttcs.2026.29",
+      "title": "Compositional Reasoning About Randomized Distributed Protocols",
+      "authors": [
+        "Constantin Enea",
+        "Gaspard Reghem"
+      ],
+      "type": "conference",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Schloss Dagstuhl – Leibniz-Zentrum für Informatik",
+      "publisher": "Schloss Dagstuhl – Leibniz-Zentrum für Informatik",
+      "url": "https://hal.science/hal-05897583v1",
+      "doi": "10.4230/lipics.fsttcs.2026.29",
+      "published": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "summary": "We present a technique for compositional reasoning about randomized distributed protocols modelled as probabilistic labelled transition systems. Existing simulation relations preserve either probabilistic linear properties (inclusion of trace distributions) or non-probabilistic branching properties, but not both. We introduce pointed probabilistic forward simulations, which nest a weak simulation inside a probabilistic forward simulation. We show that they are a pre-congruence for parallel composition, that they preserve both trace distributions and branching properties, and we characterise the preserved properties as a fragment of the existential probabilistic μ-calculus. Under fairness assumptions, we extend them to liveness properties such as almost-sure termination. We use them to prove an asynchronous Byzantine agreement protocol of Abraham et al. compositionally.",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "url:8b0e09401ff48f58",
@@ -1707,6 +1924,38 @@
       "score": 49
     },
     {
+      "id": "doi:10.1163/27728641-00502002",
+      "title": "An Astrological Compendium Attached to Georgios Chrysokokkes’ Syntaxis Persica",
+      "authors": [
+        "Fabio Acerbi",
+        "Luca Farina"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Vatican Library Review",
+      "publisher": "",
+      "url": "https://hal.science/hal-05906400v1",
+      "doi": "10.1163/27728641-00502002",
+      "published": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "summary": "Abstract A set of three short astrological texts, featuring a diagram of the heavenly spheres and a table of fixed stars and attached to some primary witnesses to Georgios Chrysokokkes’ Syntaxis Persica , is edited, translated, and commented upon. The origin of the three texts in Greek and Arabic sources and their partial spread in manuscripts that do not contain the Syntaxis Persica are traced. Some tentative conclusions are drawn about the early transmission of the treatise.",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1515/janeh-2026-0007",
       "title": "Bīt-Sangibūti/u and the Map of Western Kermanshah in the Neo-Assyrian Period",
       "authors": [
@@ -1765,6 +2014,312 @@
       "score": 56
     },
     {
+      "id": "doi:10.1515/bz-2026-0035",
+      "title": "An Arm-shaped Lighting Device from Maltepe, İznik (Nicaea)",
+      "authors": [
+        "Ümmühan Melda Ermiş"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0035",
+      "doi": "10.1515/bz-2026-0035",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "Abstract This article presents Byzantine-period material uncovered during drilling excavations conducted by the İznik Museum in the Maltepe area, located within the city walls of İznik (Nicaea). The study first provides a concise overview of the architectural remains revealed during the investigations-most notably an opus sectile pavement dated to Late Antiquity-together with the broader archaeological context of the Maltepe region. The most remarkable discovery from the excavations is a bronze lighting device in the form of a human forearm terminating in a clenched fist, belonging to a distinctive group of Byzantine candlesticks or lamp holders fashioned as arms. The article introduces this arm-shaped lighting device and evaluates it through comparison with related specimens. On the basis of typological parallels and the regional historical context, the İznik example is dated between…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/bz-2026-0046",
+      "title": "An Egyptian Tale from the Reign of Maurice: A Note on Genre and Digressions in Early and Middle Byzantine Historical Writing",
+      "authors": [
+        "Felege-Selam Solomon Yirga"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0046",
+      "doi": "10.1515/bz-2026-0046",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "Abstract This paper explores a story which appears in the work of four Byzantine histories written by Theophylact Simocatta, John of Nikiu, Theophanes the Confessor/ George Syncellus and George the Monk. It argues that the account, a story about the appearance of anthropomorphic creatures in the Nile during the reign of Maurice, which first appears in the Historiae of Theophylact Simocatta, was a digression which was meant to entertain the audience with an erotically charged description of the creatures and his geographic knowledge of the sources of the Nile, as well as to reveal the growing disorder of the reign of Maurice and foreshadowing the end of his reign. The digression’s narrative function as both entertainment and expansion of the argument was understood by John of Nikiu, Theophanes the Confessor, and George the Monk and used towards different ends, in their own works: the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/bz-2026-0032",
+      "title": "Comes per Orientem Aegyptum et Mesopotamiam: Constantius II and the Administrative Reorganisation of the Roman Near East",
+      "authors": [
+        "Andrea Bernier"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0032",
+      "doi": "10.1515/bz-2026-0032",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "Abstract This paper examines the administrative organisation of the eastern part of the empire under Constantius II (337‒361) through the analysis of a recentlypublished inscription from Beirut. This honorary text records the career of an official styled comes per Orientem Aegyptum et Mesopotamiam (“count of the East, Egypt and Mesopotamia”). The author argues that this unusual titulature reflects substantial reforms implemented by Constantius II in the early years of his reign, which redefined the jurisdiction of the comes Orientis and created new offices with the aim of improving administrative efficiency and the mobilisation of resources for the war against Persia. This phase of reorganisation of the eastern territories came to an end in 350, when Magnentius’s usurpation in the West abruptly changed the priorities of Constantius II.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/bz-2026-0036",
+      "title": "De la propagande religieuse à la propagande impériale — La littérature sur la translation des reliques à Constantinople aux IXe et Xe siècles",
+      "authors": [
+        "Cao Gu"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0036",
+      "doi": "10.1515/bz-2026-0036",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "Abstract The association between relics and political authority emerged at a remarkably early stage, since Helena, the mother of the founder of the New Rome, Constantine the Great, discovered the True Cross and conveyed some of its fragments to Constantinople. It has long been asserted that relics invariably served as a form of political capital for the imperial power, which sought to intervene in ecclesiastical affairs and to proclaim its spiritual and moral supremacy. However, the historical reality proves far more complex, particularly in the decades following the restoration of the cult of icons, an event interpreted as a triumph of the iconodule Church over the iconoclast sovereigns. In this context, the political significance of relic translations underwent a profound transformation over the course of the ninth and tenth centuries. Initially harnessed by the Church to consolidate…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/bz-2026-0033",
+      "title": "Shaping Macrina: The Literary Construction of a Christian Female Intellectual",
+      "authors": [
+        "Sergi Grau",
+        "Roser Homar"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0033",
+      "doi": "10.1515/bz-2026-0033",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "Abstract The figure of Macrina, according to our sole source about her, the Vita by Gregory of Nyssa, has been the subject of numerous studies in recent years with varying conclusions: from those who vindicate her as a full-fledged philosopher to those who consider her a mere narrative invention. In this article, we aim to propose a third way between these extremes: without questioning her historical existence, Macrina’s life can be analysed using the same parameters as ancient Greek biographies, which Gregory undoubtedly follows as a model. By relating her narrative characterization to the lives of Neoplatonic female philosophers and the references to exceptional women by Plutarch, we can access the appropriate context and literary sources for the narrative construction of Macrina as a model of the new Christian philosopher that Gregory intends to propose by presenting his sister’s…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/bz-2026-9048",
+      "title": "Bojana Krsmanović (ed.). Barbarians, Rhomaioi and Those in Between: Integrating the Christians of the Central Balkans into the Byzantine Empire (Late 10th – Mid-13th Century)",
+      "authors": [
+        "Jelena Bogdanović"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-9048",
+      "doi": "10.1515/bz-2026-9048",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/bz-2026-9050",
+      "title": "Kostas Yavis. Διήγηση Μαργαρώνας καὶ Ἰμπερίου. Ἡ Ριμάδα, μὲ συνοδευτικὴ ἔκδοση τῆς πρώτης καὶ τῆς τελευταίας παραλλαγῆς (15ος αἰώνας καὶ 1806)",
+      "authors": [
+        "Martin Hinterberger"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-9050",
+      "doi": "10.1515/bz-2026-9050",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/bz-2026-9049",
+      "title": "Rustam Shukurov. Byzantine Ideas of Persia, 650–1461",
+      "authors": [
+        "András Kraft"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-9049",
+      "doi": "10.1515/bz-2026-9049",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/bz-2026-frontmatter11903",
+      "title": "Titelei",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-frontmatter11903",
+      "doi": "10.1515/bz-2026-frontmatter11903",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.4230/lipics.opodis.2026.8",
+      "title": "Asynchronous BFT Asset Transfer: Quasi-Anonymous, Light, and Consensus-Free",
+      "authors": [
+        "Timothé Albouy",
+        "Emmanuelle Anceaume",
+        "Davide Frey",
+        "Mathieu Gestin",
+        "Arthur Rauch",
+        "Michel Raynal",
+        "François Taïani"
+      ],
+      "type": "conference",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — Byzance & monde byzantin",
+      "publisher": "",
+      "url": "https://hal.science/hal-05907768v1",
+      "doi": "10.4230/lipics.opodis.2026.8",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "This paper introduces a new asynchronous Byzantine-tolerant permissioned asset-transfer system (cryptocurrency) with three noteworthy properties: quasi-anonymity, lightness, and consensusfreedom. Quasi-anonymity means no information is leaked regarding the receivers and amounts of the asset transfers. Lightness means that the underlying cryptographic schemes are succinct (i.e., they produce short-sized and quickly verifiable proofs) and each process only stores its own transfers while keeping communication cost as low as possible. Consensus-freedom means that the system does not rely on a total order of asset transfers. The proposed algorithm is the first asset-transfer system that simultaneously fulfills all these properties in the presence of asynchrony and Byzantine processes. To obtain them, the paper adopts a modular approach combining a new distributed object called \"agreement…",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
+    },
+    {
       "id": "doi:10.26686/whnv-0rpc",
       "title": "Speaking for the Enemy: Exhortation and Anti-imperialist Rhetoric in the Battle Speeches of Greco-Roman Historiography",
       "authors": [
@@ -1796,6 +2351,39 @@
       "score": 37,
       "visible": true,
       "reviewedAt": "2026-12-11T01:36:49.964Z"
+    },
+    {
+      "id": "url:84a7615352d75199",
+      "title": "From Inexact Gradients to Byzantine Robustness: Acceleration and Optimization under Similarity",
+      "authors": [
+        "Renaud Gaucher",
+        "Aymeric Dieuleveut",
+        "Hadrien Hendrikx"
+      ],
+      "type": "conference",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — Byzance & monde byzantin",
+      "publisher": "",
+      "url": "https://hal.science/hal-05887615v1",
+      "doi": "",
+      "published": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "summary": "Distributed learning algorithms are vulnerable to adversarial nodes, a.k.a. Byzantine failures. To solve this issue, robust algorithms have been developed, which typically replace parameter averaging with robust aggregations. While generic conditions on these aggregations exist to guarantee the convergence of (Stochastic) Gradient Descent (SGD), the analyses remain rather ad hoc. This hinders the development of more complex robust algorithms, such as accelerated ones. In this work, we show that Byzantine-robust distributed optimization can, under standard generic assumptions, be cast as a general optimization with inexact gradient oracles, an active field of research. This allows us to obtain state-of-the-art results for Byzantine-robust optimization from general inexact first-order analyses. We first show that inexact GD on top of standard robust aggregation procedures obtains optimal…",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 36
     },
     {
       "id": "url:e7896dc75ed0f7e5",
@@ -2824,6 +3412,99 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.51678/aobw-2026-4-12",
+      "title": "A Survey of Papers on History of Art at the 25th International Congress of Byzantine Studies (Vienna, August 24–29, 2026)",
+      "authors": [
+        "Yulia N. Buzykina",
+        "Georgii V. Titov",
+        "Анжелика Олеговна Вернер"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine studies — new books & chapters",
+      "publisher": "",
+      "url": "https://doi.org/10.51678/aobw-2026-4-12",
+      "doi": "10.51678/aobw-2026-4-12",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/byz.2026.10088",
+      "title": "Alexandros Lamprou, Nikos Christofis, and Leonidas Moiras (eds), The Greek War of Independence: Impact, Perceptions, and Transformation Within and Beyond the Empire . New York: Berghahn Books, 2026. Pp. viii, 302.",
+      "authors": [
+        "Aristide Chryssoulis"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10088",
+      "doi": "10.1017/byz.2026.10088",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/byz.2026.10086",
+      "title": "Georgi Kapriev, Byzantine Philosophy: A Systematic Perspective . Leiden / Boston: Brill, 2025. Pp. x, 399.",
+      "authors": [
+        "András Kraft"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10086",
+      "doi": "10.1017/byz.2026.10086",
+      "published": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 47
     },
     {
       "id": "doi:10.1484/m.cuwana-eb.5.154808",

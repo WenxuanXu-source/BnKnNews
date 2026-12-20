@@ -1,7 +1,7 @@
 {
   "month": "2026-08",
   "updated": "2026-12-17T21:58:20.960Z",
-  "count": 61,
+  "count": 68,
   "items": [
     {
       "id": "doi:10.1017/9781009532396.004",
@@ -127,6 +127,162 @@
       ],
       "weight": 3,
       "score": 66
+    },
+    {
+      "id": "doi:10.4324/9781003211518-9",
+      "title": "Byzantine Studies in Argentina",
+      "authors": [
+        "Pablo A. Cavallero"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003211518-9",
+      "doi": "10.4324/9781003211518-9",
+      "published": "2026-08-26",
+      "firstSeen": "2026-08-26",
+      "summary": "This chapter charts the origins, development and current state of Byzantine studies in Argentina, focusing particularly on areas of research that have experienced greatest growth, namely Byzantine history, literature, philosophy, theology and, to a lesser extent, art. The case study details important research projects undertaken by individual scholars since the inception of Byzantine studies in Argentina to the present, outlining the influence and connections between these researchers which have led to group research projects and, ultimately, to the organisations and institutions that have been established to support the growth of Byzantine studies in Argentina.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.4324/9781003211518-10",
+      "title": "Byzantine Studies in China",
+      "authors": [
+        "Chen Zhiqiang"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003211518-10",
+      "doi": "10.4324/9781003211518-10",
+      "published": "2026-08-26",
+      "firstSeen": "2026-08-26",
+      "summary": "The case study charts the emergence and growth of Byzantine studies in China, which have steadily developed since the 1980s with more scholars and students now focusing on Byzantine topics than ever before. With new attitudes towards Byzantium, Chinese scholars are now producing research outputs, including scholarly monographs and translations related to various spheres of Byzantine studies. Many universities across China now teach courses on Byzantine history and the Greek language, offering programmes at undergraduate, M.A. and Ph.D. levels. The chapter also considers the Chinese Association of Byzantine Studies (CABS), which organises different academic activities, such as national congresses and special topic seminars. It discusses a major collaboration by Chinese Byzantinists – a significant national project entitled “Research on Byzantine History and Culture” – which has created…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books",
+        "oa-byzantine-empire"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.4324/9781003211518-17",
+      "title": "Byzantine Studies in Soviet Russia (1918–90)",
+      "authors": [
+        "Lora Gerd"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003211518-17",
+      "doi": "10.4324/9781003211518-17",
+      "published": "2026-08-26",
+      "firstSeen": "2026-08-26",
+      "summary": "Byzantine studies in Russia began in the 1840s with scholarly journeys to Mount Athos and the Middle East. In the 1870s a formal school of Byzantine studies was established in Russia, becoming one of the leading European centres by the 1890s–1910s. Individual and international projects in palaeography, art and archaeology were undertaken, and a Russian archaeological institute was founded in Constantinople in 1894. WWI and the 1917 revolution ended foreign expeditions, and the collapse of tsarist institutions threatened Byzantine studies inside Russia. During the 1920s, despite lack of financing and ideological pressure from the new regime, scholars struggled to continue their research. Academic societies attempted to survive, and older generation scholars continued studying manuscript collections while developing new university courses. By the 1930s Byzantine studies in Russia seemed…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.4324/9781003211518-45",
+      "title": "Byzantine Vernacular Literature and the Beginnings of Czech Byzantine Studies",
+      "authors": [
+        "Markéta Kulhánková"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003211518-45",
+      "doi": "10.4324/9781003211518-45",
+      "published": "2026-08-26",
+      "firstSeen": "2026-08-26",
+      "summary": "This chapter examines the pioneering role of Czech classicist and Byzantinist Karel Müller (1875–1955) in translating and promoting Byzantine vernacular literature in the early twentieth century. Against the backdrop of limited institutional support, Müller pursued translations as both scholarly and cultural work, seeking to counter negative stereotypes of Byzantium and make its literature accessible to Czech readers. He produced Czech versions of Kallimachos and Chrysorrhoe, Belthandros and Chrysantza , Florios and Platziaflora , Digenis Akritis and the Alphabet of Love , often preserving original verse forms. His introductions and studies reveal wide engagement with international scholarship and a preference for vernacular works over learned Byzantine literature, which he viewed as more artificial. Although his translations received little contemporary recognition and now appear…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.4324/9781003211518-30",
+      "title": "The Russian Foundations of Byzantine Studies",
+      "authors": [
+        "Ivan Foletti"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003211518-30",
+      "doi": "10.4324/9781003211518-30",
+      "published": "2026-08-26",
+      "firstSeen": "2026-08-26",
+      "summary": "Byzantine studies in Russia arose during the nineteenth century in a progressive manner following the pattern of what had happened in Europe in previous decades: after the establishment of a critical mass of erudites, historical sciences found an institutional place in universities. After decades in which mainly amateurs took an interest in Byzantium, the turning point came in the last four decades of the century with the professionalisation of academia, which inevitably led to the emergence of a new kind of research dependent on institutional funds. Thus, the early studies of the empire of Constantinople took root in the Romanov Empire in the period following the Napoleonic wars and up to the First World War. Seminal to this process were several intellectual figures; one of the most important was Nikodim P. Kondakov (1844–1925), the first professional Byzantinist within the empire and…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books"
+      ],
+      "weight": 3,
+      "score": 49
     },
     {
       "id": "url:f3109495b9f2d068",
@@ -1577,6 +1733,72 @@
         "jrs"
       ],
       "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.14220/9783737020121",
+      "title": "Byzantium Beyond Byzantium: Proceedings of the Plenary Sessions at the 25th International Congress of Byzantine Studies (Vienna, 24–29 August 2026)",
+      "authors": [
+        "International Congress of Byzantine Studies 2026 Wien",
+        "Adrian C. Pirtea",
+        "Giulia Rossetto",
+        "Nikos Zagklas",
+        "V & R unipress GmbH"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "V&R unipress eBooks",
+      "publisher": "",
+      "url": "https://doi.org/10.14220/9783737020121",
+      "doi": "10.14220/9783737020121",
+      "published": "2026-08-06",
+      "firstSeen": "2026-08-06",
+      "summary": "This volume brings together the plenary papers presented at the 25th International Congress of Byzantine Studies, reflecting new developments and trends in current research on the Byzantine world and its enduring legacy. Organized into six sections, the studies address multiple aspects of Byzantine history, culture, literature, archaeology, and art. In tune with the overarching theme of the congress, several chapters examine the ways in which Byzantium interacted with and was perceived by others, as well as how Byzantine ideas, culture, and identity were interpreted, adapted, and reimagined in later periods. Together, they illuminate Byzantium’s lasting place in the medieval world and its influence both within and beyond its borders.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books"
+      ],
+      "weight": 3,
+      "score": 69
+    },
+    {
+      "id": "doi:10.14220/9783737020121.151",
+      "title": "Byzantine Literature in the Ottoman Empire (c. 1450–1650)",
+      "authors": [
+        "Georgi Parpulov"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "V&R unipress eBooks",
+      "publisher": "",
+      "url": "https://doi.org/10.14220/9783737020121.151",
+      "doi": "10.14220/9783737020121.151",
+      "published": "2026-08-06",
+      "firstSeen": "2026-08-06",
+      "summary": "From the mid-fifteenth to the mid-seventeenth century, the interest of educated Western Europeans in Byzantine literature was stimulated by a widening knowledge of Classical Greek and by the rise of printing. These two factors operated in Greece itself to a very limited degree. Parts of the country, such as Crete, that were under Italian rule, played host to vernacular Greek texts, some of which had been composed already before 1453 (and thus belong to the byzantinische Volksliteratur). By the first decades of the sixteenth century, isolated copies of such vernacular texts made their way into Ottoman Greece, too. There, especially in Constantinople, the old, pre-1453 patterns of patronage and education lived on thanks to a few wealthy Christians and a few well-read schoolteachers. Some of the latter were also active as scribes. Certain works of the hochsprachliche profane Literatur der…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
       "score": 47
     },
     {

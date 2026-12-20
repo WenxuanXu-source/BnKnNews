@@ -1,7 +1,7 @@
 {
   "month": "2025-12",
   "updated": "2026-11-30T17:52:18.431Z",
-  "count": 64,
+  "count": 72,
   "items": [
     {
       "id": "doi:10.2307/jj.42063211",
@@ -373,6 +373,69 @@
       "score": 47
     },
     {
+      "id": "doi:10.66292/ebpb.2025.05",
+      "title": "1924‑2024: cent ans au Louvre",
+      "authors": [
+        "Louvre Museum",
+        "Jannic Durand",
+        "Maximilien Durand"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.05",
+      "doi": "10.66292/ebpb.2025.05",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "This article traces a century of developments at the Louvre concerning the study, display, and institutional recognition of Byzantine and Eastern Christian art. Beginning with the absence of any Louvre involvement at the first International Congress of Byzantine Studies in 1924, it examines how scholarly advances, major exhibitions, and internal reforms gradually reshaped the museum’s approach. Key milestones include the 1931 Byzantine Art exhibition, the short‑lived Section of Christian Antiquities (1954–1969), and later curatorial initiatives that expanded research, acquisitions, and international collaborations. The creation in 2022 of the Department of Byzantine and Eastern Christian Arts marks the culmination of this trajectory, bringing together some 20,000 works previously dispersed across eight departments. The article details the department’s scientific priorities, acquisition…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.66292/ebpb.2025.07",
+      "title": "Byzantium in the Objectiff: Nikodim Kondakov, Jean Xavier Raoult and Their Photographic Expedition to Sinai",
+      "authors": [
+        "Institute for South-East European Studies, Romanian Academy",
+        "Elena Boeck"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.07",
+      "doi": "10.66292/ebpb.2025.07",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "Nikodim Kondakov (1844‑1925), arguably the greatest art historian of the Russian empire, provided a new impetus to the study of Byzantine art. During decades of rigorous travels, he documented and introduced into scholarship previously unknown Byzantine monuments by embracing the power and promise of archaeological photography. The academic impact of Kondakov’s publications was greatly enhanced by the participation of a brilliant French photographer, Jean Xavier Raoult (ca. 1835‑ca. 1890). This article analyses their most challenging venture, the expedition to Sinai in 1881. This journey contributed to advancing a more objective conception of Byzantine art via the collaboration between archaeology and photography. As a key example of how the Kondakov‑Raoult partnership advanced the state of the art of academic knowledge, this article also analyses the historiographic importance of the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1093/oso/9780197618240.003.0003",
       "title": "Hope in Ancient Greece and Rome",
       "authors": [
@@ -399,6 +462,192 @@
       ],
       "sourceIds": [
         "oa-classics-books"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.66292/ebpb.2025.04",
+      "title": "Le discours d’ouverture de Nicolas Iorga au congrès de 1924. Byzance entre réminiscences et rémanences",
+      "authors": [
+        "Centre National de la Recherche Scientifique (UMR 8167 Orient et Méditerranée), Paris",
+        "Marie-Hélène Blanchet"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.04",
+      "doi": "10.66292/ebpb.2025.04",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "The organization of the First International Congress of Byzantine Studies in Bucharest owed much to the personal initiative of the Romanian historian Nicolae Iorga. The congress opened on Monday, 14 April 1924, with Iorga, as president of the organizing committee, welcoming the delegates from across Europe. This article analyzes his inaugural address, highlighting Iorga’s understanding of the Byzantine legacy, the traces of that legacy preserved in Romanian culture, and the place of Byzantine and post‑Byzantine history within universal history.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.66292/ebpb.2025.08",
+      "title": "Research on Serbian Medieval Monuments at the Time of the Internationalisation of Byzantine Studies",
+      "authors": [
+        "Institute of Byzantine Studies of the Serbian Academy of Sciences and Arts",
+        "Dubravka Preradović"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.08",
+      "doi": "10.66292/ebpb.2025.08",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "This article examines the evolution of research on Serbian medieval monuments within the broader context of the internationalisation of Byzantine studies from the mid‑nineteenth century to the interwar period. It traces the pioneering contributions of domestic and foreign scholars – including Mihailo Valtrović, Dragutin Milutinović, Vladimir R. Petković, Nikodim Kondakov, Petr Pokryshkin, Gabriel Millet, and Gheorghe Balș – who laid the foundations for the academic study of Serbian medieval art, with particular emphasis on architecture. The article highlights the growing scholarly interest in Serbian heritage, especially in the context of emerging academic institutions and expanding international collaboration. Special attention is given to the methodological innovations, academic networks, and institutional frameworks that shaped the study of Serbian medieval art during this period,…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.66292/ebpb.2025.15",
+      "title": "Scholars, Adventurers, Spies: Byzantine Archaeology and the Evolution of a Discipline in Interwar Britain",
+      "authors": [
+        "University of St Andrews",
+        "Anna Kelley"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.15",
+      "doi": "10.66292/ebpb.2025.15",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "This article examines the development of Byzantine studies as an academic discipline in interwar Britain, arguing that the field’s popular and academic resurgence owes a significant debt to the archaeological endeavours of scholars whose work was often intertwined with Britain’s imperial ambitions. Figures such as Sir William Mitchell Ramsay, representing Britain at the first International Congress of Byzantine Studies, and David Talbot Rice were instrumental in leveraging both the public’s growing fascination with the East and Britain’s geopolitical interests to advance their own fieldwork. This article demonstrates that these archaeologists, often intertwined with the structures of diplomacy and intelligence gathering, not only generated new knowledge but also framed the Byzantine Empire as a crucial part of Western heritage to an eager public, thereby legitimizing Britain’s political…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.66292/ebpb.2025.14",
+      "title": "The Development of Byzantine Studies in Italy in the First Decades of the Twentieth Century. Facing the International Context",
+      "authors": [
+        "University of Urbino Carlo Bo",
+        "Andrea Paribeni"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.14",
+      "doi": "10.66292/ebpb.2025.14",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "Although the growth of Byzantine studies in Italy has generally been hindered by a deep‑seated prejudice against a historical period viewed as an era of servitude and antithetical to the values of ancestral Roman identity, starting from the early decades of the twentieth century both cultural institutions and scholars from various disciplines – literature, history, archaeology – began to dedicate their studies to the world of Byzantium. This article aims to shed light on this cultural phenomenon – one that was not devoid of political interests – by tracing the growing participation of Italian scholars in the early international Byzantine congresses, from the inaugural meeting in Bucharest to the fifth congress held in Rome, with particular attention to the conduct of the Italian delegation at the Third Congress in Athens.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.66292/ebpb.2025.02",
+      "title": "The Foundation of Constantinople and the Beginnings of Byzantine Studies",
+      "authors": [
+        "University of St Andrews",
+        "Paul Magdalino"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.02",
+      "doi": "10.66292/ebpb.2025.02",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "This essay takes issue with the idea that Byzantium and Byzantine studies are misnamed because the names misrepresent the true identity of the Eastern Roman Empire. It is argued that while Byzantine identity was indeed the invention of Byzantine studies, both developments were internal and native to the culture of the empire. They resulted from research, around the turn of the sixth century, into the origins of Constantinople, which rediscovered the city’s past, prior to its refoundation by Constantine as a Roman imperial capital, in the ancient Greek city of Byzantion. In using this name to designate Constantinople, local intellectuals did not deny the capital’s official status as New Rome, but signalled that it was a Rome with a Greek – Byzantine – difference.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.66292/ebpb.2025.10",
+      "title": "The Study of Byzantine History in Belgrade before and after the First World War",
+      "authors": [
+        "Institute of Byzantine Studies of the Serbian Academy of Sciences and Arts",
+        "Srđan Pirivatrić"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Études byzantines et post-byzantines",
+      "publisher": "Institutul de Studii Sud-Est Europene",
+      "url": "https://doi.org/10.66292/ebpb.2025.10",
+      "doi": "10.66292/ebpb.2025.10",
+      "published": "2025-12-18",
+      "firstSeen": "2025-12-18",
+      "summary": "The emergence of academically grounded Byzantine studies in the renewed Serbia at the beginning of the twentieth century – marked by the establishment of the Chair and Seminar for Byzantine Studies at the University of Belgrade in 1906 – was connected with efforts to found a scholarly historiography in the restored state with the help of scholars educated at foreign universities. A decisive role in this process was played by Serbian students who had studied at the first Byzantine Studies Chair and Seminar of Professor Karl Krumbacher in Munich – Dragutin Anastasijević, Božidar Prokić, Filaret Granić, and others – who were active during the early internationalization of Byzantine studies, on the eve of and following the end of the First World War.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "etudes-byzantines"
       ],
       "weight": 2,
       "score": 47

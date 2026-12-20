@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
-  "updated": "2026-12-16T22:02:08.671Z",
-  "count": 138,
+  "updated": "2026-12-20T17:30:46.807Z",
+  "count": 162,
   "items": [
     {
       "id": "doi:10.1017/9781009273831.005",
@@ -187,6 +187,38 @@
       "score": 47
     },
     {
+      "id": "doi:10.3366/edinburgh/9781399513029.001.0001",
+      "title": "The Islamic-Byzantine Border in History: From the Rise of Islam to the End of the Crusades",
+      "authors": [
+        "Deborah Tor",
+        "Alexander Beihammer"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Edinburgh University Press eBooks",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/edinburgh/9781399513029.001.0001",
+      "doi": "10.3366/edinburgh/9781399513029.001.0001",
+      "published": "2026-01-22",
+      "firstSeen": "2026-01-22",
+      "summary": "One of the most formative areas and periods of historical inquiry, across the fields of Mediterranean history, Byzantine history, Islamic history, and the history of Muslim-Christian relations, is the long warfare between the Islamic and Christian worlds in the period that began with the Islamic conquests of the formerly Byzantine lands of the Eastern Mediterranean in the 630s ended with the closing of the Crusades in the Levant c. 1300. This cross-disciplinary book offers a broad spectrum of essays on important aspects of the political, social, religious, and historical importance of the Islamic-Byzantine border in this period, and in particular the manifold ways in which the Islamic-Byzantine border affected the internal development and culture of each of the two civilizations. The articles are written by twelve of the leading scholars in the field, including experts on both the…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
       "id": "doi:10.1163/15692124-12341356",
       "title": "Prayer from the Past: Ritual Practice and Scribal Imagination in BM 40474 and the Psalms",
       "authors": [
@@ -305,6 +337,37 @@
       ],
       "weight": 2,
       "score": 45
+    },
+    {
+      "id": "doi:10.70675/792ae769zb055z4ae4zbbd0zfc40b361c13b",
+      "title": "Émotion, genre et rhétorique. Les représentations « genrées » de la peur et la masculinité romano-byzantine entre le IVe et le XIe siècle",
+      "authors": [
+        "Wei-Chieh Liao"
+      ],
+      "type": "thesis",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "theses.fr (ABES)",
+      "publisher": "",
+      "url": "https://doi.org/10.70675/792ae769zb055z4ae4zbbd0zfc40b361c13b",
+      "doi": "10.70675/792ae769zb055z4ae4zbbd0zfc40b361c13b",
+      "published": "2026-01-12",
+      "firstSeen": "2026-01-12",
+      "summary": "Comment les descriptions des expressions émotionnelles permettent-elles aux Byzantins de caractériser les protagonistes et de mettre en évidence leur fluidité de genre ? Cette question se trouve au cœur de la présente étude, qui se concentre sur une émotion à la fois universelle, instinctive, mais également individuelle et cognitive : la peur. Cette thèse vise à rationaliser l'intérêt manifesté par les auteurs byzantins, entre le IVe et le XIe siècle, pour la représentation de la peur chez les hommes, les femmes et les eunuques. L'étude s'organise en neuf chapitres thématiques dont l'objectif est d'expliquer comment les « représentations genrées » de la peur, au-delà de la rhétorique creuse, fonctionnent comme un instrument didactique et s'inscrivent dans le processus d'élaboration de la masculinité romano-byzantine. Les trois premiers chapitres examinent comment les théologiens…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "doi:10.1017/9781009019866",
@@ -491,6 +554,132 @@
       ],
       "weight": 3,
       "score": 69
+    },
+    {
+      "id": "doi:10.1484/m.convisup-eb.5.153353",
+      "title": "A Byzantine Century: Political, Colonial, and National Uses of Neo-Byzantine Architecture, 1820s–1920s",
+      "authors": [
+        "Adrien Palladino"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Brepols Publishers eBooks",
+      "publisher": "Brepols",
+      "url": "https://doi.org/10.1484/m.convisup-eb.5.153353",
+      "doi": "10.1484/m.convisup-eb.5.153353",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "This volume explores what it meant to invoke Byzantium during a century of restless political, cultural, and imperial transformation. From the 1820s to the 1920s, the “Neo-Byzantine” style was more than a matter of architectural taste in an age of eclecticism. It became a language of power and identity, called upon to serve colonial empires such as Britain, France, Russia, and Austria-Hungary, as well as contested regions like the Caucasus, the Balkans, and the Ottoman capital itself, where Byzantium was at once heritage and provocation. Far from being a marginal curiosity, the Neo-Byzantine revival was a crucible in which nations, religions, and empires negotiated their pasts and imagined their futures. Monumental churches, synagogues, and civic buildings across Europe, North Africa, and Western Asia were not simply constructed in a borrowed style: they materialized competing dreams of…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.5040/9780755635689",
+      "title": "Byzantine Sardinia: A History",
+      "authors": [
+        "Salvatore Cosentino"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bloomsbury Publishing Plc eBooks",
+      "publisher": "Bloomsbury Publishing plc",
+      "url": "https://doi.org/10.5040/9780755635689",
+      "doi": "10.5040/9780755635689",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "This volume explores the little-known history of a great island at the heart of the Mediterranean: Byzantine Sardinia. The term refers here to a long phase in the island’s past, when Sardinia was first, in every respect, a province of the Empire, and later—between the ninth and tenth centuries—a regional society still deeply shaped by Eastern Roman models. These influences left a lasting mark not only on political structures, but also on settlement patterns, social practices, and religious culture. Bringing history and archaeology into dialogue, the author weaves a fragmented and uneven body of evidence into a clear and compelling narrative. The book examines political developments, social and economic dynamics, as well as levels of literacy and the production of written culture, all within the wider framework of Mediterranean history. The result is a fresh, original, and up-to-date…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.5283/epub.78735",
+      "title": "Datenbank-Infosystem: Jahresbericht 2024 / 2025",
+      "authors": [
+        "Brigitte Doß",
+        "Cornelia Krellner",
+        "Anna Alkofer"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "University of Regensburg Publication Server (University of Regensburg)",
+      "publisher": "University of Regensburg",
+      "url": "https://doi.org/10.5283/epub.78735",
+      "doi": "10.5283/epub.78735",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "Jahresbericht für das Datenbank-Infosystem DBIS aus den Jahren 2024 und 2025: 1. DBIS in Zahlen 1.1 Titelbestand 1.2 Nutzung 1.3 DBIS-Anwenderbibliotheken 2. Neuerungen in DBIS 2.1 Abschluss des DBIS-Projektes 2024 2.2 Weitere Verbesserungen 2.3 Schnittstellen 3. Kooperative Projekte und Vernetzung 3.1 UR Library Services 3.2 Aufnahme bei Infra Finder 4. Veranstaltungen, Veröffentlichtungen und Vorträge",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.5771/9783831678433",
+      "title": "Erinnern an Herakleios: Zur Darstellung des Kaisers Herakleios in mittelalterlichen Quellen",
+      "authors": [
+        "Anastasia Sirotenko"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "utzverlag eBooks",
+      "publisher": "",
+      "url": "https://doi.org/10.5771/9783831678433",
+      "doi": "10.5771/9783831678433",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "Dieses Buch stellt die erste umfassende, systematisch angelegte Studie zur mittelalterlichen Rezeption des oströmischen Kaisers Herakleios (610–641) dar. Es untersucht, welche Aspekte seines Wirkens die Nachwelt interessierten, welche hingegen verschwiegen oder vergessen wurden und welche Akzente von welchen Akteuren aus welchen Gründen beim Erzählen über diesen Kaiser gesetzt wurden. Die Vielfalt der Erinnerungsmodalitäten und die Dynamik des Erinnerns und des Vergessens stehen dabei im Mittelpunkt. Das Spektrum der für diese Analyse herangezogenen Quellen reicht von höfischer Dichtung bis zu liturgischen Texten, ihre Provenienz von Britannien bis Ägypten und die Entstehungszeit vom siebten bis zum dreizehnten Jahrhundert. Dieses Buch richtet sich an Forschende und Studierende der Geschichte und Kultur des europäischen und vorderasiatischen Mittelalters sowie an alle, die Interesse an…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
+      "score": 67
     },
     {
       "id": "doi:10.12878/orientlabsm10",
@@ -1753,6 +1942,67 @@
       "score": 57
     },
     {
+      "id": "doi:10.2143/reb.84.0.3295715",
+      "title": "Quelques aspects de la réception byzantine des commentaires d'Alexandre d'Aphrodise et de Michel d'Éphèse aux traités des Parva naturalia d'Aristote",
+      "authors": [
+        "Justin Winzenrieth"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Revue des études byzantines",
+      "publisher": "Peeters",
+      "url": "https://doi.org/10.2143/reb.84.0.3295715",
+      "doi": "10.2143/reb.84.0.3295715",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "L’article examine la réception byzantine, en particulier aux 13e et 14e siècles, des commentaires aux traités des Parva naturalia d’Aristote. Celle-ci a produit des distorsions importantes, dont les conséquences perdurent dans les éditions de référence actuelles. Le commentaire d’Alexandre d’Aphrodise au De sensu a souvent été divisé en deux livres (comme aujourd’hui dans l’édition de la série Commentaria in Aristotelem Graeca) et a parfois été présenté comme un commentaire de Michel d’Éphèse à un De odore d’Aristote. Les commentaires de Michel d’Éphèse ont été réunis à celui d’Alexandre afin de produire une série de commentaires correspondant à l’organisation devenue traditionnelle de la collection des Parva naturalia, alors que Michel ne considère pas que ces traités fassent partie d’une collection unitaire (contrairement à la manière dont ses commentaires ont été rassemblés dans la…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-reb"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1553/joeb75s95",
+      "title": "(Post)byzantinische Formularsammlungen Neue Texte aus dem Umfeld von Kanzleien",
+      "authors": [
+        "Christian Gastgeber"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s95",
+      "doi": "10.1553/joeb75s95",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
       "id": "doi:10.12878/orientlab3",
       "title": "A Unique Late Hittite Monumental Cuneiform Inscription from Karkemish",
       "authors": [
@@ -1788,6 +2038,36 @@
       "score": 47
     },
     {
+      "id": "doi:10.1553/joeb75s229",
+      "title": "An Unedited Homily on the Ascension of the Lord Attributed to Demetrios Kydones",
+      "authors": [
+        "Marthe Nemegeer"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s229",
+      "doi": "10.1553/joeb75s229",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
       "id": "doi:10.5040/9780567673848.ch-003",
       "title": "Assyriology in the 1870s and 1880s and Early Responses in Biblical Studies",
       "authors": [],
@@ -1814,6 +2094,125 @@
         "oa-assyriology-books"
       ],
       "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.2143/reb.84.0.3295719",
+      "title": "Bibliographie",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Revue des études byzantines",
+      "publisher": "Peeters",
+      "url": "https://doi.org/10.2143/reb.84.0.3295719",
+      "doi": "10.2143/reb.84.0.3295719",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-reb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1553/joeb75s395",
+      "title": "CORPUS FONTIUM HISTORIAE BYZANTINAE - Stand der Publikationen (Januar 2026)",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s395",
+      "doi": "10.1553/joeb75s395",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1553/joeb75s309",
+      "title": "Codex Sinai Greek NF MG 53: A Codicological and Liturgical Study of the Oldest Greek Sinaitic Euchologion",
+      "authors": [
+        "Giulia Rossetto",
+        "Daniel Galadza"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s309",
+      "doi": "10.1553/joeb75s309",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.17875/gup2026-3058",
+      "title": "Die Alamannen bei Cassius Dio",
+      "authors": [
+        "Armin Becker"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Abhandlungen der Niedersächsischen Akademie der Wissenschaften zu Göttingen",
+      "publisher": "Universitätsverlag Göttingen",
+      "url": "https://doi.org/10.17875/gup2026-3058",
+      "doi": "10.17875/gup2026-3058",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "ZusammenfassungCassius Dios \"Römische Geschichte\" ist eine zentrale Quelle zur römischen Kaiserzeit, doch große Teile sind verloren. Byzantinische Exzerpte bewahren Fragmente, insbesondere über Caracallas Germanenkrieg (212/213 n.Chr.).Frühere Forscher vermuteten Interpolationen des Namens \"Alamannen\", doch neue Untersuchungen zeigen, dass die konstantinischen Exzerpte den Originaltext weitgehend korrekt wiedergeben. Caracallas Feldzug diente militärischen und politischen Zwecken, darunter Truppensicherung und Stabilisierung der germanischen Gebiete. Archäologische Funde bestätigen römische Maßnahmen zur Grenzsicherung. Die Mischung aus Gewalt und Diplomatie sicherte den Frieden in den germanischen Provinzen für eine Generation. ÜberlieferungsgeschichteDie Ῥωμαίκὴ ἱστορία, die der römische Senator L. Claudius Cassius Dio Cocceianus 1 am Übergang vom 2. zum 3. Jh. n.Chr. in 80 Büchern…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
       "score": 47
     },
     {
@@ -1879,6 +2278,36 @@
       "score": 47
     },
     {
+      "id": "doi:10.1553/joeb75s47",
+      "title": "Hagiography or Mirror for Princes? Prolegomena to the Study of the ‘Christian’ Legend of the Buddha in Armenian",
+      "authors": [
+        "Benedetta Contin"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s47",
+      "doi": "10.1553/joeb75s47",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
       "id": "doi:10.4000/16q08",
       "title": "Histoire de la religion et de la pensée dans la Chine ancienne",
       "authors": [
@@ -1934,6 +2363,69 @@
       ],
       "sourceIds": [
         "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.13173/9783447124522.001",
+      "title": "Keilschriftrecht zwischen Theorie und Praxis Eine Einleitung",
+      "authors": [
+        "Eva Cancik‐Kirschbaum",
+        "Ingo Schrakamp"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Episteme in Bewegung",
+      "publisher": "Harrassowitz Publishing House",
+      "url": "https://doi.org/10.13173/9783447124522.001",
+      "doi": "10.13173/9783447124522.001",
+      "published": "2026-01-01",
+      "firstSeen": "2026-12-20T17:30:46.807Z",
+      "summary": "Im Bereich Altvorderasiens -also dem Gebiet, das sich vom Schwarzen Meer im Norden bis zum Golf im Süden und von der Mittelmeerküste im Westen bis in das Hochland des heutigen Iran erstreckt -lassen sich anhand archäologischer Funde die wichtigsten Etappen der Menschheitsgeschichte von Jäger-und Sammler-Kulturen über die ersten ständigen Siedlungen bis zu den ersten Städten nachverfolgen. In all diesen Gesellschaften muss es verbindliche Bräuche, formalisierte Rechtsakte und komplexe Regelwerke gegeben haben, die als soziale Konstitute die Beziehungen zwischen Individuen, Gruppen und Institutionen geregelt haben, jedoch lassen sie sich anhand archäologischer Befunde und ethnohistorischer Parallelen bestenfalls in Ansätzen greifen. Dies ändert sich mit dem Beginn von Schriftlichkeit. Im ausgehenden 4. Jt. v. Chr. führten zunehmende soziale Dichte, Ausdifferenzierung, Hierarchisierung und…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-de-assyriology"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.2143/reb.84.0.3295718",
+      "title": "L'art byzantin dans les serres de la psychiatrie",
+      "authors": [
+        "Patrick Brunet"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Revue des études byzantines",
+      "publisher": "Peeters",
+      "url": "https://doi.org/10.2143/reb.84.0.3295718",
+      "doi": "10.2143/reb.84.0.3295718",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-reb"
       ],
       "weight": 3,
       "score": 47
@@ -2032,6 +2524,37 @@
       "score": 47
     },
     {
+      "id": "doi:10.4000/168rb",
+      "title": "L’infiltration « normande » dans l’Italie méridionale : une nouvelle construction sociopolitique dans les régions de tradition byzantine ?",
+      "authors": [
+        "Riccardo Berardi"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Presses universitaires de Caen eBooks",
+      "publisher": "Presses universitaires de Caen",
+      "url": "https://doi.org/10.4000/168rb",
+      "doi": "10.4000/168rb",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "Cette étude vise à éclairer, sous l’angle de la notion de « pacification » envisagée comme un outil de description des suites d’une conquête territoriale, une modalité essentielle du passage de la conquête à la construction politique chez les « Normands » d’Italie du Sud, par le biais de l’importation de la féodalité et de la seigneurie en Italie méridionale, en relation avec les structures sociopolitiques et les élites préexistantes dans les régions de tradition byzantine. Le Mezzogiorno comprenait des régions de traditions très différentes avant l’arrivée des Normands, et l’« infiltration » (tant le processus fut lent) s’est produite de diverses manières dans chaque zone examinée. Il est très intéressant de comprendre, à travers l’étude de sources historiographiques et diplomatiques, si les « Normands » ont utilisé, consciemment ou non, dans les régions de tradition byzantine, des…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.4000/15q1r",
       "title": "Massacres, violences extrêmes et transgressions en temps de guerre : le genre en action (introduction à la thématique Genre)",
       "authors": [
@@ -2059,6 +2582,38 @@
       ],
       "sourceIds": [
         "hal-classics"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1484/m.convisup-eb.5.154488",
+      "title": "Neo-Byzantine Church Architecture in Georgia. Between Empire and Nation (1800–1920)",
+      "authors": [
+        "Irene Giviashvili",
+        "Anna Mgaloblishvili"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Brepols Publishers eBooks",
+      "publisher": "Brepols",
+      "url": "https://doi.org/10.1484/m.convisup-eb.5.154488",
+      "doi": "10.1484/m.convisup-eb.5.154488",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "Neo-Byzantine architecture in Georgia constitutes a pivotal chapter in the history of colonial architecture and the intertwined trajectories of empire, religion, and artistic revival. Following the gradual annexation of Georgia by the Russian Empire and the suppression of the Georgian Church’s autocephaly, the region emerged as a space of complex cultural negotiation. Georgian ecclesiastical traditions, deeply rooted in the Orthodox world, informed the aesthetic and scholarly imagination of Russian architects, shaping the development of Neo-Byzantine architecture across the empire. Between 1851 and 1907, four cathedrals built in this style rose in Tiflis, Kutaisi, Batumi, and Poti. Conceived as both sacred monuments and instruments of imperial representation, these cathedrals embody diverse interpretations of the Neo-Byzantine idiom while underscoring the geopolitical and symbolic…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
       ],
       "weight": 2,
       "score": 47
@@ -2098,6 +2653,37 @@
       "score": 47
     },
     {
+      "id": "doi:10.1553/joeb75s23",
+      "title": "Polluce attraverso gli occhi di un compilatore bizantino: metodi di lavoro, modelli e canone",
+      "authors": [
+        "Jacopo Cavarzeran",
+        "Olga Tribulato"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s23",
+      "doi": "10.1553/joeb75s23",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
       "id": "doi:10.17875/gup2026-3191",
       "title": "Prof. Dr. Paul Koschaker",
       "authors": [
@@ -2126,6 +2712,35 @@
         "oa-de-assyriology"
       ],
       "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.2143/reb.84.0.3295720",
+      "title": "R?sum?s d'auteurs",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Revue des études byzantines",
+      "publisher": "Peeters",
+      "url": "https://doi.org/10.2143/reb.84.0.3295720",
+      "doi": "10.2143/reb.84.0.3295720",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-reb"
+      ],
+      "weight": 3,
       "score": 47
     },
     {
@@ -2215,6 +2830,97 @@
       ],
       "sourceIds": [
         "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1553/joeb75s205",
+      "title": "The Vindobonensis philosophicus graecus 100 Travelling between East and West or again: “Nikolaos-Nektarios of Otranto, William of Moerbeke and the ‘Collection philosophique’”",
+      "authors": [
+        "Peter Isépy"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s205",
+      "doi": "10.1553/joeb75s205",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1553/joeb75s287",
+      "title": "Theoktistos, hēgumenos of Esphigmenu and prōtos of Athos A Chalcedonian Armenian in Eleventh-Century Byzantium",
+      "authors": [
+        "Lewis Read"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Jahrbuch der Österreichischen Byzantinistik",
+      "publisher": "Osterreichische Akademie der Wissenschaften, Verlag",
+      "url": "https://doi.org/10.1553/joeb75s287",
+      "doi": "10.1553/joeb75s287",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "joeb"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.2143/reb.84.0.3295716",
+      "title": "Une nouvelle datation de l'hypotyp?sis des juges g?n?raux des Romains",
+      "authors": [
+        "Ra?l ESTANG?I G?MEZ"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Revue des études byzantines",
+      "publisher": "Peeters",
+      "url": "https://doi.org/10.2143/reb.84.0.3295716",
+      "doi": "10.2143/reb.84.0.3295716",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-reb"
       ],
       "weight": 3,
       "score": 47
@@ -3486,6 +4192,45 @@
       ],
       "sourceIds": [
         "hermes"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.24406/publica-8176",
+      "title": "Projekt WIDEN: Wissenstransferprofile an deutschen Hochschulen",
+      "authors": [
+        "Ulrich Schmoch",
+        "Michael Hoelscher",
+        "Bernd Kriegesmann",
+        "Hendrik Berghäuser",
+        "Thea Buchholz",
+        "Benjamin Butz",
+        "Philipp Komaromi",
+        "Tabea Krauter",
+        "Christopher Stolz"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+      "publisher": "Fraunhofer-Gesellschaft",
+      "url": "https://doi.org/10.24406/publica-8176",
+      "doi": "10.24406/publica-8176",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
       ],
       "weight": 2,
       "score": 45

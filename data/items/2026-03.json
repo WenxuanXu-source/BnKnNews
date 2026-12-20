@@ -1,7 +1,7 @@
 {
   "month": "2026-03",
   "updated": "2026-11-30T17:52:18.431Z",
-  "count": 43,
+  "count": 46,
   "items": [
     {
       "id": "doi:10.1525/ca.2026.103",
@@ -299,6 +299,37 @@
       ],
       "weight": 3,
       "score": 47
+    },
+    {
+      "id": "doi:10.70675/a8f5bc80z88efz4fd4z924azae7567f35c4c",
+      "title": "Rome à Byzance : constructions byzantines d'un passé romain, IXe-Xe siècles",
+      "authors": [
+        "Sébastien Villevieille"
+      ],
+      "type": "thesis",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "theses.fr (ABES)",
+      "publisher": "",
+      "url": "https://doi.org/10.70675/a8f5bc80z88efz4fd4z924azae7567f35c4c",
+      "doi": "10.70675/a8f5bc80z88efz4fd4z924azae7567f35c4c",
+      "published": "2026-03-27",
+      "firstSeen": "2026-03-27",
+      "summary": "L’étude de la réception de l’Antiquité dans le mode byzantin médiéval et particulièrement des IXe et Xe siècles a longtemps été délaissée, cantonnée à un inventaire savant des riches connaissances que les scribes médiévaux ont extrait des sources antiques depuis perdues. Pourtant, ces érudits médiévaux (copistes, chroniqueurs, compilateurs, hagiographes) sont loin d’avoir été des copistes passifs, qui auraient transmis aveuglement l’ensemble des connaissances qu’ils ont hérité de leurs ancêtres. À partir de connaissances vastes et variées, ils ont plutôt reconstruit un monde ancien aligné avec leurs valeurs, où le passé est une préfiguration du présent. Dans ce monde ancien pensé comme un miroir de leur temps, ils ont sélectionné, adapté, transformé le matériau à leur disposition pour qu’il coïncide mieux avec les nécessités et les revendications du présent, dans une Méditerranée où…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "doi:10.1163/15685209-12341669",
@@ -1050,6 +1081,67 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0053",
+      "title": "Ore Sources of Late Antique Silver Plate in The British Museum Collections: A Pilot Study Using Lead Isotope Analysis",
+      "authors": [
+        "Richard Hobbs",
+        "Sabine Klein"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0053",
+      "doi": "10.3366/jlaibs.2026.0053",
+      "published": "2026-03-01",
+      "firstSeen": "2026-03-01",
+      "summary": "This paper presents the results of a study of lead isotopes sampled from 11 high profile items of silver plate in the British Museum collections. These objects, all items of silver tableware (plates, dishes and bowls) dating between the third and seventh centuries AD were discovered in different parts of the late Roman to early Byzantine worlds or in two cases Pakistan, the latter vessels bearing related ‘classical’ imagery. Although the find contexts and typology of these vessels, their decoration and in some cases inscriptions can tell us much about them, their places of manufacture are largely unknown. The study of their metallurgy, particularly their trace elements and their lead isotopes, provides a window into where the silver ores used to produce them may have been mined, allowing speculative conclusions to be drawn on where these vessels may have been produced. The problems…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0055",
+      "title": "The Historical Ethnology of Steppe Nomadism in the Empire of New Rome, c .450–1100 Michael Attaleiates and John Skylitzes on the Turks",
+      "authors": [
+        "Nicholas S. M. Matheou"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0055",
+      "doi": "10.3366/jlaibs.2026.0055",
+      "published": "2026-03-01",
+      "firstSeen": "2026-03-01",
+      "summary": "The eleventh century is a paradox and watershed in East Roman history. One essential element is new nomadic polities entering imperial space from the Central Eurasian steppe, the Oghuz Turkish groups following members of the Seljuq lineage in the east, and Pecheneg polities in the west. In their attempts to develop narratives that explain their historical role, Roman historians engaged in historical ethnology. The traces lead back through six centuries of contact with “Turks”. Against “archaising” characterisations I argue that these writers took a critical approach to steppe ethnology, revealing a discourse stretching back for some half a millennium. Even so, Roman historians did not engage in historical ethnology for its own sake, but to utilise it in “policy debates”. In the twelfth century new conditions demanded new strategies of identification, leaving the eleventh-century…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 49
     },
     {
       "id": "doi:10.1525/ca.2026.45.s1.69",

@@ -1,12 +1,12 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-19T21:53:20.586Z",
+  "updated": "2026-12-20T17:30:46.807Z",
   "lastRun": {
-    "date": "2026-12-19T21:53:20.586Z",
-    "added": 12,
-    "total": 1059,
-    "sourcesOk": 50,
+    "date": "2026-12-20T17:30:46.807Z",
+    "added": 108,
+    "total": 1167,
+    "sourcesOk": 65,
     "sourcesFailed": 0,
     "errors": []
   },
@@ -17,7 +17,8 @@
     "byField": {
       "early-china": 11,
       "classics": 30,
-      "assyriology": 15
+      "assyriology": 15,
+      "byzantine": 0
     },
     "byLanguage": {
       "en": 47,
@@ -25,7 +26,7 @@
       "de": 8
     },
     "languages": 3,
-    "sourcesEnabled": 50
+    "sourcesEnabled": 65
   },
   "months": [
     {
@@ -37,7 +38,7 @@
     {
       "month": "2026-12",
       "count": 12,
-      "updated": "2026-12-19T21:53:20.586Z",
+      "updated": "2026-12-20T17:30:46.807Z",
       "path": "data/items/2026-12.json"
     },
     {
@@ -103,7 +104,7 @@
     {
       "month": "2026-01",
       "count": 0,
-      "updated": "2026-12-16T22:02:08.671Z",
+      "updated": "2026-12-20T17:30:46.807Z",
       "path": "data/items/2026-01.json"
     },
     {

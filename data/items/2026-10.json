@@ -1,7 +1,7 @@
 {
   "month": "2026-10",
   "updated": "2026-12-17T21:58:20.960Z",
-  "count": 130,
+  "count": 146,
   "items": [
     {
       "id": "url:a2fc0ac58651c108",
@@ -760,6 +760,62 @@
       "score": 47
     },
     {
+      "id": "doi:10.1017/byz.2025.10050",
+      "title": "BYZ volume 50 issue 2 Cover and Back matter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2025.10050",
+      "doi": "10.1017/byz.2025.10050",
+      "published": "2026-10-23",
+      "firstSeen": "2026-10-23",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/byz.2025.10049",
+      "title": "BYZ volume 50 issue 2 Cover and Front matter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2025.10049",
+      "doi": "10.1017/byz.2025.10049",
+      "published": "2026-10-23",
+      "firstSeen": "2026-10-23",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
       "id": "doi:10.1017/s0009838826102031",
       "title": "COMMISSIONES MERAS AND HARENAM SINE CALCE : SUETONIUS, CALIGVLA 53.2",
       "authors": [
@@ -1001,6 +1057,36 @@
       "score": 55
     },
     {
+      "id": "doi:10.1515/bz-2026-0047",
+      "title": "Ein neues griechisches Fragment aus dem vierten Buch der Schrift Contra Manichaeos des Titus von Bostra",
+      "authors": [
+        "Konrad F. Zawadzki"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0047",
+      "doi": "10.1515/bz-2026-0047",
+      "published": "2026-10-15",
+      "firstSeen": "2026-10-15",
+      "summary": "Abstract This article offers the first edition of a previously unknown Greek fragment from the fourth book of Titus of Bostra’s treatise ‘Contra Manichaeos’. Since the fragment has a clear equivalent in the Syriac tradition of the work, a detailed lexical and syntactic comparison between the Greek and Syriac texts is offered. In addition, the article presents an analysis of the content of the fragment, which revolves around Paul’s words from Romans 5:20 and Romans 7:7-8.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
       "id": "doi:10.1017/s0009838826101918",
       "title": "ILLEGITIMATE GODS IN LUCIAN, CICERO AND PLUTARCH: CONNECTING SCEPTICISM AND RELIGION",
       "authors": [
@@ -1026,6 +1112,68 @@
       ],
       "sourceIds": [
         "classical-quarterly"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/bz-2026-0039",
+      "title": "Ink and Charcoal Graffiti from the Basilica of St. Philoxenos at Oxyrhynchus",
+      "authors": [
+        "Leah Mascia",
+        "José Javier Martínez García"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0039",
+      "doi": "10.1515/bz-2026-0039",
+      "published": "2026-10-15",
+      "firstSeen": "2026-10-15",
+      "summary": "Abstract The archaeological investigations conducted in recent years by the Mission of the University of Barcelona in the Basilica of St. Philoxenos at Oxyrhynchus have led to the identification of over 100 graffiti, a considerable number of which are written in Coptic. The study of these sources is broadening our knowledge of the role of the Coptic language in the multilingual and multicultural panorama of Byzantine Oxyrhynchus. Furthermore, it reveals essential data on the significant importance of graffiti practices in the local cultic panorama. The present contribution aims to provide a first insight into the agency and materiality of graffiti practices staged in this Oxyrhynchite religious institution during the early Byzantine phase.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.1515/bz-2026-0041",
+      "title": "“Love Not Dancing, the Mother of All Lasciviousness.” Polemics and Condemnations of Dancing in Syriac Literature",
+      "authors": [
+        "Giorgia Nicosia",
+        "Mara Nicosia"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Byzantinische Zeitschrift",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1515/bz-2026-0041",
+      "doi": "10.1515/bz-2026-0041",
+      "published": "2026-10-15",
+      "firstSeen": "2026-10-15",
+      "summary": "Abstract This study investigates a sample of Syriac translations of Greek literature and original Syriac sources portraying condemnations of dance and dancers. In its first part, it analyses the Syriac translation of Severus of Antioch’s Hymn 296 and Pseudo-Chrysostom’s Homily on Herodias’ Dance, to assess their influence on Syriac Christian biases against the discipline. In the second part of the paper, the focus shifts to original Syriac texts featuring condemnations of dance (chronicles, canons, homilies). Here, the discipline is demonized both for its connections to theatrical representations and as relics of pre-Christian rituals. Throughout its parts, this study also offers some reflections on the vocabulary of dancing, alongside its ties and differences with the Greek corresponding lexis.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinische-zeitschrift"
       ],
       "weight": 3,
       "score": 49
@@ -1186,6 +1334,36 @@
         "jesho"
       ],
       "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/byz.2026.10083",
+      "title": "Derek Krueger, Monastic Desires: Homoeroticism, Homophobia, and the Love of God in Medieval Constantinople . Cambridge: Cambridge University Press, 2026. Pp. xv, 348.",
+      "authors": [
+        "Elizabeth Zanghi"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10083",
+      "doi": "10.1017/byz.2026.10083",
+      "published": "2026-10-14",
+      "firstSeen": "2026-10-14",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
       "score": 47
     },
     {
@@ -1644,6 +1822,287 @@
       "score": 47
     },
     {
+      "id": "url:a58135b73f9ae953",
+      "title": "Agyrrhios’ Grain-Tax Law: Micro-Finance in 4th-Century Athens",
+      "authors": [
+        "Andrew Foster"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17276",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "Within his Grain-Tax Law, Agyrrhios regulates bidders and bidding for the grain-tax assessed annually upon Lemnos, Imbros, and Skyros. Agyrrhios manages the distinctive risks posed by mandating an in-kind collection. The regulations also create incentives to attract a larger pool of competent bidders. The methods Agyrrhios employs are highly innovative and highly effective. Agyrrhios’ law embeds opportunities for significant, low-risk profits for tax-farmers. The regulations effectively address the adverse selection, moral hazard, and monitoring problems endemic to tax-farming and exacerbated by shifting to an in-kind collection. Agyrrhios structures the regulations much like the provisions governing “joint liability lending” contracts employed by contemporary micro-finance institutions in developing economies. Like group subscribers to micro-finance loans, Agyrrhios provides powerful…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:dde6f8e12fed9abd",
+      "title": "Another Fragment of Euripides' Oedipus",
+      "authors": [
+        "Enrico Emanuele Prodi"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17302",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "A recently published gnomological compilation in Syriac allows Eur. fr. 1056 Kannicht to be recognized as a fragment of Euripides’ Oedipus.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:c2171d0df74796c6",
+      "title": "Collective Voice in the Gospels",
+      "authors": [
+        "CHRYSANTHOS CHRYSANTHOU",
+        "Byron Waldron"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17207",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "This article offers the first sustained analysis of collective voice and collective cognition in the canonical Gospels by integrating narrative criticism with contemporary social-cognitive theory. It argues that groups function not merely as narrative characters or sociological aggregates but as collective cognitive subjects whose shared speech, evaluations, emotions, and misunderstandings shape narrative meaning. The study examines how plural speakers act as questioners, evaluators, and knowers, considers intra-group deliberation, disagreement and division, and evaluates the extent of collective agency within the Gospel narratives. It reframes discussions of groups in Gospel narratology and contributes to broader debates in classics concerning the narrative representation of collective minds, offering a methodological framework for analysing collective speech and cognition in ancient…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:482056987e0494f8",
+      "title": "Paris, BnF, grec 2423: Α Newly Discovered Witness to Ps.-Proclus’/Ps.-Libanius’ Treatise on Letter-Writing in a Byzantine Amplified Recension",
+      "authors": [
+        "Argyro LITHARI"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17220",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "This paper argues that folios 112r–117r of Paris, BnF, grec 2423, hitherto thought to belong to Περὶ διαλέκτων by Gregory of Corinth, actually contain a separate work titled Πρόκλου περὶ ἐπιστολιμαίου χαρακτῆρος. The text combines a late antique treatise on letter-writing, preserved in the so-called ps.-Libanius and ps.-Proclus versions, with a Byzantine supplement transmitted in multiple versions. The study introduces this previously overlooked manuscript witness and demonstrates its importance for the textual history of both works. It first surveys the late antique and Byzantine versions and modern scholarship, then describes the manuscript section itself. Next, it analyzes the manuscript’s place within the manuscript tradition through evidence relating to content, structure, and textual readings. The paper concludes by considering the implications of this witness for the reception…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:46c252a80643dd2c",
+      "title": "Slavery, Gender, and Divine Justice in Byzantium: Re-Assessing an Anecdote in Nikephoros Gregoras’ Roman History",
+      "authors": [
+        "Nathan Leidholm"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17205",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "In his Roman History, Nikephoros Gregoras (c. 1295–1360) includes a curious aside about a “Scythian” woman who purchases an enslaved Byzantine man, marries him, and moves to Constantinople. The story’s “curiosity” stems from a series of unexpected elements and inverted expectations from a Byzantine perspective. This article argues that reading the anecdote within the context of Byzantine approaches to gender, ethnography, and, especially, slavery, reveals the many ways in which Gregoras upends cultural and literary expectations and creates meaning precisely through this subversion of expectations and topoi. The short narrative, it contends, is a microcosm of the traditional pastoralist-sedentary paradigm but also demonstrates the power of right belief and the ability of an enslaved Roman to convert his master, further heightened by the subversion of gender norms. Gregoras thus presents…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:711639f5c8d6c833",
+      "title": "The Literary Journeys of Gregory of Nazianzus and Synesius of Cyrene",
+      "authors": [
+        "Mathijs Clement"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17203",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "In this article, I will discuss the descriptions of sea storms in two late antique authors, Gregory of Nazianzus (ca. 329–389 CE) and Synesius of Cyrene (ca. 370–413 CE). Focusing on a conventional trope, this article explores how interaction with literary tradition can become a site of innovation and self-fashioning. I address here two distinct but related queries: how the literary creation of identity is pursued through the repetition of previous identities, and what role space and mobility take up in this process. In doing so, I aim to underline that the intertextuality of late antique, ‘belated’, literature is not only self-aware and creative, but can also act as a form of self-assertion.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:ba055742245f9e1c",
+      "title": "The Recipe for Beer in Codex Marcianus Graecus 299: A New Critical Text with Historical and Linguistic Commentary",
+      "authors": [
+        "Kevin Solez"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17222",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "This article clarifies uncertainties about the date, origin, brewing procedure, and text of a technical treatise on brewing beer that has been central to the ancient history of food and drink. This recipe for beer, found in an alchemical codex associated with the epitomized works of Zosimus of Panopolis, cannot plausibly be earlier than the Byzantine period. Ethnography involving an Ethiopian informant provides a model for assigning temporal values to the brewing procedures in the technical treatise. Based on a comparison with other Byzantine texts, the bread from which the beer is made must be baked incompletely before being used for brewing. The text of the recipe is emended, because the fermenting vessel cannot be a ‘cage’ and is very likely the ‘ceramic bread-oven’ that is used also in other alchemical procedures.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "url:e23ceb0f46108da5",
+      "title": "The Two Senses of Plinthion as a Technical Term in the Greek Magical Handbooks",
+      "authors": [
+        "Chris Faraone"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17239",
+      "doi": "",
+      "published": "2026-10-10",
+      "firstSeen": "2026-10-10",
+      "summary": "The Greek noun πλινθίον appears four times in magical recipes in instructions about how to inscribe a series of magical words and there is a consensus that it refers to the “rectangle” produced when words are stacked in a column, and that the use of plinthion was similar to the use of two other technical terms to describe the outer dimensions of complicated word-designs, especially the kardia (“heart”) and the pterugma (“wing”), which both describe triangular formations of words or letters. In this article I argue that πλινθίον describes two different kinds of design: (i) “as a little brick” indicating that a word should be repeated row upon row “like a single brick”; or (ii) “as a hollow rectangle” describing how a string of magical words should be written along the edges of a rectangular curse-tablet “like a hollow frame” into which a curse is placed.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
+    },
+    {
+      "id": "doi:10.63674/shcx2882",
+      "title": "Open Data in Ancient and Byzantine Studies",
+      "authors": [
+        "Marja Vierros",
+        "Gabriel Bodard"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "University of London Press eBooks",
+      "publisher": "University of Lodz Press",
+      "url": "https://doi.org/10.63674/shcx2882",
+      "doi": "10.63674/shcx2882",
+      "published": "2026-10-08",
+      "firstSeen": "2026-10-08",
+      "summary": "This book explores the impact of open-access and openly licensed data and code in classical and Byzantine studies. It argues for the potential that methods of centring interoperability, transparency and documentation in digital scholarship can bring to the study of the ancient world: a transformative model for academic knowledge production.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-books"
+      ],
+      "weight": 3,
+      "score": 69
+    },
+    {
       "id": "doi:10.1080/00758914.2026.2730080",
       "title": "The Crusader Lordship of Transjordan and the Hajj routes: travel, trade and pilgrimage",
       "authors": [
@@ -1942,6 +2401,37 @@
       ],
       "weight": 2,
       "score": 45
+    },
+    {
+      "id": "doi:10.70675/33d6b248ze382z416ezb5c6zab0547e1091b",
+      "title": "Robust multi-layered block-building algorithms against Byzantine latency manipulation",
+      "authors": [
+        "Manon Sourisseau"
+      ],
+      "type": "thesis",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "theses.fr (ABES)",
+      "publisher": "",
+      "url": "https://doi.org/10.70675/33d6b248ze382z416ezb5c6zab0547e1091b",
+      "doi": "10.70675/33d6b248ze382z416ezb5c6zab0547e1091b",
+      "published": "2026-10-05",
+      "firstSeen": "2026-10-05",
+      "summary": "Manipulation byzantine de la latence : étude multi-niveau et algorithmes robustes La latence est un facteur central de la performance et de la cohérence des systèmes distribués modernes. Cette thèse l’étudie comme une contrainte technique mais aussi comme un vecteur d’attaque exploitable par des adversaires byzantins dans des réseaux partiellement connectés. Elle montre que la manipulation des délais peut altérer la connectivité perçue au niveau réseau, biaiser la mesure des latences au niveau protocolaire et dégrader le comportement de systèmes applicatifs sensibles au temps, notamment les jeux en ligne. Pour répondre à ces enjeux, elle propose des modèles formels et des mécanismes de défense à trois niveaux : NECTAR pour la détection de partitions byzantines, POLLEN pour la mesure fiable des latences en environnement adversarial, et PROPOLIS pour la détection d’attaques basées sur la…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "doi:10.1017/irq.2026.10058",

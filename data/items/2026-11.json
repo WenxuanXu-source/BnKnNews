@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "updated": "2026-12-19T21:53:20.586Z",
-  "count": 128,
+  "count": 140,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -428,6 +428,37 @@
       "score": 46
     },
     {
+      "id": "url:2b1af2172032f3ff",
+      "title": "Who Answers for the Machine? Transitive Liability, Causal Anchoring and the Individuation of Agents. Towards a Dialogical Approach to the Legal Liability of Artificial Intelligence",
+      "authors": [
+        "Shahid Rahman"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — Byzance & monde byzantin",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05888019v2",
+      "doi": "",
+      "published": "2026-11-30",
+      "firstSeen": "2026-11-30",
+      "summary": "Responsibility for acts seems to be something deeply human: to be liable is to be someone who can be called upon to answer for what one has done. Harms brought about through artificial intelligence systems put this assumption under pressure, and two opposite reactions are familiar: either the system's contribution is treated as an event for which nobody answers -the so-called responsibility gap -or the system itself is promoted to the rank of a liable person. The present paper proposes a third way, by extending a dialogical and type-theoretical account of legal liability, developed by the author for cases of overdetermination, omission and pre-emption, and by combining it with a dialogical account of the individuation of agents. Three claims are defended. First, the contribution of an AI system is neither the act of an agent nor an independent natural event: its outputs are tokens of…",
+      "tags": [
+        "hal",
+        "UNDEFINED"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
       "id": "doi:10.1515/phil-2025-0057",
       "title": "Priscae uestigia fraudis ... quae iubeant ? (Verg. Ecl . 4.31–33): Interpretative Issues and a Conjecture on the Text",
       "authors": [
@@ -546,6 +577,37 @@
       "score": 56
     },
     {
+      "id": "doi:10.17879/byzrev-2026-11816",
+      "title": "Peter Isépy, A Study on the Manuscript Transmission of Aristotle, ›De partibus animalium‹ I: With a New Text Based on the Entire Greek, Arabic and Latin Tradition (Commentaria in Aristotelem Graeca et Byzantina 13).Berlin – Boston: De Gruyter 2026. IX, 217 pp. – ISBN 978-3-11-914625-8",
+      "authors": [
+        "Justin Winzenrieth"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Byzantine Review",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05890287v1",
+      "doi": "10.17879/byzrev-2026-11816",
+      "published": "2026-11-29",
+      "firstSeen": "2026-11-29",
+      "summary": "",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
       "id": "url:e0fb2b36fc5a9294",
       "title": "甲骨試綴第107-108則【秦楓】",
       "authors": [
@@ -661,6 +723,36 @@
       ],
       "weight": 3,
       "score": 49
+    },
+    {
+      "id": "doi:10.1017/byz.2026.10085",
+      "title": "Naomi Ruth Pitamber, Byzantium and Landscapes of Loss: The Recreation of Constantinople in the Laskarid and Palaiologan Eras . Cambridge: Cambridge University Press, 2026. Pp. xxiii, 329.",
+      "authors": [
+        "Ivana Jevtić"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10085",
+      "doi": "10.1017/byz.2026.10085",
+      "published": "2026-11-27",
+      "firstSeen": "2026-11-27",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 47
     },
     {
       "id": "url:582b4f34c43dfc97",
@@ -1397,6 +1489,68 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1163/25895931-20040029",
+      "title": "Les limites du diocèse latin de Daulis au Moyen Âge",
+      "authors": [
+        "Guillaume Saint-Guillain"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Frankokratia",
+      "publisher": "",
+      "url": "https://u-picardie.hal.science/hal-05886076v1",
+      "doi": "10.1163/25895931-20040029",
+      "published": "2026-11-23",
+      "firstSeen": "2026-11-23",
+      "summary": "Starting from a post-Byzantine source and working retroactively, this article tries to reconstruct the ecclesiastical geography of the diocese of Daulis (Dauleia) under Latin rule. Drawing on a patriarchal document of 1572, read alongside a topographical reference in a 1302 legal process and other medieval sources relating to neighbouring bishoprics, it maps the probable extent of the diocese, highlighting, among other elements, the intricate intermingling of Latin ecclesiastical jurisdictions around Lake Copais.",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "url:1c3392bfbb5a6ef9",
+      "title": "From Acts, Not From Being: Sufficient Reason, Plenitude and a General Concept of Individuation. Against Deleuze's Ontological Derivation of Persons",
+      "authors": [
+        "Shahid Rahman"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — Byzance & monde byzantin",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05875989v2",
+      "doi": "",
+      "published": "2026-11-23",
+      "firstSeen": "2026-11-23",
+      "summary": "Gilles Deleuze offers an ambitious modern attempt to derive individuation from the principle of sufficient reason. His derivation runs in one direction: from Being to individuals, and from individuals to persons. Determination begins in the virtual Idea, a problem posed by Being itself; individuals are actualised through an impersonal, preindividual field of intensities; and persons are constructed at a further level, as variables defined by predicates common to several possible worlds, while the Other is reduced to the expression of a possible world. Personal individuation is thus a special case, and a late one, of ontological individuation. This paper argues that this order of derivation is mistaken, and proposes to invert its starting point while keeping its ambition. There may well be a general 1 This research was conceived for and completed within the framework of ERC Synergy Grant…",
+      "tags": [
+        "hal",
+        "UNDEFINED"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 46
     },
     {
       "id": "doi:10.1080/02549948.2026.2742064",
@@ -2831,6 +2985,37 @@
       "score": 47
     },
     {
+      "id": "url:bd20798597181394",
+      "title": "Approches muséales de Byzance en France",
+      "authors": [
+        "Marc Verdure"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "exPosition",
+      "publisher": "",
+      "url": "https://hal.science/hal-05498979v1",
+      "doi": "",
+      "published": "2026-11-18",
+      "firstSeen": "2026-11-18",
+      "summary": "Comment se manifeste la « présence de Byzance » (selon les termes de J.-M. Spieser) dans les pratiques curiatoriales en France depuis la grande exposition organisée par le musée du Louvre en 1993 intitulée \"Byzance. L’art byzantin dans les collections publiques françaises\" ? De quoi les expositions sur Byzance sont-elles le nom ? Que montre-t-on à l’occasion de ces expositions, que ne montre-t-on pas et que cherche-t-on à transmettre ? Ainsi, à partir d’un corpus d’expositions françaises organisées autour du monde byzantin, nous envisagerons trois questions particulièrement significatives et débattues : nous aborderons l’orientalisme tout d’abord, caractère lié à Byzance depuis le XVIIIe siècle. L’idée impériale sera ensuite étudiée, puisque le thème d’un empire millénaire reste un sujet de fascination ou de rejet. Enfin une place sera accordée à l’icône, typologie d’œuvre d’art…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
       "id": "url:9a30fb77c4de3a45",
       "title": "甲骨拼綴第175-177則【姚鎔燁】",
       "authors": [
@@ -2921,6 +3106,38 @@
       "score": 56
     },
     {
+      "id": "url:bfc779c2812d2783",
+      "title": "Byzantine Partition Detection Under Churn",
+      "authors": [
+        "Sinchan Sengupta",
+        "Matthieu Perrin"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — Byzance & monde byzantin",
+      "publisher": "",
+      "url": "https://hal.science/hal-05867697v1",
+      "doi": "",
+      "published": "2026-11-17",
+      "firstSeen": "2026-11-17",
+      "summary": "Vertex connectivity is fundamental to Byzantine fault tolerance, yet detecting it under Byzantine faults and churn is challenging. We consider synchronous dynamic networks with n processes per round. Each communication graph is simple, undirected, and D-regular, with D > 4(t + c), vertex connectivity greater than 2(t + c), and normalized absolute spectral gap at least ˆ︁ λ 0 > 0, where a history-adaptive adversary controls at most t fixed, unchurned Byzantine processes and replaces at most c correct processes per transition. Communication uses current neighbors only. The target is the graph of processes and links persisting throughout a window of τ rounds. We propose Charon, the first deterministic partition detector for this setting. Starting from arbitrary mutable states, every correct verifier present throughout the observation and dissemination interval, after validating the…",
+      "tags": [
+        "hal",
+        "UNDEFINED"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
       "id": "url:bced9ff22804e7d1",
       "title": "Penser avec l’anachronisme : « science » et frontières des savoirs en Chine ancienne",
       "authors": [
@@ -3008,6 +3225,37 @@
       "score": 56
     },
     {
+      "id": "url:7363f636f01a63bc",
+      "title": "Dialogical Logic, Constructive Type Theory and Immanent Reasoning From the Dialogical Stance on Meaning to Medieval Theories of Argumentation",
+      "authors": [
+        "Shahid Rahman"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — Byzance & monde byzantin",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05866366v1",
+      "doi": "",
+      "published": "2026-11-16",
+      "firstSeen": "2026-11-16",
+      "summary": "What does it mean to argue well — and what exactly goes wrong when we argue badly? This book answers both questions with a single idea: meaning is constituted in interaction. To understand a statement is to know how it may be challenged and how it must be defended. Validity is built on top of this interaction. From this starting point, the book develops a complete framework. Dialogical logic shows how different logics, from classical and intuitionistic to modal, relevant and connexive, arise from different rules of the same game. Constructive Type Theory makes reasons explicit as proof-objects. Immanent Reasoning brings these reasons into the dialogue itself, so that every claim carries the reason that supports it, a reason the opponent is entitled to demand. The framework is then put to work on questions that matter to logicians, linguists and historians of philosophy alike:…",
+      "tags": [
+        "hal",
+        "UNDEFINED"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
       "id": "url:59c2e389d58c88f6",
       "title": "Carmina Latina epigraphica IV. Volumen 1. Carmina in provinciis reperta",
       "authors": [],
@@ -3092,6 +3340,38 @@
       "score": 56
     },
     {
+      "id": "url:35e460b6c454baf2",
+      "title": "Resilience, Privacy and Scalability in Blockchain Systems: A Structured Critical Review, Taxonomy and Research Agenda for Joint versus Independent Treatment",
+      "authors": [
+        "Saraswati R. Bhusanur",
+        "B. Chandrashekhar"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Current Journal of Applied Science and Technology",
+      "publisher": "",
+      "url": "https://hal.science/hal-05864285v1",
+      "doi": "",
+      "published": "2026-11-13",
+      "firstSeen": "2026-11-13",
+      "summary": "Blockchain systems are expected to keep operating correctly under faults and attacks, to protect information about their users and to accommodate growing demand. These expectations, termed here resilience, privacy and scalability, are seldom examined together. The widely cited scalability trilemma frames design as a contest among decentralisation, security and scalability, leaves privacy implicit and folds resilience into a broad notion of security. This structured critical narrative review examines whether the three properties have been treated jointly or independently, what evidence supports claims about their interaction, and where independent treatment has produced unanticipated weaknesses. Peer-reviewed literature published between January 2008 and September 2026 was identified through multidisciplinary scholarly indexes, discipline-specific repositories and citation tracing, and…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 46
+    },
+    {
       "id": "url:7d7f64eebc636a51",
       "title": "Early Christianity in Rome: literary, historical, and archaeological traditions",
       "authors": [],
@@ -3118,6 +3398,37 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.59324/ejiss.2026.2(6).02",
+      "title": "Hybrid Blockchain Governance for Transparent and Participatory Green Human Resource Management: An AMO-Based Design and Simulation Study",
+      "authors": [
+        "Huynh Minh Sang"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "European Journal of Innovative Studies and Sustainability",
+      "publisher": "",
+      "url": "https://hal.science/hal-05862507v1",
+      "doi": "10.59324/ejiss.2026.2(6).02",
+      "published": "2026-11-12",
+      "firstSeen": "2026-11-12",
+      "summary": "Green human resource management (GHRM) aims to build employees’ environmental ability, motivation and opportunity to act, yet decisions on green HR policies are usually taken by a small group of managers, and the evidence used to judge green performance is often difficult to audit. This study designs and evaluates a hybrid blockchain governance framework that links off-chain employee participation with on- chain execution of approved GHRM decisions. Following a design science approach, the framework combines quadratic voting for green involvement, Byzantine fault-tolerant validation of votes, zero- knowledge proofs that verify green HR indicators without exposing individual records, and Merkle-tree anchoring that connects existing human resource information systems (HRIS) to a permissioned ledger. Each component is mapped to the ability–motivation–opportunity (AMO) framework. A…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "url:044f8be7f84e9b19",
@@ -3150,6 +3461,37 @@
       ],
       "weight": 2,
       "score": 44
+    },
+    {
+      "id": "doi:10.34692/33j7-d204",
+      "title": "Au-delà de la géométrie : l'enregistrement des ambiances architecturales dans un système d'information patrimonial stratifié : le cas de l'Acropolium de Carthage",
+      "authors": [
+        "Nadia Bouzgarrou"
+      ],
+      "type": "poster",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "HAL — Byzance & monde byzantin",
+      "publisher": "",
+      "url": "https://inrap.hal.science/hal-05893507v1",
+      "doi": "10.34692/33j7-d204",
+      "published": "2026-11-12",
+      "firstSeen": "2026-11-12",
+      "summary": "Les systèmes d'enregistrement archéologique et patrimonial partagent une même trajectoire : de l'acquisition de terrain (relevé stratigraphique, LiDAR, photogrammétrie) à la structuration en bases de données interopérables, ils documentent avec une précision croissante ce qu'un site est sa géométrie, sa stratigraphie, sa datation, ses composants. Mais un type de donnée reste structurellement hors du champ de ces systèmes : ce qu'un lieu fait ressentir. Or, tout site stratifié porte une épaisseur sensible variations de lumière, d'acoustique, de matérialité perçue selon les moments et les états successifs du terrain qui n'est aujourd'hui documentée par aucun protocole d'enregistrement standardisé, alors même qu'elle participe de la compréhension du site autant que sa documentation stratigraphique. Ce poster propose de traiter cette lacune comme un problème de système d'enregistrement de…",
+      "tags": [
+        "hal",
+        "POSTER"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 17
     },
     {
       "id": "url:ef057f92f64ea6d0",
@@ -3300,6 +3642,35 @@
       ],
       "weight": 2,
       "score": 55
+    },
+    {
+      "id": "doi:10.7767/9783205223382.299",
+      "title": "Abkürzungen und Siglen",
+      "authors": [],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Böhlau Verlag eBooks",
+      "publisher": "Böhlau Verlag",
+      "url": "https://doi.org/10.7767/9783205223382.299",
+      "doi": "10.7767/9783205223382.299",
+      "published": "2026-11-09",
+      "firstSeen": "2026-11-09",
+      "summary": "Urkundenreihe AVES Archives de la Ville et de l'Eurométropole de Strasbourg AVGT Archiv für vaterländische Geschichte und Topographie BayHStA Bayerisches Hauptstaatsarchiv BB Böhmer-Baaken (Reg. Imp. IV/3) Bd./Bde. Band / Bände BDHIR Bibliothek des Deutschen Historischen Instituts in Rom Bf./Bfe.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.31826/9781463250331-004",

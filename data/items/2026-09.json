@@ -1,7 +1,7 @@
 {
   "month": "2026-09",
   "updated": "2026-12-19T21:53:20.586Z",
-  "count": 113,
+  "count": 124,
   "items": [
     {
       "id": "doi:10.1017/s0009840x26103382",
@@ -34,6 +34,34 @@
       "score": 55
     },
     {
+      "id": "doi:10.1017/byz.2026.10078",
+      "title": "Editorial",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10078",
+      "doi": "10.1017/byz.2026.10078",
+      "published": "2026-09-30",
+      "firstSeen": "2026-09-30",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
       "id": "doi:10.1017/jch.2026.10122",
       "title": "To Rule All Under Heaven: A History of Classical China from Confucius to the First Emperor. ByAndrew Seth Meyer. Oxford: Oxford University Press, 2026. 584 pp. $34.99 (cloth), $23.99 (eBook)",
       "authors": [
@@ -62,6 +90,37 @@
       ],
       "weight": 2,
       "score": 45
+    },
+    {
+      "id": "doi:10.70675/ceae5d85zd6d9z4496zbb5azf3bdfb947d59",
+      "title": "Mères, filles, épouses et soeurs : représenter les personnages féminins de la Bible en Egypte byzantine (IVe-VIIIe siècle)",
+      "authors": [
+        "Apolline Gay"
+      ],
+      "type": "thesis",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "theses.fr (ABES)",
+      "publisher": "",
+      "url": "https://doi.org/10.70675/ceae5d85zd6d9z4496zbb5azf3bdfb947d59",
+      "doi": "10.70675/ceae5d85zd6d9z4496zbb5azf3bdfb947d59",
+      "published": "2026-09-30",
+      "firstSeen": "2026-09-30",
+      "summary": "Cette thèse porte sur la représentation des figures féminines de la Bible en Égypte byzantine et du début de l'époque arabe, entre le IVe et le VIIIe siècle. Elle se fonde sur un corpus d'images réunissant des peintures murales, du mobilier liturgique, des vêtements, des textiles d'ameublement, des bijoux, des sculptures, des miniatures de manuscrits, issus de contextes monastiques, urbains, ou encore funéraires. Les figures féminines de la Bible constituent une catégorie particulière de personnages : au premier abord, elles ne semblent pas centrales dans les récits, en comparaison des patriarches, prophètes, fils et époux qu'elles accompagnent. Par ailleurs, elles appartiennent souvent, sans en sortir, à un cadre narratif précis, et ne font que peu l'objet d'un culte propre : en cela, elles se différencient des saintes femmes, par exemple. Néanmoins, ces figures bibliques - qu'elles…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "doi:10.1017/s0009840x26103485",
@@ -1182,6 +1241,36 @@
       "score": 49
     },
     {
+      "id": "doi:10.1017/byz.2026.10076",
+      "title": "The self-inflicted wounds of John the Grammarian: suffering and deception at the twilight of the iconomachy",
+      "authors": [
+        "Carl Dixon"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10076",
+      "doi": "10.1017/byz.2026.10076",
+      "published": "2026-09-23",
+      "firstSeen": "2026-09-23",
+      "summary": "In a series of related accounts, sources of the ninth and tenth centuries allege that the final iconoclast patriarch, John the Grammarian, wounded himself with a knife once the restoration of the icons was imminent, either in a failed suicide attempt or to defame his iconodule adversaries. However, the accounts are inconsistent, contradictory, and acknowledge that contemporary rumour claimed that John had been attacked. This article examines these accounts, concluding that John’s wounds were likely not self-inflicted, and, while regime actors were conceivably responsible, a definitive conclusion is elusive.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
       "id": "doi:10.1017/s0075435826101828",
       "title": "Jewish Studies and Roman studies: law and empire",
       "authors": [
@@ -2264,6 +2353,36 @@
       "score": 65
     },
     {
+      "id": "doi:10.1017/byz.2026.10075",
+      "title": "Mutual aid and the origins of the Greek welfare state: workers’ associations and social insurance, 1890–mid-1930s",
+      "authors": [
+        "Konstantinos Doukakis"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10075",
+      "doi": "10.1017/byz.2026.10075",
+      "published": "2026-09-14",
+      "firstSeen": "2026-09-14",
+      "summary": "This article examines the origins of the Greek welfare state through workers’ associations and mutual aid societies from the late nineteenth to the early twentieth century. Moving beyond dominant historiography, it highlights self-organized solidarity in the emergence of early social protection. Drawing on legislative records, institutional documents, and quantitative data, it shows that mutual aid associations operated as proto-insurance institutions compensating for limited state capacity. This configuration is interpreted as regulatory liberalism, whereby the state supervised collective welfare without assuming full responsibility. The Law on Associations in 1914 marked a turning point by introducing oversight while preserving associational autonomy.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
       "id": "doi:10.13109/9783666311901.7",
       "title": "Auf unberührten Wegen (?) – Die Klassische Philologie vor neuen Herausforderungen: Eine Einführung",
       "authors": [
@@ -2709,6 +2828,36 @@
       ],
       "weight": 1.5,
       "score": 44
+    },
+    {
+      "id": "doi:10.1017/byz.2026.10077",
+      "title": "Linguistic theory in late Byzantium: Ioannes Glykys’ On Correct Syntax",
+      "authors": [
+        "Viktoria Tasoula"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine and Modern Greek Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/byz.2026.10077",
+      "doi": "10.1017/byz.2026.10077",
+      "published": "2026-09-08",
+      "firstSeen": "2026-09-08",
+      "summary": "This article examines On Correct Syntax , a grammatical treatise composed by Ioannes Glykys in the early fourteenth century. Although often regarded as a conventional grammatical handbook, the treatise places syntax at the centre of its linguistic theory. It argues that syntax provides the framework through which grammatical forms, case relations, and linguistic correctness are understood. By situating Glykys within the intellectual culture of the Palaiologan period and examining his engagement with Plato’s Cratylus , the article shows that his discussion of language in general and the cases in particular is organized around underlying social relations. On Correct Syntax thus emerges as an original contribution to Byzantine linguistic thought.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byz-modern-greek-studies"
+      ],
+      "weight": 3,
+      "score": 49
     },
     {
       "id": "doi:10.1017/s0066154626100714",
@@ -3433,6 +3582,186 @@
       ],
       "weight": 2,
       "score": 45
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0063",
+      "title": "Al-Mashhad al-Juyūshī: A Symbol of Triumph and Devotion",
+      "authors": [
+        "Murtaza Shakir"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0063",
+      "doi": "10.3366/jlaibs.2026.0063",
+      "published": "2026-09-01",
+      "firstSeen": "2026-09-01",
+      "summary": "Al-Mashhad al-Juyūshī, a monumental structure commissioned by Badr al-Jamālī after restoring order in eleventh-century Cairo, embodies the Fatimid state’s reassertion of authority in the wake of rebellion. Strategically positioned above the city, the structure projects stability through its fusion of political power and devotional symbolism. Through an interdisciplinary analysis of architectural form, spatial placement and epigraphic programme, this article argues that al-Juyūshī functioned as a commemorative and philosophical statement articulating Fatimid concepts of legitimacy and delegated rule. It situates the monument within broader notions of governance, demonstrating how political restoration was expressed not only through military action but through enduring architectural form. By integrating architectural history with Fatimid intellectual traditions, the study highlights how…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0061",
+      "title": "Borderland Lords and their Centrally-Held Sons: The Sasanian Empire's Treatment of Captives after the AD 450–1 Armenian Rebellion",
+      "authors": [
+        "Daniel C. Alford"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0061",
+      "doi": "10.3366/jlaibs.2026.0061",
+      "published": "2026-09-01",
+      "firstSeen": "2026-09-01",
+      "summary": "This study examines the trajectory of two captive groups taken after the defeat of the AD 450–1 Armenian rebellion against Sasanian King Yazdgerd II and argues that the destinations and treatment of these captives must be understood in terms of their social positions, as well as when they were taken captive and the part they played in the rebellion. Sasanian authorities carefully delineated between the treatment of children, secular nobility, and Christian clerics involved in the rebellion, aiming both to regain control of the rebellious region and prosecute other defensive objectives along the empire's northern border.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0062",
+      "title": "From Execution to State Office: Dealing with the Supporters of the Failed Alid Rebel Ibrāhīm b. ʿAbdallāh (d. 763)",
+      "authors": [
+        "Natalie Kontny-Wendt"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0062",
+      "doi": "10.3366/jlaibs.2026.0062",
+      "published": "2026-09-01",
+      "firstSeen": "2026-09-01",
+      "summary": "Contrary to what one might assume, not all rebels who were captured after an uprising were executed – in fact, only a very small number of rebels met this fate. Instead, rulers made use of a variety of responses. Rebels were also punished by imprisonment and confiscation or destruction of property. In other cases, rebels were pardoned and even integrated into the state administration. The spectrum of possible reactions on the part of the state was thus broad. The treatment of rebels does not seem to have been arbitrary, however, but followed certain patterns and lines of reasoning. This paper will investigate the treatment of defeated rebels in the case of the rebellion led by the Alid Ibrāhīm b. ʿAbdallāh against the Abbasid caliph al-Manṣūr (r. 754–75) in the Iraqi metropolis of Basra in 762–3. The findings will be compared and contrasted with the treatment of other (pro-)Alid rebels…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0065",
+      "title": "The Pearl's Choice: Luʾluʾ and the Trials of the Tulunid Household",
+      "authors": [
+        "Matthew S. Gordon"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0065",
+      "doi": "10.3366/jlaibs.2026.0065",
+      "published": "2026-09-01",
+      "firstSeen": "2026-09-01",
+      "summary": "Around AH 268/882, Luʾluʾ, a client of Aḥmad ibn Ṭūlūn, the governor of Egypt, defected from the latter's service. In response to what constituted an act of rebellion, and as a prelude to his campaign in that same year into Syria, ostensibly to chase down his wayward client, Ibn Ṭūlūn dispatched a letter to Luʾluʾ in an attempt to reconcile him to his authority. This article treats Luʾluʾ's career as a client and freedman, and the terms by which Ibn Ṭūlūn set out his case against him.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0064",
+      "title": "‘A Popular Insurrection Arose in the Hippodrome’ State Responses to Popular Mobilisation in Late Antique Constantinople",
+      "authors": [
+        "Kevin Feeney"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0064",
+      "doi": "10.3366/jlaibs.2026.0064",
+      "published": "2026-09-01",
+      "firstSeen": "2026-09-01",
+      "summary": "This article uses political science models of authoritarianism to examine how Roman emperors responded to popular protest in late antique Constantinople. It first outlines the value of comparative political science as an analytical framework for studying premodern autocracies before exploring New Rome's distinctive nexus of mass mobilisation and autocracy. Drawing on case studies such as the Nika Revolt, this article then argues that imperial regimes responded to mobilisation with three key strategies familiar from modern autocracies: co-optation, concessions, and coercion. It thus demonstrates the analytical value of interdisciplinary, comparative approaches for analysing dissent and regime responses in premodern political history.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.3366/jlaibs.2026.0060",
+      "title": "How Rebellion Ends. Conflict Resolution in Late Antique and Early Islamicate Political Culture, I: Mapping the Field",
+      "authors": [
+        "Hannah-Lena Hagemann"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Late Antique, Islamic and Byzantine Studies",
+      "publisher": "Edinburgh University Press",
+      "url": "https://doi.org/10.3366/jlaibs.2026.0060",
+      "doi": "10.3366/jlaibs.2026.0060",
+      "published": "2026-09-01",
+      "firstSeen": "2026-09-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jlabs"
+      ],
+      "weight": 3,
+      "score": 47
     },
     {
       "id": "url:188bea134fcba3fb",

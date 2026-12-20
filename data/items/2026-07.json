@@ -1,7 +1,7 @@
 {
   "month": "2026-07",
   "updated": "2026-12-10T22:43:11.828Z",
-  "count": 65,
+  "count": 69,
   "items": [
     {
       "id": "doi:10.1007/s00407-026-00376-w",
@@ -470,6 +470,37 @@
       "score": 44
     },
     {
+      "id": "doi:10.1017/9781009119177.035",
+      "title": "Ecumenical, Ethnic and National Orthodoxy: Articulating Church Structures and Identities in Byzantine and Post-Byzantine Times",
+      "authors": [
+        "Vasilios N. Makrides"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009119177.035",
+      "doi": "10.1017/9781009119177.035",
+      "published": "2026-07-20",
+      "firstSeen": "2026-07-20",
+      "summary": "This chapter attempts to chart the radical transformation of the Orthodox world across history, namely from the universal religion of Christianity to the numerous ‘national’ Orthodox churches of today. Historically speaking, this universality became mostly evident in the ecumenical ideology of the multi-ethnic Byzantine empire. Yet, at the same time, there have been continuous strong entanglements of Orthodox Christianity with various ethnic peoples that led to the formation of specific ethno-religious identities, especially through their Christianisation in the wake of Byzantine missions. Not least, this had an impact on the articulation of the Orthodox church structures in the late Middle Ages. These were later profoundly shaped anew within the modern national framework following the encounter of Orthodox Christian cultures with Western nationalism. The sweeping national and even…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "url:17741764470e976f",
       "title": "La chute de Qabra confirmée par les archéologues",
       "authors": [
@@ -589,6 +620,53 @@
       "score": 44
     },
     {
+      "id": "doi:10.1017/9781009119177",
+      "title": "The Cambridge Companion to the Byzantine Church",
+      "authors": [
+        "Andrew Mellas",
+        "Bronwen Neil",
+        "Brian Croke",
+        "David Bradshaw",
+        "John Chryssavgis",
+        "Sarah Gador-Whyte",
+        "Justin M. Pigott",
+        "Ryan W. Strickler",
+        "George E. Demacopoulos",
+        "Richard Price",
+        "Bogdan Gabriel Bucur",
+        "Mary B. Cunningham",
+        "Doru Costache",
+        "Ashley Marie Purpura",
+        "A. Edward Siecienski",
+        "Daniel Galadza",
+        "Roland Betancourt"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Cambridge University Press eBooks",
+      "publisher": "Cambridge University Press",
+      "url": "https://doi.org/10.1017/9781009119177",
+      "doi": "10.1017/9781009119177",
+      "published": "2026-07-16",
+      "firstSeen": "2026-07-16",
+      "summary": "The Cambridge Companion to the Byzantine Church explores the intricate dimensions of the Church in Byzantium-its emergence, theology, art, liturgy and histories-and its afterlife, in captivity and in the modern world. Thirty leading theologians and historians of eastern Rome examine how people from Greece to Russia lived out their faith in liturgies, veneration of the saints, and other dimensions of church life, including its iconic art and architecture. The authors provide a rich overview and insights from the latest scholarship on the lives and beliefs of emperors and subjects across the Byzantine empire. The volume thereby fills a prominent gap in current offerings on the development and continuing impacts of the Byzantine church from the fourth to fifteenth centuries, and will serve as a valuable resource for scholars, a companion for students and an introduction for the wider…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
       "id": "doi:10.1017/s0075435826101762",
       "title": "ANKE WALTER, Festivals in Latin Literature: The Poetics of Celebration. Oxford and New York: Oxford University Press, 2025. Pp. 315. isbn 9780198931454. £99.00/US$130.00.",
       "authors": [
@@ -617,6 +695,37 @@
       ],
       "weight": 3,
       "score": 47
+    },
+    {
+      "id": "doi:10.30819/6049",
+      "title": "Historische Semiotik als textwissenschaftliches Erkenntnisinstrumentarium der (anthropozentrischen) Geschichtswissenschaft",
+      "authors": [
+        "Grigori Khislavski"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Logos Verlag Berlin eBooks",
+      "publisher": "Logos Verlag Berlin GmbH",
+      "url": "https://doi.org/10.30819/6049",
+      "doi": "10.30819/6049",
+      "published": "2026-07-15",
+      "firstSeen": "2026-07-15",
+      "summary": "Historische Semiotik stellt einen zeichen-, wissenschafts- und erkenntnistheoretischen Ansatz dar, der die herkömmliche historische Hermeneutik zu einer Textwissenschaft weiterentwickelt. Dabei wird Geschichte als eine im Dialog mit Linguistik stehende Wissenschaft modelliert, die auf einem komplexen Theoriefundament fußt und über einen wissenschaftlichen Begriffsapparat jenseits der Alltagssprache bzw. Sprache der Quellen verfügt. Dadurch entspricht Historische Semiotik einer Geschichtswissenschaft im wissenschaftstheoretischen Sinne. Das empirische Material, an dem die Historische Semiotik erprobt wird, deckt Byzantinistik und Mediävistik ab, umfasst aber auch neuzeitliche bzw. zeithistorische Daten. Thematisch befasst sich die Historische Semiotik in diesem Buch mit dem Phänomen der Judenfeindschaft und den zugehörigen Begriffen Antijudaismus und Antisemitismus. Dabei werden diverse…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
+      "score": 67
     },
     {
       "id": "doi:10.1515/janeh-2025-0016",
@@ -1069,6 +1178,37 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:2d94efeddecc686c",
+      "title": "Tragic Riddles in the Margins: A Syriac Invocation of the Story of Oedipus",
+      "authors": [
+        "Jacob A. Lollar"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17224",
+      "doi": "",
+      "published": "2026-07-04",
+      "firstSeen": "2026-07-04",
+      "summary": "This article analyses a paratextual writing on the final page of a fifth- or sixth-century Syriac manuscript currently housed at the Russian National Library in St Petersburg. The note is somewhat difficult to decipher, in rough handwriting that is hard to date. The present paper provides the text and translation of this Syriac paratext and argues that it is two columns of riddles about Oedipus, the mythical king of Thebes. The argument suggests that the riddler knew the story of Oedipus according to the Sophoclean cycle of tragedies. These riddles are some of the only known invocations of or allusions to the tragedy of Oedipus in the Syriac language.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
     },
     {
       "id": "doi:10.1163/1568525x-bja10375",

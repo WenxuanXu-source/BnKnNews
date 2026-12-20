@@ -1,7 +1,7 @@
 {
   "month": "2026-04",
   "updated": "2026-12-03T23:05:25.252Z",
-  "count": 78,
+  "count": 79,
   "items": [
     {
       "id": "doi:10.1515/9783111664934-009",
@@ -530,6 +530,37 @@
       ],
       "weight": 3,
       "score": 66
+    },
+    {
+      "id": "doi:10.70675/28d2ceffze6c0z43bczb373ze235be4878d8",
+      "title": "Byzantine-resilient peer sampling for large-scale distributed systems",
+      "authors": [
+        "Augusta Mukam"
+      ],
+      "type": "thesis",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "theses.fr (ABES)",
+      "publisher": "",
+      "url": "https://doi.org/10.70675/28d2ceffze6c0z43bczb373ze235be4878d8",
+      "doi": "10.70675/28d2ceffze6c0z43bczb373ze235be4878d8",
+      "published": "2026-04-24",
+      "firstSeen": "2026-04-24",
+      "summary": "Échantillonnage de pairs tolérant aux fautes byzantines pour les systèmes distribués à grande échelle Les services d’échantillonnage de pairs constituent des primitives fondamentales des systèmes distribués à grande échelle. Ils fournissent à chaque noeud une vue continuellement actualisée et quasi uniforme de la population du système. Les implémentations fondées sur des protocoles gossip sont particulièrement adaptées à cette tâche, grâce à leur passage à l’échelle, leurs propriétés d’auto-guérison et leur robustesse face à la dynamique des nœuds. Cependant, dans des environnements ouverts et adversariaux tels que les réseaux blockchain publics, des nœuds byzantins peuvent biaiser systématiquement les échanges de vues, corrompant la distribution d’échantillonnage et permettant des attaques telles que les attaques d’éclipse, les dénis de service ou la manipulation de protocoles de…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "doi:10.1017/s0075435826101610",
