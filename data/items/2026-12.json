@@ -1,8 +1,92 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-20T17:30:46.807Z",
-  "count": 121,
+  "updated": "2026-12-21T22:00:22.650Z",
+  "count": 129,
   "items": [
+    {
+      "id": "url:5655999c4ca2d58e",
+      "title": "Proclus on Aristotle on Plato: a case study on motion",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.33",
+      "doi": "",
+      "published": "2026-12-33",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:324545bf9529bfb8",
+      "title": "Inscribing Flavian Rome: epigraphic strategies in Martial’s Epigrams",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.32",
+      "doi": "",
+      "published": "2026-12-32",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:1cb8ba85efc1a4e6",
+      "title": "Lucian’s The Rooster and Prometheus: an intermediate Greek reader",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.31",
+      "doi": "",
+      "published": "2026-12-31",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:2190cd227614dacc",
       "title": "Euripides and the myth of Perseus: two lost Greek tragedies illuminated by a new papyrus",
@@ -282,6 +366,157 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101414",
+      "title": "LOTHAR LEDDEROSE (series editor): Buddhist Stone Sutras in China. Sichuan Province , vol. 6: Wofoyuan Section H . Edited by Tsai Suey-Ling and Sun Hua. x, 508 pp. Wiesbaden: Harrassowitz Verlag; Hangzhou: China Academy of Art Press, 2025. ISBN 9783447122832.",
+      "authors": [
+        "Wendi L. Adamek"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101414",
+      "doi": "10.1017/s0041977x26101414",
+      "published": "2026-12-21",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101487",
+      "title": "Paul D. Wordsworth: Moving in the Margins: Desert Travel and Power in Medieval Central Asia. Leiden: Brill, 2024. ISBN 9789004534872.",
+      "authors": [
+        "Rocco Rante"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101487",
+      "doi": "10.1017/s0041977x26101487",
+      "published": "2026-12-21",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101499",
+      "title": "Stanisław Adam Jaśkowski and Anna Jolly: Letters in Silk Pouches. Diplomatic Correspondence from the Safavid Court in the Swedish National Archives. (Handlingar Antikvariska Serien 61.) 176 pp. Stockholm: Kungl. Vitterhets Historie och Antikvitets Akademien, 2026. ISBN 9789188763716.",
+      "authors": [
+        "Lukáš Rybár"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101499",
+      "doi": "10.1017/s0041977x26101499",
+      "published": "2026-12-21",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/jch.2026.10172",
+      "title": "The China Question. Eight Centuries of Fantasy and Fear. By Ho-fung Hung. Cambridge: Cambridge University Press, 2025. xvi + 316 pp. €35.01 (cloth), €35.01 (*e-book).",
+      "authors": [
+        "Gregory Blue"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10172",
+      "doi": "10.1017/jch.2026.10172",
+      "published": "2026-12-21",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "url:3c2c6e800d5f9bfb",
+      "title": "基于“智联拼缀”的甲骨新缀十组【刘杰 姚镕烨】",
+      "authors": [
+        "鎔燁 姚"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30558.html",
+      "doi": "",
+      "published": "2026-12-21",
+      "firstSeen": "2026-12-21T22:00:22.650Z",
+      "summary": "刘杰 姚镕烨 河南师范大学计算机与信息工程学院（人工智能学院）、历史文化学院 甲骨智能计算河南省哲学社会科...",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
     },
     {
       "id": "url:5bd0564b8adfc1e1",
