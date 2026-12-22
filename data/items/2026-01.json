@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
-  "updated": "2026-12-20T17:30:46.807Z",
-  "count": 162,
+  "updated": "2026-12-22T22:01:21.693Z",
+  "count": 164,
   "items": [
     {
       "id": "doi:10.1017/9781009273831.005",
@@ -1968,6 +1968,37 @@
       ],
       "sourceIds": [
         "oa-reb"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
+      "id": "doi:10.13173/9783447125871.019",
+      "title": "The Tasks of Cuneiform Philology: a Praxeological Perspective",
+      "authors": [
+        "Walther Sallaberger"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Harrassowitz Verlag eBooks",
+      "publisher": "Harrassowitz Publishing House",
+      "url": "https://doi.org/10.13173/9783447125871.019",
+      "doi": "10.13173/9783447125871.019",
+      "published": "2026-01-01",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "Is it a task of the Assyriologist to consider the archaeological context of cuneiform artefacts? This inevitably leads to the wider question: What is Cuneiform Philology, the basis of Assyriology, Hittitology, and Sumerology, and on what basis and for what goal is it pursued? This article aims at a de􀏐inition, whereby the Theory-of-Practices approach allows for grasping the mutual interdependence of artefact and text, language and historical situations. The model presented here, a praxeologically based de􀏐inition of Cuneiform Philology, challenges the assumption that a distinction can be made between the basic ‘craft’ of deciphering and editing and ‘more advanced’ interpretation. ‘Language,’ ‘religion,’ and ‘society’ don’t merely occur as abstract systems, but are manifested in concrete practices, including the writing of texts in cuneiform. The archaeological context offers an…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
       ],
       "weight": 3,
       "score": 49
@@ -4072,6 +4103,37 @@
       ],
       "sourceIds": [
         "wiener-studien"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.31826/9781463250331-004",
+      "title": "Oh, Soul Come Back: Early China in Dialogue with the Angelic Doctor",
+      "authors": [
+        "Anthony E. Clark"
+      ],
+      "type": "chapter",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Gorgias Press eBooks",
+      "publisher": "Gorgias Press",
+      "url": "https://doi.org/10.31826/9781463250331-004",
+      "doi": "10.31826/9781463250331-004",
+      "published": "2026-01-01",
+      "firstSeen": "2026-12-02T23:15:35.215Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
       ],
       "weight": 2,
       "score": 45

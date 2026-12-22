@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "updated": "2026-12-19T21:53:20.586Z",
-  "count": 140,
+  "count": 139,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -3671,37 +3671,6 @@
       ],
       "weight": 2,
       "score": 47
-    },
-    {
-      "id": "doi:10.31826/9781463250331-004",
-      "title": "Oh, Soul Come Back: Early China in Dialogue with the Angelic Doctor",
-      "authors": [
-        "Anthony E. Clark"
-      ],
-      "type": "chapter",
-      "fields": [
-        "early-china"
-      ],
-      "language": "en",
-      "languages": [
-        "en"
-      ],
-      "venue": "Gorgias Press eBooks",
-      "publisher": "Gorgias Press",
-      "url": "https://doi.org/10.31826/9781463250331-004",
-      "doi": "10.31826/9781463250331-004",
-      "published": "2026-11-06",
-      "firstSeen": "2026-12-02T23:15:35.215Z",
-      "summary": "",
-      "tags": [
-        "openalex",
-        "book-chapter"
-      ],
-      "sourceIds": [
-        "oa-early-china-books"
-      ],
-      "weight": 2,
-      "score": 45
     },
     {
       "id": "doi:10.1017/s0009838826101967",

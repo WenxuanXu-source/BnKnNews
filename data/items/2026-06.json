@@ -1,7 +1,7 @@
 {
   "month": "2026-06",
-  "updated": "2026-11-30T17:52:18.431Z",
-  "count": 67,
+  "updated": "2026-12-22T22:01:21.693Z",
+  "count": 68,
   "items": [
     {
       "id": "doi:10.47245/archimede.0013.ds2.02",
@@ -33,6 +33,39 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "doi:10.14324/111.9781806550821",
+      "title": "Scribal Worlds: Scholarship and classification in cuneiform cultures",
+      "authors": [
+        "Eduardo A. Escobar",
+        "Kiersten Neumann",
+        "C. Jay Crisostomo"
+      ],
+      "type": "book",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "UCL Press eBooks",
+      "publisher": "UCL Press",
+      "url": "https://doi.org/10.14324/111.9781806550821",
+      "doi": "10.14324/111.9781806550821",
+      "published": "2026-06-29",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "Scribal Worlds: Scholarship and classification in cuneiform cultures delves into the history of the earliest writing cultures of the ancient Middle East, bridging disciplines that include ancient history, philology, semiotics, material culture studies and philosophy of science. Bringing together scholars in the fields of Assyriology, History of Science and Art History, the collection examines how language, ontology, classification and scribal learning shaped cuneiform traditions. Through focused textual and material case studies, contributors employ diverse heuristic tools to reconstruct the intellectual frameworks of scribal cultures and the transmission of knowledge. Inspired by and in appreciation of the work of Niek Veldhuis, this collaborative and timely exploration highlights the interwoven nature of classification and scholarship within cuneiform studies, demonstrating how…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 69
     },
     {
       "id": "url:48c60f379355deb3",

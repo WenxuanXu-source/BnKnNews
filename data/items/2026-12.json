@@ -1,8 +1,92 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-21T22:00:22.650Z",
-  "count": 129,
+  "updated": "2026-12-22T22:01:21.693Z",
+  "count": 136,
   "items": [
+    {
+      "id": "url:f09cec95b4c67b57",
+      "title": "Sparta: the rise and fall of an ancient superpower",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.36",
+      "doi": "",
+      "published": "2026-12-36",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:3e93bdae4f65f6a4",
+      "title": "Hadès aux multiples noms: histoire onomastique d’un dieu grec d’Homère à Platon",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.35",
+      "doi": "",
+      "published": "2026-12-35",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
+    {
+      "id": "url:84f91ad08d1ded1a",
+      "title": "Escape from Pompeii: the great eruption of Mount Vesuvius and its survivors",
+      "authors": [],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bryn Mawr Classical Review",
+      "publisher": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.34",
+      "doi": "",
+      "published": "2026-12-34",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "",
+      "tags": [
+        "web"
+      ],
+      "sourceIds": [
+        "bmcr"
+      ],
+      "weight": 3,
+      "score": 56
+    },
     {
       "id": "url:5655999c4ca2d58e",
       "title": "Proclus on Aristotle on Plato: a case study on motion",
@@ -338,6 +422,36 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/jch.2026.10168",
+      "title": "Shaping the Blue Dragon: Maritime China in the Ming and Qing Dynasties By Ronald C. Po. Liverpool: Liverpool University Press, 2024. – RETRACTION",
+      "authors": [
+        "Chang Xu"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10168",
+      "doi": "10.1017/jch.2026.10168",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "url:c086f76be62e36be",
@@ -871,6 +985,66 @@
       "published": "2026-12-18",
       "firstSeen": "2026-12-19T21:53:20.586Z",
       "summary": "Abstract This essay discusses the episode of the divine assembly in Δ and its significance for understanding the depiction of the Trojan War in connection with Zeus’ plan in the Iliad . Initially, the episode is interpreted as a clever tactical maneuver by Zeus, allowing him to achieve the highest possible consideration for the destruction of Troy – which was his intention anyway: the destruction of three leading Achaean centers of power. Given the visible ruins of these places at the time of the Iliad , this reference is understood as an aition ; a prospect of a devastating extension of the Trojan War’s consequences in both time and space, beyond a simple division into victors and vanquished. This prospect is further interpreted as an indirect reference to a final balance of destruction between Trojans and Achaeans, suggesting Zeus’ theodicy to the listener: the Trojan War and Zeus’…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10389",
+      "title": "Propertius 4.8 and the Ending of the Odyssey",
+      "authors": [
+        "Ted Somerville"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10389",
+      "doi": "10.1163/1568525x-bja10389",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "Abstract This article argues that the final line of Propertius’ elegiac Odyssey , 4.8.88, refers simultaneously to the two alternative endings of Homer’s Odyssey , privileging the one more closely aligned with the erotic code of elegy.",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10387",
+      "title": "She Announces the Dark Hour",
+      "authors": [
+        "Joshua M. Paul"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "Walter de Gruyter GmbH",
+      "url": "https://doi.org/10.1163/1568525x-bja10387",
+      "doi": "10.1163/1568525x-bja10387",
+      "published": "2026-12-18",
+      "firstSeen": "2026-12-22T22:01:21.693Z",
+      "summary": "Abstract I argue that Lygdamus and Ovid pun on the name ‘Persephone’ with various combinations of ‘destruction’ ( πέρσις ) and ‘give voice’ ( φωνέω ). I contextualize Lygdamus in particular within the broader intellectual environment of bilingual wordplay and folk etymology. I then demonstrate that both elegists situate the goddess’ name around phrases synonymous with ‘destruction’ (e.g. nigram horam , auferor ) and ‘voice’ (e.g. denuntiat , clamabat ). This note both addresses a paucity in Latin sources that consider the derivation of Persephone and further solidifies elegiac pseudepigrapha as thoughtful imitation pieces every bit as engaged in etymological wordplay as their source material.",
       "tags": [
         "journal"
       ],
@@ -1893,6 +2067,41 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.4000/17b99",
+      "title": "Fouilles archéologiques à Caričin Grad en Serbie.",
+      "authors": [
+        "Ivan Bugarski",
+        "Catherine Vanderheyde",
+        "Bernard Bavant",
+        "Vujadin Ivanišević",
+        "Isabelle Jouffroy-Bapicot"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Bulletin archéologique des Écoles françaises à l’étranger",
+      "publisher": "",
+      "url": "https://hal.science/hal-05920464v1",
+      "doi": "10.4000/17b99",
+      "published": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "summary": "",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "url:a74793dfb46c2ccd",
