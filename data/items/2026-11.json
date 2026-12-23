@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "updated": "2026-12-19T21:53:20.586Z",
-  "count": 139,
+  "count": 140,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -2353,6 +2353,38 @@
       ],
       "sourceIds": [
         "oa-classics-books"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.53737/2713-2021.2026.81.22.006",
+      "title": "Теодорих, эстии и Центральная Европа в постгуннское время: контакт правящих элит.",
+      "authors": [
+        "M.М. Казанский",
+        "А.В. Мастыкова"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "ru",
+      "languages": [
+        "ru"
+      ],
+      "venue": "Материалы по археологии и истории античного и средневекового Причерноморья = Proceedings in Archaeology and History of Ancient and Medieval Black Sea Region",
+      "publisher": "",
+      "url": "https://hal.science/hal-05899309v1",
+      "doi": "10.53737/2713-2021.2026.81.22.006",
+      "published": "2026-11-20",
+      "firstSeen": "2026-11-20",
+      "summary": "It is generally believed that in the post-Hunnic period, the famous Amber Road —stretching from the mouth of the Vistula to the Moravian Gate and onward to the Danube frontiers of the Empire — gradually lost its significance. However, written sources — primarily the well-known letter from the Ostrogothic King Theodoric to the Aestii — as well as certain archaeological and numismatic finds, attest to the continued functioning of this route during the first half and middle of the 6th century. This same route likely facilitated contacts between the ruling elites of the Aestii and the “princely” circles of Central Europe and the barbarian kingdoms of the Mediterranean, as evidenced by specific elements of the material culture associated with Aestian chieftains.",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
       ],
       "weight": 2,
       "score": 47

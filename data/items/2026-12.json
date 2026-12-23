@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-22T22:01:21.693Z",
-  "count": 136,
+  "updated": "2026-12-23T22:01:32.277Z",
+  "count": 141,
   "items": [
     {
       "id": "url:f09cec95b4c67b57",
@@ -394,6 +394,126 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103862",
+      "title": "NAVIGATING THE LABYRINTH OF MYTH - Evelien Bracke, The Meaning of Myth in Uncertain Times. How Classical Mythology Helps Us Navigate a World in Crisis. Pp. xvi + 192, ills. London and New York: Routledge, 2026. Paper, £43.99 (Cased, £171.99). ISBN: 978-1-041-02868-0 (978-1-041-02864-2 hbk).",
+      "authors": [
+        "R. Scott Smith"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103862",
+      "doi": "10.1017/s0009840x26103862",
+      "published": "2026-12-23",
+      "firstSeen": "2026-12-23T22:01:32.277Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101451",
+      "title": "BARRY CUNLIFFE: Driven by the Monsoons: Through the Indian Ocean and the Seas of China 384 pp. Oxford: Oxford University Press, 2025. £30. ISBN 9780198886815.",
+      "authors": [
+        "Stephen A. Murphy"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101451",
+      "doi": "10.1017/s0041977x26101451",
+      "published": "2026-12-23",
+      "firstSeen": "2026-12-23T22:01:32.277Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/jch.2026.10171",
+      "title": "Ethical Living through Conversation: Luo Rufang’s (1515–1588) Discourse Records (yulu). By Immanuel Spaar. Würzburg: Würzburg University Press, 2025. 411 pp. € 34.90 (paper), *e-book downloadable for free from the press website.",
+      "authors": [
+        "Jennifer Eichman"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Chinese History",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/jch.2026.10171",
+      "doi": "10.1017/jch.2026.10171",
+      "published": "2026-12-23",
+      "firstSeen": "2026-12-23T22:01:32.277Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jch"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.1017/s0041977x26101426",
+      "title": "Glaire Anderson: A Bridge to the Sky: The Arts of Science in the Age of ‘Abbas Ibn Firnas. New York: Oxford University Press, 2024. ISBN 978 0 19 091324 3.",
+      "authors": [
+        "Razan Francis"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0041977x26101426",
+      "doi": "10.1017/s0041977x26101426",
+      "published": "2026-12-23",
+      "firstSeen": "2026-12-23T22:01:32.277Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "bsoas"
+      ],
+      "weight": 2,
+      "score": 45
     },
     {
       "id": "url:f954338a947c15f0",
@@ -2158,6 +2278,37 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "url:3be3f83f0883ff64",
+      "title": "Roman and Late Roman bullae in the Dumbarton Oaks Collection",
+      "authors": [
+        "Lucia Maria Orlandi"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Dumbarton Oaks Papers",
+      "publisher": "",
+      "url": "https://hal.science/hal-05908986v1",
+      "doi": "",
+      "published": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "summary": "This study aims to analyze the current holdings of thirty-one bullae in the Coins and Seals Collection at Dumbarton Oaks and to make them available to the public. Although the size of the collection does not allow for a comprehensive discourse, such a wide and varied selection allows us to present some preliminary observations and reflections on the evolution of the production and use of lead seals between the Roman world and its direct heir, Byzantium. It adds to the growing body of material that will, in the coming years, hopefully unlock the potential of bullae for historical research and bring them out of the niche of specialists and collectors.",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 46
     },
     {
       "id": "url:9a8a6dff5e111d07",
