@@ -1,7 +1,7 @@
 {
   "month": "2026-07",
   "updated": "2026-12-10T22:43:11.828Z",
-  "count": 69,
+  "count": 70,
   "items": [
     {
       "id": "doi:10.1007/s00407-026-00376-w",
@@ -1178,6 +1178,37 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "url:f56c8f88588abde3",
+      "title": "Arrhidaeus and the Desire to Diagnose: A New Approach to the Heidelberg Epitome",
+      "authors": [
+        "Daniel William Leon Ruiz"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek, Roman and Byzantine studies",
+      "publisher": "Duke University",
+      "url": "https://grbs.library.duke.edu/index.php/grbs/article/view/17039",
+      "doi": "",
+      "published": "2026-07-04",
+      "firstSeen": "2026-07-04",
+      "summary": "This paper treats the Heidelberg Epitome (BNJ 155) as a part of the manuscript in which it was found (Codex Palatinus Graecus 129). Several basic features of the manuscript that have gone unnoticed in Classical scholarship offer new light on the obscure text we call the Heidelberg Epitome. First, the identity of the manuscript’s creator is known, contrary to what is stated in standard editions of the Heidelberg Epitome. Well-known 14th-century polymath Nicephorus Gregoras created this manuscript as a personal reference tool, and his methods of taking notes and using them later have been observed. Second, many long sections of this manuscript summarize extant texts and, where they depart from their exemplars, they exhibit intrusions of 14th-century intellectual preoccupations. A brief survey of Gregoras’ summaries of Arrian’s Anabasis and Indica and his use of scholia to Lucian…",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-grbs"
+      ],
+      "weight": 3,
+      "score": 48
     },
     {
       "id": "url:2d94efeddecc686c",

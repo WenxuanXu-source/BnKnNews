@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-23T22:01:32.277Z",
-  "count": 141,
+  "updated": "2026-12-25T01:29:50.283Z",
+  "count": 143,
   "items": [
     {
       "id": "url:f09cec95b4c67b57",
@@ -426,6 +426,58 @@
       "score": 55
     },
     {
+      "id": "doi:10.1017/s0570608426100301",
+      "title": "Archaeology in Sicily 2011–2025",
+      "authors": [
+        "Clemente Marconi",
+        "Alessandro Pace",
+        "Claudia Lambrugo",
+        "Michele Bellomo",
+        "Reine-Marie Bérard",
+        "Andrea Bertaiola",
+        "Alessandro Cavagna",
+        "Giovanni Colzani",
+        "Anita Crispino",
+        "Massimo Cultraro",
+        "Mauro Della Valle",
+        "Donatella Erdas",
+        "Michele Faraguna",
+        "Raimon Graells i Fabregat",
+        "Valentina Mignosa",
+        "Francesco Muscolino",
+        "Adriano Orsingher",
+        "Beatrice Risposi",
+        "Azzurra Scarci",
+        "Fabrizio Slavazzi",
+        "Andrea Torno Ginnasi",
+        "Stefano Vassallo"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Archaeological Reports",
+      "publisher": "",
+      "url": "https://hal.science/hal-05921613v1",
+      "doi": "10.1017/s0570608426100301",
+      "published": "2026-12-23",
+      "firstSeen": "2026-12-23",
+      "summary": "This article provides a selective overview of archaeological research conducted in Sicily between 2011 and 2025, highlighting the principal discoveries, methodological innovations, and scholarly developments that have reshaped our understanding of the island from prehistory to the Byzantine period. Rather than offering an exhaustive bibliography, it identifies the most significant trends emerging from 15 years of excavation, survey, and interdisciplinary research. Organized thematically and complemented by regional overviews, the volume brings together contributions by specialists to reflect the increasingly collaborative and multidisciplinary character of Sicilian archaeology. Across all chronological periods, recent scholarship has transformed traditional research agendas through the integration of archaeometry, digital humanities, bioarchaeology, GIS, remote sensing, advanced imaging…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1017/s0041977x26101451",
       "title": "BARRY CUNLIFFE: Driven by the Monsoons: Through the Indian Ocean and the Seas of China 384 pp. Oxford: Oxford University Press, 2025. £30. ISBN 9780198886815.",
       "authors": [
@@ -542,6 +594,36 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1163/1568525x-bja10418",
+      "title": "Herodotus’ Oral Style as “Sprache der Nähe”",
+      "authors": [
+        "Rutger J. Allan"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Mnemosyne",
+      "publisher": "De Gruyter Brill",
+      "url": "https://doi.org/10.1163/1568525x-bja10418",
+      "doi": "10.1163/1568525x-bja10418",
+      "published": "2026-12-22",
+      "firstSeen": "2026-12-25T01:29:50.283Z",
+      "summary": "Abstract The aim of this article is twofold. First, it seeks to establish a theoretical foundation that enables us to answer the question why a particular stylistic feature can be regarded as “oral” rather than “written”, a question that has not previously been addressed in a principled manner. Second, the article argues against viewing the oral features of Herodotus’ style as merely reflecting the historical transition from an oral to a written literary culture. Rather, Herodotus’ style should be analysed as the result of deliberate linguistic choices designed to achieve specific communicative effects on two levels: first, the general oral quality of his style was intended to simulate an oral delivery, recreating for readers the experience of attending a live performance of the work; second, at specific points in his narrative, Herodotus deliberately opts for oral expressions rather…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.1017/jch.2026.10168",
