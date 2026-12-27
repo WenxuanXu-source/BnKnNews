@@ -1,7 +1,7 @@
 {
   "month": "2026-01",
   "updated": "2026-12-22T22:01:21.693Z",
-  "count": 164,
+  "count": 172,
   "items": [
     {
       "id": "doi:10.1017/9781009273831.005",
@@ -2157,6 +2157,36 @@
       "score": 47
     },
     {
+      "id": "doi:10.58377/byzslav.2026.4",
+      "title": "Big-Headed People Beneath the Earth",
+      "authors": [
+        "Jiří Dynda"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.4",
+      "doi": "10.58377/byzslav.2026.4",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "This article reassesses an obscure but significant passage in the Old Church Slavonic Vita Constantini, which concerns a polemical charge that Frankish clergy taught that “big-headed people live beneath the earth”. This motif is best explained not as a reflex of Moravian “pagan survivals” but as a crafted piece of learned ridicule assembled from recognizable late antique and early medieval discourses. The article thus isolates a specific motif-combination (subterranean humans + macrocephali) rather than searching for diffuse Byzantine influences, and it argues that this pairing is unusually close to Philostratus’ Vita Apollonii (III.45–47), where “men who live underground” are discussed alongside the “long-headed people” (člověci velьglavy) and other fabulous peoples as exemplary mythographic lore. At the same time, the article preserves the strongest scholarly explanation yet offered,…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1553/joeb75s395",
       "title": "CORPUS FONTIUM HISTORIAE BYZANTINAE - Stand der Publikationen (Januar 2026)",
       "authors": [],
@@ -2775,6 +2805,96 @@
       "score": 47
     },
     {
+      "id": "doi:10.58377/byzslav.2026.7",
+      "title": "Sanctity Set in Stone",
+      "authors": [
+        "Aleksandar Z. Savić"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.7",
+      "doi": "10.58377/byzslav.2026.7",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "This article examines the pivotal role of the natural environment in the Life of St Peter of Koriša, composed by the Athonite monk Theodosius in the late thirteenth century. In keeping with the now generally accepted notion that landscape represents far more than a symbolic backdrop for ascetic struggle, it is argued that Peter’s sanctification is intelligible only through his dynamic and reciprocal engagement with the physical world. Drawing on insights from ecocritical methodologies and Orthodox theological conceptions of creation, the article shows how the harsh mountain setting both shapes and is transformed by the hermit’s spiritual progress, bringing about a localised restoration of prelapsarian harmony. Peter’s intricate connection with the environment comes to the fore as he gradually embodies the very rock on which he dwells, ultimately becoming the spiritual foundation of the…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.58377/byzslav.2026.6",
+      "title": "Servir l’État byzantin et assurer sa continuité",
+      "authors": [
+        "Jack Roskilly"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.6",
+      "doi": "10.58377/byzslav.2026.6",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "This paper centers on the representation of service to the state in twelfth- and thirteenth- century aristocratic monodiae. It places these rhetorical texts in their social, cultural, and ideological context and demonstrates that monodiae became an ancient rhetorical discourse that produced new ideas and concepts of the aristocracy, coming from the interaction among court culture, imperial kin who represented the highest aristocracy, and the second-rank aristocrats, who were the main orators of this time. At first, the evolution of the taxis after the reform of Alexios Komnenos produced the monodiae, with a complete harmony between aristocratic virtues and service to the emperor and the state through their office. Highest officials were described as disinterested servants of the public good, and the celebrated virtues were directly bound to the aristocrat’s offices. In the early…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.58377/byzslav.2026.8",
+      "title": "Simonis",
+      "authors": [
+        "Maria Alessia Rossi"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.8",
+      "doi": "10.58377/byzslav.2026.8",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "Simonis, daughter of the Byzantine Emperor Andronikos II (r. 1282–1328), is most often known in scholarship as the infant Byzantine bride offered to the Serbian King Milutin (r. 1282–1321) to seal a peace treaty. This article challenges the reading of Simonis as an isolated victim and instead situates her within the complex socio-political network of the early Palaiologan period. The powerful male figures in her life are disregarded, leaving space for a story focusing only on Simonis, her contested identity and her roles as daughter, wife, Byzantine princess, Serbian queen, and nun, all before the age of thirty. I examine both the surviving artistic evidence that speaks to and about her and contemporary written sources that shed new light on Simonis’ life, as well as her posthumous description in Serbian sources. Simonis is portrayed as a dynamic figure, traveling to Belgrade,…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1553/wst139s43",
       "title": "Textvorschläge zu [Xenophon], Ephesiaka",
       "authors": [
@@ -2803,6 +2923,36 @@
       "sourceIds": [
         "wiener-studien",
         "oa-de-classics"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.58377/byzslav.2026.2",
+      "title": "The Location of Zapara",
+      "authors": [
+        "Mihajlo N. Džamtovski"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.2",
+      "doi": "10.58377/byzslav.2026.2",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "Late Antique toponymy in the Balkans presents a series of challenges, not least in the case of Zapara, a civitas/πόλις mentioned in a handful of 6th century sources but never securely identified on the ground. The absence of inscriptions and the fragmentary nature of the literary record have hindered efforts at location, while past hypotheses – often relying on superficial toponymic parallels – have proved inconclusive. This paper undertakes a critical re-examination of both the sources and the historiography in order to establish the most plausible framework for further investigation. The Synekdemos of Hierocles lists Zapara in Macedonia Secunda, while the First Constitutum of Pope Vigilius and the Acts of the Fifth Ecumenical Council attest to its episcopal status through Bishop Sabinianus, whose superior was the Archbishop Benenatus of Iustiniana Prima. The later…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
       ],
       "weight": 2,
       "score": 47
@@ -2863,6 +3013,36 @@
         "oa-assyriology-books"
       ],
       "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.58377/byzslav.2026.9",
+      "title": "The Role of the Lviv-Vilnius Axis in the Formation of Civitas Ruthenica in Vilnius at the Turn of the Seventeenth Century",
+      "authors": [
+        "Darius Baronas"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.9",
+      "doi": "10.58377/byzslav.2026.9",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "This article aims to reveal the contacts and connections between the Orthodox stauropegial confraternities of Vilnius and Lviv to highlight the role they played in the formation of Ruthenian culture in Vilnius at the end of the 16th century and in the first half of the 17th century. By analysing the correspondence between the Lviv Dormition Confraternity and the Vilnius Confraternity of the Holy Spirit, this research singles out several key strands of interaction that feature most prominently: 1) the institutional consolidation of these confraternities; 2) the establishment of the confraternity schools in Vilnius and Lviv; 3) activities related to the circulation of books (borrowing, selling, purchasing etc.); 4) the exchange of news from the wider Orthodox world; and 5) the need for joint political action to defend the rights of Orthodox believers in the Diets of Poland and Lithuania…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
+      ],
+      "weight": 2,
       "score": 47
     },
     {
@@ -2954,6 +3134,36 @@
         "oa-reb"
       ],
       "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.58377/byzslav.2026.5",
+      "title": "“A Teacher is also a Father”",
+      "authors": [
+        "Margaret Mullett"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.5",
+      "doi": "10.58377/byzslav.2026.5",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "This essay aims to add to recent work on paideia and cultural capital in Byzantium by investigating the teacher-pupil relations of Theophylact of Ochrid. It looks first at Theophylact’s views on teaching in the course of disputes with students both while maistor in Constantinople and once archbishop of Ochrid. It then proceeds to detect pupils in the letter-collection, three from supporting external evidence, and considering six others called ‘son’ in the correspondence. It then examines the relationship with each ex-pupil, which is in each case distinctive. Finally, it looks at one possible last pupil, the young coemperor Constantine Doukas, the addressee of the Paideia basilike. It argues that Theophylact was both maistor ton rhetoron at the time and tutor of the young prince. It looks at the included parainesis and compares it with its closest contemporaries and then the wider corpus…",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
+      ],
+      "weight": 2,
       "score": 47
     },
     {
@@ -4649,6 +4859,37 @@
       ],
       "sourceIds": [
         "hermes"
+      ],
+      "weight": 2,
+      "score": 45
+    },
+    {
+      "id": "doi:10.58377/byzslav.2026.12",
+      "title": "Two Anonymous Romances about the Trojan War. Translated by Adam J. Goldwyn and Dimitra Kokkini",
+      "authors": [
+        "Markéta Kulhánková",
+        "Alberto Ravani"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantinoslavica",
+      "publisher": "Institute of Slavonic Studies, Czech Academy of Sciences",
+      "url": "https://doi.org/10.58377/byzslav.2026.12",
+      "doi": "10.58377/byzslav.2026.12",
+      "published": "2026-01-01",
+      "firstSeen": "2026-01-01",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "byzantinoslavica"
       ],
       "weight": 2,
       "score": 45

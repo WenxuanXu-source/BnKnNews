@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
-  "updated": "2026-12-19T21:53:20.586Z",
-  "count": 140,
+  "updated": "2026-12-27T00:58:12.563Z",
+  "count": 141,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -3493,6 +3493,37 @@
       ],
       "weight": 2,
       "score": 44
+    },
+    {
+      "id": "url:0557fb74efdd1330",
+      "title": "Questionner l'habitat urbain en Mésopotamie du nord à l'âge du Fer: Une approche multidisciplinaire à Khorsabad",
+      "authors": [
+        "Herr Jean-Jacques"
+      ],
+      "type": "conference",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://shs.hal.science/halshs-05922969v1",
+      "doi": "",
+      "published": "2026-11-12",
+      "firstSeen": "2026-12-27T00:58:12.563Z",
+      "summary": "",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 34
     },
     {
       "id": "doi:10.34692/33j7-d204",

@@ -1,14 +1,19 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-25T01:29:50.283Z",
+  "updated": "2026-12-27T00:58:12.563Z",
   "lastRun": {
-    "date": "2026-12-25T01:29:50.283Z",
-    "added": 3,
-    "total": 1193,
-    "sourcesOk": 65,
-    "sourcesFailed": 0,
-    "errors": []
+    "date": "2026-12-27T00:58:12.563Z",
+    "added": 9,
+    "total": 1202,
+    "sourcesOk": 64,
+    "sourcesFailed": 1,
+    "errors": [
+      {
+        "source": "bmcr",
+        "message": "fetch failed"
+      }
+    ]
   },
   "stats": {
     "total": 56,
@@ -44,7 +49,7 @@
     {
       "month": "2026-11",
       "count": 4,
-      "updated": "2026-12-19T21:53:20.586Z",
+      "updated": "2026-12-27T00:58:12.563Z",
       "path": "data/items/2026-11.json"
     },
     {
