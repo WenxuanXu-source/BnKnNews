@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-27",
   "scholars": [
     {
       "id": "sch-539e1353b6a7",
@@ -1627,6 +1627,26 @@
           "type": "article",
           "venue": "Journal of Ancient Near Eastern History",
           "addedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "sch-328aabecdf04",
+      "name": "Herr Jean-Jacques",
+      "aliases": [],
+      "fields": [
+        "assyriology"
+      ],
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "items": [
+        {
+          "id": "dg-542917816033a9e7",
+          "title": "Questionner l'habitat urbain en Mésopotamie du nord à l'âge du Fer: Une approche multidisciplinaire à Khorsabad",
+          "year": "2026",
+          "type": "conference",
+          "venue": "HAL — assyriologie",
+          "addedAt": "2026-12-27"
         }
       ]
     }
