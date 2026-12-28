@@ -1,7 +1,7 @@
 {
   "month": "2026-03",
   "updated": "2026-11-30T17:52:18.431Z",
-  "count": 46,
+  "count": 47,
   "items": [
     {
       "id": "doi:10.1525/ca.2026.103",
@@ -748,6 +748,37 @@
       ],
       "weight": 2,
       "score": 19
+    },
+    {
+      "id": "doi:10.63356/978-99997-45-19-2",
+      "title": "History of Byzantium (from Constantine the Great to the Battle of Manzikert)",
+      "authors": [
+        "Boris Babić"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Byzantine Empire — new books & chapters",
+      "publisher": "",
+      "url": "https://doi.org/10.63356/978-99997-45-19-2",
+      "doi": "10.63356/978-99997-45-19-2",
+      "published": "2026-03-17",
+      "firstSeen": "2026-03-17",
+      "summary": "I decided to write a university textbook due to the fact that students at the Faculty of Philosophy, University of Banja Luka, who attend and take the course History of Byzantium I, do not have an appropriate textbook that would enable them to more easily master the material outlined in the syllabus for this course. Since the establishment of the faculty in 1994, the primary source of knowledge about events and processes in Byzantine history has been the handbook History of Byzantium, written by Georgije Ostrogorski (1902–1976). Although it is an extremely valuable work, authored by one of the most important Byzantinists of the 20th century, this handbook is aimed at established scholars rather than students. Moreover, Ostrogorski’s handbook was written 85 years ago. While it is still highly regarded in academic circles, some factual information has long been outdated and needs to be…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 67
     },
     {
       "id": "doi:10.25949/31593487",

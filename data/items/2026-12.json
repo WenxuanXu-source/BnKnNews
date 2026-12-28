@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-25T01:29:50.283Z",
-  "count": 143,
+  "updated": "2026-12-28T01:26:37.733Z",
+  "count": 144,
   "items": [
     {
       "id": "url:f09cec95b4c67b57",
@@ -282,6 +282,37 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "url:af98902b7333ba91",
+      "title": "甲骨綴合第二十一～二十五則【沈駿杰】",
+      "authors": [
+        "muztach"
+      ],
+      "type": "news",
+      "fields": [
+        "early-china"
+      ],
+      "language": "zh",
+      "languages": [
+        "zh"
+      ],
+      "venue": "先秦史研究室",
+      "publisher": "",
+      "url": "https://www.xianqin.org/blog/archives/30581.html",
+      "doi": "",
+      "published": "2026-12-27",
+      "firstSeen": "2026-12-28T01:26:37.733Z",
+      "summary": "甲骨綴合第二十一～二十五則 沈駿杰 政大中文系碩士 第二十一則 一、著錄號 A：《上博》2426.604（《大...",
+      "tags": [
+        "甲骨学",
+        "甲骨缀合"
+      ],
+      "sourceIds": [
+        "xianqin"
+      ],
+      "weight": 2,
+      "score": 21
     },
     {
       "id": "url:cf84fe408d0c49b1",

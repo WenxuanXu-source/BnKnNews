@@ -1,8 +1,39 @@
 {
   "month": "2027-01",
-  "updated": "2026-12-15T22:43:11.507Z",
-  "count": 9,
+  "updated": "2026-12-28T01:26:37.733Z",
+  "count": 10,
   "items": [
+    {
+      "id": "url:12eb859989e17604",
+      "title": "Les inscriptions royales mésopotamiennes",
+      "authors": [
+        "Charlotte Levra"
+      ],
+      "type": "conference",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "HAL — assyriologie",
+      "publisher": "",
+      "url": "https://hal.science/hal-05900758v1",
+      "doi": "",
+      "published": "2027-01-28",
+      "firstSeen": "2026-12-28T01:26:37.733Z",
+      "summary": "La conférence propose de s'intéresser au genre littéraire des inscriptions royales en Mésopotamie : ce genre repose sur un corpus important de la littérature sumérienne et akkadienne. Il s'agira d'exposer les principaux critères ainsi que l'évolution - par l'influence de la géographie et de la politique mésopotamienne - de ce genre littéraire grâce à une étude diachronique, sur trois mille ans de culture cunéiforme (du IIIème mill. au Ier mill. av. J.-C.). Sont ainsi interrogés les textes, qui restent toujours au service de la propagande royale.",
+      "tags": [
+        "hal",
+        "COMM"
+      ],
+      "sourceIds": [
+        "hal-assyriology"
+      ],
+      "weight": 2,
+      "score": 36
+    },
     {
       "id": "url:3a37f83a6beb6980",
       "title": "Recension de l'ouvrage \" Les qanâts dans le monde iranien : des origines à la veille des conquêtes islamiques",
