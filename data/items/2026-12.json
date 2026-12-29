@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-28T01:26:37.733Z",
-  "count": 144,
+  "updated": "2026-12-29T03:49:31.092Z",
+  "count": 145,
   "items": [
     {
       "id": "url:f09cec95b4c67b57",
@@ -254,6 +254,36 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/s0009840x26103989",
+      "title": "RECENT RESEARCH ON GREEK EPIGRAMS: AUTHORS, COLLECTIONS AND MOTIFS",
+      "authors": [
+        "Flavia Licciardello"
+      ],
+      "type": "review",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "The Classical Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0009840x26103989",
+      "doi": "10.1017/s0009840x26103989",
+      "published": "2026-12-28",
+      "firstSeen": "2026-12-29T03:49:31.092Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "classical-review"
+      ],
+      "weight": 2,
+      "score": 55
     },
     {
       "id": "url:020e3f692081244a",

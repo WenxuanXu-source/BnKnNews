@@ -1,7 +1,7 @@
 {
   "month": "2026-07",
   "updated": "2026-12-10T22:43:11.828Z",
-  "count": 70,
+  "count": 71,
   "items": [
     {
       "id": "doi:10.1007/s00407-026-00376-w",
@@ -814,6 +814,37 @@
       ],
       "weight": 1,
       "score": 27
+    },
+    {
+      "id": "doi:10.70675/c8790cc0z9dfcz4eacz8cdezf6f5494e06ea",
+      "title": "Sergueï Rachmaninov, Études - Tableaux op. 33 & op. 39. Études, tableaux ou nouveau genre de composition ? Essai d'analyse et d'interprétation",
+      "authors": [
+        "Magdalini Nikolaidou"
+      ],
+      "type": "thesis",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "theses.fr (ABES)",
+      "publisher": "",
+      "url": "https://doi.org/10.70675/c8790cc0z9dfcz4eacz8cdezf6f5494e06ea",
+      "doi": "10.70675/c8790cc0z9dfcz4eacz8cdezf6f5494e06ea",
+      "published": "2026-07-11",
+      "firstSeen": "2026-07-11",
+      "summary": "Cette thèse porte sur l'exploration du sens musical dans les Études-Tableaux de Rachmaninov et sur les implications de cette recherche pour leur interprétation pianistique. Afin d'éclairer les influences potentielles ayant façonné le langage compositionnel singulier du compositeur, l'étude commence par un examen du contexte historico-biographique des Études-Tableaux. Elle met ensuite en lumière l'usage de la psalmodie ancienne ainsi que du système modal russe, en approfondissant ces éléments à travers une approche théorique à deux volets. Dans un premier temps, sont étudiés les fondements narratifs des compositions de Rachmaninov : l'emploi du chant liturgique Znamennyï et du Dies Irae, associé à la connotation symbolique des cloches dans ses œuvres profanes, introduit des allégories religieuses implicites. Ainsi, la tonalité fondamentale, la modalité et le chromatisme sont mis en…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     },
     {
       "id": "doi:10.1017/irq.2026.10040",
