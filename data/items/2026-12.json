@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-29T03:49:31.092Z",
-  "count": 145,
+  "updated": "2026-12-30T02:00:19.798Z",
+  "count": 150,
   "items": [
     {
       "id": "url:f09cec95b4c67b57",
@@ -226,6 +226,150 @@
       ],
       "weight": 3,
       "score": 56
+    },
+    {
+      "id": "doi:10.1017/s0075435826101142",
+      "title": "GIAMONO FEDELI AND HENRY SPELMAN (Eds), Writing Literary History in the Greek and Roman World. Cambridge and New York: Cambridge University Press, 2024. Pp. viii + 388. isbn 9781009464529 (hbk): £100.00. 9781009464543 electronic book.",
+      "authors": [
+        "Fabian Zuppke"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435826101142",
+      "doi": "10.1017/s0075435826101142",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-30T02:00:19.798Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0075435826101804",
+      "title": "HELENA TAYLOR and FIONA COX (Eds), Ovid in French: Reception by Women from the Renaissance to the Present (Classical Presences). Oxford: Oxford University Press, 2023. Pp. 324. ISBN 9780192895387: £88.00",
+      "authors": [
+        "Stefania Cerrito"
+      ],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435826101804",
+      "doi": "10.1017/s0075435826101804",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-30T02:00:19.798Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0075435825100853",
+      "title": "JRS volume 116 Cover and Back matter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435825100853",
+      "doi": "10.1017/s0075435825100853",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-30T02:00:19.798Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0075435825100841",
+      "title": "JRS volume 116 Cover and Front matter",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435825100841",
+      "doi": "10.1017/s0075435825100841",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-30T02:00:19.798Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1017/s0075435826101877",
+      "title": "Proceedings of the Society for the Promotion of Roman Studies 2025–2026",
+      "authors": [],
+      "type": "article",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Journal of Roman Studies",
+      "publisher": "Cambridge University Press (CUP)",
+      "url": "https://doi.org/10.1017/s0075435826101877",
+      "doi": "10.1017/s0075435826101877",
+      "published": "2026-12-29",
+      "firstSeen": "2026-12-30T02:00:19.798Z",
+      "summary": "",
+      "tags": [
+        "journal"
+      ],
+      "sourceIds": [
+        "jrs"
+      ],
+      "weight": 3,
+      "score": 47
     },
     {
       "id": "url:e3f3f001548b06f0",
