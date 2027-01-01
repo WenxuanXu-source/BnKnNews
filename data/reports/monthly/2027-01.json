@@ -1,0 +1,23 @@
+{
+  "id": "2027-01",
+  "type": "monthly",
+  "period": "2027-01",
+  "range": {
+    "start": "2027-01-01",
+    "end": "2027-01-31"
+  },
+  "generated": "2027-01-01T01:58:05.110Z",
+  "count": 0,
+  "counts": {
+    "byField": {},
+    "byLanguage": {},
+    "byType": {}
+  },
+  "lead": {
+    "en": "No new items were recorded this month. The scan runs every day and will fill the next digest automatically.",
+    "zh": "本月暫無新動態。系統每日自動掃描，下一期將自動補齊。"
+  },
+  "summary": null,
+  "highlights": [],
+  "sections": []
+}

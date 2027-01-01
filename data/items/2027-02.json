@@ -1,0 +1,42 @@
+{
+  "month": "2027-02",
+  "updated": "2027-02-01",
+  "count": 1,
+  "items": [
+    {
+      "id": "doi:10.1016/j.future.2026.108789",
+      "title": "GuRuMarket: A Guarantee & Reputation-assisted Framework for Secure and Efficient On-chain Real-world Service Trading",
+      "authors": [
+        "Mouhamed Amine Bouchiha",
+        "Yacine Ghamri-Doudane",
+        "Mourad Rabah",
+        "Ronan Champagnat",
+        "Gilles Bailly-Maitre"
+      ],
+      "type": "article",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Future Generation Computer Systems",
+      "publisher": "",
+      "url": "https://hal.science/hal-05753708v1",
+      "doi": "10.1016/j.future.2026.108789",
+      "published": "2027-02-01",
+      "firstSeen": "2027-02-01",
+      "summary": "Recent initiatives have explored leveraging on-chain trust management to enhance blockchain maintenance and scalability. However, few solutions have effectively addressed both off-chain trust among real-world participants and on-chain trust intrinsic to blockchain nodes simultaneously. This paper presents GuRuMarket, a blockchain-powered real-world marketplace. It combines on-chain and off-chain trust management to build a system adapted to real-world commodity requirements. Beyond the recording of online transactions, the platform takes a step further by facilitating the provision of off-chain services. A key aspect of GuRuMarket involves the development of a mathematical model for assessing the reliability of each participant, reinforced by an incentive mechanism based on reputation and guarantee. In addition to helping buyers select services from sellers, the trust model we propose…",
+      "tags": [
+        "hal",
+        "ART"
+      ],
+      "sourceIds": [
+        "hal-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
+    }
+  ]
+}

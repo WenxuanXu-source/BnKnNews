@@ -1,11 +1,11 @@
 {
   "site": "Wenxuan Xu's Academic News",
   "domain": "news.wenxuanxu.uk",
-  "updated": "2026-12-31T01:48:46.371Z",
+  "updated": "2027-01-01T01:58:05.110Z",
   "lastRun": {
-    "date": "2026-12-31T01:48:46.371Z",
-    "added": 2,
-    "total": 1214,
+    "date": "2027-01-01T01:58:05.110Z",
+    "added": 1,
+    "total": 1215,
     "sourcesOk": 65,
     "sourcesFailed": 0,
     "errors": []
@@ -13,7 +13,7 @@
   "stats": {
     "total": 57,
     "thisWeek": 0,
-    "thisMonth": 12,
+    "thisMonth": 0,
     "byField": {
       "early-china": 11,
       "classics": 30,
@@ -29,6 +29,12 @@
     "sourcesEnabled": 65
   },
   "months": [
+    {
+      "month": "2027-02",
+      "count": 0,
+      "updated": "2027-02-01",
+      "path": "data/items/2027-02.json"
+    },
     {
       "month": "2027-01",
       "count": 0,
@@ -359,6 +365,18 @@
       }
     ],
     "monthly": [
+      {
+        "id": "2027-01",
+        "type": "monthly",
+        "count": 0,
+        "start": "2027-01-01",
+        "end": "2027-01-31",
+        "counts": {
+          "byField": {}
+        },
+        "generated": "2027-01-01T01:58:05.110Z",
+        "path": "data/reports/monthly/2027-01.json"
+      },
       {
         "id": "2026-12",
         "type": "monthly",
