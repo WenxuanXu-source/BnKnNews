@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "updated": "2027-01-02T02:05:31.254Z",
+  "updated": "2027-01-02T05:47:03.837Z",
   "count": 81,
   "items": [
     {
@@ -1616,7 +1616,9 @@
         "oa-classics-books"
       ],
       "weight": 2,
-      "score": 67
+      "score": 67,
+      "visible": true,
+      "reviewedAt": "2027-01-02T05:47:03.837Z"
     },
     {
       "id": "url:901ce61f2d3fb916",
