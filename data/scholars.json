@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27",
+  "updated": "2027-01-02",
   "scholars": [
     {
       "id": "sch-539e1353b6a7",
@@ -1647,6 +1647,46 @@
           "type": "conference",
           "venue": "HAL — assyriologie",
           "addedAt": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "sch-259e066b86dd",
+      "name": "Wolfgang David Cirilo de Melo",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "items": [
+        {
+          "id": "dg-fb5493ffc7f9fb18",
+          "title": "The Oxford Handbook of Greek and Latin Textual Criticism",
+          "year": "2026",
+          "type": "book",
+          "venue": "Greek literature — new books & chapters",
+          "addedAt": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "sch-c337b05cbba5",
+      "name": "Scott Scullion",
+      "aliases": [],
+      "fields": [
+        "classics"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "items": [
+        {
+          "id": "dg-fb5493ffc7f9fb18",
+          "title": "The Oxford Handbook of Greek and Latin Textual Criticism",
+          "year": "2026",
+          "type": "book",
+          "venue": "Greek literature — new books & chapters",
+          "addedAt": "2027-01-02"
         }
       ]
     }
