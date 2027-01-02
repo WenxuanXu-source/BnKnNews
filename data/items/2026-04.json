@@ -1,7 +1,7 @@
 {
   "month": "2026-04",
-  "updated": "2026-12-03T23:05:25.252Z",
-  "count": 79,
+  "updated": "2027-01-02T02:05:31.254Z",
+  "count": 81,
   "items": [
     {
       "id": "doi:10.1515/9783111664934-009",
@@ -373,6 +373,37 @@
         "jrs"
       ],
       "weight": 3,
+      "score": 47
+    },
+    {
+      "id": "doi:10.4324/9781315385709-9",
+      "title": "Code-Alternation as Register Shifting in EA 300 and 378",
+      "authors": [
+        "Alice Mandell"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781315385709-9",
+      "doi": "10.4324/9781315385709-9",
+      "published": "2026-04-27",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "Chapter 9 introduces a case study of two unique Middle Babylonian verbal forms that occur in two different Canaanite Letters written by two different people, EA 300 and 378. The verbs are instantiations of the Gtn stem of the verb šemû “to obey” (“I am always obeying”). They are used to express the intensity and habitual obedience of Yapa‘i of Gezer, a Canaanite ruler, to the pharaoh's orders. These verbal forms are rare in the Canaanite cuneiform practice, which raises the question of when and where the verbs were written in this way. Curiously, EA 300 and 378 were not written at Gezer; their likely place of origin is the Egyptian center at Gaza. It is proposed that the two scribes drew from the orthographic practices of Egyptian Akkadian scribes, mediated through their letters and possible in-person encounters at Gaza. They employed these Middle Babylonian forms as a higher register…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-assyriology-cuneiform"
+      ],
+      "weight": 2,
       "score": 47
     },
     {
@@ -1554,6 +1585,38 @@
       ],
       "weight": 2,
       "score": 47
+    },
+    {
+      "id": "doi:10.1093/9780191841392.001.0001",
+      "title": "The Oxford Handbook of Greek and Latin Textual Criticism",
+      "authors": [
+        "Wolfgang David Cirilo de Melo",
+        "Scott Scullion"
+      ],
+      "type": "book",
+      "fields": [
+        "classics"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Greek literature — new books & chapters",
+      "publisher": "",
+      "url": "https://doi.org/10.1093/9780191841392.001.0001",
+      "doi": "10.1093/9780191841392.001.0001",
+      "published": "2026-04-03",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "The original, ‘autograph’ texts of the writers of ancient Greek and Roman literature are long lost, and the texts presented in modern ‘critical editions’ such as those of the Oxford Classical Texts, Teubner, or Budé series, although they draw on painstaking scholarship carried out over many centuries, are far less certain than those of most modern literature. Ancient texts were transmitted by being copied and recopied by hand, and in the process both accidental errors and deliberate alterations accumulated, often leaving the text in a very ‘corrupted’ condition in the earliest copies from which modern editors have to work, which are typically more than a millennium removed from the originals. Textual criticism is the discipline that examines whatever ‘witnesses’ to an ancient text are available and tries to identify errors in its transmission and, so far as possible, establish its…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-classics-books"
+      ],
+      "weight": 2,
+      "score": 67
     },
     {
       "id": "url:901ce61f2d3fb916",

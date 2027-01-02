@@ -1,7 +1,7 @@
 {
   "month": "2026-02",
-  "updated": "2026-11-30T17:52:18.431Z",
-  "count": 17,
+  "updated": "2027-01-02T02:05:31.254Z",
+  "count": 21,
   "items": [
     {
       "id": "doi:10.1525/ca.2026.102",
@@ -189,6 +189,98 @@
       ],
       "weight": 2,
       "score": 67
+    },
+    {
+      "id": "doi:10.1515/9783112219751-203",
+      "title": "IXVorwort",
+      "authors": [
+        "Philip Bockholt"
+      ],
+      "type": "chapter",
+      "fields": [
+        "classics"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "De Gruyter eBooks",
+      "publisher": "De Gruyter",
+      "url": "https://doi.org/10.1515/9783112219751-203",
+      "doi": "10.1515/9783112219751-203",
+      "published": "2026-02-16",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "Das vorliegende Buch stellt die in etlichen Details überarbeitete Fassung meiner im September 2023 am Fachbereich 09 Philologie der Universität Münster eingereichten und im Juli 2024 von diesem angenommenen Qualifikationsschrift des Habilitationsverfahrens dar. Es ist aus Überlegungen heraus entstanden, die klassische Sprachentrias Arabisch, Persisch und Türkisch der Fachdisziplinen Islamwissenschaft, Iranistik, Arabistik und Turkologie/Osmanistik bei der Bearbeitung eines Forschungsthemas sinnvoll miteinander zu verbinden, wofür das Phänomen Übersetzung äußerst passend erschien. Seit der Konzeption des Themas und der Abfassung von ersten Textabschnitten, mit der ich 2019 am Orientalischen Institut in Leipzig begann, hat sich viel ereignet, was den Arbeitsprozess beeinflusst hat. Hierzu gehört maßgeblich die Bewilligung der Emmy Noether-Nachwuchsgruppe \"Innerislamischer Wissenstransfer…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-de-classics"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1515/9781646023738",
+      "title": "Sumeromania: The History of the British Museum’s Girsu Collection",
+      "authors": [
+        "Gareth Brereton",
+        "Sébastien Rey"
+      ],
+      "type": "book",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Penn State University Press eBooks",
+      "publisher": "Penn State University Press",
+      "url": "https://doi.org/10.1515/9781646023738",
+      "doi": "10.1515/9781646023738",
+      "published": "2026-02-14",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "Sumeromania uncovers the dramatic and complex story behind one of the British Museum’s most important holdings: its vast collection of objects from the ancient Sumerian city of Girsu (modern Tello, Iraq). From statues of rulers to thousands of cuneiform tablets, these artifacts entered the museum during a period of fierce competition among empires, archaeologists, and dealers. Drawing on an extraordinary archive of correspondence, reports, and trustees’ minutes, the book reconstructs how these objects were unearthed, purchased, and transported between the mid-nineteenth and early twentieth centuries. It reveals the entanglements of Ottoman authorities, French excavators, British officials, and an international network of antiquities dealers, while also tracing the museum’s evolving accession practices. By linking archival documents with objects in the collection, Sumeromania not only…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 69
+    },
+    {
+      "id": "doi:10.1515/9781646023738-007",
+      "title": "Chapter 4 Nineteenth- Century Encounters with Gudea",
+      "authors": [],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Penn State University Press eBooks",
+      "publisher": "Penn State University Press",
+      "url": "https://doi.org/10.1515/9781646023738-007",
+      "doi": "10.1515/9781646023738-007",
+      "published": "2026-02-14",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 47
     },
     {
       "id": "url:a023516af431a043",
@@ -435,6 +527,40 @@
       ],
       "weight": 1.5,
       "score": 44
+    },
+    {
+      "id": "doi:10.31826/9781463244613",
+      "title": "On Scribes and Scholars: Essays in Honor of Wayne Horowitz",
+      "authors": [
+        "Peter Zilberg",
+        "Uri Gabbay",
+        "Yigʼal Blokh",
+        "Noga Ayali-Darshan"
+      ],
+      "type": "book",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Gorgias Press eBooks",
+      "publisher": "Gorgias Press",
+      "url": "https://doi.org/10.31826/9781463244613",
+      "doi": "10.31826/9781463244613",
+      "published": "2026-02-04",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "The studies in this volume are dedicated to Prof. Wayne Horowitz, professor of Assyriology in the Hebrew University of Jerusalem, and cover a wide range of topics reflecting his diverse research interests — from Mesopotamian scientific texts, through Akkadian and biblical literature, cuneiform tablets from Canaan, up to administrative documents relating to Judeans in Neo-Babylonian and Achaemenid Mesopotamia. The essays are arranged according to the main topics of Wayne Horowitz’s research, and divided into three main parts: Mesopotamian Astronomy, including essays by specialists on ancient Mesopotamian astronomy and science; Mesopotamian Literature and Scribal Lore, featuring studies of various Babylonian and Assyrian scholarly, historical, and literary texts; and Ancient Israel and Judah in Light of Mesopotamian Sources, with papers examining biblical literary, religious, and…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 69
     },
     {
       "id": "doi:10.1017/9781009629348.004",

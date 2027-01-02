@@ -1,7 +1,7 @@
 {
   "month": "2026-07",
-  "updated": "2026-12-10T22:43:11.828Z",
-  "count": 71,
+  "updated": "2027-01-02T02:05:31.254Z",
+  "count": 73,
   "items": [
     {
       "id": "doi:10.1007/s00407-026-00376-w",
@@ -97,6 +97,37 @@
       "score": 49
     },
     {
+      "id": "doi:10.34874/prsm.mm-vol2issi.12465",
+      "title": "Étude sur la nourriture dans la narration du feuilleton chinois Shui Hu Zhuan",
+      "authors": [
+        "LI Xiaoyan"
+      ],
+      "type": "article",
+      "fields": [
+        "early-china"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Mots et mondes",
+      "publisher": "Cadi Ayyad University",
+      "url": "https://doi.org/10.34874/prsm.mm-vol2issi.12465",
+      "doi": "10.34874/prsm.mm-vol2issi.12465",
+      "published": "2026-07-26",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "Résumé : Le Shui Hu Zhuan, traduit en français sous le titre Au bord de l’eau, est un des quatre romans classiques de la littérature chinoise. Il dépeint une multitude de personnages et leurs aventures hors du commun, en mettant l’accent sur les héros audacieux qui ne cessent de se soulever pour rétablir la justice. En 1998, la Chaîne de la Télévision centrale de Chine a adapté cette œuvre en feuilleton. Dans l’adaptation, la nourriture a joué un rôle crucial dans la narration. En analysant les exemples sur le thé, l’alcool et le banquet du feuilleton Shui Hu Zhuan, cet article vise à révéler que la nourriture n’est pas seulement un besoin vital, mais aussi un élément important pour la description des caractères des personnages et la progression de l’intrigue. En plus, cet article peut enrichir la compréhension des relations sociales complexes de la Chine ancienne.",
+      "tags": [
+        "openalex",
+        "article"
+      ],
+      "sourceIds": [
+        "oa-fr-early-china"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1017/s0041977x26101244",
       "title": "A Khotanese loanword in the Tocharian A Maitreyasamiti-Nāṭaka : Tocharian A ṣtākkrukke * “slanderer”, Old Khotanese ṣṭakulā- “abuse”",
       "authors": [
@@ -152,6 +183,37 @@
       ],
       "sourceIds": [
         "mnemosyne"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
+      "id": "doi:10.1093/9780197514948.003.0008",
+      "title": "Situating the “Jie Lao” and “Yu Lao” among the Practices of Commentary in Early China",
+      "authors": [
+        "Yuet Keung Lo"
+      ],
+      "type": "chapter",
+      "fields": [
+        "early-china"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Oxford University Press eBooks",
+      "publisher": "Oxford University Press",
+      "url": "https://doi.org/10.1093/9780197514948.003.0008",
+      "doi": "10.1093/9780197514948.003.0008",
+      "published": "2026-07-24",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "If commentary is a natural way of self-expression, its forms and purposes were certainly the products of cultural artifice. Thus, commonality among different cultural traditions notwithstanding, indigenous characteristics must be respected in understanding Chinese commentary. Through an analysis of early commentarial forms such as zhuan 傳 (commentary), shuo 說 (explanation), jie 解 (expository essay) and yu 喻 (illustrative story), this chapter traces the evolution of early Chinese commentarial practices and situates the craft of interpretation in the “Jie Lao” and “Yu Lao” chapters of the Han Feizi in the larger context of the Chinese commentarial tradition in early China and traces its impact on the practices of commentary in Han times.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-early-china-books"
       ],
       "weight": 2,
       "score": 47

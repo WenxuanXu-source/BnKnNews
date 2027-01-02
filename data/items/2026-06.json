@@ -1,7 +1,7 @@
 {
   "month": "2026-06",
-  "updated": "2026-12-22T22:01:21.693Z",
-  "count": 68,
+  "updated": "2027-01-02T02:05:31.254Z",
+  "count": 69,
   "items": [
     {
       "id": "doi:10.47245/archimede.0013.ds2.02",
@@ -705,6 +705,37 @@
       ],
       "weight": 2,
       "score": 19
+    },
+    {
+      "id": "doi:10.17615/t6eb-7t19",
+      "title": "Occupying Eden: Continuities in Western Narratives on Ancient and Contemporary Mesopotamia",
+      "authors": [
+        "Dillon Page"
+      ],
+      "type": "thesis",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Carolina Digital Repository (University of North Carolina at Chapel Hill)",
+      "publisher": "University of North Carolina at Chapel Hill",
+      "url": "https://doi.org/10.17615/t6eb-7t19",
+      "doi": "10.17615/t6eb-7t19",
+      "published": "2026-06-11",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "The following thesis conducts a primary-source analysis of Anglo-American travelogues to identify narrative continuities regarding ancient Mesopotamia and how that legacy is reflected in the contemporary region of Iraq. It uses Discoveries among the Ruins of Nineveh and Babylon by Sir Austen Henry Layard of the nineteenth century, Ur of the Chaldees by Leonard Woolley of the twentieth century, and Thieves of Baghdad by Matthew Bogdanos of the twenty-first century to highlight continuities in three narrative strands spanning three centuries. Those narrative strands are characterizations of the contemporary region as static and desolate, attempts to situate Mesopotamia into the Western canon through either a Judeo-Christian legacy or as the ‘origin of civilization,’ and the desirability of controlling either the Mesopotamian legacy or the physical space it once inhabited. I will argue…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 39
     },
     {
       "id": "doi:10.6082/rqhvb-mxe32",

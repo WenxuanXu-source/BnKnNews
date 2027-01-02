@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "updated": "2026-12-27T00:58:12.563Z",
-  "count": 141,
+  "count": 144,
   "items": [
     {
       "id": "url:d2857ec19175f669",
@@ -3679,6 +3679,37 @@
       "score": 45
     },
     {
+      "id": "doi:10.7767/9783205223382",
+      "title": "Im Zeichen des Königs: Das Herrschermonogramm in der politischen Kommunikation Rudolfs von Habsburg (1273–1291)",
+      "authors": [
+        "Julian Ecker"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Böhlau Verlag eBooks",
+      "publisher": "Böhlau Verlag",
+      "url": "https://doi.org/10.7767/9783205223382",
+      "doi": "10.7767/9783205223382",
+      "published": "2026-11-09",
+      "firstSeen": "2026-11-09",
+      "summary": "Diese Studie untersucht den Gebrauch des Herrschermonogramms in den Urkunden Rudolfs von Habsburg während seiner Regierungszeit als König des Heiligen Römischen Reichs (1273–1291). In ihrem Fokus steht die Gestaltungsvielfalt dieses persönlichen Zeichens und der monogrammierten Diplome Rudolfs in transregionaler Perspektive. Darüber hinaus werden Entstehungs- und Verwendungszusammenhänge seines Monogramms und dessen damit verbundene Funktion in der politischen Kommunikation des Königs mit den Begünstigten seiner Diplome analysiert. Die Untersuchung leistet einen Beitrag zum besseren Verständnis der Verwendung grafischer Zeichen im Kontext sich verändernder Schriftlichkeit im Europa der Wende vom hohen zum späten Mittelalter.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
       "id": "doi:10.1017/s0009840x26103503",
       "title": "ROOTS OF ROMAN REPUBLICAN DRAMA - Jessica Clarke, A New History of Ancient Roman Theatre. Pp. iv + 304. Liverpool: Liverpool University Press, 2025. Cased, £120. ISBN: 978-1-83624-519-3. - T.P. Wiseman, The Lost History of Roman Theatre. Pp. xviii + 306, ills. Princeton and Oxford: Princeton University Press, 2025. Cased, £38, US$45. ISBN: 978-0-691-27323-5.",
       "authors": [
@@ -3707,6 +3738,35 @@
       ],
       "weight": 2,
       "score": 55
+    },
+    {
+      "id": "doi:10.7767/9783205223382.11",
+      "title": "1. Einleitung",
+      "authors": [],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Böhlau Verlag eBooks",
+      "publisher": "Böhlau Verlag",
+      "url": "https://doi.org/10.7767/9783205223382.11",
+      "doi": "10.7767/9783205223382.11",
+      "published": "2026-11-09",
+      "firstSeen": "2026-11-09",
+      "summary": "1. Einleitung Die Verwendung von Monogrammen 1 ist eine Kulturtechnik, die von der Antike bis in die Gegenwart in mannigfacher Weise bezeugt ist. Im Mittelalter waren sie eindrucksvolle Bestandteile von Königs-und Kaiserurkunden (Diplomen) 2 des Heiligen Römischen Reichs, deren Einsatz in der \"longue durée\" signifikanten Veränderungen unterworfen war. Ihre Verwendungskontexte sind vor allem für das späte Mittelalter nur unzulänglich erforscht, wozu der deutliche Zuwachs und die qualitative Differenzierung diplomatischer Quellen im Heiligen Römischen Reich des 12. und 13. Jahrhunderts, die ihre systematische Erforschung mit methodischen Herausforderungen konfrontieren, wohl beigetragen haben 3 . Doch gerade vor dem Hintergrund sich verändernder Schriftlichkeit im hoch-und spätmittelalterlichen Europa ist die genauere Beschäftigung mit herrscherurkundlichen Monogrammen besonders…",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.7767/9783205223382.299",
@@ -4250,6 +4310,37 @@
       ],
       "weight": 2,
       "score": 44
+    },
+    {
+      "id": "doi:10.71781/36484",
+      "title": "Étude critique des évaluations de facteurs relatifs à la vie privée en droit québécois",
+      "authors": [
+        "Defodji Houndolo"
+      ],
+      "type": "thesis",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "fr",
+      "languages": [
+        "fr"
+      ],
+      "venue": "Papyrus : Institutional Repository (Université de Montréal)",
+      "publisher": "Université de Montréal",
+      "url": "https://doi.org/10.71781/36484",
+      "doi": "10.71781/36484",
+      "published": "2026-11-01",
+      "firstSeen": "2026-11-01",
+      "summary": "L’hypertrophie postmoderne des sphères économiques couplée à la poussée expansionniste du cyberespace créent une augmentation considérable des besoins en capacités de régulation des autorités notamment en ce qui concerne la protection des données devenues les vedettes de l’économie numérique. L’avènement de l’intelligence artificielle et des modèles auto-apprenants carburant au big data engendre une spirale consumériste des données qui se retrouvent très convoitées par des acteurs aux desseins scabreux et trop souvent attentatoires pour les libertés fondamentales et la vie privée des personnes physiques. Dans la province du Québec, les préoccupations liées à la préservation des identités et à la protection des données se traduisent dans les champs normatifs et institutionnels par l’adoption de textes tels que la loi sur la protection des renseignements personnels dans le secteur privé…",
+      "tags": [
+        "openalex",
+        "dissertation"
+      ],
+      "sourceIds": [
+        "oa-fr-byzantine"
+      ],
+      "weight": 2,
+      "score": 37
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "month": "2026-10",
   "updated": "2026-12-17T21:58:20.960Z",
-  "count": 146,
+  "count": 148,
   "items": [
     {
       "id": "url:a2fc0ac58651c108",
@@ -1179,6 +1179,41 @@
       "score": 49
     },
     {
+      "id": "doi:10.4324/9781003462972-20",
+      "title": "The problem of Rome's fall",
+      "authors": [
+        "Celia E. Schultz",
+        "Serena Connolly",
+        "Allen Ward",
+        "Fritz M. Heichelheim",
+        "C. A. Yeo"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003462972-20",
+      "doi": "10.4324/9781003462972-20",
+      "published": "2026-10-15",
+      "firstSeen": "2026-10-15",
+      "summary": "As you have seen, the rise of Christianity was as much a result of the ongoing transformation of the Roman Empire as it was a cause of that transformation, one that has often been referred to as the “fall of the Roman Empire,” a phrase made popular by Edward Gibbon's monumental work The Decline and Fall of the Roman Empire (first volume published in 1776). Most people in the West focus on only the end of Roman rule in the western half of the Roman Empire and forget that Gibbon carried his history down to the fall of the Byzantine eastern half of the Empire with the capture of Constantinople by the Turks in 1453 ce . The long history of the Byzantine continuation of Roman rule in the East is beyond the scope of this book, which will end with a discussion of the many theories that have been advanced to explain the collapse of Roman rule in the West.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 47
+    },
+    {
       "id": "doi:10.1017/s0009838826101906",
       "title": "SAPPHO’S EPITHALAMIA AND THE LESBIAN ADONIA",
       "authors": [
@@ -2161,6 +2196,41 @@
       ],
       "weight": 3,
       "score": 49
+    },
+    {
+      "id": "doi:10.4324/9781003462873-38",
+      "title": "The problem of Rome's fall",
+      "authors": [
+        "Celia E. Schultz",
+        "Serena Connolly",
+        "Allen Ward",
+        "F. M. Heichelheim",
+        "C. A. Yeo"
+      ],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003462873-38",
+      "doi": "10.4324/9781003462873-38",
+      "published": "2026-10-07",
+      "firstSeen": "2026-10-07",
+      "summary": "As you have seen, the rise of Christianity was as much a result of the ongoing transformation of the Roman Empire as it was a cause of that transformation, one that has often been referred to as the “fall of the Roman Empire,” a phrase made popular by Edward Gibbon's monumental work The Decline and Fall of the Roman Empire (first volume published in 1776). Most people in the West focus on only the end of Roman rule in the western half of the Roman Empire and forget that Gibbon carried his history down to the fall of the Byzantine eastern half of the Empire with the capture of Constantinople by the Turks in 1453 ce . The long history of the Byzantine continuation of Roman rule in the East is beyond the scope of this book, which will end with a discussion of the many theories that have been advanced to explain the collapse of Roman rule in the West.",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.1086/744238",

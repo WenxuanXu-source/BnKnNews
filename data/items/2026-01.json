@@ -2299,10 +2299,13 @@
       "summary": "Le monde chinois constitue un terrain privilégié pour l’étude géopolitique en raison du rôle central de l’espace dans son histoire politique. Contrairement à l’image d’une Chine immobile et unifiée, son histoire est marquée par de longues périodes de division et par l’influence de peuples et d’empires extérieurs. Le concept même de « Chine » est tardif et relatif, zhongguo désignant à l’origine les « États du centre ». Bien que la géopolitique ne soit pas une discipline formalisée dans la Chine ancienne, la géographie administrative, la stratégie militaire et les politiques impériales portent les traces d’interrogations analogues. Le territoire chinois est d’abord défini de manière symbolique par le relief, les climats et les limites rituelles, avant de devenir durant l’ère impériale un espace tangible matérialisé par l’arpentage, les murailles et les frontières militaires. La pensée…",
       "tags": [
         "hal",
-        "ART"
+        "ART",
+        "openalex",
+        "article"
       ],
       "sourceIds": [
-        "hal-early-china"
+        "hal-early-china",
+        "oa-fr-early-china"
       ],
       "weight": 2,
       "score": 47

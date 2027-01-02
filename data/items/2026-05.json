@@ -1,7 +1,7 @@
 {
   "month": "2026-05",
-  "updated": "2026-11-30T17:52:18.431Z",
-  "count": 42,
+  "updated": "2027-01-02T02:05:31.254Z",
+  "count": 44,
   "items": [
     {
       "id": "doi:10.3917/assy.119.0067",
@@ -586,6 +586,38 @@
       "score": 44
     },
     {
+      "id": "doi:10.32028/9781805832676",
+      "title": "Sports and Games in the Ancient Near East",
+      "authors": [
+        "Thompson Shane M.",
+        "Heth Raleigh"
+      ],
+      "type": "book",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Archaeopress Archaeology eBooks",
+      "publisher": "",
+      "url": "https://doi.org/10.32028/9781805832676",
+      "doi": "10.32028/9781805832676",
+      "published": "2026-05-28",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "The essays in this collection highlight several ways in which sports and games were present within the cultic and mythological aspects of life in the ancient Near East. As importantly, they also call attention to the role that sports and games played in ancient societies. The volume transcends the disciplinary boundaries dividing the various subfields of ancient Near East studies, highlighting the areas of similarity persisting across geographic and temporal divides, with contributions from specialists in the fields of archaeology, iconography, and textual studies.",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 69
+    },
+    {
       "id": "doi:10.1017/s0041977x26101165",
       "title": "The Qarmaṭī/Ismāʿīlī community of north-west Iran during the ah third–fourth/ninth–tenth centuries ce",
       "authors": [
@@ -858,6 +890,37 @@
       ],
       "sourceIds": [
         "oa-early-china-books"
+      ],
+      "weight": 2,
+      "score": 67
+    },
+    {
+      "id": "doi:10.1515/9783112230114",
+      "title": "Time in Byzantine Apocalyptica",
+      "authors": [
+        "András Kraft"
+      ],
+      "type": "book",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "De Gruyter eBooks",
+      "publisher": "De Gruyter",
+      "url": "https://doi.org/10.1515/9783112230114",
+      "doi": "10.1515/9783112230114",
+      "published": "2026-05-18",
+      "firstSeen": "2026-05-18",
+      "summary": "Apocalyptic narratives construct histories of the future which pertain either to this-worldly political events or otherworldly post-mortem conditions. While visions of the afterlife generally describe a world in atemporal stagnation, political prophecies anticipate prospective events that are structured by chronological progression, temporal anomalies, and typological design. Despite the wide range of prospective outlooks, Byzantine apocalypses convey a coherent vision of temporal processes and qualities in anticipation of the Last Judgment. This book examines the notion of eschatological time as portrayed in Medieval Greek apocalyptic texts from the Byzantine millennium (c. 500 to 1500 CE). It is divided into three parts and explores the interrelated aspects of eschatological chronology, velocity, and typology. Methodologically, Byzantine apocalypses are read not merely as historical…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-byzantine-empire"
       ],
       "weight": 2,
       "score": 67

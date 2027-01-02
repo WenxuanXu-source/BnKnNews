@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-31T01:48:46.371Z",
-  "count": 152,
+  "updated": "2027-01-02T02:05:31.254Z",
+  "count": 154,
   "items": [
     {
       "id": "url:f09cec95b4c67b57",
@@ -3654,6 +3654,37 @@
       "score": 56
     },
     {
+      "id": "doi:10.14220/9783737020664.7",
+      "title": "1. What Is Central European Comparative Literature, Really?",
+      "authors": [
+        "Blaž Zabel"
+      ],
+      "type": "chapter",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "V&R unipress eBooks",
+      "publisher": "",
+      "url": "https://doi.org/10.14220/9783737020664.7",
+      "doi": "10.14220/9783737020664.7",
+      "published": "2026-12-03",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "In the roughly one hundred years that constitute its official life-span, Comparative Literature has been extremely self-conscious and […] has yielded to an almost pathological urge for examining itself and questioning fate. (Weisstein, \"D'où venons nous?\" 167)",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 49
+    },
+    {
       "id": "doi:10.1017/s0009838826102018",
       "title": "CAKES FOR THE VIRGIN: STESICHORUS FR. 3 FINGLASS",
       "authors": [
@@ -3742,6 +3773,35 @@
       ],
       "weight": 3,
       "score": 49
+    },
+    {
+      "id": "doi:10.13109/9783666503917.53",
+      "title": "3. Bibliographie",
+      "authors": [],
+      "type": "chapter",
+      "fields": [
+        "byzantine"
+      ],
+      "language": "de",
+      "languages": [
+        "de"
+      ],
+      "venue": "Vandenhoeck & Ruprecht eBooks",
+      "publisher": "Vandenhoeck & Ruprecht",
+      "url": "https://doi.org/10.13109/9783666503917.53",
+      "doi": "10.13109/9783666503917.53",
+      "published": "2026-12-03",
+      "firstSeen": "2026-12-03",
+      "summary": "BIBLIOGRAPHIE abrahamyan, a.g. (Hg.): Անանիա Շիրակացու մատենագրությունը (Anania Širakac'u matenagrut'yunə / Die Werke des Anania von Širak), Erevan 1944. (zitiert: Matenagrut'yunə) abulaDzE, i.: იპოლიტე რომაელის ქრონიკონის ძველი ქართული ვერსია (Iṗoliṭe Romaelis Kroniḳonis ʒveli kartuli versia / Die altgeorgische Version der Chronik Hippolyts von Rom), in: საქართველოს სსრ მეცნიერებათა აკადემიის ხელნაწერთა ინსტიტუტის მოამბე (Sakartvelos SSR Mecnierebata Aḳademiis Xelnac̣ erta Insṭiṭuṭis moambe) 3 (1961), 223-243 (Nachdr. in: DErs.: შრომები [Šromebi / Werke], Bd. 3, Tbilisi 1982, 107-127). (zitiert: Kroniḳoni) albrEcht, F.: Von der hebraica veritas zur vera graecitas. Origenes -Hesych -Lukian, in: Biblische Notizen NF 184 (2020), 105-141. (zitiert: Hebraica veritas) albrEcht, F./manukyan, a.: Epiphanius",
+      "tags": [
+        "openalex",
+        "book-chapter"
+      ],
+      "sourceIds": [
+        "oa-de-byzantine"
+      ],
+      "weight": 2,
+      "score": 47
     },
     {
       "id": "doi:10.1515/aofo-2026-3011",

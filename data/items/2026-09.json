@@ -1,7 +1,7 @@
 {
   "month": "2026-09",
-  "updated": "2026-12-19T21:53:20.586Z",
-  "count": 124,
+  "updated": "2027-01-02T02:05:31.254Z",
+  "count": 125,
   "items": [
     {
       "id": "doi:10.1017/s0009840x26103382",
@@ -1299,6 +1299,37 @@
       ],
       "weight": 3,
       "score": 47
+    },
+    {
+      "id": "doi:10.4324/9781003773306",
+      "title": "Optics and Theory of Vision in the Kitāb nūr alʿuyūn wa-ǧāmiʿ al-funūn: Critical Edition, Translation, and Commentary of the Second maqāla",
+      "authors": [
+        "Matteo Pimpinelli"
+      ],
+      "type": "book",
+      "fields": [
+        "assyriology"
+      ],
+      "language": "en",
+      "languages": [
+        "en"
+      ],
+      "venue": "Routledge eBooks",
+      "publisher": "Routledge",
+      "url": "https://doi.org/10.4324/9781003773306",
+      "doi": "10.4324/9781003773306",
+      "published": "2026-09-22",
+      "firstSeen": "2027-01-02T02:05:31.254Z",
+      "summary": "This book offers a new critical edition, translation, and commentary of the second maqāla – onoptics and theory of vision – of the 8th century AH/AD 14th century Kitāb nūr al-ʿuyūn wa-ǧāmiʿal-funūn. The Kitāb nūr al-ʿuyūn wa-ǧāmiʿ al-funūn is a significant medieval Arabic treatise on ophthalmology. This book focuses on the second “discourse” or maqāla, which deals with optics and theories of vision. Readers will gain a new understanding of the treatment of optics in a latemedieval Arabic medical work; in particular, the extensive part on Euclidean geometrical optics, where the methodology of mathematics is adopted, makes this work unique in the context of medieval Arabic ophthalmology. The critical edition is accompanied by an English translation, detailed commentary, and introduction that situates the work in its historical and intellectual context. This book will be of interest to…",
+      "tags": [
+        "openalex",
+        "book"
+      ],
+      "sourceIds": [
+        "oa-assyriology-books"
+      ],
+      "weight": 3,
+      "score": 69
     },
     {
       "id": "doi:10.3917/lpp.262.0075",
